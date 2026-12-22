@@ -1,0 +1,64 @@
+== summary_checks.py so11 10 5
+so11 star
+   sector int [1, 31, 754, 12681, 155690, 1483438]
+   sector long half [0, 24, 720, 12552, 155280, 1482272]
+   sum    [1, 55, 1474, 25233, 310970, 2965710]
+   target [1, 55, 1474, 25233, 310970, 2965710] MATCH
+== summary_checks.py so11 10 6
+so11 star
+   sector int [1, 31, 754, 12681, 155690, 1483438]
+   sector long half [0, 24, 720, 12552, 155280, 1482272]
+   sum    [1, 55, 1474, 25233, 310970, 2965710]
+   target [1, 55, 1474, 25233, 310970, 2965710] MATCH
+== summary_checks.py so11 10 7
+so11 star
+   sector int [1, 31, 754, 12681, 155690, 1483438]
+   sector long half [0, 24, 720, 12552, 155280, 1482272]
+   sum    [1, 55, 1474, 25233, 310970, 2965710]
+   target [1, 55, 1474, 25233, 310970, 2965710] MATCH
+== summary_checks.py b3star 8 5
+b3 star c1(d1)(d1)=>d1
+   sector int [1, 9, 88, 405, 1515]
+   sector long half [0, 12, 80, 420, 1488]
+   sum    [1, 21, 168, 825, 3003]
+   target [1, 21, 168, 825, 3003] MATCH
+== summary_checks.py chain4 8 5
+chain b4: ['d1', 'c1', 'b1', 'c1', 'c1', 'd1'] [(0, 1), (1, 2), (2, 3), (4, 3, 2), (4, 5, 2)] flav [0, 1, 0, 1, 0, 0]
+   sector int [1, 18, 255, 2002, 11508]
+   sector N half [0, 18, 240, 2002, 11424]
+   sum    [1, 36, 495, 4004, 22932]
+   target [1, 36, 495, 4004, 22932] MATCH
+== summary_checks.py b4simple 8 5
+b4: d1 - c1 - d2[2] - c1 - d1
+   sector int [1, 28, 335, 2492, 13524]
+   sector all half [0, 8, 160, 1512, 9408]
+   sum    [1, 36, 495, 4004, 22932]
+   target [1, 36, 495, 4004, 22932] MATCH
+same quiver, integer sector only, against the orbit [3,1^5] of so8
+   sector int [1, 28, 335, 2492, 13524]
+   sum    [1, 28, 335, 2492, 13524]
+   target [1, 28, 335, 2492, 13524] MATCH
+== summary_checks.py minchain4 8 5
+D1 ~ (B1 ~)^4 D1
+   sector int [1, 36, 495, 4004, 22932]
+   sum    [1, 36, 495, 4004, 22932]
+   target [1, 36, 495, 4004, 22932] MATCH
+== mixed.py 5 5
+det [1, 36, 621, 6776, 53160, 324648] odd powers []
+ref so9 [1,36,621,6776]
+== mixed.py 5 6
+det [1, 36, 621, 6776, 53160, 324648] odd powers []
+ref so9 [1,36,621,6776]
+== product_family/prodfold.py 1 1 8 4
+d1 c1 d2 c2[1] b2 c1[1]  rank 9
+  sector 0 [1, 0, 49, 0, 1056, 0, 13754, 0, 125846]
+  quiver [1, 49, 1056, 13754, 125846]
+  target [1, 49, 1056, 13754, 125846] MATCH
+== product_family/prodfold.py 1 0 8 4
+d1 c1 d2 c1[2]  rank 5
+  sector 0 [1, 0, 25, 0, 269, 0, 1749, 0, 8190]
+  sector 1 [0, 4, 0, 80, 0, 692, 0, 3840, 0]
+  quiver [1, 25, 269, 1749, 8190]
+  target [1, 25, 269, 1749, 8190] MATCH
+== product_family/foldid.py
+mismatches: 0

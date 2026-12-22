@@ -1,0 +1,15 @@
+|x +- y| = 2 max(|x|,|y|)                                                                  20000 samples, 0 mismatches
+E_kappa(X=>Y) = sum|kappa m_i +- n_j| + z_X A(n) + kappa z_Y A(m)                          20000 samples, 0 mismatches
+fold: 2 E_1(m,nu) = E_2(m,2nu) and 2 V(nu) = V(2nu)                                        20000 samples, 0 mismatches
+box c1 on d_k = node d1 frozen at u = 1/2 (half-odd p): sum|p_i +- 1/2| = 2A(p)            20000 samples, 0 mismatches
+box c1 on d_k = node d1 frozen at u = 0 (integer p)                                        20000 samples, 0 mismatches
+b1(T=2N) with reduced edges = long c1(N); normal b1-c1 = double edge + one box b0          20000 samples, 0 mismatches
+Example 3 = d1~b1~b1~b1~b1~d1 = d1-c1[b0]-b1-c1-b1~d1, term by term                        20000 samples, 0 mismatches
+V_bk(2N) = V_ck(N) + V_dk(N), k = 2,3,4                                                    20000 samples, 0 mismatches
+V_bk = V_ck + 2A, and b_k, c_k have the same factor P                                      20000 samples, 0 mismatches
+c_k - b_k ~ d_k  =  c_k[+b0] - c'_k[2 b0] - d_k                                            20000 samples, 0 mismatches
+b_k(T) - c_k(s)[b0] - d_k(q) at s = T and at s = q gives the reduced edge                  20000 samples, 0 mismatches
+d2 ~ d2: sum|p_i +- q_j| = eight terms |P+ +- P- +- Q+ +- Q-| = half of (2,2,2,2)          20000 samples, 0 mismatches
+mixed edge = double edge d3(y) => c1 with y = x - (x1+x2+x3)/2; xi half-odd iff x is       20000 samples, 0 mismatches
+x -> y maps Z^3 onto Z^3 u (Z+1/2)^3 (all y with |y_k| <= 4)                                1241 points,  0 missing
+TOTAL mismatches: 0

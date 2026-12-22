@@ -1,0 +1,193 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.35cm,footskip=17pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,array,longtable,enumitem,hyperref}
+\usetikzlibrary{calc,decorations.markings}
+\hypersetup{hidelinks,pdftitle={New Coulomb quivers with ordinary and non-simply laced edges: what works}}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}
+\newcommand{\so}{\mathfrak{so}}
+\newcommand{\Omin}[1]{\overline{\mathcal O}_{\min}(\so_{#1})}
+\newcommand{\Oh}[2]{\overline{\mathcal O}_{(#1)}(\so_{#2})}
+\newcommand{\pmabs}[2]{|#1\pm#2|}
+\newcommand{\file}[1]{\texttt{#1}}
+\tikzset{q/.style={circle,draw,inner sep=0pt,minimum size=5.2pt},lb/.style={font=\scriptsize,inner sep=1.8pt},
+ fl/.style={rectangle,draw,inner sep=0pt,minimum size=5.5pt},
+}
+% \dedge{a}{b}: non-simply laced edge from the long node a to the short node b, drawn as two parallel lines and an arrow
+\newcommand{\dedge}[3][2.75pt]{\draw[shorten <=#1,shorten >=#1] ($(#2)!1pt!90:(#3)$)--($(#3)!1pt!-90:(#2)$);
+ \draw[shorten <=#1,shorten >=#1] ($(#2)!1pt!-90:(#3)$)--($(#3)!1pt!90:(#2)$);
+ \path[postaction={decorate,decoration={markings,mark=at position 0.6 with {\draw[line join=miter] (-3.1pt,3.2pt)--(1.2pt,0pt)--(-3.1pt,-3.2pt);}}}] (#2)--(#3);}
+\newcommand{\tp}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=0.8cm,y=0.8cm]#1\end{tikzpicture}}
+\newcommand{\gn}[3]{\node[q,label={[lb]below:$#3$}] (#1) at (#2) {};}
+\newcommand{\gna}[3]{\node[q,label={[lb]above:$#3$}] (#1) at (#2) {};}
+\newcommand{\gnr}[3]{\node[q,label={[lb]right:$#3$}] (#1) at (#2) {};}
+\newcommand{\bn}[3]{\node[q,fill=black,label={[lb]below:$#3$}] (#1) at (#2) {};}
+\newcommand{\fn}[3]{\node[fl,label={[lb]right:$#3$}] (#1) at (#2) {};}
+\newcommand{\nt}[1]{\newline{\scriptsize #1}}
+\newcommand{\sect}[1]{\par\vspace{6pt}{\large\bfseries #1}\par\nopagebreak\vspace{1pt}}
+\newcommand{\rowend}{\\[2pt]\specialrule{0.2pt}{0pt}{4pt}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000 \widowpenalty=10000
+\setlist{itemsep=1pt,parsep=0pt,topsep=0pt,partopsep=0pt,leftmargin=1.5em}\setlist[itemize,1]{label={$\bullet$}}
+\begin{document}
+\begin{center}{\Large New Coulomb quivers with ordinary and non-simply laced edges: what works}\\[3pt]20 December 2026 (revised 22 December)\end{center}
+
+{\sloppy This note lists the quivers found in this project whose monopole formula reproduces the Hilbert series of a
+nilpotent orbit closure of $\so_N$ and whose edges are all ordinary or non-simply laced (the table of section~2). Row 6 has
+ordinary edges only; every other row has a non-simply laced edge. Quivers that
+need the reduced (wavy) edge are left out; that edge is described in the companion note \file{monopole\_formula\_lattice}, whose
+Example~5 is such a quiver. A chain of nodes $b_1$ with reduced edges is not left out: it is rows 1 and 12 here (remark~2). Unitary quivers with a
+non-simply laced edge (affine $B_n$, $1-2-3\Rightarrow2[1]$ for $(2^4,1)$, $1-2-3-4[1]\Rightarrow2$ for $(2^4,1^3)$) are not listed either, since
+only orthosymplectic quivers are sought; only row 9 has unitary nodes. The monopole formula
+and the lattice are explained in the companion note.
+Every row was recomputed for this note with \file{coulomb/code/newquivers\_checks.py}, at two flux cutoffs; its output
+\file{newquivers\_checks.log} has every sector series. ``$t^k$'' means agreement with the target series
+through that order, with $t^2\leftrightarrow\Delta=1$. These are agreements of Hilbert series to a finite order, not proofs, and a
+family is checked only for the values of $n$ shown.\par}
+
+\sect{1. Reading the diagrams}
+{\small\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}L{4.45cm}p{12.65cm}@{}}\toprule
+\tikz[baseline=-2.5pt]{\node[q]{};}\ \ $d_k,\ b_k,\ c_k,\ u_k$ & gauge node $\SO(2k)$, $\SO(2k+1)$, $\Sp(k)$, $\U(k)$, with fluxes $m_1,\dots,m_k$;\quad $d_1=\SO(2)=\U(1)$\\
+\tikz[baseline=-2.5pt]{\node[fl]{};}\ \ $b_0$ or $b_1$ on $c_k$;\ \ $c_1$ on $d_k$, $b_k$ & flavour boxes: one or three half-hypermultiplets in the fundamental of $\Sp(k)$;\ \ one hypermultiplet in the vector of $\SO(2k)$, $\SO(2k+1)$\\
+\tikz[baseline=-2.5pt]{\draw (0,0)--(0.75,0);}\ \ ordinary edge & $2\Delta\supset\hf\sum_{w}\sum_{w'}|w+w'|$, where $w$, $w'$ run over the weights of the two nodes: $\pm m_i$, and also $0$ for $b_k$.
+It is a half-hypermultiplet in the bifundamental between an orthogonal and a symplectic node. Between unitary nodes (row~9) it is
+$\sum_{i,j}|m_i-n_j|$.\\
+\tikz[baseline=-2.5pt]{\dedge[0pt]{0,0}{0.75,0}}\ \ non-simply laced edge & $2\Delta\supset\hf\sum_{w}\sum_{w'}|2w+w'|$: the ordinary edge with the weights $w$ of the \emph{long} node doubled; the vector
+multiplets are not changed. The arrow points from the long to the short node.\\
+\tikz[baseline=-2.5pt]{\node[q,fill=black]{};}\ \ $c_1$ & an ordinary node $c_1$; black only marks the long node of the non-simply laced edges in rows 1 and 10--12\\\bottomrule
+\end{tabular}}
+
+\textbf{Sectors.} A node has its fluxes in $\Z^k$ or in $(\Z+\hf)^k$ (``half-odd''); the combinations summed are part of the
+data of a quiver. The short node of a non-simply laced edge is in $\Z$ (arXiv:2107.00754, eq.~(2.4)), except in remark~5.
+
+\textbf{Example, row 2.} $2\Delta=-4|\nu|+\pmabs\nu a+\pmabs\nu b+\pmabs{2\nu}{f}$ with $(\nu,a,b,f)\in\Z^4\cup\big((\Z+\hf)^3\times\Z\big)$, where
+$\nu\ge0$ is the flux of $c_1$, $a,b$ are those of the lower $d_1$, $f$ is that of the upper $d_1$, and $\pmabs xy:=|x+y|+|x-y|$.
+
+\sect{2. Orbit closures of $\so_N$}
+{\small\renewcommand{\arraystretch}{1.05}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}
+\begin{longtable}{@{}r@{\ \ }p{2.75cm}@{}L{6.9cm}p{4.25cm}p{2.3cm}@{}}
+\toprule
+ & space & quiver & sectors summed & check\\\midrule\endfirsthead
+\toprule & space & quiver & sectors summed & check\\\midrule\endhead
+\multicolumn{5}{@{}l}{\emph{Non-special orbits ($N$ odd)}}\\[6pt]
+1 & $\Omin{2n+1}$\newline $n\ge3$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{0.9,0}{c_1}\gn{c}{1.8,0}{b_1}\gn{d}{2.7,0}{c_1}\node (e) at (3.6,0) {$\cdots$};\gn{f}{4.5,0}{b_1}\gn{g}{5.4,0}{c_1}\bn{h}{6.6,0}{c_1}\gn{i}{7.8,0}{d_1}\fn{x}{0.9,0.7}{b_0}\fn{y}{5.4,0.7}{b_0}\draw (a)--(b)--(c)--(d)--(e)--(f)--(g);\draw (b)--(x);\draw (g)--(y);\dedge{h}{g}\dedge{h}{i}}
+\nt{$n-3$ nodes $b_1$; for $n=3$ both $b_0$ sit on the one white $c_1$}
+& black $c_1$: $\Z\cup(\Z+\hf)$;\newline all other nodes $\Z$ & $n\le6$: $t^{12}$\newline $n=7,8$: $t^{10}$\rowend
+2 & $\Omin7$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{1,0}{c_1}\gn{c}{2,0}{d_1}\gnr{s}{1,1}{d_1}\draw (a)--(b)--(c);\dedge{b}{s}}
+\nt{fold of the $\so_8$ star, as in arXiv:2107.00754, section 2.3.1}
+& all $\Z$;\quad or $c_1$ and the two lower $d_1$ half-odd, upper $d_1$ in $\Z$ & $t^{12}$\rowend
+3 & $\Omin7$ &
+\tp{\gn{a}{0,0}{d_2}\fn{x}{0,0.7}{c_1}\gn{b}{1.2,0}{c_1}\gn{c}{2.2,0}{d_1}\draw (a)--(x);\dedge{a}{b}\draw (b)--(c);}
+& all $\Z$;\quad or $d_2$ half-odd,\newline $c_1$ and $d_1$ in $\Z$ & $t^{12}$\rowend
+4 & $\Omin7$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{1.2,0}{c_1}\gn{c}{2.4,0}{d_2}\fn{x}{2.4,0.7}{c_1}\dedge{a}{b}\dedge{c}{b}\draw (c)--(x);}
+& $c_1$ in $\Z$; $d_1$ and $d_2$ each $\Z$ or half-odd (four sectors) & $t^{12}$\rowend
+5 & $\Omin9$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{1.2,0}{c_1}\gn{c}{2.2,0}{d_2}\gn{d}{3.4,0}{c_1}\gn{e}{4.4,0}{d_1}\dedge{b}{a}\draw (b)--(c);\dedge{c}{d}\draw (d)--(e);}
+& all $\Z$;\quad or the left $c_1$ and $d_2$ half-odd, the rest $\Z$ & $t^{12}$\rowend
+6 & $\Omin9$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{1,0}{c_1}\gn{c}{2,0}{d_2}\gn{d}{3,0}{c_1}\gn{e}{4,0}{d_1}\fn{x}{2,0.7}{c_1}\draw (a)--(b)--(c)--(d)--(e);\draw (c)--(x);}
+\nt{\textbf{ordinary edges only}}
+& all $\Z$;\quad or all half-odd & $t^{12}$\rowend
+7 & $\Omin{11}$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{1,0}{c_1}\gn{c}{2,0}{d_2}\gn{d}{3,0}{c_1}\gn{e}{4,0}{d_1}\gna{f}{2.9,0.8}{c_1}\gna{g}{4.1,0.8}{d_1}\draw (a)--(b)--(c)--(d)--(e);\draw (c)--(f);\dedge{f}{g}}
+\nt{\textbf{known} (arXiv:2608.11482, Table~7); kept as a control}
+& all $\Z$;\quad or all half-odd except the short $d_1$ & $t^{12}$\rowend
+8 & $\Oh{2^4,1^3}{11}$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{1,0}{c_1}\gn{c}{2,0}{d_2}\gn{d}{3,0}{c_2}\gn{e}{4,0}{d_3}\gn{f}{5.2,0}{c_1}\gn{g}{6.2,0}{d_1}\gnr{h}{4,0.85}{c_1}\draw (a)--(b)--(c)--(d)--(e);\draw (e)--(h);\dedge{e}{f}\draw (f)--(g);}
+\nt{fold of the $\so_{12}$ star of arXiv:2608.11482, eq.~(3.24)}
+& all $\Z$;\quad or the six nodes up to $d_3$ (with the upper $c_1$) half-odd, the last $c_1,d_1$ in $\Z$ & $t^{12}$\rowend
+9 & $\Oh{2^4,1}{9}$ &
+\tp{\gn{a}{0,0}{u_1}\gn{b}{1,0}{u_2}\gn{c}{2,0}{u_3}\gn{d}{3.2,0}{c_1}\gn{e}{4.2,0}{d_1}\draw (a)--(b)--(c);\dedge{c}{d}\draw (d)--(e);}
+\nt{\textbf{unitary nodes} on the long side; edge rule in remark~5}
+& all $\Z$\newline{\scriptsize with all half-odd as well: $\overline{\mathcal O}_{\min}(\mathfrak f_4)$, remark 5} & $t^{12}$\\[2pt]\midrule
+\multicolumn{5}{@{}l}{\emph{Special orbits.} Each also has a chain with ordinary edges only; rows 10, 12 are such chains read differently (remark 2).}\\[6pt]
+10 & $\overline{\mathcal O}_{(3,1^{2n-2})}$\newline $(\so_{2n+1})$, $n\ge2$ &
+\tp{\gn{a}{0,0}{d_1}\bn{h}{1.2,0}{c_1}\gn{b}{2.4,0}{c_1}\gn{c}{3.3,0}{b_1}\gn{d}{4.2,0}{c_1}\node (e) at (5.1,0) {$\cdots$};\gn{f}{6.0,0}{b_1}\gn{g}{6.9,0}{c_1}\fn{x}{2.4,0.7}{b_0}\fn{y}{6.9,0.7}{b_1}\dedge{h}{a}\dedge{h}{b}\draw (b)--(c)--(d)--(e)--(f)--(g);\draw (b)--(x);\draw (g)--(y);}
+\nt{$n-2$ nodes $b_1$; for $n=2$ both boxes sit on the white $c_1$\newline \textbf{=} ordinary chain \mbox{$d_1-c_1[b_0]-(b_1-c_1)^{n-2}-b_1[c_1]$}}
+& black $c_1$: $\Z\cup(\Z+\hf)$;\newline all other nodes $\Z$ & $n\le5$: $t^{12}$\newline $n=6$: $t^{10}$\rowend
+11 & $\Omin{2n+2}$\newline $n\ge3$ &
+\tp{\gn{a}{0,0}{d_1}\gn{b}{0.9,0}{c_1}\gn{c}{1.8,0}{b_1}\gn{d}{2.7,0}{c_1}\node (e) at (3.6,0) {$\cdots$};\gn{f}{4.5,0}{b_1}\gn{g}{5.4,0}{c_1}\bn{h}{6.6,0}{c_1}\gnr{i}{7.5,0.42}{d_1}\gnr{j}{7.5,-0.42}{d_1}\fn{x}{0.9,0.7}{b_0}\fn{y}{5.4,0.7}{b_0}\draw (a)--(b)--(c)--(d)--(e)--(f)--(g);\draw (b)--(x);\draw (g)--(y);\dedge{h}{g}\draw (h)--(i);\draw (h)--(j);}
+\nt{row 1 with its edge to $d_1$ unfolded into two ordinary legs}
+& all $\Z$;\quad or black $c_1$ and its two $d_1$ half-odd & $n\le5$: $t^{12}$\newline $n=6,7$: $t^{10}$\rowend
+12 & $\Omin{2n}$\newline $n\ge4$ &
+\tp{\gn{a}{0,0}{d_1}\bn{h}{1.1,0}{c_1}\gn{b}{2.2,0}{c_1}\gn{c}{3.0,0}{b_1}\node (e) at (3.8,0) {$\cdots$};\gn{f}{4.6,0}{b_1}\gn{g}{5.4,0}{c_1}\bn{k}{6.5,0}{c_1}\gn{i}{7.6,0}{d_1}\fn{x}{2.2,0.7}{b_0}\fn{y}{5.4,0.7}{b_0}\dedge{h}{a}\dedge{h}{b}\draw (b)--(c)--(e)--(f)--(g);\draw (b)--(x);\draw (g)--(y);\dedge{k}{g}\dedge{k}{i}}
+\nt{$n-4$ nodes $b_1$; for $n=4$ both $b_0$ sit on the one white $c_1$\newline \textbf{=} the known chain \mbox{$d_1-c_1[b_0]-(b_1-c_1)^{n-3}[b_0]-d_1$}}
+& each black $c_1$: $\Z\cup(\Z+\hf)$ (four sectors); all other nodes $\Z$ & $n\le6$: $t^{12}$\newline $n=7,8$: $t^{10}$\\[2pt]\bottomrule
+\end{longtable}}
+
+\sect{3. Remarks on the table}
+\begin{enumerate}
+\item \emph{What is new.} Rows 1, 3--6, 8, 9 and 11 were found here by computation; I did not find them in the papers I read, which I read as
+text without the figures. Rows 2 and 7 are in the literature, row 8 is the fold of a known star, and rows 10 and 12 are chains with ordinary
+edges read differently (remark 2).
+\item \emph{Rows 1, 10 and 12 are one chain, and rows 10 and 12 are not new formulas.} A black node of flux $\nu\in\Z\cup(\Z+\hf)$ is a node $b_1$ of flux
+$f=2\nu\in\Z$ whose edges lack the zero weight: $-4|\nu|=-2|f|$ and $\pmabs{2\nu}{x}=\pmabs fx$. Let $f_1,\dots,f_L\ge0$ be the integer fluxes along the
+chain ($f=2\nu$ on a black node; $L=N-5$ for $\so_N$, and $N-3$ in row 10) and $u,v\in\Z$ those of the nodes $d_1$. Counting the boxes and the zero
+weights of the nodes $b_1$, all three rows are
+\[2\Delta=\pmabs{f_1}{u}+\sum_{i=1}^{L-1}\pmabs{f_i}{f_{i+1}}-2\sum_{i=1}^{L}|f_i|+E,\qquad E=\pmabs{f_L}{v}\ \ \text{(rows 1 and 12)},\qquad E=2|f_L|\ \ \text{(row 10)},\]
+with the same dressing factor for $c_1$, $b_1$ and $\bullet$. For rows 1 and 12 this is the chain $d_1\sim b_1\sim\dots\sim b_1\sim d_1$ of
+$L$ nodes $b_1$ joined by reduced edges (companion note, section 6).
+So $c_1$ and $b_1$ can be exchanged along the chain, and any piece $c_1-b_1-c_1$
+can be drawn as $c_1[b_0]\Leftarrow\bullet\Rightarrow c_1[b_0]$ (for $\Omin9$: $d_1-c_1[2b_0]\Leftarrow\bullet\Rightarrow c_1[2b_0]\Leftarrow\bullet\Rightarrow d_1$, $t^{12}$).
+Exchanged, row 12 is the known ordinary chain $d_1-c_1[b_0]-(b_1-c_1)^{n-3}[b_0]-d_1$, and row 10 is the ordinary chain
+$d_1-c_1[b_0]-(b_1-c_1)^{n-2}-b_1[c_1]$, with all fluxes in $\Z$ (checked: equal $2\Delta$ at random fluxes, same series); I have not looked for
+the latter in the literature. For even $N$ the known chain of $\Oh{3,1^{N-3}}{N}$ ends on $c_1[b_1]$ instead (both checked for $5\le N\le13$).
+Row 1 has no reading with ordinary edges only: $L$ is even, so one end is a node $b_1$ next to $d_1$.
+\item Row 1 at $n=3,4,5$ has the same two sector series as rows 2, 5 and 7.
+\item The integer sectors alone of rows 6, 3 are $\Oh{3,1^5}{8}$, $\Oh{3,1^3}{6}$ ($t^{12}$), with double covers $\Omin9$, $\Omin7$.
+\item \emph{Row 9.} With fluxes $x_1,x_2,x_3$ of $u_3$ and $\sigma$ of $c_1$, the non-simply laced edge is $\sum_k\pmabs{\xi_k}{\sigma}$ with
+$\xi_k=2x_k-(x_1{+}x_2{+}x_3)$ (the ``mixed edge'' of the companion note): the edge $d_3\Rightarrow c_1$ of row 8 restricted to $\U(3)\subset\SO(6)$. The plain doubling
+$\sum_k\pmabs{2x_k}{\sigma}$ gives $1+18t^2+315t^4+\dots$, not the orbit. With all eight fluxes half-odd as well, the quiver gives
+$\overline{\mathcal O}_{\min}(\mathfrak f_4)$, $1+52t^2+1053t^4+12376t^6+\dots$ ($t^{12}$; found in the companion note, recomputed here), as the quiver
+$d_1-c_1-d_2\sim d_2-c_1-d_1$ with the reduced edge does (Example~5 of the companion note).
+\end{enumerate}
+
+\sect{4. Standard nodes and one non-simply laced edge, but a product}
+\begin{center}
+\tp{\gn{a}{0,0}{d_1}\gn{a2}{0.9,0}{c_1}\node (e1) at (1.8,0) {$\cdots$};\gn{a3}{2.7,0}{c_{2k-1}}\gn{b}{3.8,0}{d_{2k}}\gn{c}{4.8,0}{c_{2k}}\gn{d}{5.8,0}{b_{2k}}\gn{f}{6.8,0}{c_{2k}}\node (e2) at (7.7,0) {$\cdots$};\gn{g}{8.6,0}{b_{2k}}\gn{h}{9.9,0}{c_k}\fn{x}{4.8,0.7}{b_0}\fn{y}{9.9,0.7}{b_0}\draw (a)--(a2)--(e1)--(a3)--(b)--(c)--(d)--(f)--(e2)--(g);\draw (c)--(x);\draw (h)--(y);\dedge{g}{h}}
+\qquad$F^+(k,m)$,\quad $N=4k+2m+1$
+\end{center}
+\begin{itemize}
+\item $F^+(k,m)$, $m\ge0$: $d_1-c_1-\dots-d_{2k}-c_{2k}-(b_{2k}-c_{2k})^{m-1}-b_{2k}\Rightarrow c_k$, one box $b_0$ on the first $c_{2k}$ and one on
+$c_k$. For $m=0$ it is $d_1-\dots-d_{2k}\Rightarrow c_k$ with two boxes on $c_k$.
+\item $F^-(k,m)$, $m\ge1$: $d_1-c_1-\dots-d_{2k}-c_{2k}-(b_{2k}-c_{2k})^{m-1}\Rightarrow c_k$, where the last $c_{2k}$ is the long node, with one box
+$b_0$ on the first and one on the last $c_{2k}$, and two boxes on $c_k$.
+\end{itemize}
+Every node is balanced, all fluxes are integers, and
+\[\mathcal C\big(F^{\pm}(k,m)\big)=\overline{\mathcal O}_{(2^{2k},1^{2m+1})}(\so_N)\ \times\ \overline{\mathcal O}_{(2^{2k},1^{2m+1\pm1})}(\so_{N\pm1}):
+\quad\text{a product, not the orbit closure of $\so_N$ alone.}\]
+{\small\begin{tabular}{@{}lll@{}}
+checked: & $F^+(k,m)$ & $(1,0),(1,1),(1,2),(2,0),(2,1)$: $t^{12}$;\quad $(1,3),(2,2),(3,0),(3,1),(3,2),(4,0),(4,1)$: $t^{10}$;\quad $(4,2)$: $t^8$\\
+ & $F^-(k,m)$ & $(1,1),(1,2)$: $t^{12}$;\quad $(1,3),(2,1),(2,2)$: $t^{10}$;\quad $(3,1),(3,2),(3,3),(4,1),(4,2)$: $t^8$
+\end{tabular}}
+
+Two flux cutoffs agree for $k\le3$, and through $t^8$ for $F^+(4,0)$ and $F^-(4,1)$; the other $k=4$ cases have one cutoff. $F^+$ and $F^-(k,1)$ should be the quivers of arXiv:2111.00026, eqs.~(3.7), (3.5), (3.15), which I read
+without its figures; I did not find $F^-(k,m)$ with $m\ge2$ there. The family is listed because the orbits $(2^6,1^{2m+1})$ and
+$(2^8,1^{2m+1})$ occur with these edges only here.
+
+\sect{5. Not found with these edges}
+An orthosymplectic quiver for $\Oh{2^4,1}{9}$ (row 9 has unitary nodes), for $\Oh{2^4,1^5}{13}$, or for $(2^6,1^{2m+1})$ or $(2^8,1^{2m+1})$
+alone. These orbits have one only with the reduced edge, as the chain $d_1-c_1-\dots-d_k-(c_k-b_k)^m\sim d_k-\dots-c_1-d_1$ with one box
+$b_0$ on the first of the $m$ nodes $c_k$ and all fluxes in $\Z$, or as a factor in section~4. Example~5 of the companion note is this chain for $k=2$, $m=0,1$;
+the checks for larger $k$ or $m$ are not repeated in this repository.
+
+No tree with these edges that was tested agrees with one of these orbits through $t^4$. Tested were trees of nodes $d_r$, $b_r$, $c_r$ with
+flavours fixed by balance, for $(2^4,1)$, $(2^4,1^5)$, $(2^6,1)$, $(2^6,1^3)$ and $(2^8,1)$. Not covered: several loops, larger node ranks,
+flavours beyond balance. The search scripts and their logs are not part of this repository.
+
+\sect{6. Targets}
+\begin{itemize}
+\item $\Oh{2^{2k},1^{N-4k}}{N}$: $\ \sum_{a_1\ge\dots\ge a_k\ge0}\dim V_{(a_1,a_1,\dots,a_k,a_k)}\,t^{2(a_1+\dots+a_k)}$ ($V_\lambda$: highest weight $\lambda$; $k=1$: minimal orbit).
+\item $\Oh{3,1^{N-3}}{N}$: $\ \sum_{k\ge j\ge0,\ j\equiv k\ (2)}\dim V_{(k,j)}\,t^{2k}=(1-t^4)\sum_k\dim S_{(k,k)}(\C^N)\,t^{2k}$ (both forms computed).
+\end{itemize}
+{\small\begin{tabular}{@{}ll@{\quad\ }ll@{}}
+$\Omin7$ & $1+21t^2+168t^4+825t^6+3003t^8$ & $\Oh{3,1^4}{7}$ & $1+21t^2+195t^4+1155t^6+5096t^8$\\
+$\Omin9$ & $1+36t^2+495t^4+4004t^6+22932t^8$ & $\Oh{2^4,1}{9}$ & $1+36t^2+621t^4+6776t^6+53160t^8$\\
+$\Omin{11}$ & $1+55t^2+1144t^4+13650t^6+112200t^8$ & $\Oh{2^4,1^3}{11}$ & $1+55t^2+1474t^4+25233t^6+310970t^8$
+\end{tabular}}
+
+\end{document}

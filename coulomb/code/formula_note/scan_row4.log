@@ -1,0 +1,13 @@
+row 4: d1 => c1 <= d2[c1]  nodes: d1 c1 d2  N=8 cutoffs [5, 10, 5]
+    ZZZ rules:yes 2Delta integer [1, 7, 56, 235, 843] 
+    ZZh rules:yes 2Delta integer [0, 2, 32, 170, 672] 
+    ZhZ rules:no  2Delta integer [0, 2, 20, 98, 376] odd t-powers [1, 8, 52, 205]
+    Zhh rules:no  2Delta integer [0, 0, 12, 76, 320] odd t-powers [0, 4, 30, 146]
+    hZZ rules:yes 2Delta integer [0, 8, 48, 240, 816] 
+    hZh rules:yes 2Delta integer [0, 4, 32, 180, 672] 
+    hhZ rules:no  2Delta integer [0, 4, 22, 112, 392] odd t-powers [0, 6, 44, 190]
+    hhh rules:no  2Delta integer [0, 0, 12, 80, 328] odd t-powers [0, 4, 28, 140]
+   sectors with integer 2Delta and only even powers of t: ['ZZZ', 'ZZh', 'hZZ', 'hZh']
+   sectors with integer 2Delta: 8 of 8;  obeying the rules: 4
+   subsets (with the integer sector) that sum to the target through t^8:
+      Z..Z + ['ZZh', 'hZZ', 'hZh']
