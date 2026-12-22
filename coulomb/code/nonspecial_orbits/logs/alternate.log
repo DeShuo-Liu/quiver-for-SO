@@ -1,0 +1,4 @@
+special      orbits: 290 chains can be written with orthogonal and symplectic nodes alternating,   0 cannot
+non-special  orbits:   0 chains can be written with orthogonal and symplectic nodes alternating,  90 cannot
+so the chain alternates exactly for the special orbits
+alternating reading of the special orbits of so(5) to so(11) summed: 56 orbits, 0 differ from the exact series through t^8

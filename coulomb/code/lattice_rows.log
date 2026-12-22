@@ -1,0 +1,121 @@
+Behind a node: the class of its fluxes, (1/2) for Z + 1/2, nothing for Z.
+
+row 1, so(7)  long c1 next to the last node
+   256 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 c1 d1                                                    [1, 9, 88, 405, 1515]
+   copy 1  d1 c1 c1(1/2) d1                                               [0, 12, 80, 420, 1488]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 1, so(9)  long c1 next to the last node
+   4096 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 b1 c1 c1 d1                                              [1, 18, 255, 2002, 11508]
+   copy 1  d1 c1 b1 c1 c1(1/2) d1                                         [0, 18, 240, 2002, 11424]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 1, so(11)  long c1 next to the last node
+   65536 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 b1 c1 b1 c1 c1 d1                                        [1, 31, 600, 6930, 56520]
+   copy 1  d1 c1 b1 c1 b1 c1 c1(1/2) d1                                   [0, 24, 544, 6720, 55680]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 2  c1 with d1, d1 and => d1
+   256 choices of classes; 2 allowed, 2 of them standard
+   copy 0  c1 d1 d1 d1                                                    [1, 9, 88, 405, 1515]
+   copy 1  c1(1/2) d1(1/2) d1(1/2) d1                                     [0, 12, 80, 420, 1488]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 3  d2[c1] => c1 - d1
+   64 choices of classes; 2 allowed, 1 of them standard
+   copy 0  c1 d2 d1                                                       [1, 15, 104, 475, 1659]
+   copy 1  c1 d2(1/2) d1                                                  [0, 6, 64, 350, 1344]   box weights half-odd
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 4  d1 => c1 <= d2[c1]
+   64 choices of classes; 4 allowed, 2 of them standard
+   copy 0  c1 d1 d2                                                       [1, 7, 56, 235, 843]
+   copy 1  c1 d1 d2(1/2)                                                  [0, 2, 32, 170, 672]   box weights half-odd
+   copy 2  c1 d1(1/2) d2                                                  [0, 8, 48, 240, 816]
+   copy 3  c1 d1(1/2) d2(1/2)                                             [0, 4, 32, 180, 672]   box weights half-odd
+   sets that give the target through t^8: {0, 1, 2, 3}; the table sums 4 of 4: AGREES   0s
+row 5  d1 <= c1 - d2 => c1 - d1
+   1024 choices of classes; 2 allowed, 2 of them standard
+   copy 0  c1 d2 c1 d1 d1                                                 [1, 18, 255, 2002, 11508]
+   copy 1  c1(1/2) d2(1/2) c1 d1 d1                                       [0, 18, 240, 2002, 11424]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 6  d1 - c1 - d2[c1] - c1 - d1
+   1024 choices of classes; 2 allowed, 1 of them standard
+   copy 0  d1 c1 d2 c1 d1                                                 [1, 28, 335, 2492, 13524]
+   copy 1  d1(1/2) c1(1/2) d2(1/2) c1(1/2) d1(1/2)                        [0, 8, 160, 1512, 9408]   box weights half-odd
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 7  d2 with legs c1 - d1, c1 - d1, c1 => d1
+   16384 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d2 c1 d1 c1 d1 c1 d1                                           [1, 31, 600, 6930, 56520]
+   copy 1  d2(1/2) c1(1/2) d1(1/2) c1(1/2) d1(1/2) c1(1/2) d1             [0, 24, 544, 6720, 55680]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 8  d1 - c1 - d2 - c2 - d3(- c1) => c1 - d1
+   65536 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 d2 c2 d3 c1 c1 d1                                        [1, 31, 754, 12681, 155690]
+   copy 1  d1(1/2) c1(1/2) d2(1/2) c2(1/2) d3(1/2) c1(1/2) c1 d1          [0, 24, 720, 12552, 155280]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 9  u1 - u2 - u3 => c1 - d1
+   1024 choices of classes; 4 allowed, 4 of them standard
+   copy 0  u1 u2 u3 c1 d1                                                 [1, 18, 315, 3388, 26600]
+   copy 1  u1(1/4) u2(1/4) u3(1/4) c1(1/2) d1(1/2)                        [0, 8, 216, 2800, 23808]
+   copy 2  u1(1/2) u2(1/2) u3(1/2) c1 d1                                  [0, 18, 306, 3388, 26560]
+   copy 3  u1(3/4) u2(3/4) u3(3/4) c1(1/2) d1(1/2)                        [0, 8, 216, 2800, 23808]
+   sets that give the target through t^8: {0, 2}; the table sums 2 of 4: AGREES   0s
+row 10, so(5)  d1 <= c1 => c1[b0] - ...
+   64 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 c1                                                       [1, 4, 27, 79, 226]
+   copy 1  d1 c1(1/2) c1                                                  [0, 6, 22, 86, 214]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 10, so(7)  d1 <= c1 => c1[b0] - ...
+   1024 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 c1 b1 c1                                                 [1, 9, 103, 567, 2572]
+   copy 1  d1 c1(1/2) c1 b1 c1                                            [0, 12, 92, 588, 2524]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 10, so(9)  d1 <= c1 => c1[b0] - ...
+   16384 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 c1 b1 c1 b1 c1                                           [1, 18, 281, 2462, 16158]
+   copy 1  d1 c1(1/2) c1 b1 c1 b1 c1                                      [0, 18, 258, 2452, 15972]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 11, so(8)  long c1 with two ordinary legs d1
+   1024 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 c1 d1 d1                                                 [1, 12, 156, 949, 4486]
+   copy 1  d1 c1 c1(1/2) d1(1/2) d1(1/2)                                  [0, 16, 144, 976, 4432]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 11, so(10)  long c1 with two ordinary legs d1
+   16384 choices of classes; 2 allowed, 2 of them standard
+   copy 0  d1 c1 b1 c1 c1 d1 d1                                           [1, 21, 394, 3804, 26520]
+   copy 1  d1 c1 b1 c1 c1(1/2) d1(1/2) d1(1/2)                            [0, 24, 376, 3840, 26400]
+   sets that give the target through t^8: {0, 1}; the table sums 2 of 2: AGREES   0s
+row 12, so(8)  a long c1 at each end
+   1024 choices of classes; 4 allowed, 4 of them standard
+   copy 0  d1 c1 c1 c1 d1                                                 [1, 7, 85, 485, 2282]
+   copy 1  d1 c1 c1 c1(1/2) d1                                            [0, 6, 70, 470, 2198]
+   copy 2  d1 c1(1/2) c1 c1 d1                                            [0, 6, 70, 470, 2198]
+   copy 3  d1 c1(1/2) c1 c1(1/2) d1                                       [0, 9, 75, 500, 2240]
+   sets that give the target through t^8: {0, 1, 2, 3}; the table sums 4 of 4: AGREES   0s
+row 12, so(10)  a long c1 at each end
+   16384 choices of classes; 4 allowed, 4 of them standard
+   copy 0  d1 c1 c1 b1 c1 c1 d1                                           [1, 12, 211, 1930, 13386]
+   copy 1  d1 c1 c1 b1 c1 c1(1/2) d1                                      [0, 12, 188, 1920, 13200]
+   copy 2  d1 c1(1/2) c1 b1 c1 c1 d1                                      [0, 12, 188, 1920, 13200]
+   copy 3  d1 c1(1/2) c1 b1 c1 c1(1/2) d1                                 [0, 9, 183, 1874, 13134]
+   sets that give the target through t^8: {0, 1, 2, 3}; the table sums 4 of 4: AGREES   0s
+
+row              allowed   standard   summed   target reached by the table   sets that reach it
+row 1, so(7)     2         2          2        yes                           1
+row 1, so(9)     2         2          2        yes                           1
+row 1, so(11)    2         2          2        yes                           1
+row 2            2         2          2        yes                           1
+row 3            2         1          2        yes                           1
+row 4            4         2          4        yes                           1
+row 5            2         2          2        yes                           1
+row 6            2         1          2        yes                           1
+row 7            2         2          2        yes                           1
+row 8            2         2          2        yes                           1
+row 9            4         4          2        yes                           1
+row 10, so(5)    2         2          2        yes                           1
+row 10, so(7)    2         2          2        yes                           1
+row 10, so(9)    2         2          2        yes                           1
+row 11, so(8)    2         2          2        yes                           1
+row 11, so(10)   2         2          2        yes                           1
+row 12, so(8)    4         4          4        yes                           1
+row 12, so(10)   4         4          4        yes                           1
+all rows agree

@@ -93,6 +93,29 @@ def brute(nodes, D2, shifts, Bs, N):
     if neg: flags.append('negative 2Delta at some flux')
     return out, flags
 
+def brute_minus(nodes, D2, refl, Bs, N):
+    """The integer sector with a reflection inserted on every node listed in refl (nodes of type 'd'): only fluxes whose
+    last entry vanishes on these nodes contribute, and there the Casimir of degree r of a block of r zeros, the Pfaffian,
+    gives 1/(1 + t^(2r)) instead of 1/(1 - t^(2r)).  The average with brute(...) is the sum with one parity shared by refl."""
+    lats = [[m for m in lattice(tp, k, B, 0) if i not in refl or m[-1] == 0] for i, ((tp, k), B) in enumerate(zip(nodes, Bs))]
+    out = [0] * (N + 1)
+    for ms in itertools.product(*lats):
+        x = D2(*ms)                      # = 4*Delta, a multiple of 2 on integer fluxes
+        if x > 2 * N:
+            continue
+        ser = [0] * (N + 1); ser[x // 2] = 1
+        for i, m in enumerate(ms):
+            degs = list(casimirs(nodes[i][0], m))
+            if i in refl:
+                r = m.count(0); degs.remove(r)
+                for j in range(2 * r, N + 1):
+                    ser[j] -= ser[j - 2 * r]
+            for d in degs:
+                for j in range(2 * d, N + 1):
+                    ser[j] += ser[j - 2 * d]
+        out = [a + b for a, b in zip(out, ser)]
+    return out, []
+
 def even(c):
     return c[0::2]
 def odd_part(c):

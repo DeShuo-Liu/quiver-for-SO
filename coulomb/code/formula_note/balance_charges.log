@@ -8,6 +8,8 @@ Example 4
    d1: 2Delta=2, h=2, h0=2 ok; c1: 2Delta=2, h=6, h0=6 ok; d2: 2Delta=2, h=6, h0=6 ok; c2: 2Delta=2, h=10, h0=10 ok; d3: 2Delta=2, h=10, h0=10 ok; c1: 2Delta=2, h=6, h0=6 ok; c1: 2Delta=4, h=8, h0=6 ok; d1: 2Delta=2, h=2, h0=2 ok
 Example 5
    d1: 2Delta=2, h=2, h0=2 ok; c1: 2Delta=2, h=6, h0=6 ok; d2: 2Delta=2, h=6, h0=6 ok; d2: 2Delta=2, h=6, h0=6 ok; c1: 2Delta=2, h=6, h0=6 ok; d1: 2Delta=2, h=2, h0=2 ok
-Example 5 with one pair c2-b2
-   d1: 2Delta=2, h=2, h0=2 ok; c1: 2Delta=2, h=6, h0=6 ok; d2: 2Delta=2, h=6, h0=6 ok; c2: 2Delta=2, h=10, h0=10 ok; b2: 2Delta=2, h=8, h0=8 ok; d2: 2Delta=2, h=6, h0=6 ok; c1: 2Delta=2, h=6, h0=6 ok; d1: 2Delta=2, h=2, h0=2 ok
+Example 5 for so11, with two nodes c2[2]
+   d1: 2Delta=2, h=2, h0=2 ok; c1: 2Delta=2, h=6, h0=6 ok; d2: 2Delta=2, h=6, h0=6 ok; c2: 2Delta=2, h=10, h0=10 ok; c2: 2Delta=2, h=10, h0=10 ok; d2: 2Delta=2, h=6, h0=6 ok; c1: 2Delta=2, h=6, h0=6 ok; d1: 2Delta=2, h=2, h0=2 ok
+Example 6
+   u1: 2Delta=2, h=2, h0=2 ok; u2: 2Delta=2, h=4, h0=4 ok; u3: 2Delta=2, h=6, h0=6 ok; c1: 2Delta=4, h=8, h0=6 ok; d1: 2Delta=2, h=2, h0=2 ok
 Example 2: bare monopoles with Delta=1: 18 ; charges (a+b, a-b, f) equal to the 18 roots of so7: True

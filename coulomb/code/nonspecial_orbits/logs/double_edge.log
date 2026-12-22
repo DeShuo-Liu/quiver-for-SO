@@ -1,0 +1,30 @@
+row 9:  u1 - u2 - u3 => c1 - d1
+   nodes u1 u2 u3 c1 d1
+   half-odd: none                         [1, 18, 315, 3388, 26600, 162324]
+   half-odd: u1, u2, u3                   [0, 18, 306, 3388, 26560, 162324]
+   summed 2 of 2 allowed: [1, 36, 621, 6776, 53160, 324648], equal to (2, 2, 2, 2, 1) of so(9) through t^10
+   0s
+row 9 with the last node long:  u1 - u2 - u3 => c1 <= u1
+   nodes u1 u2 u3 c1 u1
+   half-odd: none                         [1, 16, 213, 2016, 14760, 86688]
+   half-odd: u1                           [0, 2, 102, 1372, 11840, 75636]   not summed
+   half-odd: u1, u2, u3                   [0, 6, 114, 1428, 11968, 75996]   not summed
+   half-odd: u1, u2, u3, u1               [0, 12, 192, 1960, 14592, 86328]
+   summed 2 of 4 allowed: [1, 28, 405, 3976, 29352, 173016], equal to (3, 2, 2, 1) of so(8) through t^10
+   all 4 allowed: [1, 36, 621, 6776, 53160, 324648], equal to (2, 2, 2, 2, 1) of so(9)
+   0s
+row 8:  d1 - c1 - d2 - c2 - d3(- c1) => c1 - d1
+   nodes d1 c1 d2 c2 d3 c1 c1 d1
+   half-odd: none                         [1, 31, 754, 12681, 155690, 1483438]
+   half-odd: d1, c1, d2, c2, d3, c1       [0, 24, 720, 12552, 155280, 1482272]
+   summed 2 of 2 allowed: [1, 55, 1474, 25233, 310970, 2965710], equal to (2, 2, 2, 2, 1, 1, 1) of so(11) through t^10
+   0s
+row 8 with the last node long:  d1 - c1 - d2 - c2 - d3(- c1) => c1 <= d1
+   nodes d1 c1 d2 c2 d3 c1 c1 d1
+   half-odd: none                         [1, 29, 570, 8283, 92982, 838090]
+   half-odd: d1                           [0, 2, 184, 4398, 62708, 645348]   not summed
+   half-odd: d1, c1, d2, c2, d3, c1       [0, 8, 256, 4920, 65552, 658064]   not summed
+   half-odd: d1, c1, d2, c2, d3, c1, d1   [0, 16, 464, 7632, 89728, 824208]
+   summed 2 of 4 allowed: [1, 45, 1034, 15915, 182710, 1662298], equal to (3, 2, 2, 1, 1, 1) of so(10) through t^10
+   all 4 allowed: [1, 55, 1474, 25233, 310970, 2965710], equal to (2, 2, 2, 2, 1, 1, 1) of so(11)
+   0s

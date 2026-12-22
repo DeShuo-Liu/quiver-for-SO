@@ -137,7 +137,7 @@ def f():
     return ok
 total += check('b_k(T) - c_k(s)[b0] - d_k(q) at s = T and at s = q gives the reduced edge', f)
 
-# ---- section 6: the reduced edge between two d2 ----------------------------------------------------
+# ---- section 6: the normal edge between two d2 -----------------------------------------------------
 def f():
     half = random.random() < 0.5
     p = rnd(2, half); q = rnd(2, half)
@@ -146,7 +146,7 @@ def f():
     eight = sum(abs(Pp + e1 * Pm + e2 * Qp + e3 * Qm) for e1 in (1, -1) for e2 in (1, -1) for e3 in (1, -1))
     sixteen = sum(abs(e0 * Pp + e1 * Pm + e2 * Qp + e3 * Qm) for e0 in (1, -1) for e1 in (1, -1) for e2 in (1, -1) for e3 in (1, -1))
     return red(p, q) == eight == sixteen / 2
-total += check('d2 ~ d2: sum|p_i +- q_j| = eight terms |P+ +- P- +- Q+ +- Q-| = half of (2,2,2,2)', f)
+total += check('d2 - d2: sum|p_i +- q_j| = eight terms |P+ +- P- +- Q+ +- Q-| = half of (2,2,2,2)', f)
 
 # ---- section 6: the mixed edge and d3 ---------------------------------------------------------------
 def f():
@@ -170,5 +170,20 @@ want = set(itertools.product([Fr(v) for v in range(-R, R + 1)], repeat=3)) | \
 missing = len(want - img)
 print('%-88s %7d points,  %d missing' % ('x -> y maps Z^3 onto Z^3 u (Z+1/2)^3 (all y with |y_k| <= %d)' % R, len(want), missing))
 total += missing
+
+# ---- Example 6: two sectors with the double edge = one lattice with the mixed edge ----------------------
+def ex6(a, b, x, s, r, edge):
+    return (sum(abs(a - y) for y in b) - 2 * abs(b[0] - b[1]) + sum(abs(y - z) for y in b for z in x)
+            - 2 * (abs(x[0] - x[1]) + abs(x[0] - x[2]) + abs(x[1] - x[2])) + edge(x, s) - 4 * abs(s) + pm(s, r))
+double = lambda x, s: sum(pm(2 * z, s) for z in x)
+mixed = lambda x, s: sum(pm(2 * z - sum(x), s) for z in x)
+Q = Fr(1, 4)
+def f():
+    """(a,b,x) all in Z + c with c = 0, 1/2, 1/4 or 3/4 go one to one to (a,b,x) - Y with Y = x1+x2+x3: integers for c = 0, 1/2, half-odd for c = 1/4, 3/4"""
+    c = random.choice([0, H, Q, 3 * Q]); a, *b_x = [v + c for v in rnd(6, False)]; b, x = b_x[:2], b_x[2:]
+    s, = rnd(1); r, = rnd(1); Y = sum(x); back = [v - Y for v in [a] + b + x]; X = sum(back[3:])
+    return (all(v.denominator == (1 if c in (0, H) else 2) for v in back) and [v - X / 2 for v in back] == [a] + b + x
+            and ex6(a, b, x, s, r, double) == ex6(back[0], back[1:3], back[3:], s, r, mixed))
+total += check('Example 6: double edge on Z u (Z+1/2), Z+1/4 u Z+3/4 = mixed edge on Z, Z+1/2', f)
 
 print('TOTAL mismatches: %d' % total)

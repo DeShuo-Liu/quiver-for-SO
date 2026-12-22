@@ -5,7 +5,7 @@
 \usepackage{amsmath,amssymb,booktabs,tikz,array,needspace,hyperref}
 \usetikzlibrary{decorations.markings,decorations.pathmorphing,arrows}
 \newcommand{\Z}{\mathbb{Z}}\newcommand{\hf}{\tfrac12}
-\newcommand{\SO}{\mathrm{SO}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
 \newcommand{\Omin}[1]{\overline{\mathcal O}_{\min}(\so_{#1})}
 \newcommand{\Oh}[2]{\overline{\mathcal O}_{(#1)}(\so_{#2})}
 \newcommand{\OF}{\overline{\mathcal O}_{\min}(\mathfrak f_4)}
@@ -17,18 +17,18 @@
 \newcommand{\tp}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.15cm,y=0.8cm]#1\end{tikzpicture}}
 % a node with its type below it and the name of its flux underneath
 \newcommand{\gx}[4]{\node[q,label={[lb,align=center]below:{$#3$\\[1pt]$#4$}}] (#1) at (#2) {};}
-\newcommand{\gxb}[4]{\node[q,fill=black,label={[lb,align=center]below:{$#3$\\[1pt]$#4$}}] (#1) at (#2) {};}
 \newcommand{\gxr}[4]{\node[q,label={[lb]right:{$#3$,\ flux $#4$}}] (#1) at (#2) {};}
 \newcommand{\fn}[3]{\node[fl,label={[lb]right:$#3$}] (#1) at (#2) {};}
-\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
 \makeatletter
 \renewcommand\section{\@startsection{section}{1}{\z@}{-2.4ex \@plus -.8ex \@minus -.2ex}{1.3ex \@plus .2ex}{\normalfont\Large\bfseries}}
 \makeatother
 % example: number and title, target, drawing
-\newcommand{\ex}[3]{\medskip\needspace{11\baselineskip}\textbf{Example #1.}\ \ Target: #2.\par\vspace{3pt}\centerline{#3}\vspace{1pt}}
+\newcommand{\ex}[3]{\medskip\Needspace{8.5\baselineskip}\textbf{Example #1.}\ \ Target: #2.\par\vspace{3pt}\centerline{#3}\vspace{1pt}}
+\makeatletter\def\@listi{\leftmargin\leftmargini\topsep1pt\parsep1pt\itemsep0pt}\let\@listI\@listi\@listi\makeatother
 \begin{document}
 \begin{center}{\Large The monopole formula and the flux lattice of the new quivers}\\[3pt]
-Nodes, normal edges, non-simply laced edges and the reduced edge\\[2pt]20 December 2026 (revised 22 December)\end{center}
+Nodes, edges, flux lattice and shared parities\\[2pt]20 December 2026, revised 22 December\end{center}
 
 {\sloppy This note states, in one place, the formula and the lattice with which every Coulomb branch Hilbert series of
 this project is computed. It follows the code in
@@ -37,29 +37,29 @@ this project is computed. It follows the code in
 every series quoted was recomputed with a second, independent program, to the orders listed in section 8.\par}
 
 \textbf{Main points.}
-\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \textbf{Which lattice.} Most quivers of the companion note use the standard lattice: all fluxes of a node are integers, or, where every charge stays an
+integer, integers and half-odd integers. The chains of its section 2 have integer fluxes only; for the ten chains without a box a half-odd copy would be standard too, and it is left out. The one modification is a half-odd flux on a node with a box (rule 5 of section 4);
+it is used in rows 3, 4 and 6 of the companion note and nowhere else.
+\item \textbf{Which group.} In many chains of the companion note several nodes $\Ort(2k)$ share one parity. The lattice is that of $\SO(2k)$; the sum is an average of two sums (section 4 and Example 7).
 \item The lattice rules are tested sector by sector (section 4). In nine quivers, every assignment of $\Z$ or $\Z+\hf$ to
-the nodes was summed. $2\Delta$ is an integer in all of them, so in these quivers integrality of $2\Delta$ does not select
-the lattice. What separates the sectors is
-whether $\Delta$ is an integer: every sector that breaks a rule contains odd powers of $t$, and the sectors that obey the rules
-do not.
+the nodes was summed. Every sector that breaks a rule contains odd powers of $t$, and the sectors that obey the rules do not. Integrality of $2\Delta$ does not select the lattice: $2\Delta$ is an integer in all of them.
 \item The rules are compared with the lattice of arXiv:2107.00754. They contain its eq.~(2.4) and go beyond it in two ways.
-\item The unitary quiver with the mixed edge (Example 6) has a second sector that obeys the rules. Adding it turns the
-orbit $(2^4,1)$ of $\so_9$ into $\OF$, exactly as for the quiver with the reduced edge (Example 5). Both hold through $t^{16}$,
-and the half-odd sectors of the two quivers agree term by term to that order.
+\item Examples 5 and 6 are two quivers for the orbit $(2^4,1)$ of $\so_9$. Both have further copies of the lattice that obey the rules and are left out. With them both give $\OF$. The parts left out
+agree term by term through $t^{16}$.
 \end{itemize}
 
 \section*{1. The formula}
 \[H(t)=\sum_{s\in\mathcal S}\ \sum_{m\in\Lambda_s}\ t^{2\Delta(m)}\prod_{\text{nodes }i}P_i(t;m_i),\qquad
 2\Delta(m)=\sum_{\text{nodes }i}\Big(V_i(m_i)+f_i\,A(m_i)\Big)+\sum_{\text{edges }e}E_e .\]
-\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
+\begin{itemize}\setlength{\itemsep}{0pt}
 \item The power of $t$ is $2\Delta$, so $t^2$ stands for $\Delta=1$. For an orbit closure of $\so_N$ the series has even powers only
 and starts $1+\dim\so_N\,t^2$.
 \item A node $i$ of rank $k$ has a flux $m_i=(m_{i,1},\dots,m_{i,k})$, and $A(m)=\sum_j|m_j|$.
 \item $V_i$ is the vector multiplet of node $i$, $f_i$ the number of half-hypermultiplets in the boxes on node $i$, $E_e$ the
 contribution of the edge $e$, and $P_i$ the dressing factor (sections 2 and 3).
 \item A sector $s$ fixes, for every node, whether its fluxes are integers or half-odd integers. $\Lambda_s$ is the set of these
-fluxes inside the Weyl chambers, and $\mathcal S$ is the set of sectors summed (section 4).
+fluxes inside the Weyl chambers, and $\mathcal S$ is the set of sectors summed (section 4). If several nodes share a parity, $H$ is an average of such sums (section 4).
 \item Notation: $\pmabs xy:=|x+y|+|x-y|=2\max(|x|,|y|)$.
 \item \textbf{Grading.} The flux $u$ of a node $d_1=\U(1)$ is the charge under its topological $\U(1)$, and the series can be
 refined by it. In Example 2 the 18 bare monopoles with $\Delta=1$ have charges $(a+b,\,a-b,\,f)$ equal to the 18 roots of
@@ -69,22 +69,23 @@ terms. Bad quivers, in which $\Delta=0$ at infinitely many fluxes, are not cover
 \end{itemize}
 
 \section*{2. Nodes, boxes and dressing factors}
-\begin{center}\small\renewcommand{\arraystretch}{1.25}
+\begin{center}\small\renewcommand{\arraystretch}{1.15}
 \begin{tabular}{@{}lllll@{}}\toprule
 node & group & Weyl chamber of the flux & weights $W$ & vector multiplet $V(m)=-2\sum_{\alpha>0}|\alpha(m)|$\\\midrule
 $d_k$ & $\SO(2k)$ & $m_1\ge\dots\ge m_{k-1}\ge|m_k|$ & $\pm m_i$ & $-2\sum_{i<j}\pmabs{m_i}{m_j}$\\
 $b_k$ & $\SO(2k+1)$ & $m_1\ge\dots\ge m_k\ge0$ & $\pm m_i,\ 0$ & $-2\sum_{i<j}\pmabs{m_i}{m_j}-2A(m)$\\
 $c_k$ & $\Sp(k)$ & $m_1\ge\dots\ge m_k\ge0$ & $\pm m_i$ & $-2\sum_{i<j}\pmabs{m_i}{m_j}-4A(m)$\\
-$u_k$ & $\U(k)$ & $m_1\ge\dots\ge m_k$ & $m_i$ & $-2\sum_{i<j}|m_i-m_j|$\\\bottomrule
+$u_k$ & $\U(k)$ & $m_1\ge\dots\ge m_k$ & $m_i$ & $-2\sum_{i<j}|m_i-m_j|$\\
+$o_k$ & $\Ort(2k)$ & $m_1\ge\dots\ge m_k\ge0$ & $\pm m_i$ & as for $d_k$\\\bottomrule
 \end{tabular}\end{center}
 $W$ is the set of weights of the vector representation ($d$, $b$) or of the fundamental representation ($c$, $u$). The node
-$d_1=\SO(2)=\U(1)$ has one flux of either sign and $V=0$. The node $d_k$ is $\SO(2k)$ and not $\mathrm O(2k)$: the last flux
-$m_k$ has either sign.
+$d_1=\SO(2)=\U(1)$ has one flux of either sign and $V=0$. The node $d_k$ is $\SO(2k)$: the last flux
+$m_k$ has either sign. The node $o_k$ is $\Ort(2k)$. The table gives its data when its parity is its own; a parity shared by several nodes is described in section 4.
 
 \textbf{Boxes.} A box is a flavour node. It has no flux and no factor $P$.
 A box $b_0$ on $c_k$ is one half-hypermultiplet in the fundamental and adds $A(m)$ to $2\Delta$.
 A box $c_1$ on $d_k$ is one hypermultiplet in the vector, which is two half-hypermultiplets, and adds $2A(m)$.
-So $f$ half-hypermultiplets add $f\,A(m)$. In the text a box is written in square brackets, as in $d_2[c_1]$. (In the unitary
+So $f$ half-hypermultiplets add $f\,A(m)$. In the text a box is written in square brackets, by its name as in $d_2[c_1]$ or by the number $f$ as in $c_2[2]$. (In the unitary
 quivers used for comparison, a box $[1]$ on $u_k$ is one fundamental hypermultiplet and adds $A(m)$.)
 
 \textbf{Dressing factor.} $P(t;m)=\prod_d(1-t^{2d})^{-1}$, where $d$ runs over the degrees of the Casimir invariants of the
@@ -92,9 +93,9 @@ subgroup that commutes with the flux $m$. Each block of equal fluxes gives one f
 \begin{center}\small\renewcommand{\arraystretch}{1.15}
 \begin{tabular}{@{}lll@{}}\toprule
 block of the flux & factor of the subgroup & degrees $d$\\\midrule
-$r$ equal non-zero values of $|m_i|$ in $d_k$, $b_k$, $c_k$ & $\U(r)$ & $1,2,\dots,r$\\
+$r$ equal non-zero values of $|m_i|$ in $d_k$, $b_k$, $c_k$, $o_k$ & $\U(r)$ & $1,2,\dots,r$\\
 $r$ zeros in $d_k$ & $\SO(2r)$ & $2,4,\dots,2r-2$ and $r$\\
-$r$ zeros in $b_k$ or $c_k$ & $\SO(2r+1)$ or $\Sp(r)$ & $2,4,\dots,2r$\\
+$r$ zeros in $b_k$, $c_k$ or $o_k$ & $\SO(2r+1)$, $\Sp(r)$ or $\Ort(2r)$ & $2,4,\dots,2r$\\
 $r$ equal values of $m_i$ in $u_k$ & $\U(r)$ & $1,2,\dots,r$\\\bottomrule
 \end{tabular}\end{center}
 So $d_1$ always gives $(1-t^2)^{-1}$. The nodes $c_1$ and $b_1$ give $(1-t^4)^{-1}$ at $m=0$ and $(1-t^2)^{-1}$ otherwise. The
@@ -102,68 +103,84 @@ node $d_2$ gives $(1-t^4)^{-2}$ at $(0,0)$, $(1-t^2)^{-1}(1-t^4)^{-1}$ at $m_1=|
 sector no flux vanishes, so the two rows with zeros do not occur.
 
 \section*{3. Edges}
-One formula gives the normal edge and the non-simply laced edge between two nodes $X$, $Y$ of type $d$, $b$ or $c$:
+One formula gives the normal edge (``ordinary'' in the companion note) and the non-simply laced edge between two nodes $X$, $Y$ of type $d$, $b$ or $c$. The two nodes may be of the same type:
 \[E_\kappa(X\Rightarrow Y)=\hf\sum_{w\in W_X}\ \sum_{w'\in W_Y}\,|\kappa\,w+w'| ,\qquad
 \kappa=1:\ \text{normal edge }X-Y,\qquad \kappa=2:\ \text{double edge }X\Rightarrow Y .\]
 In the double edge $X$ is the long node and $Y$ the short node. Let $m$ be the flux of $X$ and $n$ the flux of $Y$. Put $z_X=1$ if $X$ is a node of type $b$, which has the weight $0$, and
 $z_X=0$ otherwise. Then
 \[E_\kappa(X\Rightarrow Y)=\sum_{i,j}\pmabs{\kappa m_i}{n_j}\;+\;z_X\,A(n)\;+\;\kappa\,z_Y\,A(m).\]
-\begin{center}\small\renewcommand{\arraystretch}{1.3}
-\begin{tabular}{@{}p{4.75cm}p{5.5cm}p{6.2cm}@{}}\toprule
+\begin{center}\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{5.4cm}p{3.7cm}p{7.4cm}@{}}\toprule
 edge & contribution $E$ to $2\Delta$ & remark\\\midrule
 normal $d_k(m)-c_l(n)$ & $\sum_{i,j}\pmabs{m_i}{n_j}$ & half-hypermultiplet in vector $\otimes$ fundamental\\
 normal $b_k(m)-c_l(n)$ & $\sum_{i,j}\pmabs{m_i}{n_j}+A(n)$ & the zero weight of $b_k$ gives $A(n)$\\
 normal $d_k(m)-d_1(u)$ & $\sum_i\pmabs{m_i}{u}$ & hypermultiplet in the vector with charge 1 under $d_1$\\
+normal $d_k(m)-d_l(n)$ or $c_k(m)-c_l(n)$ & $\sum_{i,j}\pmabs{m_i}{n_j}$ & nodes of the same type: a rule for $\Delta$, not a matter field\\
 double $c_1(N)\Rightarrow d_1(u)$ & $\pmabs{2N}{u}$ & \\
 double $c_1(N)\Rightarrow c_1(n)$ & $\pmabs{2N}{n}$ & \\
 double $d_k(x)\Rightarrow c_1(\sigma)$ & $\sum_i\pmabs{2x_i}{\sigma}$ & \\
-double $b_k(T)\Rightarrow c_l(n)$ & $\sum_{i,j}\pmabs{2T_i}{n_j}+A(n)$ & only in the product family (companion note, section 4)\\
-reduced $X\sim Y$, both orthogonal & $\sum_{i,j}\pmabs{m_i}{n_j}$ & the normal rule without the zero weights of $b_k$; drawn wavy\\
-unitary $u_k(m)-u_l(n)$ & $\sum_{i,j}|m_i-n_j|$ & double edge with $m$ long: $\sum_{i,j}|2m_i-n_j|$\\
-mixed $u_3(x)\Rightarrow c_1(\sigma)$ & $\sum_{i=1}^3\pmabs{\xi_i}{\sigma}$,\ \ $\xi_i=2x_i-(x_1{+}x_2{+}x_3)$ & only in Example 6\\\bottomrule
+double $b_k(T)\Rightarrow c_l(n)$ & $\sum_{i,j}\pmabs{2T_i}{n_j}+A(n)$ & only in the product family (companion note, section 6)\\
+reduced $b_k(m)\sim Y(n)$, $Y$ orthogonal & $\sum_{i,j}\pmabs{m_i}{n_j}$ & the normal rule without the zero weights; drawn wavy\\
+unitary $u_k(m)-u_l(n)$ & $\sum_{i,j}|m_i-n_j|$ & \\
+double $u_3(x)\Rightarrow c_1(\sigma)$ & $\sum_i\pmabs{2x_i}{\sigma}$ & only in Example 6; here $W=\{\pm x_i\}$\\\bottomrule
 \end{tabular}\end{center}
-\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
-\item \textbf{Normal edge.} It is a half-hypermultiplet in $W_X\otimes W_Y$, and $E_1=\hf\sum|\rho(m,n)|$ over its weights $\rho$.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \textbf{Normal edge.} Between an orthogonal and a symplectic node it is a half-hypermultiplet in $W_X\otimes W_Y$, and $E_1=\hf\sum|\rho(m,n)|$ over its weights $\rho$.
+Between two nodes of the same type $W_X\otimes W_Y$ is a real representation, which has no half-hypermultiplet. The formula is used all the same. Such an edge is a rule for $\Delta$, as the double edge is, and has no Lagrangian. The
+exception is $d_k-d_1$, a hypermultiplet of charge 1.
 \item \textbf{Double edge.} Only the edge term changes: the long weights are doubled. $V$ and $P$ of both nodes stay as in
 section 2. The arrow points from the long node to the short node. This is what folding two identical legs gives
 (arXiv:2107.00754): two legs with the same flux $\nu$, attached to a node with flux $m$, contribute
 $2E_1(m,\nu)=E_2(m,n)$ and $2V(\nu)=V(n)$ with $n=2\nu$; the folded leg keeps one factor $P$, and its flux $n$ then runs over all
 integers. With this convention the first example of that paper, the star $c_1$ with four legs $d_1$ of which two are folded,
 agrees through $t^8$ with the series stated there, $(1+13t^2+28t^4+13t^6+t^8)/(1-t^2)^8$. It is Example 2 below.
-\item \textbf{Reduced edge.} It joins two orthogonal nodes. When a node $b_k$ is involved it is not a hypermultiplet, because
-the zero weight is removed by hand. Between $d_k$ and $d_l$ nothing is removed, and it is formally half of a hypermultiplet in
-vector $\otimes$ vector, which is a real representation; for $l=1$ this is the edge $d_k-d_1$ of the table. For $b_1$ it is a double edge
-in another notation (section 6).
-\item \textbf{Mixed edge.} It is the double edge $d_3(y)\Rightarrow c_1(\sigma)$ written for $\U(3)$, with $2y_i=\xi_i$ (section 6).
+\item \textbf{Reduced edge.} It joins a node $b_k$ to another orthogonal node, and the zero weight is removed by hand. It is not needed in the companion note: a node $b_k$ can be written as $c_k[2]$, which turns its edges
+into normal ones (section 6). Between two nodes $d$ nothing has to be removed, and the edge is the normal one.
 \item Triple edges ($\kappa=3$) and normal edges between a unitary and an orthosymplectic node ($\sum_{i,j}\pmabs{x_i}{n_j}$)
 occur only in searches that found nothing.
 \end{itemize}
 
 \section*{4. The lattice}
 A sector gives every node $i$ a shift $s_i\in\{0,\hf\}$: all fluxes of the node lie in $\Z+s_i$. The integer sector, with all
-$s_i=0$, is always summed. The other sectors that may be summed are fixed by six rules.
-\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
-\item \textbf{Normal edge:} both ends have the same shift.
+$s_i=0$, is always summed. The other sectors that may be summed (``allowed'') are fixed by six rules.
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item \textbf{Normal edge:} both ends have the same shift, also when they are of the same type.
 \item \textbf{Node $b_k$:} it is integer, and so is every node joined to it by a normal or a reduced edge.
 \item \textbf{Double edge:} the short end is integer. The long end may be integer or half-odd.
 \item \textbf{Reduced edge:} both ends have the same shift.
-\item \textbf{Boxes:} a node $c_k$ with an odd number of boxes $b_0$ is integer. A box $c_1$ on $d_k$ gives no restriction.
-\item \textbf{Unitary nodes:} both ends of a unitary edge have the same shift, and so do both ends of the mixed edge
-($\xi_i$ is half-odd exactly when $x$ is).
+\item \textbf{Boxes:} a node with an odd number of half-hypermultiplets in its boxes is integer. An even number gives no restriction. \emph{This second half is a modification}: the charges of the box are then half-odd,
+which needs a background flux for its flavour symmetry.
+\item \textbf{Unitary nodes:} both ends of a unitary edge have the same shift. If the long end of a double edge is unitary, there are two more choices, $\Z+\tfrac14$ or $\Z+\tfrac34$ on the long side with half-odd fluxes on the short
+side.
 \end{enumerate}
-\textbf{In practice.} Cut the double edges, but not the mixed edge. The quiver falls into parts, and each part has one
-shift. A part is integer if it contains a node $b_k$, a node $c_k$ with an odd number of boxes $b_0$, or the short end of a
+\textbf{In practice.} Cut the double edges. The quiver falls into parts, and each part has one
+shift. A part is integer if it contains a node $b_k$, a node with an odd number of half-hypermultiplets in its boxes, or the short end of a
 double edge. Every other part is free, independently of the other free parts. With $p$ free parts there are $2^p$
-allowed sectors.
+allowed sectors, apart from the two extra choices of rule 6.
 
 \textbf{The sectors summed are part of the data of a quiver.} The rules say which sectors are allowed, not which are
-summed. In the quivers found so far, $\mathcal S$ is either the set of all allowed sectors or the integer sector alone, and
-the two choices give different spaces. For $d_1-c_1-d_2[c_1]-c_1-d_1$ both sectors give $\Omin9$, and the integer sector
-alone gives the orbit $(3,1^5)$ of $\so_8$ (through $t^{12}$: companion note, remark 4). For
-$d_1-c_1-d_2\sim d_2-c_1-d_1$ the integer sector gives the orbit $(2^4,1)$ of $\so_9$, and both sectors give $\OF$. In both pairs
+summed. The companion note lists this quiver by quiver in its section 4. There are three cases.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item All allowed sectors: rows 1 to 8 and 10 to 12 of the companion note.
+\item The integer sector alone: every chain of its section 2 and the product family of its section 6. The chains also have an allowed half-odd sector, which is left out. For the 80 chains with a box it would be a
+modification in the sense of rule 5; for the ten without a box it would not.
+\item Two of four: row 9, which is Example 6. The two extra choices of rule 6 are left out.
+\end{itemize}
+The choices give different spaces. For $d_1-c_1-d_2[c_1]-c_1-d_1$ both sectors give $\Omin9$, and the integer sector
+alone gives the orbit $(3,1^5)$ of $\so_8$ (through $t^{12}$). For
+$d_1-c_1-d_2-d_2-c_1-d_1$ the integer sector gives the orbit $(2^4,1)$ of $\so_9$, and both sectors give $\OF$. In both pairs
 the larger space is a double cover of the smaller one.
 
-\textbf{Where the rules come from.} Rules 1 to 4 and 6 say that every argument of an absolute value in $V$ and $E$ is an
+\textbf{Shared parity.} Let several nodes $o_{k_1},\dots,o_{k_p}$ share one parity: the gauge group contains the elements of $\prod_i\Ort(2k_i)$ whose determinants are all equal. The fluxes are integers. Then $H=\hf(H_++H_-)$. Here
+$H_+$ is the formula with $d_{k_i}$ in place of $o_{k_i}$, and $H_-$ is the same sum with a reflection inserted, which changes two things on each of these nodes:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item only fluxes whose last entry vanishes contribute, because the reflection maps $m_k$ to $-m_k$;
+\item a block of $r$ zeros gives $\prod_{i<r}(1-t^{4i})^{-1}\,(1+t^{2r})^{-1}$ in place of $\prod_{i<r}(1-t^{4i})^{-1}\,(1-t^{2r})^{-1}$, because the Casimir of degree $r$, the Pfaffian, changes sign.
+\end{itemize}
+With several independent parities the average runs over all products of reflections. For a single node the average is the node $o_k$ of section 2. Which nodes share a parity is part of the data of a quiver; the rule is in section 2 of the companion
+note.
+
+\textbf{Where the rules come from.} Rules 1 to 4 and 6 say that every root and every argument of an absolute value in $E$ is an
 integer: $m_i$ for the short roots of $b_k$, $w+w'$ on a normal or reduced edge (with $w=0$ for $b_k$ on a normal edge), and
 $2w+w'$ on a double edge. This is the Dirac quantisation condition, applied also to the doubled weights. For the double
 edge it is the lattice of arXiv:2107.00754: its eq.~(2.4) is
@@ -173,14 +190,13 @@ $\Z^{r_S+r_L}\oplus(\Z+\hf)^{r_S+r_L}$. I read that paper through an automated t
 wording are as extracted.
 
 \textbf{Two ways in which the rules go beyond that paper}, as I read it. Both rest on the Hilbert series only.
-\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
+\begin{itemize}\setlength{\itemsep}{0pt}
 \item Eq.~(2.4) has one half-odd sector, with all long nodes shifted together. Here each free part is shifted separately.
 This is needed for $d_1\Rightarrow c_1\Leftarrow d_2[c_1]$, where the two long nodes are separate parts and all four sectors
 are summed.
 \item There a framed quiver is summed over integer fluxes only. Here a box restricts only the part it sits on, and a
 box $c_1$ on $d_k$ does not restrict even that (rule 5). This is used in the three quivers with a box $c_1$ on $d_2$. It is
-also used in the two families with boxes $b_0$ and a half-odd long $c_1$: Example 3, and the quiver for $\Omin{2n+2}$ in
-row 11 of the companion note, which is Example 3 with its last double edge unfolded into two legs $d_1$. In Example 3 the half-odd sector
+also used in the families with boxes $b_0$ and a long $c_1$ that may be half-odd: rows 1 (Example 3), 10, 11 and 12 of the companion note. In Example 3 the half-odd sector
 of the long $c_1$ is the integer lattice of $\SO(3)$ (section 6).
 \end{itemize}
 \textbf{A remark on rule 5} (my observation). The first half of rule 5 is the same condition for a box: the weights
@@ -189,14 +205,13 @@ half-odd $p$ one has $\pmabs{p}{\hf}=2|p|$. So this box, which adds $2A(p)$, is 
 normal edge, with its flux frozen at $u=0$ in the integer sector and at $u=\hf$ in the half-odd sector. The box behaves
 like a node that takes part in the shift but is not summed: the half-odd sector comes with a flux $\hf$ of the flavour
 symmetry. An odd number of boxes $b_0$ is a flavour node of type $b$, which has the weight $0$ and cannot be shifted.
-The same identity holds for two boxes $b_0$ on $c_k$, so an even number of boxes $b_0$ should not restrict a node either,
-but this is not tested. In the table of the companion note every $c_k$ with boxes $b_0$ is integer by rule 2 or
-rule 3 already. So of rule 5 only the box $c_1$ on $d_2$ is tested.
+The same identity holds for two boxes $b_0$ on $c_k$. Where rule 5 is used, in rows 3, 4 and 6 of the companion note, the box is always $c_1$ on $d_2$; no other case is tested. In the chains of section 2 of the
+companion note a node with a box has integer fluxes, so the question does not arise.
 
-\needspace{17\baselineskip}
+\Needspace{17\baselineskip}
 \textbf{Test of the rules.} For each quiver below, all $2^n$ assignments of $\Z$ or $\Z+\hf$ to its $n$ nodes were summed
-separately (\texttt{sectors.py}, \texttt{mixed\_sectors.py}). The last column gives every set of sectors whose sum equals the
-target, through the order shown.
+separately (\texttt{sectors.py}, \texttt{mixed\_sectors.py}). Example 6 is taken in its form with one lattice (section 5), in which all nodes must have the same shift. The last column gives every set of sectors whose sum equals the
+target, through the order shown. The script \texttt{lattice\_rows.py} does the same for rows 1 to 12 of the companion note, with the allowed sectors only and with $s_i\in\{0,\tfrac14,\hf,\tfrac34\}$.
 \begin{center}\small\renewcommand{\arraystretch}{1.15}
 \begin{tabular}{@{}llcccl@{}}\toprule
 quiver & target & \shortstack{assign-\\ments} & \shortstack{$2\Delta$\\integer} & \shortstack{obey the\\rules} & sets of sectors that sum to the target\\\midrule
@@ -210,7 +225,7 @@ $d_1\sim b_1\sim b_1\sim d_1$ & $\Omin7$ & 16 & 16 & 1 & only the integer sector
 Example 5 & $\Oh{2^4,1}{9}$ & 64 & 64 & 2 & only the integer sector ($t^6$)\\
 Example 6 & $\Oh{2^4,1}{9}$ & 32 & 32 & 2 & only the integer sector ($t^6$)\\\bottomrule
 \end{tabular}\end{center}
-\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
+\begin{itemize}\setlength{\itemsep}{0pt}
 \item $2\Delta$ is an integer in every assignment. The reason is that $\pmabs xy=2\max(|x|,|y|)$ is an integer for all
 integer or half-odd $x,y$. Only a single term $A(n)$ of a node of odd rank can be half-odd, and in these quivers every
 $c_1$ has an even number of them (boxes $b_0$ plus neighbours $b_1$). In Example 6 the terms $|a-b_i|$ and $|b_i-x_k|$ come
@@ -218,14 +233,11 @@ in even numbers.
 \item In all nine quivers, the sectors that obey the rules are exactly the sectors with even powers of $t$ only, to
 the orders shown. Every other sector contains an odd power of $t$, which is an operator with half-odd $\Delta$. All coefficients are
 non-negative, so such a sector cannot be part of any sum that equals an orbit series. This holds whatever the flux
-cutoff, since a cutoff only lowers coefficients.
+cutoff, since a cutoff only lowers coefficients. It is a property of these quivers and not of the rules: in the product family of the companion note, $d_1-c_1-d_2\Rightarrow c_1[2]$ has an allowed sector $4t+80t^3+\dots$, which is
+not summed (\texttt{project\_reruns.log}).
 \item In the last two quivers the sector with all nodes half-odd also obeys the rules. It is the same series in both,
 $16t^2+432t^4+5600t^6+47616t^8+\dots$, and adding it gives $\OF$. Both statements hold through $t^{16}$ (section 8).
 \end{itemize}
-\textbf{Even powers are not a consequence of the rules.} In the product family of the companion note (its section 4), the
-quiver $d_1-c_1-d_2\Rightarrow c_1$ with two boxes $b_0$ on the short $c_1$ has a sector, with the long part half-odd, that obeys
-the rules. It is $4t+80t^3+\dots$ and is not summed (\texttt{project\_reruns.log}). So even powers
-are a property of the nine quivers above, not of the rules.
 
 \section*{5. Worked examples}
 In each drawing the type of a node is written below it, with the name of its flux underneath. The arrow of a double
@@ -242,13 +254,13 @@ The part $\{c_1,d_1,d_1\}$ is free and the short $d_1$ is integer. $(n,a,b,f)\in
 $(n,a,b)\in(\Z+\hf)^3$ with $f\in\Z$ gives $12t^2+80t^4+420t^6+1488t^8$. The sum is $1+21t^2+168t^4+825t^6+3003t^8$. This is
 row 2 of the companion note.
 
-\ex{3: two double edges, a node $b_1$ and boxes $b_0$}{$\Omin9$}{\tp{\gx{a}{0,0}{d_1}{a}\gx{b}{1,0}{c_1}{n_1}\gx{c}{2,0}{b_1}{T}\gx{g}{3,0}{c_1}{n_2}\gxb{h}{4.2,0}{c_1}{N}\gx{i}{5.4,0}{d_1}{u}\fn{x}{1,0.75}{b_0}\fn{y}{3,0.75}{b_0}\draw (a)--(b)--(c)--(g);\draw (b)--(x);\draw (g)--(y);\draw[nsl] (h)--(g);\draw[nsl] (h)--(i);}}
+\ex{3: two double edges, a node $b_1$ and boxes $b_0$}{$\Omin9$}{\tp{\gx{a}{0,0}{d_1}{a}\gx{b}{1,0}{c_1}{n_1}\gx{c}{2,0}{b_1}{T}\gx{g}{3,0}{c_1}{n_2}\gx{h}{4.2,0}{c_1}{N}\gx{i}{5.4,0}{d_1}{u}\fn{x}{1,0.75}{b_0}\fn{y}{3,0.75}{b_0}\draw (a)--(b)--(c)--(g);\draw (b)--(x);\draw (g)--(y);\draw[nsl] (h)--(g);\draw[nsl] (h)--(i);}}
 \begin{align*}
 2\Delta={}&\underbrace{-4|n_1|-2|T|-4|n_2|-4|N|}_{\text{vector multiplets}}\ +\ \underbrace{|n_1|+|n_2|}_{\text{boxes}}
 \ +\ \underbrace{\pmabs{n_1}{a}+\big(\pmabs{T}{n_1}+|n_1|\big)+\big(\pmabs{T}{n_2}+|n_2|\big)}_{\text{normal edges}}\\
 &+\ \underbrace{\pmabs{2N}{n_2}+\pmabs{2N}{u}}_{\text{double edges}} .
 \end{align*}
-The black $c_1$ is long on both of its edges and is a free part. All other nodes are integer (rules 1, 2 and 3).
+The $c_1$ with flux $N$ is long on both of its edges and is a free part. All other nodes are integer (rules 1, 2 and 3).
 $N\in\Z$ gives $1+18t^2+255t^4+2002t^6+11508t^8$ and $N\in\Z+\hf$ gives $18t^2+240t^4+2002t^6+11424t^8$. The sum is
 $1+36t^2+495t^4+4004t^6+22932t^8$.
 
@@ -262,35 +274,47 @@ The six nodes up to $d_3$ form a free part, and the short part $c_1-d_1$ is inte
 $1+31t^2+754t^4+12681t^6+155690t^8+1483438t^{10}$ and $(\Z+\hf)^{10}$ gives $24t^2+720t^4+12552t^6+155280t^8+1482272t^{10}$,
 both with $(\sigma,\rho)\in\Z^2$. The sum is $1+55t^2+1474t^4+25233t^6+310970t^8+2965710t^{10}$.
 
-\ex{5: the reduced edge}{$\Oh{2^4,1}{9}$}{\tp{\gx{a}{0,0}{d_1}{a}\gx{b}{1,0}{c_1}{n}\gx{c}{2,0}{d_2}{p_1,p_2}\gx{d}{3.3,0}{d_2}{q_1,q_2}\gx{e}{4.3,0}{c_1}{n'}\gx{f}{5.3,0}{d_1}{a'}\draw (a)--(b)--(c);\draw[rd] (c)--(d);\draw (d)--(e)--(f);}}
-\[2\Delta=\pmabs na-4|n|+\sum_i\pmabs n{p_i}-2\pmabs{p_1}{p_2}+\underbrace{\sum_{i,j}\pmabs{p_i}{q_j}}_{\text{reduced edge}}-2\pmabs{q_1}{q_2}
+\ex{5: a normal edge between two nodes of the same type}{$\Oh{2^4,1}{9}$}{\tp{\gx{a}{0,0}{d_1}{a}\gx{b}{1,0}{c_1}{n}\gx{c}{2,0}{d_2}{p_1,p_2}\gx{d}{3,0}{d_2}{q_1,q_2}\gx{e}{4,0}{c_1}{n'}\gx{f}{5,0}{d_1}{a'}\draw (a)--(b)--(c)--(d)--(e)--(f);}}
+\[2\Delta=\pmabs na-4|n|+\sum_i\pmabs n{p_i}-2\pmabs{p_1}{p_2}+\underbrace{\sum_{i,j}\pmabs{p_i}{q_j}}_{d_2-d_2}-2\pmabs{q_1}{q_2}
 +\sum_j\pmabs{n'}{q_j}-4|n'|+\pmabs{n'}{a'} .\]
 $\Z^8$ gives $1+36t^2+621t^4+6776t^6+53160t^8$, which is the target. $(\Z+\hf)^8$ is allowed as well and gives
 $16t^2+432t^4+5600t^6+47616t^8$. The sum, $1+52t^2+1053t^4+12376t^6+100776t^8$, is $\OF$. Both agreements continue through $t^{16}$ (table after Example 6).
 
-With one pair $c_2-b_2$ inserted the quiver is $d_1-c_1-d_2-c_2[b_0]-b_2\sim d_2-c_1-d_1$. The fluxes $s$, $T$, $q$ of $c_2$,
-$b_2$ and of the $d_2$ after the wavy edge enter through
-\[V_{c_2}(s)+A(s)+\Big(\sum_{i,j}\pmabs{s_i}{T_j}+A(s)\Big)+V_{b_2}(T)+\underbrace{\sum_{i,j}\pmabs{T_i}{q_j}}_{\text{reduced edge}}+V_{d_2}(q) .\]
-All fluxes are integers (rules 1 and 2), and the series is $1+55t^2+1474t^4+25233t^6$, the orbit $(2^4,1^3)$ of $\so_{11}$.
+This is the chain of section 2 of the companion note for $k=2$, $N=9$. For $N>9$ there are $N-9$ nodes $c_2[2]$ between the two $d_2$. For $N=11$ these are two nodes with fluxes $s$ and $T$, which enter through
+\[\sum_{i,j}\pmabs{p_i}{s_j}+\Big(V_{c_2}(s)+2A(s)\Big)+\sum_{i,j}\pmabs{s_i}{T_j}+\Big(V_{c_2}(T)+2A(T)\Big)+\sum_{i,j}\pmabs{T_i}{q_j} .\]
+All fluxes are integers, and the series is $1+55t^2+1474t^4+25233t^6$, the orbit $(2^4,1^3)$ of $\so_{11}$.
 
-\ex{6: unitary nodes and the mixed edge}{$\Oh{2^4,1}{9}$}{\tp{\gx{a}{0,0}{u_1}{a}\gx{b}{1,0}{u_2}{b_1,b_2}\gx{c}{2.1,0}{u_3}{x_1,x_2,x_3}\gx{d}{3.4,0}{c_1}{\sigma}\gx{e}{4.4,0}{d_1}{\rho}\draw (a)--(b)--(c);\draw[nsl] (c)--(d);\draw (d)--(e);}}
+\ex{6: unitary nodes on the long side of a double edge}{$\Oh{2^4,1}{9}$}{\tp{\gx{a}{0,0}{u_1}{a}\gx{b}{1,0}{u_2}{b_1,b_2}\gx{c}{2.1,0}{u_3}{x_1,x_2,x_3}\gx{d}{3.4,0}{c_1}{\sigma}\gx{e}{4.4,0}{d_1}{\rho}\draw (a)--(b)--(c);\draw[nsl] (c)--(d);\draw (d)--(e);}}
 \[2\Delta=\sum_i|a-b_i|-2|b_1-b_2|+\sum_{i,k}|b_i-x_k|-2\sum_{k<l}|x_k-x_l|
-+\underbrace{\sum_k\pmabs{2x_k-(x_1{+}x_2{+}x_3)}{\sigma}}_{\text{mixed edge}}-4|\sigma|+\pmabs\sigma\rho .\]
-All eight fluxes integer gives $1+36t^2+621t^4+6776t^6+53160t^8+324648t^{10}$. No $\U(1)$ decouples, because the mixed
-edge is not invariant under a common shift of $a$, $b$, $x$. The sector with all eight fluxes half-odd obeys the
-rules too (rule 6). It is not summed for this target. Adding it gives $\OF$, as in Example 5:
++\underbrace{\sum_k\pmabs{2x_k}{\sigma}}_{\text{double edge}}-4|\sigma|+\pmabs\sigma\rho .\]
+$(a,b,x)\in\Z^6$ gives $1+18t^2+315t^4+3388t^6+26600t^8$, and $(a,b,x)\in(\Z+\hf)^6$ gives $18t^2+306t^4+3388t^6+26560t^8$, both with $(\sigma,\rho)\in\Z^2$. The sum is $1+36t^2+621t^4+6776t^6+53160t^8$. No $\U(1)$ decouples, because the
+double edge is not invariant under a common shift of $a$, $b$, $x$.
+
+\emph{The same sum with one lattice.} Subtract $\hf(x_1{+}x_2{+}x_3)$ from all six fluxes $a$, $b$, $x$. This maps $\Z^6$ one to one onto $\Z^6\cup(\Z+\hf)^6$. The unitary edges do not change, and the double edge becomes
+$\sum_k\pmabs{\xi_k}{\sigma}$ with $\xi_k=2x_k-(x_1{+}x_2{+}x_3)$. So Example 6 is also the sum over all eight fluxes in $\Z$ with this edge, which the scripts call the mixed edge.
+
+\emph{What is left out.} Rule 6 allows two more sectors, $(a,b,x)$ in $(\Z+\tfrac14)^6$ or $(\Z+\tfrac34)^6$ with $\sigma,\rho$ half-odd. In the form with one lattice they are the sector with all eight fluxes half-odd. Adding them gives $\OF$, as in Example 5:
 \begin{center}\small\renewcommand{\arraystretch}{1.1}
 \begin{tabular}{@{}l@{\quad}rrrrrrrrr@{}}\toprule
 coefficient of & $t^0$ & $t^2$ & $t^4$ & $t^6$ & $t^8$ & $t^{10}$ & $t^{12}$ & $t^{14}$ & $t^{16}$\\\midrule
-integer sector, the orbit $(2^4,1)$ of $\so_9$ & 1 & 36 & 621 & 6776 & 53160 & 324648 & 1628913 & 6977828 & 26250939\\
-half-odd sector & 0 & 16 & 432 & 5600 & 47616 & 303264 & 1558128 & 6770192 & 25698816\\
-sum, which is $\OF$ & 1 & 52 & 1053 & 12376 & 100776 & 627912 & 3187041 & 13748020 & 51949755\\\bottomrule
+summed: the orbit $(2^4,1)$ of $\so_9$ & 1 & 36 & 621 & 6776 & 53160 & 324648 & 1628913 & 6977828 & 26250939\\
+left out & 0 & 16 & 432 & 5600 & 47616 & 303264 & 1558128 & 6770192 & 25698816\\
+together: $\OF$ & 1 & 52 & 1053 & 12376 & 100776 & 627912 & 3187041 & 13748020 & 51949755\\\bottomrule
 \end{tabular}\end{center}
-Examples 5 and 6 both give these three rows, at the cutoffs $B=8,9,10$. The half-odd sector starts with $16\,t^2$, the
+Examples 5 and 6 both give these three rows, at the cutoffs $B=8,9,10$. The part left out starts with $16\,t^2$, the
 spinor of $\so_9$ in $\mathfrak f_4=\so_9\oplus\mathbf{16}$.
 
+\ex{7: a shared parity}{$\Oh{3,2^2,1}{8}$}{\tp{\gx{a}{0,0}{d_1}{a}\gx{b}{1,0}{c_1}{n}\gx{c}{2,0}{d_2}{p_1,p_2}\gx{d}{3,0}{o_2}{q_1,q_2}\gx{e}{4,0}{c_1}{n'}\gx{f}{5,0}{o_1}{a'}\draw (a)--(b)--(c)--(d)--(e)--(f);}}
+$2\Delta$ and the fluxes are those of Example 5. The nodes $o_2$ and $o_1$ share one parity, so the gauge group contains the elements of $\Ort(4)\times\Ort(2)$ with equal determinants.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item $H_+$ is the integer sector of Example 5: $1+36t^2+621t^4+6776t^6+53160t^8$.
+\item $H_-$ has $q_2=0$ and $a'=0$. Its factors are $(1-t^4)^{-1}(1+t^4)^{-1}$ for $o_2$ at $q=(0,0)$, $(1-t^2)^{-1}(1+t^2)^{-1}$ at $q_1\ne0$, and $(1+t^2)^{-1}$ for $o_1$. It gives $1+20t^2+189t^4+1176t^6+5544t^8$.
+\item The average is $1+28t^2+405t^4+3976t^6+29352t^8$, the orbit $(3,2^2,1)$ of $\so_8$.
+\end{itemize}
+Two separate parities would give $1+28t^2+390t^4+\dots$, which is not the orbit. The chain has no box, so half-odd fluxes are allowed here too and are left out.
+
 \section*{6. The same formula in other forms}
-\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\topsep}{2pt}
+\begin{itemize}\setlength{\itemsep}{0pt}
 \item \textbf{$b_1$ and the long $c_1$.} Put $T=2N$. Then $V_{b_1}(T)=-2|T|=-4|N|=V_{c_1}(N)$, $\pmabs Tu=\pmabs{2N}{u}$, the factors
 $P$ agree, and $T\in\Z$ is $N\in\Z\cup(\Z+\hf)$. So a node $b_1$ with reduced edges is a long $c_1$ with double edges, summed over
 both of its sectors. A normal edge $b_1(T)-c_1(n)$ is $\pmabs{2N}{n}+|n|$, a double edge plus one box $b_0$ on $c_1(n)$.
@@ -299,18 +323,17 @@ $d_1\sim b_1\sim b_1\sim b_1\sim b_1\sim d_1$ with fluxes $(a;\,n_1,T,n_2,2N;\,u
 \item \textbf{This fails for $k\ge2$.} With $T=2N$ the edges of $b_k(T)$ are double edges again, but
 $V_{b_k}(2N)=V_{c_k}(N)+V_{d_k}(N)$ is not the vector multiplet of one node, and $T\in\Z^k$ is $N\in(\hf\Z)^k$ with integer and
 half-odd entries mixed.
-\item \textbf{$b_k$ as a $c_k$ with two boxes.} $V_{b_k}=V_{c_k}+2A$, and $b_k$ and $c_k$ have the same chamber and the same $P$. So,
-on integer fluxes, the piece $c_k-b_k\sim d_k$ equals $c_k-c_k'-d_k$ with one more box $b_0$ on $c_k$ and two boxes $b_0$ on $c_k'$, if
-the edge between the two symplectic nodes is also computed with $\hf\sum|w+w'|$.
+\item \textbf{$b_k$ as $c_k[2]$.} $V_{b_k}=V_{c_k}+2A$, and $b_k$ and $c_k$ have the same chamber and the same $P$. So,
+on integer fluxes, a node $b_k$ is a node $c_k$ with two half-hypermultiplets, and its reduced edges become normal edges. A normal edge $b_k-c_l$ becomes $c_k[2]-c_l$ with one more half-hypermultiplet on $c_l$. For
+example $c_k-b_k\sim d_k$ equals $c_k[1]-c_k'[2]-d_k$. This is how the nodes $c_k[2]$ of the chains can be read, and it identifies rows 1, 10 and 12 of the companion note with ordinary chains (its remark 2).
 \item \textbf{The reduced edge as a fold.} In the chain $\dots b_k(T)-c_k(s)[b_0]-d_k(q)\dots$ with normal edges, at $s=T$ and
 also at $s=q$,
 $V_{c_k}(s)+E_1\big(b_k(T),c_k(s)\big)+A(s)+E_1\big(c_k(s),d_k(q)\big)=\sum_{i,j}\pmabs{T_i}{q_j}$:
 the node $c_k$ drops out and leaves the reduced edge.
-\item \textbf{The reduced edge between two $d_2$.} With $P_\pm=\hf(p_1\pm p_2)$ and $Q_\pm=\hf(q_1\pm q_2)$ it is
+\item \textbf{The normal edge between two $d_2$.} With $P_\pm=\hf(p_1\pm p_2)$ and $Q_\pm=\hf(q_1\pm q_2)$ it is
 $\sum|P_+\pm P_-\pm Q_+\pm Q_-|$ with eight terms, half of a hypermultiplet in the $(\mathbf2,\mathbf2,\mathbf2,\mathbf2)$ of
 $\mathrm{SU}(2)^4$.
-\item \textbf{The mixed edge and $d_3$.} The map $x\mapsto y=x-\hf(x_1{+}x_2{+}x_3)(1,1,1)$ sends $\Z^3$ onto $\Z^3\cup(\Z+\hf)^3$, the two sectors of
-$d_3$ in Example 4, and $\sum_k\pmabs{2y_k}{\sigma}$ is the mixed edge.
+\item \textbf{$u_3$ and $d_3$.} $\sum_k\pmabs{2x_k}{\sigma}$ is the same expression for a long $u_3$ (Example 6) and a long $d_3$ (Example 4). The two nodes differ in $V$ and in their other edges.
 \end{itemize}
 
 \section*{7. Balance}
@@ -319,44 +342,42 @@ counts the dimension of its vector representation, $2k$ for $d_k$ and $c_k$ and 
 reduced edge counts $2k$. Across a double edge the long end counts its short neighbour twice, and the short end counts
 its long neighbour once. At the flux $(1,0,\dots,0)$ of that node, with all other fluxes zero,
 \[2\Delta=2+h-h_0,\qquad h_0=4r-2,\ 4r,\ 4r+2\quad\text{for }d_r,\ b_r,\ c_r ,\]
-and the node is balanced when $h=h_0$. In Examples 1 and 5 every node is balanced. In Examples 2, 3 and 4 every node is
-balanced except one $c_1$ with $h=8$: the long $c_1$ in Examples 2 and 3, and the short $c_1$ in Example 4. Example 6 is left
-out, because the mixed edge is not a standard coupling of $u_3$.
+and the node is balanced when $h=h_0$. For $o_r$ the numbers are those of $d_r$. For $u_r$ the same holds with $h_0=2r$, where $h$ counts full hypermultiplets.
+In Examples 1, 5 and 7 every node is balanced. In Examples 2, 3, 4 and 6 every node is
+balanced except one $c_1$ with $h=8$: the long $c_1$ in Examples 2 and 3, and the short $c_1$ in Examples 4 and 6. In the chains of section 2 of the companion note every node is balanced, and this fixes the boxes.
 
-\needspace{12\baselineskip}
 \section*{8. How the series are computed, and what was checked for this note}
 {\small\textbf{Code of the project.} \texttt{coulomb/code/ospdp.py}, function \texttt{hs(types, edges, flav, N, B, shifts, Bs, cut)}.
 Nodes are named \texttt{'d2'}, \texttt{'b1'}, \texttt{'c3'}, \texttt{'u2'}. An edge is \texttt{(a,b)} for a normal edge, \texttt{(a,b,2)} for a
 double edge with \texttt{a} long, \texttt{(a,b,1,'nz')} for a reduced edge and \texttt{(a,b,k,'uu')} for a unitary edge.
 \texttt{flav[i]} is $f_i$ and \texttt{shifts[i]} is $s_i$. The result is the list of coefficients of $t^0,\dots,t^N$, and a sector is flagged
 when a negative power or a non-integer $2\Delta$ occurs. Trees are summed by dynamic programming and loops by cutting
-nodes. The mixed edge is in \texttt{mixed.py}.
+nodes. The form of Example 6 with one lattice is in \texttt{mixed.py}. The chains with a shared parity are summed by \texttt{nonspecial\_orbits/chainhs.py}.
 
 \textbf{Cutoff.} Fluxes run up to $B$ in absolute value, or about $B$ in a half-odd sector, and up to $2B$ on the short side
 of a double edge. A coefficient is quoted when raising $B$ no longer changes it.
 
 \textbf{Checks made for this note.} The scripts and their output (\texttt{.log}) are in \texttt{coulomb/code/formula\_note/};
 \texttt{run\_all.sh} there repeats all of them.
-\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
+\begin{itemize}\setlength{\itemsep}{0pt}
 \item \texttt{mf.py}, \texttt{examples.py}: a brute-force sum over the fluxes, written from the formulas printed above and not from
-\texttt{ospdp.py}, with $2\Delta$ of each example typed in as printed. It gives the series of Examples 1, 2, 3 and 5 through $t^8$ and
-of Example 6 through $t^6$, each at two cutoffs, the $\so_{11}$ quiver of Example 5 through $t^6$, and Example 4 through $t^4$. The
-higher orders of Examples 4 and 6 are from \texttt{summary\_checks.py} (the same at $B=5,6,7$) and \texttt{mixed.py} ($B=5,6$) of the
-project, which I ran again.
+\texttt{ospdp.py}, with $2\Delta$ of each example typed in as printed. It gives the series of Examples 1, 2, 3, 5 and 7 through $t^8$ and
+of Example 6 through $t^6$ in both forms, each at two cutoffs, the $\so_{11}$ chain of Example 5 through $t^6$, and Example 4 through $t^4$. The
+higher orders of Example 4 are from \texttt{summary\_checks.py} (the same at $B=5,6,7$), those of Example 6 from \texttt{mixed.py} ($B=5,6$) and \texttt{newquivers\_checks.py} ($t^{12}$), and those of Example 7 from
+\texttt{nonspecial\_orbits/rule.py} ($t^{12}$).
 \item \texttt{casimir\_check.py}: the table of degrees in section 2 against the definition $P(t;m)=(1-t^2)^{-k}\big/\sum_{w}t^{2\ell(w)}$,
-with $w$ in the stabiliser of $m$ in the Weyl group, for all four node types up to rank 4 (241 fluxes, no mismatch).
+with $w$ in the stabiliser of $m$ in the Weyl group, for $d_k$, $b_k$, $c_k$, $u_k$ up to rank 4 (241 fluxes, no mismatch). The degrees of $o_k$ and the factor with a reflection (section 4) are compared with Molien's formula, also up to
+rank 4 (170 exact evaluations, no mismatch).
 \item \texttt{edgecheck.py}: the closed forms of section 3 against the rule $\hf\sum|\kappa w+w'|$ of \texttt{ospdp.py}, for all pairs of
 node types up to rank 3, both shifts and $\kappa=1,2,3$ (80,656 edge values and 1,055 node values, no mismatch).
-\item \texttt{identities.py}: the closed form of $E_\kappa$, the fold identity, the remark on rule 5 and every identity of section 6,
-each on 20,000 random integer and half-odd fluxes in exact arithmetic (no mismatch).
+\item \texttt{identities.py}: the closed form of $E_\kappa$, the fold identity, the remark on rule 5, the two forms of Example 6 and every identity of section 6,
+each on 20,000 random fluxes in exact arithmetic (no mismatch).
 \item \texttt{sectors.py}, \texttt{mixed\_sectors.py}, \texttt{mixed\_half.py}: the table of section 4.
 \texttt{balance\_charges.py}: the balance statements of section 7 and the root charges of Example 2.
-\item \texttt{mixed\_fast.py}, \texttt{project\_cutoffs.py}: Examples 6 and 5 in both sectors through $t^{16}$, at $B=8,9,10$. The first is a
-new program, which sums the two ends of Example 6 separately and agrees with the brute force; the second uses \texttt{ospdp.py}.
-In both quivers the integer sector is the orbit $(2^4,1)$ of $\so_9$ and the two sectors sum to $\OF$, whose coefficients
-$\dim V(k\theta)$ I computed with the Weyl dimension formula. The second script also repeats the $\so_{11}$ quiver of Example 5
-at $B=3,4,5$.
+\item \texttt{mixed\_fast.py}, \texttt{project\_cutoffs.py}: Example 6 with one lattice and Example 5, integer and half-odd sector, through $t^{16}$ at $B=8,9,10$. The first is a separate program for Example 6 and agrees with the
+brute force. The second uses \texttt{ospdp.py} and also repeats the $\so_{11}$ quiver of Example 5 at $B=3,4,5$. The coefficients of $\OF$ are $\dim V(k\theta)$, from the Weyl dimension formula.
+\item In the other folders: \texttt{lattice\_rows.py} (allowed, standard and summed sectors of rows 1 to 12, each summed through $t^8$); \texttt{nonspecial\_orbits/lattice.py} (allowed sectors and parities of the 90 chains),
+\texttt{second\_program.py} (the sum over the whole lattice and the whole Weyl group, without chambers and without the tables of section 2) and \texttt{flux\_by\_flux.py} (the series at fixed flux of the first $d_1$).
 \end{itemize}
-\textbf{Not checked here.} The orders quoted for the other quivers of the companion note, and the reference series of the
-orbits, which I took from \texttt{refs.py} (Weyl dimension formula) and from the companion note.}
+\textbf{Not checked here:} the orders quoted for the other quivers of the companion note, and the reference series, which are from \texttt{refs.py} (Weyl dimension formula) and from the companion note.}
 \end{document}

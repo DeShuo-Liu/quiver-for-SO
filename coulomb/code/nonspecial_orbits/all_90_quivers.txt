@@ -1,0 +1,99 @@
+The 90 non-special nilpotent orbits of so(5) to so(17) and their chains (rule.py).
+
+All edges are ordinary: 2 Delta gets (1/2) sum_{w,w'} |w + w'| from an edge, also between two SO or two Sp nodes.
+[f] is a box of f half-hypermultiplets.  O nodes with the same mark share one parity: the gauge group contains the elements whose
+determinants on these nodes are all equal.
+Lattice: every flux of every node is an integer.  A star marks the chains without a box.  There half-odd fluxes on all nodes would be
+allowed as well; they are NOT summed, because they give functions that are spinors of so(N) and not functions on the orbit.
+Every chain agrees with the exact Hilbert series of the orbit through t^12.
+
+so(5)  (2,2,1) *  rank 2 :  SO(2) - SO(2)
+so(7)  (2,2,1,1,1)  rank 4 :  SO(2) - Sp(1)[2] - Sp(1)[2] - SO(2)
+so(8)  (3,2,2,1) *  rank 8 :  SO(2) - Sp(1) - SO(4) - O(4) - Sp(1) - O(2)
+so(9)  (4,4,1)  rank 13 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6)[2] - Sp(1)
+so(9)  (2,2,2,2,1) *  rank 8 :  SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2)
+so(9)  (2,2,1,1,1,1,1)  rank 6 :  SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+so(10)  (5,2,2,1)  rank 16 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4)[2]
+so(10)  (3,2,2,1,1,1)  rank 12 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+so(11)  (4,4,3)  rank 20 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - SO(6) - Sp(1)
+so(11)  (4,4,1,1,1)  rank 19 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+so(11)  (3,3,2,2,1)  rank 17 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4) - Sp(1)[2]
+so(11)  (2,2,2,2,1,1,1)  rank 12 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+so(11)  (2,2,1,1,1,1,1,1,1)  rank 8 :  SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+so(12)  (7,2,2,1)  rank 26 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6)[4]
+so(12)  (5,2,2,1,1,1)  rank 22 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4)[2]
+so(12)  (3,2,2,2,2,1) *  rank 18 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4) - Sp(1) - O(2)
+so(12)  (3,2,2,1,1,1,1,1)  rank 16 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+so(13)  (6,6,1)  rank 32 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - SO(10)[4] - Sp(2)
+so(13)  (5,3,2,2,1) *  rank 28 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - O(4)'
+so(13)  (4,4,3,1,1)  rank 28 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - O(8) - SO(6) - Sp(1)
+so(13)  (4,4,2,2,1)  rank 27 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - SO(8) - Sp(3) - SO(6)[2] - Sp(1)
+so(13)  (4,4,1,1,1,1,1)  rank 25 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+so(13)  (3,3,2,2,1,1,1)  rank 23 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1)[2]
+so(13)  (2,2,2,2,2,2,1) *  rank 18 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+so(13)  (2,2,2,2,1,1,1,1,1)  rank 16 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+so(13)  (2,2,1,1,1,1,1,1,1,1,1)  rank 10 :  SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+so(14)  (9,2,2,1)  rank 38 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8)[6]
+so(14)  (7,2,2,1,1,1)  rank 34 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6)[4]
+so(14)  (5,4,4,1)  rank 35 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10)[2] - Sp(3) - O(4)
+so(14)  (5,2,2,2,2,1)  rank 30 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2) - O(4)[2]
+so(14)  (5,2,2,1,1,1,1,1)  rank 28 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4)[2]
+so(14)  (3,3,3,2,2,1)  rank 29 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2)[2] - Sp(1)[2]
+so(14)  (3,2,2,2,2,1,1,1)  rank 24 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1) - O(2)
+so(14)  (3,2,2,1,1,1,1,1,1,1)  rank 20 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+so(15)  (7,3,2,2,1)  rank 41 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - O(6)'[2]
+so(15)  (6,6,3)  rank 43 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12)[2] - SO(10)[2] - Sp(2)
+so(15)  (6,6,1,1,1)  rank 42 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - SO(10)[4] - Sp(2)
+so(15)  (5,5,2,2,1)  rank 40 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8)[2] - Sp(2)[2]
+so(15)  (5,3,2,2,1,1,1)  rank 36 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - O(4)'
+so(15)  (4,4,3,3,1)  rank 38 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4)[2] - SO(6) - Sp(1)
+so(15)  (4,4,3,2,2)  rank 37 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)[2] - Sp(4) - SO(8) - SO(6) - Sp(1)
+so(15)  (4,4,3,1,1,1,1)  rank 36 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - O(8) - SO(6) - Sp(1)
+so(15)  (4,4,2,2,1,1,1)  rank 35 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - SO(8) - Sp(3) - SO(6)[2] - Sp(1)
+so(15)  (4,4,1,1,1,1,1,1,1)  rank 31 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+so(15)  (3,3,2,2,2,2,1)  rank 31 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2) - O(4) - Sp(1)[2]
+so(15)  (3,3,2,2,1,1,1,1,1)  rank 29 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1)[2]
+so(15)  (2,2,2,2,2,2,1,1,1)  rank 24 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+so(15)  (2,2,2,2,1,1,1,1,1,1,1)  rank 20 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+so(15)  (2,2,1,1,1,1,1,1,1,1,1,1,1)  rank 12 :  SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+so(16)  (11,2,2,1)  rank 52 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - O(12) - Sp(5) - O(10)[8]
+so(16)  (9,2,2,1,1,1)  rank 48 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10) - Sp(4) - O(8)[6]
+so(16)  (7,4,4,1)  rank 49 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - O(12)[2] - Sp(4) - O(6)[2]
+so(16)  (7,2,2,2,2,1)  rank 44 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - Sp(3) - O(6)[4]
+so(16)  (7,2,2,1,1,1,1,1)  rank 42 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6)[4]
+so(16)  (5,4,4,3)  rank 46 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12)[2] - O(10) - Sp(3) - O(4)
+so(16)  (5,4,4,1,1,1)  rank 45 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10)[2] - Sp(3) - O(4)
+so(16)  (5,3,3,2,2,1)  rank 43 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - Sp(3)[2] - O(4)'
+so(16)  (5,2,2,2,2,1,1,1)  rank 38 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - Sp(2) - O(4)[2]
+so(16)  (5,2,2,1,1,1,1,1,1,1)  rank 34 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4)[2]
+so(16)  (4,4,3,2,2,1) *  rank 42 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - SO(6) - Sp(1)
+so(16)  (3,3,3,2,2,1,1,1)  rank 37 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - Sp(2)[2] - Sp(1)[2]
+so(16)  (3,2,2,2,2,2,2,1) *  rank 32 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2) - O(4) - Sp(1) - O(2)
+so(16)  (3,2,2,2,2,1,1,1,1,1)  rank 30 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1) - O(2)
+so(16)  (3,2,2,1,1,1,1,1,1,1,1,1)  rank 24 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+so(17)  (9,3,2,2,1)  rank 56 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - O(12) - Sp(5) - O(10) - O(8)'[4]
+so(17)  (8,8,1)  rank 59 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - SO(14) - SO(14)[6] - Sp(3)
+so(17)  (7,5,2,2,1)  rank 55 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - O(12) - Sp(5) - O(10)[2] - O(6)'
+so(17)  (7,3,2,2,1,1,1)  rank 51 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10) - Sp(4) - O(8) - O(6)'[2]
+so(17)  (6,6,5)  rank 56 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - SO(14)[4] - SO(10) - Sp(2)
+so(17)  (6,6,3,1,1)  rank 55 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6)[2] - O(12) - SO(10)[2] - Sp(2)
+so(17)  (6,6,2,2,1)  rank 54 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - SO(12) - Sp(5) - SO(10)[4] - Sp(2)
+so(17)  (6,6,1,1,1,1,1)  rank 52 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - Sp(5)[2] - Sp(5)[2] - SO(10)[4] - Sp(2)
+so(17)  (5,5,2,2,1,1,1)  rank 50 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10) - Sp(4) - O(8)[2] - Sp(2)[2]
+so(17)  (5,3,2,2,2,2,1) *  rank 46 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - Sp(3) - O(6) - O(4)'
+so(17)  (5,3,2,2,1,1,1,1,1)  rank 44 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - O(4)'
+so(17)  (4,4,4,4,1)  rank 50 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - SO(12)[2] - Sp(4) - SO(6) - Sp(1)
+so(17)  (4,4,3,3,3)  rank 49 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12)[2] - Sp(5)[2] - Sp(4)[2] - SO(6) - Sp(1)
+so(17)  (4,4,3,3,1,1,1)  rank 48 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10) - Sp(4)[2] - SO(6) - Sp(1)
+so(17)  (4,4,3,2,2,1,1)  rank 47 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - O(10) - Sp(4) - O(8) - SO(6) - Sp(1)
+so(17)  (4,4,3,1,1,1,1,1,1)  rank 44 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - O(8) - SO(6) - Sp(1)
+so(17)  (4,4,2,2,2,2,1)  rank 45 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - SO(10) - Sp(4) - SO(8) - Sp(3) - SO(6)[2] - Sp(1)
+so(17)  (4,4,2,2,1,1,1,1,1)  rank 43 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - SO(8) - Sp(3) - SO(6)[2] - Sp(1)
+so(17)  (4,4,1,1,1,1,1,1,1,1,1)  rank 37 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+so(17)  (3,3,3,3,2,2,1)  rank 44 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - Sp(3)[2] - Sp(2)[2] - Sp(1)[2]
+so(17)  (3,3,2,2,2,2,1,1,1)  rank 39 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - Sp(2) - O(4) - Sp(1)[2]
+so(17)  (3,3,2,2,1,1,1,1,1,1,1)  rank 35 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1)[2]
+so(17)  (2,2,2,2,2,2,2,2,1) *  rank 32 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - SO(8) - Sp(3) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+so(17)  (2,2,2,2,2,2,1,1,1,1,1)  rank 30 :  SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+so(17)  (2,2,2,2,1,1,1,1,1,1,1,1,1)  rank 24 :  SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+so(17)  (2,2,1,1,1,1,1,1,1,1,1,1,1,1,1)  rank 14 :  SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)

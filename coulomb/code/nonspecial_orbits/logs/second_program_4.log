@@ -1,0 +1,31 @@
+so(9) (2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2)
+   [1, 36, 621, 6776, 53160] agrees with the exact series through t^8  0s
+so(15) (2,2,1,1,1,1,1,1,1,1,1,1,1) : SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+   [1, 105, 4080, 88179, 1270815] agrees with the exact series through t^8  0s
+so(13) (2,2,2,2,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+   [1, 78, 2990, 73436, 1296594] agrees with the exact series through t^8  0s
+so(11) (4,4,3) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - SO(6) - Sp(1)
+   [1, 55, 1539, 29205, 422664] agrees with the exact series through t^8  0s
+so(14) (3,2,2,2,2,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1) - O(2)
+   [1, 91, 4185, 129584, 3031042] agrees with the exact series through t^8  0s
+so(12) (7,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6)[4]
+   [1, 66, 2210, 50050, 862289] agrees with the exact series through t^8  0s
+so(14) (3,3,3,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2)[2] - Sp(1)[2]
+   [1, 91, 4185, 129584, 3037125] agrees with the exact series through t^8  0s
+so(15) (4,4,1,1,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+   [1, 105, 5564, 198380, 5346975] agrees with the exact series through t^8  0s
+so(14) (7,2,2,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6)[4]
+   [1, 91, 4185, 129675, 3045314] agrees with the exact series through t^8  0s
+so(15) (5,3,2,2,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - O(4)'
+   [1, 105, 5564, 198380, 5353529] agrees with the exact series through t^8  1s
+so(14) (9,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8)[6]
+   [1, 91, 4185, 129675, 3045314] agrees with the exact series through t^8  6s
+so(15) (7,3,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - O(6)'[2]
+   [1, 105, 5564, 198380, 5353529] agrees with the exact series through t^8  2s
+so(17) (4,4,2,2,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - SO(8) - Sp(3) - SO(6)[2] - Sp(1)
+   [1, 136, 9315, 428400, 14884537] agrees with the exact series through t^8  1s
+so(16) (5,4,4,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10)[2] - Sp(3) - O(4)
+   [1, 120, 7259, 295120, 9071369] agrees with the exact series through t^8  16s
+so(17) (4,4,3,3,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10) - Sp(4)[2] - SO(6) - Sp(1)
+   [1, 136, 9315, 428400, 14882157] agrees with the exact series through t^8  2s
+second program, so(5) to so(17), node ranks <= 5, part 4 of 5: 15 orbits, 0 differ

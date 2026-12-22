@@ -33,32 +33,58 @@ H  d1-c1-d2-c2-d3(-c1)=>c1-d1   N=4 B=2
    long part in Z+1/2                 [0, 24, 720] 
    sum                                [1, 55, 1474]
    target                             [1, 55, 1474, 25233, 310970, 2965710]  MATCH
-D  d1-c1-d2~d2-c1-d1   N=8 B=4
+D  d1-c1-d2-d2-c1-d1   N=8 B=4
    all in Z                           [1, 36, 621, 6776, 53160] 
    all in Z+1/2                       [0, 16, 432, 5600, 47616] 
    sum                                [1, 52, 1053, 12376, 100776]
    targets: (2^4,1) of so9 [1, 36, 621, 6776, 53160, 324648];  min F4 [1, 52, 1053, 12376, 100776, 627912]
-D  d1-c1-d2~d2-c1-d1   N=8 B=5
+D  d1-c1-d2-d2-c1-d1   N=8 B=5
    all in Z                           [1, 36, 621, 6776, 53160] 
    all in Z+1/2                       [0, 16, 432, 5600, 47616] 
    sum                                [1, 52, 1053, 12376, 100776]
    targets: (2^4,1) of so9 [1, 36, 621, 6776, 53160, 324648];  min F4 [1, 52, 1053, 12376, 100776, 627912]
-G  d1-c1-d2-c2[b0]-b2~d2-c1-d1   N=4 B=2
+G  d1-c1-d2-c2[2]-c2[2]-d2-c1-d1   N=4 B=2
    all in Z                           [1, 55, 1474] 
    sum                                [1, 55, 1474]
    target                             [1, 55, 1474, 25233, 310970, 2965710]  MATCH
-G  d1-c1-d2-c2[b0]-b2~d2-c1-d1   N=6 B=3
+G  d1-c1-d2-c2[2]-c2[2]-d2-c1-d1   N=6 B=3
    all in Z                           [1, 55, 1474, 25233] 
    sum                                [1, 55, 1474, 25233]
    target                             [1, 55, 1474, 25233, 310970, 2965710]  MATCH
 E  u1-u2-u3=>c1-d1   N=6 B=3
-   all in Z                           [1, 36, 621, 6776] 
+   all in Z                           [1, 18, 315, 3388] 
+   a,b,x in Z+1/2; sigma,rho in Z     [0, 18, 306, 3388] 
    sum                                [1, 36, 621, 6776]
    target                             [1, 36, 621, 6776, 53160, 324648]  MATCH
 E  u1-u2-u3=>c1-d1   N=6 B=4
+   all in Z                           [1, 18, 315, 3388] 
+   a,b,x in Z+1/2; sigma,rho in Z     [0, 18, 306, 3388] 
+   sum                                [1, 36, 621, 6776]
+   target                             [1, 36, 621, 6776, 53160, 324648]  MATCH
+E1 Example 6 with one lattice   N=6 B=3
    all in Z                           [1, 36, 621, 6776] 
    sum                                [1, 36, 621, 6776]
    target                             [1, 36, 621, 6776, 53160, 324648]  MATCH
+E1 Example 6 with one lattice   N=6 B=4
+   all in Z                           [1, 36, 621, 6776] 
+   sum                                [1, 36, 621, 6776]
+   target                             [1, 36, 621, 6776, 53160, 324648]  MATCH
+I  d1-c1-d2-o2-c1-o1   N=8 B=4
+   H_+ (both nodes SO)                [1, 36, 621, 6776, 53160] 
+   H_- (reflection on o2 and o1)      [1, 20, 189, 1176, 5544] 
+   one shared parity                  [1, 28, 405, 3976, 29352] 
+   parity on o2 only                  [1, 36, 570, 5652, 40766] 
+   parity on o1 only                  [1, 28, 426, 4312, 32166] 
+   two separate parities              [1, 28, 390, 3582, 24562] 
+   target (3,2^2,1) of so8            [1, 28, 405, 3976, 29352, 173016, 849849]  MATCH
+I  d1-c1-d2-o2-c1-o1   N=8 B=5
+   H_+ (both nodes SO)                [1, 36, 621, 6776, 53160] 
+   H_- (reflection on o2 and o1)      [1, 20, 189, 1176, 5544] 
+   one shared parity                  [1, 28, 405, 3976, 29352] 
+   parity on o2 only                  [1, 36, 570, 5652, 40766] 
+   parity on o1 only                  [1, 28, 426, 4312, 32166] 
+   two separate parities              [1, 28, 390, 3582, 24562] 
+   target (3,2^2,1) of so8            [1, 28, 405, 3976, 29352, 173016, 849849]  MATCH
 F  d1~b1~b1~d1   N=8 B=5
    all in Z                           [1, 21, 168, 825, 3003] 
    sum                                [1, 21, 168, 825, 3003]

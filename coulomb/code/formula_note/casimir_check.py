@@ -63,3 +63,38 @@ for tp in 'dbcu':
             if pred != P:
                 bad += 1; print('DIFFERENT', tp, k, m, P, pred)
 print('fluxes tested', n, 'mismatches', bad)
+
+# ---- nodes o_k and the factor with a reflection inserted (sections 2 and 4 of the note), by Molien's formula in exact arithmetic
+# d_k with flux m, W_m its stabiliser in the Weyl group of SO(2k), W'_m the one in the group of all signed permutations:
+#   P_-(t;m) = 1/|W_m| sum over w in W'_m but not in W_m of 1/det(1 - t^2 w),      P_o(t;m) = 1/|W'_m| sum over W'_m of 1/det(1 - t^2 w)
+def det(M):
+    M = [r[:] for r in M]; n = len(M); d = Fr(1)
+    for i in range(n):
+        p = next((r for r in range(i, n) if M[r][i]), None)
+        if p is None: return Fr(0)
+        if p != i: M[i], M[p] = M[p], M[i]; d = -d
+        d *= M[i][i]
+        for r in range(i + 1, n):
+            f = M[r][i] / M[i][i]
+            for c in range(i, n): M[r][c] -= f * M[i][c]
+    return d
+bad = 0; n = 0
+for k in (1, 2, 3, 4):
+    for m in itertools.product(range(0, 3), repeat=k):
+        if not all(m[i] >= m[i + 1] for i in range(k - 1)): continue
+        stab = [w for w in weyl('b', k) if act(w, m) == tuple(m)]; even_w = [w for w in stab if w[1].count(-1) % 2 == 0]
+        for q in (Fr(1, 3), Fr(2, 7), Fr(-3, 5), Fr(1, 11), Fr(4, 9)):                                  # q = t^2
+            inv = {}
+            for w in stab:
+                M = [[Fr(int(i == j)) - (q * w[1][i] if w[0][i] == j else 0) for j in range(k)] for i in range(k)]
+                inv[w] = 1 / det(M)
+            U = Fr(1)                                                                                     # equal non-zero values
+            for v in set(m) - {0}:
+                for d in range(1, m.count(v) + 1): U /= 1 - q ** d
+            r = m.count(0); Z = Fr(1)
+            for i in range(1, r): Z /= 1 - q ** (2 * i)
+            minus = U * Z / (1 + q ** r) if r else Fr(0)
+            o = U * Z / (1 - q ** (2 * r)) if r else U
+            ok = (sum(x for w, x in inv.items() if w not in even_w) / len(even_w) == minus and sum(inv.values()) / len(stab) == o)
+            n += 1; bad += not ok
+print('nodes o_k and the factor with a reflection: tests', n, 'mismatches', bad)

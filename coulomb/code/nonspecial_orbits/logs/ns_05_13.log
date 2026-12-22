@@ -1,0 +1,53 @@
+so(5) (2,2,1) rank 2 : SO(2) - SO(2)
+   [1, 10, 35, 84, 165, 286, 455] agrees with the exact series through t^12  0s
+so(7) (2,2,1,1,1) rank 4 : SO(2) - Sp(1)[2] - Sp(1)[2] - SO(2)
+   [1, 21, 168, 825, 3003, 8918, 22848] agrees with the exact series through t^12  0s
+so(8) (3,2,2,1) rank 8 : SO(2) - Sp(1) - SO(4) - O(4) - Sp(1) - O(2)
+   [1, 28, 405, 3976, 29352, 173016, 849849] agrees with the exact series through t^12  0s
+so(9) (4,4,1) rank 13 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6)[2] - Sp(1)
+   [1, 36, 665, 8400, 81531, 647681, 4380135] agrees with the exact series through t^12  0s
+so(9) (2,2,2,2,1) rank 8 : SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2)
+   [1, 36, 621, 6776, 53160, 324648, 1628913] agrees with the exact series through t^12  0s
+so(9) (2,2,1,1,1,1,1) rank 6 : SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+   [1, 36, 495, 4004, 22932, 102816, 383724] agrees with the exact series through t^12  0s
+so(10) (5,2,2,1) rank 16 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4)[2]
+   [1, 45, 1034, 16170, 193499, 1888653, 15650206] agrees with the exact series through t^12  0s
+so(10) (3,2,2,1,1,1) rank 12 : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+   [1, 45, 1034, 15915, 182710, 1662298, 12486474] agrees with the exact series through t^12  0s
+so(11) (4,4,3) rank 20 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - SO(6) - Sp(1)
+   [1, 55, 1539, 29205, 422664, 4973550, 49540667] agrees with the exact series through t^12  0s
+so(11) (4,4,1,1,1) rank 19 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+   [1, 55, 1539, 29205, 422499, 4965080, 49319611] agrees with the exact series through t^12  0s
+so(11) (3,3,2,2,1) rank 17 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4) - Sp(1)[2]
+   [1, 55, 1539, 29150, 419595, 4887486, 47914438] agrees with the exact series through t^12  0s
+so(11) (2,2,2,2,1,1,1) rank 12 : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+   [1, 55, 1474, 25233, 310970, 2965710, 22994114] agrees with the exact series through t^12  0s
+so(11) (2,2,1,1,1,1,1,1,1) rank 8 : SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+   [1, 55, 1144, 13650, 112200, 703494, 3586440] agrees with the exact series through t^12  0s
+so(12) (7,2,2,1) rank 26 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6)[4]
+   [1, 66, 2210, 50050, 862289, 12052766, 142348074] agrees with the exact series through t^12  1s
+so(12) (5,2,2,1,1,1) rank 22 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4)[2]
+   [1, 66, 2210, 50050, 861794, 12022670, 141417289] agrees with the exact series through t^12  0s
+so(12) (3,2,2,2,2,1) rank 18 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4) - Sp(1) - O(2)
+   [1, 66, 2210, 49984, 855867, 11780756, 135238675] agrees with the exact series through t^12  0s
+so(12) (3,2,2,1,1,1,1,1) rank 16 : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+   [1, 66, 2210, 49060, 804882, 10379642, 109642533] agrees with the exact series through t^12  0s
+so(13) (6,6,1) rank 32 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - SO(10)[4] - Sp(2)
+   [1, 78, 3080, 82082, 1660658, 27203098, 375780224] agrees with the exact series through t^12  2s
+so(13) (5,3,2,2,1) rank 28 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - O(4)'
+   [1, 78, 3080, 82082, 1660658, 27202734, 375752300] agrees with the exact series through t^12  1s
+so(13) (4,4,3,1,1) rank 28 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - O(8) - SO(6) - Sp(1)
+   [1, 78, 3080, 82082, 1660568, 27195882, 375488126] agrees with the exact series through t^12  1s
+so(13) (4,4,2,2,1) rank 27 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - SO(8) - Sp(3) - SO(6)[2] - Sp(1)
+   [1, 78, 3080, 82082, 1661283, 27246218, 377276003] agrees with the exact series through t^12  1s
+so(13) (4,4,1,1,1,1,1) rank 25 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+   [1, 78, 3080, 82082, 1659281, 27104791, 372223865] agrees with the exact series through t^12  1s
+so(13) (3,3,2,2,1,1,1) rank 23 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1)[2]
+   [1, 78, 3080, 82004, 1653366, 26879358, 366446288] agrees with the exact series through t^12  0s
+so(13) (2,2,2,2,2,2,1) rank 18 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+   [1, 78, 2990, 75152, 1393119, 20320924, 243181003] agrees with the exact series through t^12  0s
+so(13) (2,2,2,2,1,1,1,1,1) rank 16 : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+   [1, 78, 2990, 73436, 1296594, 17631094, 193541985] agrees with the exact series through t^12  0s
+so(13) (2,2,1,1,1,1,1,1,1,1,1) rank 10 : SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+   [1, 78, 2275, 37400, 415701, 3461458, 23046023] agrees with the exact series through t^12  0s
+N = 5,6,7,8,9,10,11,12,13, non-special orbits: 26 agree through t^12, 0 differ, 11s

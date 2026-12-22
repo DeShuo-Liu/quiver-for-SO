@@ -1,5 +1,5 @@
 ##### python3 newquivers_checks.py
-=== the table: orbit closures of so(N) ===
+=== section 3: rows 1 to 12, orbit closures of so(N) ===
 row1_n3   min so(7): chain with a long c1 and two double edges
    nodes ['d1', 'c1', 'c1', 'd1']  edges [(0, 1), (2, 1, 2), (2, 3, 2)]  flavours [0, 2, 0, 0]
    sector all integer                        [1, 9, 88, 405, 1515, 4438, 11456]
@@ -71,6 +71,13 @@ row4   min so(7): d1 => c1 <= d2[c1]
    sum    [1, 21, 168, 825, 3003, 8918, 22848]
    target [1, 21, 168, 825, 3003, 8918, 22848]   (minimal orbit of so(7))
    MATCH through t^12, stable under the cutoff (B = 7 and 8), 0 s
+row4_std   row 4, the two sectors with d2 integer
+   nodes ['c1', 'd1', 'd2']  edges [(1, 0, 2), (2, 0, 2)]  flavours [0, 0, 2]
+   sector all integer                        [1, 7, 56, 235, 843, 2394, 6080]
+   sector d1 half-odd                        [0, 8, 48, 240, 816, 2408, 6016]
+   sum    [1, 15, 104, 475, 1659, 4802, 12096]
+   target [1, 15, 104, 475, 1659, 4802, 12096]   (orbit [3,1^3] of so(6))
+   MATCH through t^12, stable under the cutoff (B = 7 and 8), 0 s
 row5   min so(9): d1 <= c1 - d2 => c1 - d1
    nodes ['c1', 'd2', 'c1', 'd1', 'd1']  edges [(0, 3, 2), (0, 1), (1, 2, 2), (2, 4)]  flavours [0, 0, 0, 0, 0]
    sector all integer                        [1, 18, 255, 2002, 11508, 51408, 192012]
@@ -105,17 +112,26 @@ row8   orbit (2^4,1^3) of so(11): d1 - c1 - d2 - c2 - d3 (- c1) => c1 - d1
    sum    [1, 55, 1474, 25233, 310970, 2965710, 22994114]
    target [1, 55, 1474, 25233, 310970, 2965710, 22994114]   (orbit (2^4,1^3) of so(11))
    MATCH through t^12, stable under the cutoff (B = 7 and 8), 1 s
-row9   orbit (2^4,1) of so(9): u1 - u2 - u3 => c1 - d1, all fluxes integer
+row9   orbit (2^4,1) of so(9): u1 - u2 - u3 => c1 - d1
+   nodes ['u1', 'u2', 'u3', 'c1', 'd1']  edges [(0, 1, 1, 'uu'), (1, 2, 1, 'uu'), (2, 3, 2), (3, 4)]  flavours [0, 0, 0, 0, 0]
+   sector all integer                        [1, 18, 315, 3388, 26600, 162324, 814519]
+   sector u1, u2, u3 half-odd                [0, 18, 306, 3388, 26560, 162324, 814394]
    sum    [1, 36, 621, 6776, 53160, 324648, 1628913]
    target [1, 36, 621, 6776, 53160, 324648, 1628913]   (orbit (2^4,1) of so(9))
    MATCH through t^12, stable under the cutoff (B = 7 and 8), 0 s
-   for comparison, the same quiver with the plain doubling sum_k |2 x_k +- s|: [1, 18, 315, 3388, 26600]  (not the orbit)
-row9_f4   row 9 with all eight fluxes half-odd as well: u1 - u2 - u3 => c1 - d1
-   sector all integer                        [1, 36, 621, 6776, 53160, 324648, 1628913]
-   sector all half-odd                       [0, 16, 432, 5600, 47616, 303264, 1558128]
+row9_same   row 9 with all fluxes integer and the double edge sum_k |xi_k +- s|, xi_k = 2 x_k - (x1 + x2 + x3)
+   sum    [1, 36, 621, 6776, 53160, 324648, 1628913]
+   target [1, 36, 621, 6776, 53160, 324648, 1628913]   (orbit (2^4,1) of so(9))
+   MATCH through t^12, stable under the cutoff (B = 7 and 8), 0 s
+row9_f4   row 9 with two more copies of the lattice: u1 - u2 - u3 => c1 - d1
+   sector all integer                        [1, 18, 315, 3388, 26600, 162324, 814519]
+   sector u in Z + 1/2                       [0, 18, 306, 3388, 26560, 162324, 814394]
+   sector u in Z + 1/4, c1 and d1 in Z + 1/2 [0, 8, 216, 2800, 23808, 151632, 779064]
+   sector u in Z + 3/4, c1 and d1 in Z + 1/2 [0, 8, 216, 2800, 23808, 151632, 779064]
    sum    [1, 52, 1053, 12376, 100776, 627912, 3187041]
    target [1, 52, 1053, 12376, 100776, 627912, 3187041]   (minimal orbit of f4)
-   MATCH through t^12, stable under the cutoff (B = 7 and 8), 1 s
+   the last two sectors together, written with all eight fluxes half-odd (mixed_u3): the same
+   MATCH through t^12, stable under the cutoff (B = 7 and 8), 0 s
 row10_n2   orbit [3,1^2] of so(5): d1 <= c1 => c1[b0] - (b1 - c1)^0[b1]
    nodes ['d1', 'c1', 'c1']  edges [(1, 0, 2), (1, 2, 2)]  flavours [0, 0, 4]
    sector all integer                        [1, 4, 27, 79, 226, 493, 1026]
@@ -231,7 +247,7 @@ row12_n8   min so(16): chain with a long c1 at each end
    sum    [1, 120, 5304, 129675, 2102100, 25049024]
    target [1, 120, 5304, 129675, 2102100, 25049024]   (minimal orbit of so(16))
    MATCH through t^10, stable under the cutoff (B = 6 and 7), 0 s
-=== controls: quivers with ordinary edges only that the remarks quote ===
+=== controls: quivers with ordinary edges only ===
 ctrl_star_so8   min so(8), known star (row 2 unfolded): c1 with four legs d1
    nodes ['c1', 'd1', 'd1', 'd1', 'd1']  edges [(0, 1), (0, 2), (0, 3), (0, 4)]  flavours [0, 0, 0, 0, 0]
    sector all integer                        [1, 12, 156, 949, 4486, 16416, 51488]
@@ -336,44 +352,108 @@ ctrl_star_so12   orbit (2^4,1^4) of so(12), known star (row 8 unfolded): d3 with
    sum    [1, 66, 2133, 44121, 656667, 7544394]
    target [1, 66, 2133, 44121, 656667, 7544394]   (orbit (2^4,1^4) of so(12))
    MATCH through t^10, stable under the cutoff (B = 6 and 7), 0 s
-=== remark 2: readings of one chain (rows 10 and 12 are chains with ordinary edges read with a long c1) ===
-same_row10_n2   row 10 for so(5) and the ordinary chain of [3,1^2]
+=== remark 2: rows 1, 10 and 12 are chains of section 2, read with a long c1 ===
+same_row1_n3   row 1 for so(7) and the chain d1 - c1[2] - ... - c1[2] - d1 with 2 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'd1']  edges [(0, 1), (2, 1, 2), (2, 3, 2)]  flavours [0, 2, 0, 0]  long c1 at [2]
+   second reading: nodes ['d1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3)]  flavours [0, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row1_n4   row 1 for so(9) and the chain d1 - c1[2] - ... - c1[2] - d1 with 4 nodes c1
+   first reading:  nodes ['d1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (4, 3, 2), (4, 5, 2)]  flavours [0, 1, 0, 1, 0, 0]  long c1 at [4]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5)]  flavours [0, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row1_n5   row 1 for so(11) and the chain d1 - c1[2] - ... - c1[2] - d1 with 6 nodes c1
+   first reading:  nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (6, 5, 2), (6, 7, 2)]  flavours [0, 1, 0, 0, 0, 1, 0, 0]  long c1 at [6]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7)]  flavours [0, 2, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row1_n6   row 1 for so(13) and the chain d1 - c1[2] - ... - c1[2] - d1 with 8 nodes c1
+   first reading:  nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (8, 7, 2), (8, 9, 2)]  flavours [0, 1, 0, 0, 0, 0, 0, 1, 0, 0]  long c1 at [8]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row1_n7   row 1 for so(15) and the chain d1 - c1[2] - ... - c1[2] - d1 with 10 nodes c1
+   first reading:  nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (10, 9, 2), (10, 11, 2)]  flavours [0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]  long c1 at [10]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row1_n8   row 1 for so(17) and the chain d1 - c1[2] - ... - c1[2] - d1 with 12 nodes c1
+   first reading:  nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11), (12, 11, 2), (12, 13, 2)]  flavours [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]  long c1 at [12]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11), (11, 12), (12, 13)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row10_n2   row 10 for so(5) and the chain d1 - c1[2] - ... - c1[2] - c1[4] with 2 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1']  edges [(1, 0, 2), (1, 2, 2)]  flavours [0, 0, 4]  long c1 at [1]
+   second reading: nodes ['d1', 'c1', 'c1']  edges [(0, 1), (1, 2)]  flavours [0, 2, 4]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row10_n2_alt   row 10 for so(5) and the chain of [3,1^2] with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1']  edges [(1, 0, 2), (1, 2, 2)]  flavours [0, 0, 4]  long c1 at [1]
    second reading: nodes ['d1', 'c1', 'b1']  edges [(0, 1), (1, 2)]  flavours [0, 1, 2]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row10_n3   row 10 for so(7) and the ordinary chain of [3,1^4]
+same_row10_n3   row 10 for so(7) and the chain d1 - c1[2] - ... - c1[2] - c1[4] with 4 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4)]  flavours [0, 0, 1, 0, 3]  long c1 at [1]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1']  edges [(0, 1), (1, 2), (2, 3), (3, 4)]  flavours [0, 2, 2, 2, 4]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row10_n3_alt   row 10 for so(7) and the chain of [3,1^4] with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4)]  flavours [0, 0, 1, 0, 3]  long c1 at [1]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1']  edges [(0, 1), (1, 2), (2, 3), (3, 4)]  flavours [0, 1, 0, 0, 2]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row10_n4   row 10 for so(9) and the ordinary chain of [3,1^6]
+same_row10_n4   row 10 for so(9) and the chain d1 - c1[2] - ... - c1[2] - c1[4] with 6 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6)]  flavours [0, 0, 1, 0, 0, 0, 3]  long c1 at [1]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]  flavours [0, 2, 2, 2, 2, 2, 4]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row10_n4_alt   row 10 for so(9) and the chain of [3,1^6] with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6)]  flavours [0, 0, 1, 0, 0, 0, 3]  long c1 at [1]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]  flavours [0, 1, 0, 0, 0, 0, 2]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row10_n5   row 10 for so(11) and the ordinary chain of [3,1^8]
+same_row10_n5   row 10 for so(11) and the chain d1 - c1[2] - ... - c1[2] - c1[4] with 8 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 3]  long c1 at [1]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 4]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row10_n5_alt   row 10 for so(11) and the chain of [3,1^8] with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 3]  long c1 at [1]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]  flavours [0, 1, 0, 0, 0, 0, 0, 0, 2]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row10_n6   row 10 for so(13) and the ordinary chain of [3,1^10]
+same_row10_n6   row 10 for so(13) and the chain d1 - c1[2] - ... - c1[2] - c1[4] with 10 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 3]  long c1 at [1]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row10_n6_alt   row 10 for so(13) and the chain of [3,1^10] with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 3]  long c1 at [1]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]  flavours [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row12_n4   row 12 for so(8) and the ordinary chain of the minimal orbit
+same_row12_n4   row 12 for so(8) and the chain d1 - c1[2] - ... - c1[2] - d1 with 3 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (3, 2, 2), (3, 4, 2)]  flavours [0, 0, 2, 0, 0]  long c1 at [1, 3]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4)]  flavours [0, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row12_n4_alt   row 12 for so(8) and the chain of the minimal orbit with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (3, 2, 2), (3, 4, 2)]  flavours [0, 0, 2, 0, 0]  long c1 at [1, 3]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4)]  flavours [0, 1, 0, 1, 0]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row12_n5   row 12 for so(10) and the ordinary chain of the minimal orbit
+same_row12_n5   row 12 for so(10) and the chain d1 - c1[2] - ... - c1[2] - d1 with 5 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (5, 4, 2), (5, 6, 2)]  flavours [0, 0, 1, 0, 1, 0, 0]  long c1 at [1, 5]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]  flavours [0, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row12_n5_alt   row 12 for so(10) and the chain of the minimal orbit with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (5, 4, 2), (5, 6, 2)]  flavours [0, 0, 1, 0, 1, 0, 0]  long c1 at [1, 5]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]  flavours [0, 1, 0, 0, 0, 1, 0]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row12_n6   row 12 for so(12) and the ordinary chain of the minimal orbit
+same_row12_n6   row 12 for so(12) and the chain d1 - c1[2] - ... - c1[2] - d1 with 7 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (7, 6, 2), (7, 8, 2)]  flavours [0, 0, 1, 0, 0, 0, 1, 0, 0]  long c1 at [1, 7]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row12_n6_alt   row 12 for so(12) and the chain of the minimal orbit with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (7, 6, 2), (7, 8, 2)]  flavours [0, 0, 1, 0, 0, 0, 1, 0, 0]  long c1 at [1, 7]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]  flavours [0, 1, 0, 0, 0, 0, 0, 1, 0]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row12_n7   row 12 for so(14) and the ordinary chain of the minimal orbit
+same_row12_n7   row 12 for so(14) and the chain d1 - c1[2] - ... - c1[2] - d1 with 9 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (9, 8, 2), (9, 10, 2)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0]  long c1 at [1, 9]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row12_n7_alt   row 12 for so(14) and the chain of the minimal orbit with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (9, 8, 2), (9, 10, 2)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0]  long c1 at [1, 9]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]  flavours [0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
-same_row12_n8   row 12 for so(16) and the ordinary chain of the minimal orbit
+same_row12_n8   row 12 for so(16) and the chain d1 - c1[2] - ... - c1[2] - d1 with 11 nodes c1
+   first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (11, 10, 2), (11, 12, 2)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]  long c1 at [1, 11]
+   second reading: nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11), (11, 12)]  flavours [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0]  long c1 at none
+   EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
+same_row12_n8_alt   row 12 for so(16) and the chain of the minimal orbit with b1 and c1 alternating
    first reading:  nodes ['d1', 'c1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(1, 0, 2), (1, 2, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (11, 10, 2), (11, 12, 2)]  flavours [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]  long c1 at [1, 11]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'b1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11), (11, 12)]  flavours [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]  long c1 at none
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
@@ -386,76 +466,94 @@ alt_row1_n4   min so(9), row 1 with its node b1 read as a long c1: d1 - c1[2b0] 
    sum    [1, 36, 495, 4004, 22932, 102816, 383724]
    target [1, 36, 495, 4004, 22932, 102816, 383724]   (minimal orbit of so(9))
    MATCH through t^12, stable under the cutoff (B = 7 and 8), 0 s
-same_row1_n4   the quiver alt_row1_n4 and row 1 for so(9)
+same_alt_row1_n4   the quiver alt_row1_n4 and row 1 for so(9)
    first reading:  nodes ['d1', 'c1', 'c1', 'c1', 'c1', 'd1']  edges [(0, 1), (2, 1, 2), (2, 3, 2), (4, 3, 2), (4, 5, 2)]  flavours [0, 2, 0, 2, 0, 0]  long c1 at [2, 4]
    second reading: nodes ['d1', 'c1', 'b1', 'c1', 'c1', 'd1']  edges [(0, 1), (1, 2), (2, 3), (4, 3, 2), (4, 5, 2)]  flavours [0, 1, 0, 1, 0, 0]  long c1 at [4]
    EQUAL: 2 Delta of the two readings at 20000 random fluxes, 0 mismatches
 === summary ===
-row1_n3         MATCH     through t^12 
-row1_n4         MATCH     through t^12 
-row1_n5         MATCH     through t^12 
-row1_n6         MATCH     through t^12 
-row1_n7         MATCH     through t^10 
-row1_n8         MATCH     through t^10 
-row2            MATCH     through t^12 
-row3            MATCH     through t^12 
-row3_int        MATCH     through t^12 
-row4            MATCH     through t^12 
-row5            MATCH     through t^12 
-row6            MATCH     through t^12 
-row6_int        MATCH     through t^12 
-row7            MATCH     through t^12 
-row8            MATCH     through t^12 
-row9            MATCH     through t^12 
-row9_f4         MATCH     through t^12 
-row10_n2        MATCH     through t^12 
-row10_n3        MATCH     through t^12 
-row10_n4        MATCH     through t^12 
-row10_n5        MATCH     through t^12 
-row10_n6        MATCH     through t^10 
-row11_n3        MATCH     through t^12 
-row11_n4        MATCH     through t^12 
-row11_n5        MATCH     through t^12 
-row11_n6        MATCH     through t^10 
-row11_n7        MATCH     through t^10 
-row12_n4        MATCH     through t^12 
-row12_n5        MATCH     through t^12 
-row12_n6        MATCH     through t^12 
-row12_n7        MATCH     through t^10 
-row12_n8        MATCH     through t^10 
-ctrl_star_so8   MATCH     through t^12 
-ctrl_min_so8    MATCH     through t^12 
-ctrl_min_so10   MATCH     through t^12 
-ctrl_min_so12   MATCH     through t^12 
-ctrl_min_so14   MATCH     through t^10 
-ctrl_min_so16   MATCH     through t^10 
-ctrl_min_so18   MATCH     through t^10 
-ctrl_ntm_so5    MATCH     through t^12 
-ctrl_ntm_so6    MATCH     through t^12 
-ctrl_ntm_so7    MATCH     through t^12 
-ctrl_ntm_so8    MATCH     through t^12 
-ctrl_ntm_so9    MATCH     through t^12 
-ctrl_ntm_so10   MATCH     through t^12 
-ctrl_ntm_so11   MATCH     through t^12 
-ctrl_ntm_so12   MATCH     through t^12 
-ctrl_ntm_so13   MATCH     through t^10 
-ctrl_star_so12  MATCH     through t^10 
-same_row10_n2   EQUAL     2 Delta of the two readings
-same_row10_n3   EQUAL     2 Delta of the two readings
-same_row10_n4   EQUAL     2 Delta of the two readings
-same_row10_n5   EQUAL     2 Delta of the two readings
-same_row10_n6   EQUAL     2 Delta of the two readings
-same_row12_n4   EQUAL     2 Delta of the two readings
-same_row12_n5   EQUAL     2 Delta of the two readings
-same_row12_n6   EQUAL     2 Delta of the two readings
-same_row12_n7   EQUAL     2 Delta of the two readings
-same_row12_n8   EQUAL     2 Delta of the two readings
-alt_row1_n4     MATCH     through t^12 
-same_row1_n4    EQUAL     2 Delta of the two readings
-all 61 checks agree
+row1_n3             MATCH     through t^12 
+row1_n4             MATCH     through t^12 
+row1_n5             MATCH     through t^12 
+row1_n6             MATCH     through t^12 
+row1_n7             MATCH     through t^10 
+row1_n8             MATCH     through t^10 
+row2                MATCH     through t^12 
+row3                MATCH     through t^12 
+row3_int            MATCH     through t^12 
+row4                MATCH     through t^12 
+row4_std            MATCH     through t^12 
+row5                MATCH     through t^12 
+row6                MATCH     through t^12 
+row6_int            MATCH     through t^12 
+row7                MATCH     through t^12 
+row8                MATCH     through t^12 
+row9                MATCH     through t^12 
+row9_same           MATCH     through t^12 
+row9_f4             MATCH     through t^12 
+row10_n2            MATCH     through t^12 
+row10_n3            MATCH     through t^12 
+row10_n4            MATCH     through t^12 
+row10_n5            MATCH     through t^12 
+row10_n6            MATCH     through t^10 
+row11_n3            MATCH     through t^12 
+row11_n4            MATCH     through t^12 
+row11_n5            MATCH     through t^12 
+row11_n6            MATCH     through t^10 
+row11_n7            MATCH     through t^10 
+row12_n4            MATCH     through t^12 
+row12_n5            MATCH     through t^12 
+row12_n6            MATCH     through t^12 
+row12_n7            MATCH     through t^10 
+row12_n8            MATCH     through t^10 
+ctrl_star_so8       MATCH     through t^12 
+ctrl_min_so8        MATCH     through t^12 
+ctrl_min_so10       MATCH     through t^12 
+ctrl_min_so12       MATCH     through t^12 
+ctrl_min_so14       MATCH     through t^10 
+ctrl_min_so16       MATCH     through t^10 
+ctrl_min_so18       MATCH     through t^10 
+ctrl_ntm_so5        MATCH     through t^12 
+ctrl_ntm_so6        MATCH     through t^12 
+ctrl_ntm_so7        MATCH     through t^12 
+ctrl_ntm_so8        MATCH     through t^12 
+ctrl_ntm_so9        MATCH     through t^12 
+ctrl_ntm_so10       MATCH     through t^12 
+ctrl_ntm_so11       MATCH     through t^12 
+ctrl_ntm_so12       MATCH     through t^12 
+ctrl_ntm_so13       MATCH     through t^10 
+ctrl_star_so12      MATCH     through t^10 
+same_row1_n3        EQUAL     2 Delta of the two readings
+same_row1_n4        EQUAL     2 Delta of the two readings
+same_row1_n5        EQUAL     2 Delta of the two readings
+same_row1_n6        EQUAL     2 Delta of the two readings
+same_row1_n7        EQUAL     2 Delta of the two readings
+same_row1_n8        EQUAL     2 Delta of the two readings
+same_row10_n2       EQUAL     2 Delta of the two readings
+same_row10_n2_alt   EQUAL     2 Delta of the two readings
+same_row10_n3       EQUAL     2 Delta of the two readings
+same_row10_n3_alt   EQUAL     2 Delta of the two readings
+same_row10_n4       EQUAL     2 Delta of the two readings
+same_row10_n4_alt   EQUAL     2 Delta of the two readings
+same_row10_n5       EQUAL     2 Delta of the two readings
+same_row10_n5_alt   EQUAL     2 Delta of the two readings
+same_row10_n6       EQUAL     2 Delta of the two readings
+same_row10_n6_alt   EQUAL     2 Delta of the two readings
+same_row12_n4       EQUAL     2 Delta of the two readings
+same_row12_n4_alt   EQUAL     2 Delta of the two readings
+same_row12_n5       EQUAL     2 Delta of the two readings
+same_row12_n5_alt   EQUAL     2 Delta of the two readings
+same_row12_n6       EQUAL     2 Delta of the two readings
+same_row12_n6_alt   EQUAL     2 Delta of the two readings
+same_row12_n7       EQUAL     2 Delta of the two readings
+same_row12_n7_alt   EQUAL     2 Delta of the two readings
+same_row12_n8       EQUAL     2 Delta of the two readings
+same_row12_n8_alt   EQUAL     2 Delta of the two readings
+alt_row1_n4         MATCH     through t^12 
+same_alt_row1_n4    EQUAL     2 Delta of the two readings
+all 79 checks agree
 
 ##### python3 newquivers_checks.py products
-=== section 4: the product family (every node balanced, one double edge, all fluxes integer) ===
+=== section 6: the product family (every node balanced, one double edge, all fluxes integer) ===
 F+_k1_m0_t12   (2^2,1^1) of so(5) times (2^2,1^2) of so(6), rank 5
    nodes d1 c1 d2 c1  flavours [0, 0, 0, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 25, 269, 1749, 8190, 30478, 95710]
@@ -505,7 +603,7 @@ F+_k2_m2_t10   (2^4,1^5) of so(13) times (2^4,1^6) of so(14), rank 34
    nodes d1 c1 d2 c2 d3 c3 d4 c4 b4 c4 b4 c2  flavours [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 169, 14169, 781156, 31753397, 1013377600]
    target         [1, 169, 14169, 781156, 31753397, 1013377600]
-   MATCH through t^10, stable under the cutoff (B = 5 and 6), 5 s
+   MATCH through t^10, stable under the cutoff (B = 5 and 6), 6 s
 F-_k2_m1_t10   (2^4,1^3) of so(11) times (2^4,1^2) of so(10), rank 22
    nodes d1 c1 d2 c2 d3 c3 d4 c4 c2  flavours [0, 0, 0, 0, 0, 0, 0, 2, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 100, 4929, 159047, 3773635, 70214649]
@@ -520,85 +618,85 @@ F+_k3_m0_t10   (2^6,1^1) of so(13) times (2^6,1^2) of so(14), rank 39
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c3  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 169, 14169, 785875, 32440512, 1063059375]
    target         [1, 169, 14169, 785875, 32440512, 1063059375]
-   MATCH through t^10, stable under the cutoff (B = 5 and 6), 66 s
+   MATCH through t^10, stable under the cutoff (B = 5 and 6), 67 s
 F+_k3_m1_t10   (2^6,1^3) of so(15) times (2^6,1^4) of so(16), rank 51
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 b6 c3  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 225, 25169, 1866479, 103219485, 4539688610]
    target         [1, 225, 25169, 1866479, 103219485, 4539688610]
-   MATCH through t^10, stable under the cutoff (B = 5 and 6), 173 s
+   MATCH through t^10, stable under the cutoff (B = 5 and 6), 216 s
 F+_k3_m2_t10   (2^6,1^5) of so(17) times (2^6,1^6) of so(18), rank 63
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 b6 c6 b6 c3  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 289, 41581, 3971471, 283229112, 16082163949]
    target         [1, 289, 41581, 3971471, 283229112, 16082163949]
-   MATCH through t^10, stable under the cutoff (B = 5 and 6), 319 s
+   MATCH through t^10, stable under the cutoff (B = 5 and 6), 436 s
 F-_k3_m1_t8   (2^6,1^3) of so(15) times (2^6,1^2) of so(14), rank 45
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 c3  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 196, 19081, 1230319, 59106675]
    target         [1, 196, 19081, 1230319, 59106675]
-   MATCH through t^8, stable under the cutoff (B = 4 and 5), 27 s
+   MATCH through t^8, stable under the cutoff (B = 4 and 5), 28 s
 F-_k3_m2_t8   (2^6,1^5) of so(17) times (2^6,1^4) of so(16), rank 57
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 b6 c6 c3  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 256, 32607, 2755359, 173752084]
    target         [1, 256, 32607, 2755359, 173752084]
-   MATCH through t^8, stable under the cutoff (B = 4 and 5), 58 s
+   MATCH through t^8, stable under the cutoff (B = 4 and 5), 60 s
 F-_k3_m3_t8   (2^6,1^7) of so(19) times (2^6,1^6) of so(18), rank 69
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 b6 c6 b6 c6 c3  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 324, 52289, 5604695, 448771257]
    target         [1, 324, 52289, 5604695, 448771257]
-   MATCH through t^8, stable under the cutoff (B = 4 and 5), 93 s
+   MATCH through t^8, stable under the cutoff (B = 4 and 5), 114 s
 F+_k4_m0_t10   (2^8,1^1) of so(17) times (2^8,1^2) of so(18), rank 68
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 d7 c7 d8 c4  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 289, 41581, 3971471, 283297180, 16099711791]
    target         [1, 289, 41581, 3971471, 283297180, 16099711791]
-   MATCH through t^10, one cutoff (B = 5), 307 s
+   MATCH through t^10, one cutoff (B = 5), 467 s
 F+_k4_m0_t8   (2^8,1^1) of so(17) times (2^8,1^2) of so(18), rank 68
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 d7 c7 d8 c4  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 289, 41581, 3971471, 283297180]
    target         [1, 289, 41581, 3971471, 283297180]
-   MATCH through t^8, stable under the cutoff (B = 4 and 5), 363 s
+   MATCH through t^8, stable under the cutoff (B = 4 and 5), 548 s
 F+_k4_m1_t10   (2^8,1^3) of so(19) times (2^8,1^4) of so(20), rank 84
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 d7 c7 d8 c8 b8 c4  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 361, 64941, 7762259, 693556468, 49413034647]
    target         [1, 361, 64941, 7762259, 693556468, 49413034647]
-   MATCH through t^10, one cutoff (B = 5), 635 s
+   MATCH through t^10, one cutoff (B = 5), 859 s
 F+_k4_m2_t8   (2^8,1^5) of so(21) times (2^8,1^6) of so(22), rank 100
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 d7 c7 d8 c8 b8 c8 b8 c4  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 441, 96977, 14178779, 1550641134]
    target         [1, 441, 96977, 14178779, 1550641134]
-   MATCH through t^8, one cutoff (B = 4), 160 s
+   MATCH through t^8, one cutoff (B = 4), 241 s
 F-_k4_m1_t8   (2^8,1^3) of so(19) times (2^8,1^2) of so(18), rank 76
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 d7 c7 d8 c8 c4  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 324, 52289, 5604695, 448890597]
    target         [1, 324, 52289, 5604695, 448890597]
-   MATCH through t^8, stable under the cutoff (B = 4 and 5), 511 s
+   MATCH through t^8, stable under the cutoff (B = 4 and 5), 609 s
 F-_k4_m2_t8   (2^8,1^5) of so(21) times (2^8,1^4) of so(20), rank 92
    nodes d1 c1 d2 c2 d3 c3 d4 c4 d5 c5 d6 c6 d7 c7 d8 c8 b8 c8 c4  flavours [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 2]  (a chain; the last edge is double and the last node is short)
    integer sector [1, 400, 79759, 10570839, 1047644120]
    target         [1, 400, 79759, 10570839, 1047644120]
-   MATCH through t^8, one cutoff (B = 4), 129 s
+   MATCH through t^8, one cutoff (B = 4), 154 s
 === summary ===
-F+_k1_m0_t12    MATCH     through t^12 
-F+_k1_m1_t12    MATCH     through t^12 
-F+_k1_m2_t12    MATCH     through t^12 
-F+_k1_m3_t10    MATCH     through t^10 
-F-_k1_m1_t12    MATCH     through t^12 
-F-_k1_m2_t12    MATCH     through t^12 
-F-_k1_m3_t10    MATCH     through t^10 
-F+_k2_m0_t12    MATCH     through t^12 
-F+_k2_m1_t12    MATCH     through t^12 
-F+_k2_m2_t10    MATCH     through t^10 
-F-_k2_m1_t10    MATCH     through t^10 
-F-_k2_m2_t10    MATCH     through t^10 
-F+_k3_m0_t10    MATCH     through t^10 
-F+_k3_m1_t10    MATCH     through t^10 
-F+_k3_m2_t10    MATCH     through t^10 
-F-_k3_m1_t8     MATCH     through t^8  
-F-_k3_m2_t8     MATCH     through t^8  
-F-_k3_m3_t8     MATCH     through t^8  
-F+_k4_m0_t10    MATCH     through t^10 
-F+_k4_m0_t8     MATCH     through t^8  
-F+_k4_m1_t10    MATCH     through t^10 
-F+_k4_m2_t8     MATCH     through t^8  
-F-_k4_m1_t8     MATCH     through t^8  
-F-_k4_m2_t8     MATCH     through t^8  
+F+_k1_m0_t12        MATCH     through t^12 
+F+_k1_m1_t12        MATCH     through t^12 
+F+_k1_m2_t12        MATCH     through t^12 
+F+_k1_m3_t10        MATCH     through t^10 
+F-_k1_m1_t12        MATCH     through t^12 
+F-_k1_m2_t12        MATCH     through t^12 
+F-_k1_m3_t10        MATCH     through t^10 
+F+_k2_m0_t12        MATCH     through t^12 
+F+_k2_m1_t12        MATCH     through t^12 
+F+_k2_m2_t10        MATCH     through t^10 
+F-_k2_m1_t10        MATCH     through t^10 
+F-_k2_m2_t10        MATCH     through t^10 
+F+_k3_m0_t10        MATCH     through t^10 
+F+_k3_m1_t10        MATCH     through t^10 
+F+_k3_m2_t10        MATCH     through t^10 
+F-_k3_m1_t8         MATCH     through t^8  
+F-_k3_m2_t8         MATCH     through t^8  
+F-_k3_m3_t8         MATCH     through t^8  
+F+_k4_m0_t10        MATCH     through t^10 
+F+_k4_m0_t8         MATCH     through t^8  
+F+_k4_m1_t10        MATCH     through t^10 
+F+_k4_m2_t8         MATCH     through t^8  
+F-_k4_m1_t8         MATCH     through t^8  
+F-_k4_m2_t8         MATCH     through t^8  
 all 24 checks agree

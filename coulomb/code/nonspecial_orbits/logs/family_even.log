@@ -1,0 +1,23 @@
+so(6) (2^2,1^2), k = 1, N even, special : d1 - c1[2] - d1
+   [1, 15, 84, 300, 825, 1911, 3920] agrees through t^12, fluxes up to 6  0s
+so(8) (2^2,1^4), k = 1, N even, special : d1 - c1[2] - c1[2] - c1[2] - d1
+   [1, 28, 300, 1925, 8918, 32928, 102816] agrees through t^12, fluxes up to 6  0s
+so(10) (2^4,1^2), k = 2, N even, special : d1 - c1 - d2 - c2[2] - d2 - c1 - d1
+   [1, 45, 980, 13584, 135540, 1049433, 6636245] agrees through t^12, fluxes up to 6  0s
+so(12) (2^4,1^4), k = 2, N even, special : d1 - c1 - d2 - c2[2] - c2[2] - c2[2] - d2 - c1 - d1
+   [1, 66, 2133, 44121, 656667, 7544394, 70199051] agrees through t^12, fluxes up to 6  0s
+so(14) (2^6,1^2), k = 3, N even, special : d1 - c1 - d2 - c2 - d3 - c3[2] - d3 - c2 - d2 - c1 - d1
+   [1, 91, 4081, 120315, 2621801, 45026982, 634993345] agrees through t^12, fluxes up to 6  0s
+so(16) (2^6,1^4), k = 3, N even, special : d1 - c1 - d2 - c2 - d3 - c3[2] - c3[2] - c3[2] - d3 - c2 - d2 - c1 - d1
+   [1, 120, 7124, 279055, 8103660, 185847246] agrees through t^10, fluxes up to 5  0s
+so(18) (2^6,1^6), k = 3, N even, special : d1 - c1 - d2 - c2 - d3 - c3[2] - c3[2] - c3[2] - c3[2] - c3[2] - d3 - c2 - d2 - c1 - d1
+   [1, 153, 11610, 582692, 21720798, 640150317] agrees through t^10, fluxes up to 5  1s
+so(18) (2^8,1^2), k = 4, N even, special : d1 - c1 - d2 - c2 - d3 - c3 - d4 - c4[2] - d4 - c3 - d3 - c2 - d2 - c1 - d1
+   [1, 153, 11610, 582692, 21764556, 645441057] agrees through t^10, fluxes up to 5  1s
+so(20) (2^8,1^4), k = 4, N even, special : d1 - c1 - d2 - c2 - d3 - c3 - d4 - c4[2] - c4[2] - c4[2] - d4 - c3 - d3 - c2 - d2 - c1 - d1
+   [1, 190, 17935, 1121589, 52282775, 1937860787] agrees through t^10, fluxes up to 5  2s
+so(22) (2^10,1^2), k = 5, N even, special : d1 - c1 - d2 - c2 - d3 - c3 - d4 - c4 - d5 - c5[2] - d5 - c4 - d4 - c3 - d3 - c2 - d2 - c1 - d1
+   [1, 231, 26543, 2022965, 115058097, 5209605478] agrees through t^10, fluxes up to 5  9s
+so(24) (2^10,1^4), k = 5, N even, special : d1 - c1 - d2 - c2 - d3 - c3 - d4 - c4 - d5 - c5[2] - c5[2] - c5[2] - d5 - c4 - d4 - c3 - d3 - c2 - d2 - c1 - d1
+   [1, 276, 37926, 3459775, 235733049] agrees through t^8, fluxes up to 4  4s
+11 cases, 0 differ

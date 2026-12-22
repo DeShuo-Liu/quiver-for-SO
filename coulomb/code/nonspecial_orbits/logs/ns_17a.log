@@ -1,0 +1,27 @@
+so(17) (9,3,2,2,1) rank 56 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - O(12) - Sp(5) - O(10) - O(8)'[4]
+   [1, 136, 9315, 428400, 14882309, 416536856, 9783788966] agrees with the exact series through t^12  36s
+so(17) (7,5,2,2,1) rank 55 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - O(12) - Sp(5) - O(10)[2] - O(6)'
+   [1, 136, 9315, 428400, 14882309, 416536856, 9783788966] agrees with the exact series through t^12  32s
+so(17) (6,6,5) rank 56 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - SO(14)[4] - SO(10) - Sp(2)
+   [1, 136, 9315, 428400, 14882309, 416536856, 9783788814] agrees with the exact series through t^12  24s
+so(17) (6,6,2,2,1) rank 54 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - SO(12) - Sp(5) - SO(10)[4] - Sp(2)
+   [1, 136, 9315, 428400, 14882309, 416536856, 9783791194] agrees with the exact series through t^12  26s
+so(17) (5,5,2,2,1,1,1) rank 50 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - Sp(5)[2] - O(10) - Sp(4) - O(8)[2] - Sp(2)[2]
+   [1, 136, 9315, 428400, 14882309, 416536720, 9783764419] agrees with the exact series through t^12  16s
+so(17) (5,3,2,2,1,1,1,1,1) rank 44 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - O(4)'
+   [1, 136, 9315, 428400, 14882309, 416517272, 9781327503] agrees with the exact series through t^12  9s
+so(17) (4,4,3,3,3) rank 49 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12)[2] - Sp(5)[2] - Sp(4)[2] - SO(6) - Sp(1)
+   [1, 136, 9315, 428400, 14882157, 416516336, 9782391379] agrees with the exact series through t^12  9s
+so(17) (4,4,3,2,2,1,1) rank 47 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)[2] - O(10) - Sp(4) - O(8) - SO(6) - Sp(1)
+   [1, 136, 9315, 428400, 14882157, 416516336, 9782385191] agrees with the exact series through t^12  11s
+so(17) (4,4,2,2,2,2,1) rank 45 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - SO(10) - Sp(4) - SO(8) - Sp(3) - SO(6)[2] - Sp(1)
+   [1, 136, 9315, 428400, 14884537, 416828456, 9802888789] agrees with the exact series through t^12  14s
+so(17) (4,4,1,1,1,1,1,1,1,1,1) rank 37 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+   [1, 136, 9315, 428400, 14857847, 413603998, 9606734561] agrees with the exact series through t^12  4s
+so(17) (3,3,2,2,2,2,1,1,1) rank 39 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - Sp(2) - O(4) - Sp(1)[2]
+   [1, 136, 9315, 428264, 14863950, 415269199, 9724263432] agrees with the exact series through t^12  3s
+so(17) (2,2,2,2,2,2,2,2,1) rank 32 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - SO(8) - Sp(3) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+   [1, 136, 9163, 407880, 13498442, 354335896, 7686723859] agrees with the exact series through t^12  1s
+so(17) (2,2,2,2,1,1,1,1,1,1,1,1,1) rank 24 : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+   [1, 136, 9163, 395504, 12214432, 288301776, 5441058063] agrees with the exact series through t^12  0s
+N = 17:0/2, non-special orbits: 13 agree through t^12, 0 differ, 185s

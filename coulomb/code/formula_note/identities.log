@@ -9,7 +9,8 @@ V_bk(2N) = V_ck(N) + V_dk(N), k = 2,3,4                                         
 V_bk = V_ck + 2A, and b_k, c_k have the same factor P                                      20000 samples, 0 mismatches
 c_k - b_k ~ d_k  =  c_k[+b0] - c'_k[2 b0] - d_k                                            20000 samples, 0 mismatches
 b_k(T) - c_k(s)[b0] - d_k(q) at s = T and at s = q gives the reduced edge                  20000 samples, 0 mismatches
-d2 ~ d2: sum|p_i +- q_j| = eight terms |P+ +- P- +- Q+ +- Q-| = half of (2,2,2,2)          20000 samples, 0 mismatches
+d2 - d2: sum|p_i +- q_j| = eight terms |P+ +- P- +- Q+ +- Q-| = half of (2,2,2,2)          20000 samples, 0 mismatches
 mixed edge = double edge d3(y) => c1 with y = x - (x1+x2+x3)/2; xi half-odd iff x is       20000 samples, 0 mismatches
 x -> y maps Z^3 onto Z^3 u (Z+1/2)^3 (all y with |y_k| <= 4)                                1241 points,  0 missing
+Example 6: double edge on Z u (Z+1/2), Z+1/4 u Z+3/4 = mixed edge on Z, Z+1/2              20000 samples, 0 mismatches
 TOTAL mismatches: 0

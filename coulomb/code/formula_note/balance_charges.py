@@ -5,7 +5,7 @@ from fractions import Fraction as Fr
 def unit(k): return (1,) + (0,) * (k - 1)
 def zero(k): return (0,) * k
 def check(name, nodes, D2, hs):
-    h0 = {'d': lambda r: 4*r-2, 'b': lambda r: 4*r, 'c': lambda r: 4*r+2}
+    h0 = {'d': lambda r: 4*r-2, 'b': lambda r: 4*r, 'c': lambda r: 4*r+2, 'u': lambda r: 2*r}
     out = []
     for i, (tp, k) in enumerate(nodes):
         ms = [zero(kk) for _, kk in nodes]; ms[i] = unit(k)
@@ -37,11 +37,15 @@ check('Example 5', [('d',1),('c',1),('d',2),('d',2),('c',1),('d',1)],
       lambda a,n,p,q,n2,a2: (pm(n[0],a[0])-4*abs(n[0])+sum(pm(n[0],x) for x in p)+V('d',p)+sum(pm(x,y) for x in p for y in q)+V('d',q)
                              +sum(pm(n2[0],y) for y in q)-4*abs(n2[0])+pm(n2[0],a2[0])),
       [2, 2+4, 2+4, 4+2, 4+2, 2])
-check('Example 5 with one pair c2-b2', [('d',1),('c',1),('d',2),('c',2),('b',2),('d',2),('c',1),('d',1)],
-      lambda a,n,p,s,T,q,n2,a2: (pm(n[0],a[0])+V('c',n)+sum(pm(n[0],x) for x in p)+V('d',p)+sum(pm(x,y) for x in p for y in s)+V('c',s)+A(s)
-                                 +sum(pm(x,y) for x in T for y in s)+A(s)+V('b',T)+sum(pm(x,y) for x in T for y in q)+V('d',q)
+check('Example 5 for so11, with two nodes c2[2]', [('d',1),('c',1),('d',2),('c',2),('c',2),('d',2),('c',1),('d',1)],
+      lambda a,n,p,s,T,q,n2,a2: (pm(n[0],a[0])+V('c',n)+sum(pm(n[0],x) for x in p)+V('d',p)+sum(pm(x,y) for x in p for y in s)+V('c',s)+2*A(s)
+                                 +sum(pm(x,y) for x in s for y in T)+V('c',T)+2*A(T)+sum(pm(x,y) for x in T for y in q)+V('d',q)
                                  +sum(pm(n2[0],y) for y in q)+V('c',n2)+pm(n2[0],a2[0])),
-      [2, 2+4, 2+4, 4+1+5, 4+4, 4+2, 4+2, 2])
+      [2, 2+4, 2+4, 4+2+4, 4+2+4, 4+2, 4+2, 2])
+# Example 6; on a node u_r, h counts full hypermultiplets and h0 = 2r
+check('Example 6', [('u',1),('u',2),('u',3),('c',1),('d',1)],
+      lambda a,b,x,s,r: (sum(abs(a[0]-y) for y in b)+V('u',b)+sum(abs(y-z) for y in b for z in x)+V('u',x)+sum(pm(2*z,s[0]) for z in x)-4*abs(s[0])+pm(s[0],r[0])),
+      [2, 1+3, 2+2*2, 6+2, 2])
 # (2) charges in Example 2 (doubled fluxes; D2 below returns 4*Delta)
 D = lambda n,a,b,f: -4*abs(n)+pm(n,a)+pm(n,b)+pm(2*n,f)
 ch = []

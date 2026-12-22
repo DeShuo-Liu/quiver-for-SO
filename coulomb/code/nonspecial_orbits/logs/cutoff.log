@@ -1,0 +1,5 @@
+so(5) to so(13): 26 non-special orbits, cutoff 3 against 6 through t^6: 0 change  2s
+so(13), k = 3, cutoff 4 against 7 through t^8: the same  [1, 78, 2990, 75152, 1393119]  2s
+so(15), k = 3, cutoff 4 against 7 through t^8: the same  [1, 105, 5445, 186004, 4704390]  2s
+so(17), k = 4, cutoff 4 against 7 through t^8: the same  [1, 136, 9163, 407880, 13498442]  2s
+so(19), k = 4, cutoff 4 against 7 through t^8: the same  [1, 171, 14516, 815745, 34145964]  2s

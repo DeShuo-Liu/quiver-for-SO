@@ -1,0 +1,17 @@
+so(14) (9,2,2,1) rank 38 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8)[6]
+   [1, 91, 4185, 129675, 3045314, 57810662, 923994526] agrees with the exact series through t^12  6s
+so(14) (7,2,2,1,1,1) rank 34 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6)[4]
+   [1, 91, 4185, 129675, 3045314, 57809661, 923908531] agrees with the exact series through t^12  3s
+so(14) (5,4,4,1) rank 35 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10)[2] - Sp(3) - O(4)
+   [1, 91, 4185, 129675, 3045314, 57810571, 923986337] agrees with the exact series through t^12  4s
+so(14) (5,2,2,2,2,1) rank 30 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2) - O(4)[2]
+   [1, 91, 4185, 129675, 3045314, 57809570, 923896261] agrees with the exact series through t^12  2s
+so(14) (5,2,2,1,1,1,1,1) rank 28 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4)[2]
+   [1, 91, 4185, 129675, 3042311, 57564325, 913775150] agrees with the exact series through t^12  1s
+so(14) (3,3,3,2,2,1) rank 29 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2)[2] - Sp(1)[2]
+   [1, 91, 4185, 129584, 3037125, 57437197, 912500043] agrees with the exact series through t^12  1s
+so(14) (3,2,2,2,2,1,1,1) rank 24 : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1) - O(2)
+   [1, 91, 4185, 129584, 3031042, 56927115, 891219342] agrees with the exact series through t^12  0s
+so(14) (3,2,2,1,1,1,1,1,1,1) rank 20 : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+   [1, 91, 4185, 126581, 2806818, 48562668, 683535320] agrees with the exact series through t^12  0s
+N = 14, non-special orbits: 8 agree through t^12, 0 differ, 18s

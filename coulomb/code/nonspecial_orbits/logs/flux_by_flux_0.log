@@ -1,0 +1,193 @@
+so(5) (2,2,1) : SO(2) - SO(2)
+   flux 0 of the first SO(2): [1, 4, 9, 16, 25]
+   flux 1 of the first SO(2): [0, 3, 8, 15, 24]
+   flux 2 of the first SO(2): [0, 0, 5, 12, 21]
+   flux 3 of the first SO(2): [0, 0, 0, 7, 16]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 9]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(9) (2,2,1,1,1,1,1) : SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+   flux 0 of the first SO(2): [1, 22, 217, 1372, 6468]
+   flux 1 of the first SO(2): [0, 7, 112, 882, 4704]
+   flux 2 of the first SO(2): [0, 0, 27, 357, 2450]
+   flux 3 of the first SO(2): [0, 0, 0, 77, 896]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 182]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(9) (2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2)
+   flux 0 of the first SO(2): [1, 22, 273, 2352, 15372]
+   flux 1 of the first SO(2): [0, 7, 147, 1589, 11704]
+   flux 2 of the first SO(2): [0, 0, 27, 546, 5496]
+   flux 3 of the first SO(2): [0, 0, 0, 77, 1512]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 182]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(13) (2,2,1,1,1,1,1,1,1,1,1) : SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)
+   flux 0 of the first SO(2): [1, 56, 1265, 16940, 158873]
+   flux 1 of the first SO(2): [0, 11, 440, 7865, 88088]
+   flux 2 of the first SO(2): [0, 0, 65, 2090, 31823]
+   flux 3 of the first SO(2): [0, 0, 0, 275, 7568]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 935]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(11) (2,2,2,2,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+   flux 0 of the first SO(2): [1, 37, 738, 10107, 104544]
+   flux 1 of the first SO(2): [0, 9, 324, 5859, 70833]
+   flux 2 of the first SO(2): [0, 0, 44, 1548, 26545]
+   flux 3 of the first SO(2): [0, 0, 0, 156, 5385]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 450]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(9) (4,4,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6)[2] - Sp(1)
+   flux 0 of the first SO(2): [1, 22, 301, 3080, 25493]
+   flux 1 of the first SO(2): [0, 7, 154, 1960, 18318]
+   flux 2 of the first SO(2): [0, 0, 28, 616, 7643]
+   flux 3 of the first SO(2): [0, 0, 0, 84, 1848]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 210]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(12) (3,2,2,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - O(4) - Sp(1) - O(2)
+   flux 0 of the first SO(2): [1, 46, 1180, 21384, 298460]
+   flux 1 of the first SO(2): [0, 10, 460, 11088, 183240]
+   flux 2 of the first SO(2): [0, 0, 55, 2530, 59136]
+   flux 3 of the first SO(2): [0, 0, 0, 220, 10120]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 715]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(11) (3,3,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4) - Sp(1)[2]
+   flux 0 of the first SO(2): [1, 37, 783, 12062, 147987]
+   flux 1 of the first SO(2): [0, 9, 333, 6714, 96210]
+   flux 2 of the first SO(2): [0, 0, 45, 1665, 32994]
+   flux 3 of the first SO(2): [0, 0, 0, 165, 6105]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 495]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(13) (2,2,2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+   flux 0 of the first SO(2): [1, 56, 1650, 33704, 529463]
+   flux 1 of the first SO(2): [0, 11, 605, 16929, 320331]
+   flux 2 of the first SO(2): [0, 0, 65, 3520, 95866]
+   flux 3 of the first SO(2): [0, 0, 0, 275, 14696]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 935]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(11) (4,4,3) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - SO(6) - Sp(1)
+   flux 0 of the first SO(2): [1, 37, 783, 12099, 149528]
+   flux 1 of the first SO(2): [0, 9, 333, 6723, 96894]
+   flux 2 of the first SO(2): [0, 0, 45, 1665, 33074]
+   flux 3 of the first SO(2): [0, 0, 0, 165, 6105]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 495]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(15) (2,2,2,2,1,1,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) - SO(2)
+   flux 0 of the first SO(2): [1, 79, 3237, 88725, 1803438]
+   flux 1 of the first SO(2): [0, 13, 1014, 38753, 965965]
+   flux 2 of the first SO(2): [0, 0, 90, 6942, 254541]
+   flux 3 of the first SO(2): [0, 0, 0, 442, 33761]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1729]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(13) (3,3,2,2,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1)[2]
+   flux 0 of the first SO(2): [1, 56, 1716, 37520, 646932]
+   flux 1 of the first SO(2): [0, 11, 616, 18260, 377905]
+   flux 2 of the first SO(2): [0, 0, 66, 3696, 108295]
+   flux 3 of the first SO(2): [0, 0, 0, 286, 16016]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1001]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(15) (2,2,2,2,2,2,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+   flux 0 of the first SO(2): [1, 79, 3237, 91156, 1967030]
+   flux 1 of the first SO(2): [0, 13, 1014, 40040, 1064349]
+   flux 2 of the first SO(2): [0, 0, 90, 6942, 268841]
+   flux 3 of the first SO(2): [0, 0, 0, 442, 33761]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1729]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(12) (7,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6)[4]
+   flux 0 of the first SO(2): [1, 46, 1180, 21850, 321819]
+   flux 1 of the first SO(2): [0, 10, 460, 11350, 197800]
+   flux 2 of the first SO(2): [0, 0, 55, 2530, 61600]
+   flux 3 of the first SO(2): [0, 0, 0, 220, 10120]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 715]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  1s
+so(13) (5,3,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - O(4)'
+   flux 0 of the first SO(2): [1, 56, 1716, 37576, 650880]
+   flux 1 of the first SO(2): [0, 11, 616, 18271, 379456]
+   flux 2 of the first SO(2): [0, 0, 66, 3696, 108416]
+   flux 3 of the first SO(2): [0, 0, 0, 286, 16016]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1001]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  2s
+so(14) (5,2,2,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4)[2]
+   flux 0 of the first SO(2): [1, 67, 2421, 61975, 1247169]
+   flux 1 of the first SO(2): [0, 12, 804, 28260, 689844]
+   flux 2 of the first SO(2): [0, 0, 78, 5226, 181974]
+   flux 3 of the first SO(2): [0, 0, 0, 364, 24388]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1365]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  1s
+so(15) (3,3,2,2,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - O(6) - Sp(2) - O(4) - Sp(1)[2]
+   flux 0 of the first SO(2): [1, 79, 3328, 98513, 2278549]
+   flux 1 of the first SO(2): [0, 13, 1027, 42237, 1197833]
+   flux 2 of the first SO(2): [0, 0, 91, 7189, 293215]
+   flux 3 of the first SO(2): [0, 0, 0, 455, 35945]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1820]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(15) (4,4,1,1,1,1,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - Sp(3)[2] - SO(6)[2] - Sp(1)
+   flux 0 of the first SO(2): [1, 79, 3328, 98592, 2284957]
+   flux 1 of the first SO(2): [0, 13, 1027, 42250, 1199861]
+   flux 2 of the first SO(2): [0, 0, 91, 7189, 293383]
+   flux 3 of the first SO(2): [0, 0, 0, 455, 35945]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1820]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  0s
+so(13) (6,6,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - SO(10)[4] - Sp(2)
+   flux 0 of the first SO(2): [1, 56, 1716, 37576, 650880]
+   flux 1 of the first SO(2): [0, 11, 616, 18271, 379456]
+   flux 2 of the first SO(2): [0, 0, 66, 3696, 108416]
+   flux 3 of the first SO(2): [0, 0, 0, 286, 16016]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1001]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  36s
+so(14) (5,4,4,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10)[2] - Sp(3) - O(4)
+   flux 0 of the first SO(2): [1, 67, 2421, 61975, 1248588]
+   flux 1 of the first SO(2): [0, 12, 804, 28260, 690636]
+   flux 2 of the first SO(2): [0, 0, 78, 5226, 181974]
+   flux 3 of the first SO(2): [0, 0, 0, 364, 24388]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1365]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  20s
+so(15) (5,3,2,2,1,1,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - O(8) - Sp(3) - O(6) - O(4)'
+   flux 0 of the first SO(2): [1, 79, 3328, 98592, 2288051]
+   flux 1 of the first SO(2): [0, 13, 1027, 42250, 1201590]
+   flux 2 of the first SO(2): [0, 0, 91, 7189, 293384]
+   flux 3 of the first SO(2): [0, 0, 0, 455, 35945]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1820]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  3s
+so(15) (4,4,3,2,2) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)[2] - Sp(4) - SO(8) - SO(6) - Sp(1)
+   flux 0 of the first SO(2): [1, 79, 3328, 98592, 2288259]
+   flux 1 of the first SO(2): [0, 13, 1027, 42250, 1201655]
+   flux 2 of the first SO(2): [0, 0, 91, 7189, 293383]
+   flux 3 of the first SO(2): [0, 0, 0, 455, 35945]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1820]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  3s
+so(15) (4,4,3,3,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4)[2] - SO(6) - Sp(1)
+   flux 0 of the first SO(2): [1, 79, 3328, 98592, 2287960]
+   flux 1 of the first SO(2): [0, 13, 1027, 42250, 1201577]
+   flux 2 of the first SO(2): [0, 0, 91, 7189, 293383]
+   flux 3 of the first SO(2): [0, 0, 0, 455, 35945]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1820]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  9s
+so(15) (7,3,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - O(10) - Sp(4) - O(8) - O(6)'[2]
+   flux 0 of the first SO(2): [1, 79, 3328, 98592, 2288051]
+   flux 1 of the first SO(2): [0, 13, 1027, 42250, 1201590]
+   flux 2 of the first SO(2): [0, 0, 91, 7189, 293384]
+   flux 3 of the first SO(2): [0, 0, 0, 455, 35945]
+   flux 4 of the first SO(2): [0, 0, 0, 0, 1820]
+   flux 5 of the first SO(2): [0, 0, 0, 0, 0]
+   every flux agrees, through t^8  19s
+flux by flux, so(5) to so(15), node ranks <= 5, part 0 of 2: 24 orbits, 0 differ

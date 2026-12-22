@@ -1,5 +1,5 @@
 #!/bin/bash
-# Reproduces every log in this folder (checks made for coulomb/monopole_formula_lattice.pdf, 20 December 2026).
+# Reproduces every log in this folder (checks made for coulomb/monopole_formula_lattice.pdf).
 # Needs python3 with numpy.  The scripts here are independent of the project code, except edgecheck.py and
 # project_cutoffs.py, which import ospdp.py from the folder above, and the last block, which reruns scripts of the project.
 # Arguments are: order N (the series is computed through t^N) and flux cutoff B.
@@ -14,8 +14,8 @@ python3 balance_charges.py    > balance_charges.log
 
 # 2. worked examples, each at the cutoffs quoted in section 8 of the note
 #    A = Example 1, B = Example 2, C = Example 3, H = Example 4, D = Example 5, G = its so(11) relative,
-#    E = Example 6, F = d1 ~ b1 ~ b1 ~ d1
-for a in "A 8 4" "A 8 5" "B 8 5" "B 8 6" "C 8 4" "C 8 5" "H 4 2" "D 8 4" "D 8 5" "G 4 2" "G 6 3" "E 6 3" "E 6 4" "F 8 5"; do
+#    E = Example 6, E1 = Example 6 with one lattice, I = Example 7, F = d1 ~ b1 ~ b1 ~ d1
+for a in "A 8 4" "A 8 5" "B 8 5" "B 8 6" "C 8 4" "C 8 5" "H 4 2" "D 8 4" "D 8 5" "G 4 2" "G 6 3" "E 6 3" "E 6 4" "E1 6 3" "E1 6 4" "I 8 4" "I 8 5" "F 8 5"; do
     python3 examples.py $a
 done > examples.log
 
@@ -26,9 +26,9 @@ python3 sectors.py row4 8 5 > scan_row4.log      # d1 => c1 <= d2[c1]
 python3 sectors.py row5 6 3 > scan_row5.log      # d1 <= c1 - d2 => c1 - d1
 python3 sectors.py row6 8 4 > scan_row6.log      # Example 1
 python3 sectors.py row1 6 3 > scan_row1.log      # Example 3
-python3 sectors.py chain 8 5 > scan_chain.log    # d1 ~ b1 ~ b1 ~ d1
+python3 sectors.py chain 8 5 > scan_chain.log    # d1 ~ b1 ~ b1 ~ d1 (reduced edges)
 python3 sectors.py rowD 6 3 > scan_rowD.log      # Example 5
-python3 mixed_sectors.py 6 3 > mixed_sectors_6_3.log    # Example 6
+python3 mixed_sectors.py 6 3 > mixed_sectors_6_3.log    # Example 6 with one lattice
 ( python3 mixed_half.py 6 3; python3 mixed_half.py 6 4 ) > mixed_half.log
 
 # 4. Examples 5 and 6 in both sectors to higher order (the table after Example 6)

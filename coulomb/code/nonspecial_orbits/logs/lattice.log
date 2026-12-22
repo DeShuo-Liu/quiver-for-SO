@@ -1,0 +1,44 @@
+=== 1  boxes ===
+90 non-special orbits of so(5) to so(17); 80 chains have a box, 10 have none:
+   so(5) (2,2,1), so(8) (3,2,2,1), so(9) (2,2,2,2,1), so(12) (3,2,2,2,2,1), so(13) (5,3,2,2,1), so(13) (2,2,2,2,2,2,1), so(16) (4,4,3,2,2,1), so(16) (3,2,2,2,2,2,2,1), so(17) (5,3,2,2,2,2,1), so(17) (2,2,2,2,2,2,2,2,1)
+   box numbers that occur: [0, 2, 4, 6, 8]  (half-hypers on one node)
+=== 2  chains without a box: the half-odd copy, which is standard but not summed ===
+so(5) (2,2,1) : SO(2) - SO(2), through t^12
+   integer  [1, 10, 35, 84, 165, 286, 455] : the orbit
+   half-odd 4 t^1 + 20 t^3 + 56 t^5 + 120 t^7 + 220 t^9 + 364 t^11
+   both together: equal to C^4, 1/(1-t)^4
+so(8) (3,2,2,1) : SO(2) - Sp(1) - SO(4) - O(4) - Sp(1) - O(2), through t^12
+   integer  [1, 28, 405, 3976, 29352, 173016, 849849] : the orbit
+   half-odd 8 t^2 + 216 t^4 + 2800 t^6 + 23808 t^8 + 151632 t^10 + 779064 t^12
+so(9) (2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2), through t^12
+   integer  [1, 36, 621, 6776, 53160, 324648, 1628913] : the orbit
+   half-odd 16 t^2 + 432 t^4 + 5600 t^6 + 47616 t^8 + 303264 t^10 + 1558128 t^12
+   both together: [1, 52, 1053, 12376, 100776, 627912, 3187041], equal to the minimal orbit of f4
+so(12) (3,2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - O(6) - Sp(2) - O(4) - Sp(1) - O(2), through t^8
+   integer  [1, 66, 2210, 49984, 855867] : the orbit
+   half-odd 32 t^3 + 2080 t^5 + 66528 t^7
+so(13) (5,3,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - O(4)', through t^8
+   integer  [1, 78, 3080, 82082, 1660658] : the orbit
+   half-odd 32 t^5 + 2464 t^7
+so(13) (2,2,2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2), through t^8
+   integer  [1, 78, 2990, 75152, 1393119] : the orbit
+   half-odd 64 t^3 + 4160 t^5 + 133056 t^7
+so(16) (4,4,3,2,2,1) : not run (node rank 5)
+so(16) (3,2,2,2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - O(8) - Sp(3) - O(6) - Sp(2) - O(4) - Sp(1) - O(2), through t^8
+   integer  [1, 120, 7259, 295000, 9051786] : the orbit
+   half-odd 128 t^4 + 15232 t^6 + 898560 t^8
+so(17) (5,3,2,2,2,2,1) : not run (node rank 5)
+so(17) (2,2,2,2,2,2,2,2,1) : SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - SO(8) - Sp(3) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2), through t^8
+   integer  [1, 136, 9163, 407880, 13498442] : the orbit
+   half-odd 256 t^4 + 30464 t^6 + 1797120 t^8
+=== 3  parities ===
+special      number of parities = rank of the component group: yes 290, no 0;  by number of parities: {0: 67, 1: 158, 2: 63, 3: 2}
+non-special  number of parities = rank of the component group: yes 90, no 0;  by number of parities: {0: 36, 1: 45, 2: 9}
+=== 4  (3,2^2,1) of so(8) ===
+SO(2) - Sp(1) - SO(4) - O(4) - Sp(1) - O(2)    exact [1, 28, 405, 3976, 29352, 173016, 849849]
+   both nodes SO               [1, 36, 621, 6776, 53160, 324648, 1628913]  ((2^4,1) of so(9): True)
+   parity inserted, H_-        [1, 20, 189, 1176, 5544, 21384, 70785]
+   one parity on both nodes    [1, 28, 405, 3976, 29352, 173016, 849849]  (the chain)
+   parity on the left one only [1, 36, 570, 5652, 40766, 232356, 1102850]
+   parity on the right one only [1, 28, 426, 4312, 32166, 189480, 925554]
+   two separate parities       [1, 28, 390, 3582, 24562, 135102, 624670]

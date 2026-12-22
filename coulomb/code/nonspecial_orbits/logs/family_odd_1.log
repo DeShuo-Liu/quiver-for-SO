@@ -1,0 +1,23 @@
+so(5) (2^2,1), k = 1, N odd, non-special : d1 - d1
+   [1, 10, 35, 84, 165, 286, 455] agrees through t^12, fluxes up to 6  0s
+so(7) (2^2,1^3), k = 1, N odd, non-special : d1 - c1[2] - c1[2] - d1
+   [1, 21, 168, 825, 3003, 8918, 22848] agrees through t^12, fluxes up to 6  0s
+so(9) (2^2,1^5), k = 1, N odd, non-special : d1 - c1[2] - c1[2] - c1[2] - c1[2] - d1
+   [1, 36, 495, 4004, 22932, 102816, 383724] agrees through t^12, fluxes up to 6  0s
+so(9) (2^4,1), k = 2, N odd, non-special : d1 - c1 - d2 - d2 - c1 - d1
+   [1, 36, 621, 6776, 53160, 324648, 1628913] agrees through t^12, fluxes up to 6  0s
+so(11) (2^4,1^3), k = 2, N odd, non-special : d1 - c1 - d2 - c2[2] - c2[2] - d2 - c1 - d1
+   [1, 55, 1474, 25233, 310970, 2965710, 22994114] agrees through t^12, fluxes up to 6  0s
+so(13) (2^4,1^5), k = 2, N odd, non-special : d1 - c1 - d2 - c2[2] - c2[2] - c2[2] - c2[2] - d2 - c1 - d1
+   [1, 78, 2990, 73436, 1296594, 17631094, 193541985] agrees through t^12, fluxes up to 6  0s
+so(15) (2^4,1^7), k = 2, N odd, non-special : d1 - c1 - d2 - c2[2] - c2[2] - c2[2] - c2[2] - c2[2] - c2[2] - d2 - c1 - d1
+   [1, 105, 5445, 180999, 4315430, 78916068, 1158819960] agrees through t^12, fluxes up to 6  0s
+so(13) (2^6,1), k = 3, N odd, non-special : d1 - c1 - d2 - c2 - d3 - d3 - c2 - d2 - c1 - d1
+   [1, 78, 2990, 75152, 1393119, 20320924, 243181003] agrees through t^12, fluxes up to 6  0s
+so(15) (2^6,1^3), k = 3, N odd, non-special : d1 - c1 - d2 - c2 - d3 - c3[2] - c3[2] - d3 - c2 - d2 - c1 - d1
+   [1, 105, 5445, 186004, 4704390, 93883293, 1539459830] agrees through t^12, fluxes up to 6  0s
+so(17) (2^6,1^5), k = 3, N odd, non-special : d1 - c1 - d2 - c2 - d3 - c3[2] - c3[2] - c3[2] - c3[2] - d3 - c2 - d2 - c1 - d1
+   [1, 136, 9163, 407880, 13474132, 351749312] agrees through t^10, fluxes up to 5  0s
+so(19) (2^6,1^7), k = 3, N odd, non-special : d1 - c1 - d2 - c2 - d3 - c3[2] - c3[2] - c3[2] - c3[2] - c3[2] - c3[2] - d3 - c2 - d2 - c1 - d1
+   [1, 171, 14516, 815745, 34070382, 1125426126] agrees through t^10, fluxes up to 5  1s
+11 cases, 0 differ
