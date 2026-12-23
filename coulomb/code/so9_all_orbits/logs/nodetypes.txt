@@ -1,0 +1,13 @@
+(9,)                   ranks [1, 1, 2, 2, 3, 3, 4]   S x S x S x S   quiver S c S c S c S   agrees
+(7, 1, 1)              ranks [1, 1, 2, 2, 3, 3, 3]   S x S x S x o   quiver S c S c S c b   agrees
+(5, 3, 1)              ranks [1, 1, 2, 2, 3, 3, 2]   S x S x S o o   quiver S c S c S c b   agrees  signs at nodes 7 and 8: independent
+(5, 2, 2)              ranks [1, 1, 2, 2, 3, 2, 2]   S x S x S x S   quiver S c S c S c S   agrees
+(4, 4, 1)              ranks [1, 1, 2, 2, 3, 3, 1]   S x S x S S x   quiver S c S c S S c   agrees
+(5, 1, 1, 1, 1)        ranks [1, 1, 2, 2, 2, 2, 2]   S x S x x x o   quiver S c S c b c b   agrees
+(3, 3, 3)              ranks [1, 1, 2, 2, 3, 2, 1]   S x S x S x x   quiver S c S c S c b   agrees
+(3, 3, 1, 1, 1)        ranks [1, 1, 2, 2, 2, 2, 1]   S x S x x o x   quiver S c S c b c b   agrees
+(3, 2, 2, 1, 1)        ranks [1, 1, 2, 2, 2, 1, 1]   S x S x o x o   quiver S c S c o c o   agrees  signs at nodes 6 and 8: always together
+(2, 2, 2, 2, 1)        ranks [1, 1, 2, 2, 1, 1, 0]   S x S S x S -   quiver S c S S c S -   agrees
+(3, 1, 1, 1, 1, 1, 1)  ranks [1, 1, 1, 1, 1, 1, 1]   S x x x x x o   quiver S c b c b c b   agrees
+(2, 2, 1, 1, 1, 1, 1)  ranks [1, 1, 1, 1, 1, 1, 0]   S x x x x S -   quiver S c b c c S -   agrees
+SO(2r) in the quiver exactly where the top Casimir is the square of a function on the orbit

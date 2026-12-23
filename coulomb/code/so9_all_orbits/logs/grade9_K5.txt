@@ -1,0 +1,14 @@
+(9,) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[8] agrees for charges 0..5 through t^10
+(7, 1, 1) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[1] - SO(7)[6] agrees for charges 0..5 through t^10
+(5, 3, 1) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[3] - SO(5)[2] agrees for charges 0..5 through t^10
+(5, 2, 2) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4)[2] agrees for charges 0..5 through t^10
+(4, 4, 1) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6)[2] - Sp(1) agrees for charges 0..5 through t^10
+(5, 1, 1, 1, 1) SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5) - Sp(2) - SO(5)[4] agrees for charges 0..5 through t^10
+(3, 3, 3) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2)[1] - SO(3) agrees for charges 0..5 through t^10
+(3, 3, 1, 1, 1) SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5) - Sp(2)[2] - SO(3) agrees for charges 0..5 through t^10
+(3, 2, 2, 1, 1) SO(2) - Sp(1) - SO(4) - Sp(2)[2] - SO(4) - Sp(1) - SO(2) agrees for charges 0..5 through t^10
+(2, 2, 2, 2, 1) SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2) agrees for charges 0..5 through t^10
+(3, 1, 1, 1, 1, 1, 1) SO(2) - Sp(1)[1] - SO(3) - Sp(1) - SO(3) - Sp(1) - SO(3)[2] agrees for charges 0..5 through t^10
+(2, 2, 1, 1, 1, 1, 1) SO(2) - Sp(1)[1] - SO(3) - Sp(1)[1] <= Sp(1) => SO(2) agrees for charges 0..5 through t^10
+(2, 2, 1, 1, 1, 1, 1) SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2) agrees for charges 0..5 through t^10
+13 quivers, 0 differ

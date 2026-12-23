@@ -1,0 +1,13 @@
+(9,)                   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[8]                 ranks [1, 1, 2, 2, 3, 3, 4]  2880 states, 0 differ
+(7, 1, 1)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[1] - SO(7)[6]              ranks [1, 1, 2, 2, 3, 3, 3]  2304 states, 0 differ
+(5, 3, 1)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[3] - SO(5)[2]              ranks [1, 1, 2, 2, 3, 3, 2]  1728 states, 0 differ
+(5, 2, 2)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4)[2]              ranks [1, 1, 2, 2, 3, 2, 2]  1296 states, 0 differ
+(4, 4, 1)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6)[2] - Sp(1)                 ranks [1, 1, 2, 2, 3, 3, 1]  1152 states, 0 differ
+(5, 1, 1, 1, 1)        SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5) - Sp(2) - SO(5)[4]              ranks [1, 1, 2, 2, 2, 2, 2]  972 states, 0 differ
+(3, 3, 3)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2)[1] - SO(3)              ranks [1, 1, 2, 2, 3, 2, 1]  864 states, 0 differ
+(3, 3, 1, 1, 1)        SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5) - Sp(2)[2] - SO(3)              ranks [1, 1, 2, 2, 2, 2, 1]  648 states, 0 differ
+(3, 2, 2, 1, 1)        SO(2) - Sp(1) - SO(4) - Sp(2)[2] - SO(4) - Sp(1) - SO(2)                 ranks [1, 1, 2, 2, 2, 1, 1]  432 states, 0 differ
+(2, 2, 2, 2, 1)        SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2)                            ranks [1, 1, 2, 2, 1, 1, 0]  144 states, 0 differ
+(3, 1, 1, 1, 1, 1, 1)  SO(2) - Sp(1)[1] - SO(3) - Sp(1) - SO(3) - Sp(1) - SO(3)[2]              ranks [1, 1, 1, 1, 1, 1, 1]  128 states, 0 differ
+(2, 2, 1, 1, 1, 1, 1)  SO(2) - Sp(1)[1] - SO(3) - Sp(1)[1] <= Sp(1) => SO(2)                    ranks [1, 1, 1, 1, 1, 1, 0]  64 states, 0 differ
+(2, 2, 1, 1, 1, 1, 1)  SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)                ranks [1, 1, 1, 1, 1, 1, 0]  64 states, 0 differ

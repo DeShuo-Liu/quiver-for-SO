@@ -1,0 +1,12 @@
+(9,)                   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[8]                 7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(7, 1, 1)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[1] - SO(7)[6]              7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(5, 3, 1)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[3] - SO(5)[2]              7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(5, 2, 2)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4)[2]              7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(4, 4, 1)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - SO(6)[2] - Sp(1)                 7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(5, 1, 1, 1, 1)        SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5) - Sp(2) - SO(5)[4]              7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(3, 3, 3)              SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2)[1] - SO(3)              7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(3, 3, 1, 1, 1)        SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5) - Sp(2)[2] - SO(3)              7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(3, 2, 2, 1, 1)        SO(2) - Sp(1) - SO(4) - Sp(2)[2] - SO(4) - Sp(1) - SO(2)                 7 nodes, 2 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 43, + 2 Casimirs = 45; smallest Delta 1.0
+(2, 2, 2, 2, 1)        SO(2) - Sp(1) - SO(4) - SO(4) - Sp(1) - SO(2)                            6 nodes, 2 SO(2) ends; Delta=1: 21 states, all intervals: True, with signs 34, + 2 Casimirs = 36; smallest Delta 1.0
+(3, 1, 1, 1, 1, 1, 1)  SO(2) - Sp(1)[1] - SO(3) - Sp(1) - SO(3) - Sp(1) - SO(3)[2]              7 nodes, 1 SO(2) ends; Delta=1: 28 states, all intervals: True, with signs 35, + 1 Casimirs = 36; smallest Delta 1.0
+(2, 2, 1, 1, 1, 1, 1)  SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)                6 nodes, 2 SO(2) ends; Delta=1: 21 states, all intervals: True, with signs 34, + 2 Casimirs = 36; smallest Delta 1.0

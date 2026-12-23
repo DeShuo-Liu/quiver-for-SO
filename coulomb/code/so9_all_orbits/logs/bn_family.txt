@@ -1,0 +1,8 @@
+so(7)  A: SO(2) - Sp(1)[2] <= Sp(1) => SO(2)   agrees through t^16
+       B: SO(2) - Sp(1)[2] - Sp(1)[2] - SO(2)   agrees through t^16 [1, 21, 168, 825]
+so(9)  A: SO(2) - Sp(1)[1] - SO(3) - Sp(1)[1] <= Sp(1) => SO(2)   agrees through t^16
+       B: SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)   agrees through t^16 [1, 36, 495, 4004]
+so(11)  A: SO(2) - Sp(1)[1] - SO(3) - Sp(1) - SO(3) - Sp(1)[1] <= Sp(1) => SO(2)   agrees through t^12
+       B: SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)   agrees through t^12 [1, 55, 1144, 13650]
+so(13)  A: SO(2) - Sp(1)[1] - SO(3) - Sp(1) - SO(3) - Sp(1) - SO(3) - Sp(1)[1] <= Sp(1) => SO(2)   agrees through t^10
+       B: SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(2)   agrees through t^10 [1, 78, 2275, 37400]

@@ -1,0 +1,7 @@
+2 Delta of the affine F4 quiver and of U(1)-U(2)-U(3)=>Sp(1)-SO(2): 0 of 20000 random fluxes differ
+all q, long nodes integer and half-odd             [1, 52, 1053, 12376, 100776, 627912]
+q1+q2 even, long nodes integer and half-odd        [1, 36, 621, 6776, 53160, 324648]
+q1+q2 odd, long nodes integer and half-odd         [0, 16, 432, 5600, 47616, 303264]
+all q, long nodes integer only                     [1, 36, 621, 6776, 53160, 324648]
+U(1)-U(2)-U(3)=>Sp(1)-SO(2) of the table           [1, 36, 621, 6776, 53160, 324648]
+orbit (2^4,1)                                      [1, 36, 621, 6776, 53160, 324648]

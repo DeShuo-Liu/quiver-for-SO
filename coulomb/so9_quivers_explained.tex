@@ -1,0 +1,306 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.9cm,top=1.4cm,bottom=1.6cm,footskip=0.8cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
+\newcommand{\qp}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.17cm,y=0.8cm]\path (-0.3,-0.58) (0,0.84);#1\end{tikzpicture}}
+\newcommand{\ql}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.45cm,y=0.8cm]\path (-0.3,-0.58) (0,0.84);#1\end{tikzpicture}}
+\newcommand{\qb}[1]{\begin{center}\begin{tikzpicture}[baseline=-2.5pt,x=1.5cm,y=0.8cm]#1\end{tikzpicture}\end{center}}
+\newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,0) {};\node[font=\scriptsize,inner sep=0pt] at (#1,-0.36) {$#2$};}
+\newcommand{\bx}[2]{\draw (#1,0.1)--(#1,0.4);\node[rectangle,draw,fill=white,font=\scriptsize,inner sep=1.3pt,minimum size=8pt] at (#1,0.53) {#2};}
+% double edge from the long node at x=#1 to the short node at x=#2
+\newcommand{\dbl}[2]{\draw (#1,0.05)--(#2,0.05) (#1,-0.05)--(#2,-0.05);
+ \draw ({(#1)+0.44*((#2)-(#1))},0.15)--({(#1)+0.58*((#2)-(#1))},0)--({(#1)+0.44*((#2)-(#1))},-0.15);}
+\newcommand{\tw}[1]{\node[font=\tiny,inner sep=1pt] at (#1,0.17) {tw};}
+\newcommand{\csA}{\draw (0,0)--(7,0);\tw{5.5}\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\Sp(3)_{2}}\nd{6}{\SO(6)_{-4}}\nd{7}{\Sp(1)}}
+\newcommand{\csB}{\draw (0,0)--(6,0);\tw{3.5}\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)_{1}}\nd{4}{\SO(4)_{-2}}\nd{5}{\Sp(1)}\nd{6}{\SO(2)}}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\orb}[3]{\par\vspace{7pt}\noindent\begin{minipage}{\textwidth}\textbf{\boldmath\large #1}\hfill{\small #2}\\[-4pt]\rule{\textwidth}{0.3pt}\par#3\end{minipage}\par\nopagebreak\vspace{1pt}\nopagebreak}
+\newcommand{\alt}[1]{\vspace{2pt}\begin{center}\begin{tabular}{@{}r@{\hspace{10pt}}l@{}}#1\end{tabular}\end{center}}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-10pt}{3pt}{\normalfont\Large\bfseries}}\makeatother
+\begin{document}
+\begin{center}{\LARGE Coulomb quivers for the nilpotent orbit closures of $\so_9$, one by one}\\[4pt]23 December 2026\end{center}
+
+\section*{1. Summary}
+Table 1 gives quivers for all 13 nilpotent orbit closures of $\so_9$ and says which of them I found in the literature. The Hilbert series of each Coulomb branch equals that of the orbit to all orders in $t$ (section 5).
+For $(5,2^2)$, whose closure is not normal, the quiver gives the normalisation.
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item \hd{Special orbits.} The nine non-zero ones have an $\mathcal N=4$ gauge theory of $\SO$ and $\Sp$ nodes with ordinary matter. Eight of these are known as Coulomb quivers of the same orbits from Cabrera, Hanany and Zhong \ct{5}, four of them with an $\Ort(2r)$ node where
+I draw $\SO(2r+1)$. The ninth, for $(5,2^2)$, is drawn in \ct{8}, but I found no paper that discusses it for this orbit or its normalisation.
+\item \hd{Non-special orbits} $(4^2,1)$, $(2^4,1)$, $(2^2,1^5)$. Unitary quivers for the last two are known \ct{4}. For all three I also give quivers with $\SO$ and $\Sp$ nodes, and for the first two a Lagrangian with Chern--Simons levels. None of these did I find in the literature.
+\end{itemize}
+``Not found'' means not in the more than 30 papers whose full text I searched for this, and not in web searches up to 23 December 2026. It does not show that a quiver is new. The other notes in this folder are not counted.
+
+Section 2 explains how to read the quivers, section 3 where their ranks, groups and flavours come from, section 4 goes through the orbits, and section 5 lists the checks and what is not proved.
+
+\section*{2. How to read the quivers}
+\hd{Nodes and boxes.} $\SO(n)$, $\Sp(r)$ of rank $r$, and $\U(r)$ are gauge groups with $\mathcal N=4$ vector multiplets. A box $f$ is $f$ half-hypermultiplets in the vector of $\SO(n)$ or the fundamental of $\Sp(r)$. On a $\U(r)$ node it is $f$ flavours.
+
+\hd{Ordinary edges.} Between $\SO$ and $\Sp$ this is a half-hypermultiplet in the bifundamental, and between two $\U$ nodes a hypermultiplet. An edge between two $\SO$ nodes or two $\Sp$ nodes contributes to the monopole formula exactly like an $\SO-\Sp$ edge, but it is not a
+half-hypermultiplet, because the bifundamental is then a real representation.
+
+\hd{Double edges.} The arrow points from the long to the short node. The flux of the long node enters the edge with a factor 2, the rule of \ct{2}. A quiver with a double edge, or with an edge between two nodes of the same type, is a recipe for a monopole formula and not a Lagrangian.
+
+\hd{Monopole formula.} The sum runs over the fluxes modulo the Weyl group:
+\[H(t)=\sum_{\rm fluxes}t^{2\Delta}P(t;m),\qquad 2\Delta=\sum_{\rm nodes}V+\sum_{\rm boxes}f\sum_i|m_i|+\sum_{\rm edges}E ,\qquad |x\pm y|:=|x+y|+|x-y| .\]
+\begin{center}\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}ll@{}}\toprule
+$\SO(2r)$ and $\SO(2r+1)$ & $V=-2\sum_{i<j}|m_i\pm m_j|$, \ and $-2\sum_i|m_i|$ more for $\SO(2r+1)$\\
+$\Sp(r)$ and $\U(r)$ & $V=-2\sum_{i<j}|m_i\pm m_j|-4\sum_i|m_i|$, \ and $V=-2\sum_{i<j}|m_i-m_j|$\\
+ordinary edge, fluxes $m$ and $q$ & $E=\hf\sum_{w,w'}|w+w'|$ with $w\in\{\pm m_i\}$, $w'\in\{\pm q_j\}$, and also $0$ for $\SO(2r+1)$\\
+ordinary edge $\U-\U$ & $E=\sum_{i,j}|m_i-q_j|$\\
+double edge, $m$ on the long node & the same with $m$ replaced by $2m$\\\bottomrule
+\end{tabular}\end{center}
+$P$ is a product over the nodes. In an $\SO$ or $\Sp$ node, $k$ fluxes with the same $|m|\ne0$ give $\prod_{j=1}^k(1-t^{2j})^{-1}$, and $k$ zero fluxes give $\prod_{j=1}^k(1-t^{4j})^{-1}$. In $\SO(2r)$ the last factor, $j=k$, is replaced by $(1-t^{2k})^{-1}$, for the Pfaffian.
+In $\U(r)$, $k$ equal fluxes give $\prod_{j=1}^k(1-t^{2j})^{-1}$.
+
+\hd{Lattice.} All fluxes are integers and the nodes are independent. In a quiver without double edges, one $\SO(2r+1)$ node or one box makes this the only lattice that the matter allows, since half-odd fluxes would give some field a half-integer charge. The same holds for the unitary quivers of $(3,1^6)$ and
+$(2^2,1^5)$, whose box is on a long node. The letters refer to Table 1. The departures are:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item $(2^2,1^5)$ A: the flux of the long $\Sp(1)$ runs over $\hf\Z$. This is the full lattice that the edges allow.
+\item $(2^4,1)$ C: the $\U$ fluxes are all integer or all half-odd. Again this is the full lattice.
+\item $(2^4,1)$ A and B: half-odd fluxes would also be allowed, and they are left out. This is a choice, and the orbit needs it.
+\item Chern--Simons forms, $(4^2,1)$ B and $(2^4,1)$ D: the fluxes are integers, which is the full lattice of the product group. Dividing the group by its common $\Z_2$ is also possible and gives a double cover.
+\end{itemize}
+
+\clearpage
+\begin{center}\textbf{Table 1. The quivers.} $D$ is half the complex dimension of the orbit and equals the rank of the quiver.\\[4pt]
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrll>{\raggedright\arraybackslash}m{5.0cm}@{}}\toprule
+$\lambda$ & $D$ & & quiver & in the literature?\\\midrule
+$(9)$ & 16 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\Sp(3)}\nd{6}{\SO(8)}\bx{6}{8}} & known \ct{1}, \ct{5}\\
+$(7,1^{2})$ & 15 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\Sp(3)}\bx{5}{1}\nd{6}{\SO(7)}\bx{6}{6}} & known, with $\Ort(6)[4]$ at the end \ct{5}\\
+$(5,3,1)$ & 14 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\Sp(3)}\bx{5}{3}\nd{6}{\SO(5)}\bx{6}{2}} & known, with $\Ort(4)$ at the end \ct{5}\\
+$(5,2^{2})$ & 13 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\bx{4}{2}\nd{5}{\Sp(2)}\nd{6}{\SO(4)}\bx{6}{2}} & drawn in \ct{8}, but this orbit is not discussed\\
+$(4^{2},1)$ & 13 & A & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\SO(6)}\bx{5}{2}\nd{6}{\Sp(1)}} & not found\\
+ & & B & \qp{\csA} & not found (Chern--Simons form)\\
+$(5,1^{4})$ & 12 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\bx{3}{1}\nd{4}{\SO(5)}\nd{5}{\Sp(2)}\nd{6}{\SO(5)}\bx{6}{4}} & known, with $\Ort(4)[2]$ at the end \ct{5}\\
+$(3^{3})$ & 12 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\bx{4}{2}\nd{5}{\Sp(2)}\bx{5}{1}\nd{6}{\SO(3)}} & known \ct{5}\\
+$(3^{2},1^{3})$ & 11 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\bx{3}{1}\nd{4}{\SO(5)}\nd{5}{\Sp(2)}\bx{5}{2}\nd{6}{\SO(3)}} & known \ct{5}\\
+$(3,2^{2},1^{2})$ & 10 &  & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\bx{3}{2}\nd{4}{\Ort(4)}\nd{5}{\Sp(1)}\nd{6}{\Ort(2)}\draw[thin] (4,0.2)--(4,0.36)--(6,0.36)--(6,0.2);\node[font=\scriptsize] at (5.0,0.58) {$\mathrm S(\Ort(4)\times\Ort(2))$};} & known \ct{5}, \ct{14}\\
+$(2^{4},1)$ & 8 & A & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\SO(4)}\nd{4}{\Sp(1)}\nd{5}{\SO(2)}} & not found\\
+ & & B & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\nd{0}{\U(1)}\nd{1}{\U(2)}\nd{2}{\U(3)}\nd{3}{\U(2)}\bx{3}{1}} & known \ct{4}, \ct{7}, \ct{9}, \ct{17}\\
+ & & C & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\draw (3,0)--(4,0);\nd{0}{\U(1)}\nd{1}{\U(2)}\nd{2}{\U(3)}\nd{3}{\Sp(1)}\nd{4}{\SO(2)}} & not found; a rewriting of the known affine $F_4$ quiver\\
+ & & D & \qp{\csB} & not found (Chern--Simons form)\\
+$(3,1^{6})$ & 7 & A & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\bx{1}{1}\nd{2}{\SO(3)}\nd{3}{\Sp(1)}\nd{4}{\SO(3)}\nd{5}{\Sp(1)}\nd{6}{\SO(3)}\bx{6}{2}} & known, with $\Ort(2)$ at the end \ct{5}\\
+ & & B & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\nd{0}{\U(2)}\bx{0}{2}\nd{1}{\U(2)}\nd{2}{\U(2)}\nd{3}{\U(1)}} & known \ct{4}, \ct{7}\\
+$(2^{2},1^{5})$ & 6 & A & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\dbl{4}{3}\dbl{4}{5}\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\bx{1}{1}\nd{2}{\SO(3)}\nd{3}{\Sp(1)}\bx{3}{1}\nd{4}{\Sp(1)}\nd{5}{\SO(2)}} & not found\\
+ & & B & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\bx{1}{2}\nd{2}{\Sp(1)}\bx{2}{2}\nd{3}{\Sp(1)}\bx{3}{2}\nd{4}{\Sp(1)}\bx{4}{2}\nd{5}{\SO(2)}} & not found\\
+ & & C & \qp{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\nd{0}{\U(1)}\nd{1}{\U(2)}\bx{1}{1}\nd{2}{\U(2)}\nd{3}{\U(1)}} & known \ct{2}, \ct{4}, \ct{7}\\
+$(1^9)$ & 0 & & a point, no gauge nodes & \\
+\bottomrule
+\end{tabular}\end{center}
+{\small The two nodes joined by ``tw'' (a twisted half-hypermultiplet) have Chern--Simons levels and count once in the rank, see $(4^2,1)$ in section 4. The nodes $\Ort(4)$ and $\Ort(2)$ of $(3,2^2,1^2)$ share one reflection.}
+\clearpage
+
+\section*{3. Where the ranks, groups and flavours come from}
+\hd{One node per block.} Write a point of the orbit as an antisymmetric nilpotent $9\times9$ matrix $X$, and let $X_n$ be its upper left $n\times n$ block. In every chain of $\SO$ and $\Sp$ nodes the nodes from left to right belong to the blocks $n=2,3,\dots,8$. The adjoint scalar of node $n$ carries the
+non-zero eigenvalues $\pm a_1,\dots,\pm a_{r_n}$ of $X_n$, and $r_n$ is the rank of the node. The $a$'s of all blocks Poisson commute (the Gelfand--Tsetlin chain $\so_2\subset\so_3\subset\dots\subset\so_9$), and there are $\sum_nr_n=D$ of them, half the dimension of the orbit. I computed the $r_n$ of random matrices
+in all 12 non-zero orbits, and they are the ranks of the quivers.
+
+\hd{The group of a node.} The invariants of $X_n$ are the coefficients $e_2,e_4,\dots,e_{2r}$ of its characteristic polynomial. If $e_{2r}$ is the square of a function on the orbit, the node is $\SO(2r)$ and this function is its Pfaffian. If not, the node only has Casimir invariants of degree $2,4,\dots,2r$. The groups
+$\Sp(r)$, $\SO(2r+1)$ and $\Ort(2r)$ all have these, and I draw the one that makes $\SO$ and $\Sp$ alternate. Table 2 shows the result of testing this on a matrix in each orbit, with exact arithmetic over a finite field. $D_r$ is the first case and $C_r$ the second. $C_r^\circ$ means that
+$e_{2r}$ is the square of a function that is defined only up to a sign, so that $\SO(2r)$ would give a double cover of the orbit.
+\begin{center}\small\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}lccccccc@{\hspace{28pt}}lccccccc@{}}\multicolumn{16}{c}{\textbf{Table 2. Ranks and types of the nodes, computed from the blocks $X_n$.}}\\\toprule
+$\lambda$ & 2 & 3 & 4 & 5 & 6 & 7 & 8 & $\lambda$ & 2 & 3 & 4 & 5 & 6 & 7 & 8\\\midrule
+$(9)$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $D_3$ & $C_3$ & $D_4$ & $(3^{3})$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $D_3$ & $C_2$ & $C_1$\\
+$(7,1^{2})$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $D_3$ & $C_3$ & $C_3^\circ$ & $(3^{2},1^{3})$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $C_2$ & $C_2^\circ$ & $C_1$\\
+$(5,3,1)$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $D_3$ & $C_3^\circ$ & $C_2^\circ$ & $(3,2^{2},1^{2})$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $C_2^\circ$ & $C_1$ & $C_1^\circ$\\
+$(5,2^{2})$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $D_3$ & $C_2$ & $D_2$ & $(2^{4},1)$ & $D_1$ & $C_1$ & $D_2$ & $D_2$ & $C_1$ & $D_1$ & --\\
+$(4^{2},1)$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $D_3$ & $D_3$ & $C_1$ & $(3,1^{6})$ & $D_1$ & $C_1$ & $C_1$ & $C_1$ & $C_1$ & $C_1$ & $C_1^\circ$\\
+$(5,1^{4})$ & $D_1$ & $C_1$ & $D_2$ & $C_2$ & $C_2$ & $C_2$ & $C_2^\circ$ & $(2^{2},1^{5})$ & $D_1$ & $C_1$ & $C_1$ & $C_1$ & $C_1$ & $D_1$ & --\\
+\bottomrule\end{tabular}\end{center}
+
+\hd{Why the non-special orbits are different.} By Jacobi's identity the characteristic polynomial of $X_n$ is a power of $x$ times the determinant of $\sum_kx^{-k-1}X^k$ on the last $9-n$ rows and columns, so $e_{2r}$ comes from the highest powers of $X$. Odd powers of $X$ are antisymmetric, and their principal minors
+are squares of Pfaffians. If the largest part of $\lambda$ is even, this puts $\SO(2r)$ nodes at odd $n$. In $\so_9$ that happens exactly for the three non-special orbits. For the special ones $\SO(2r)$ occurs only at even $n$, and $\SO$ and $\Sp$ can alternate.
+
+\hd{Flavours.} $2\Delta$ is one function for all orbits, that of the quiver of $(9)$, with the fluxes that a node lacks set to zero:
+\[2\Delta=\sum_{n=2}^{8}\sum_{i,j}|m^{(n)}_i\pm m^{(n+1)}_j|-2\sum_{n=2}^{8}\sum_{i<j}|m^{(n)}_i\pm m^{(n)}_j|-4\sum_{n=3,5,7}\sum_i|m^{(n)}_i| ,\]
+where $m^{(n)}$ has $\lfloor n/2\rfloor$ entries and $m^{(9)}=0$. This holds term by term for all chains of $\SO$ and $\Sp$ nodes in Table 1 (for the long $\Sp(1)$ of $(2^2,1^5)$ A with twice its flux). The boxes are what the zero entries leave behind: a missing flux in a neighbouring node gives 2 half-hypermultiplets, and a missing flux in the node itself takes away 4. For $(5,3,1)$, for example, node 8 lacks two fluxes, so $\Sp(3)$ on node 7 has 4 extra
+half-hypermultiplets. One of them comes with the zero weight of $\SO(5)$, and the other 3 are the box.
+
+\hd{Why the symmetry is $\so_9$.} In these chains $\Delta=1$ occurs exactly for unit fluxes on an interval of consecutive nodes. An $\SO(2)$ node in the interval doubles it, and the Casimir of each $\SO(2)$ adds one more. Seven nodes with one $\SO(2)$ give $28+7+1=36$ currents, and six nodes with two $\SO(2)$ give $34+2=36$.
+
+\hd{Special orbits are $T_\rho[\Sp(4)]$.} Here $\rho$ is a partition of 8, and a box $f$ on the $j$-th node from the right stands for $f$ parts of $\rho$ equal to $j$. In branes these are D3 branes on an O3 plane between eight half NS5 branes, with eight half D5 branes whose linking numbers are the parts of $\rho$. The orbit
+$\lambda$ is dual to $\rho$: it is the largest partition allowed in $\so_9$ below the transpose of $(\rho,1)$. The Higgs branch is the Slodowy slice to $\rho$ inside the nilpotent cone of $\mathfrak{sp}_4$ (rank 4). The non-special orbits are not dual to any $\rho$.
+
+\hd{$\SO(2r+1)$ or $\Ort(2r)$.} A node $\SO(2r+1)$ with box $f+2$ has the same monopole formula as $\Ort(2r)$ with box $f$, if each neighbouring $\Sp$ node gets one more half-hypermultiplet in the second form (\ct{3} section 6.3.2, \ct{14} eq.~(4.1) and appendix A). This is why \ct{5} can draw $\Ort(2r)$ where I draw $\SO(2r+1)$. \ct{15} (appendix B) finds
+different series for these $\Ort(2r)$ nodes, for example $1+22t^2+364t^4+\dots$ for $(5,3,1)$, without $\so_9$ symmetry. In its rule the reflection in $\Ort(2r)$ also multiplies a monopole operator by $(-1)^{\text{flux}}$ of each neighbouring $\Sp$ node. With this sign I reproduce the $\Ort(2r)$ series printed there for $(7,1^2)$, $(5,3,1)$ and $(5,1^4)$. The sign
+cancels if the reflection also flips one half-hypermultiplet in the box of that $\Sp$ node. The group is then $\mathrm S(\Ort(2r)\times\Ort(1))\subset\SO(2r+1)$, and the orbit comes back. With $\SO(2r+1)$ all groups are connected and the question does not arise.
+
+\hd{Unitary quivers.} The orbits $(2^4,1)$, $(3,1^6)$ and $(2^2,1^5)$ also have a unitary quiver in the shape of the $B_4$ Dynkin diagram \ct{4}. Let $h$ be the diagonal element of the $\mathfrak{sl}_2$ triple of the orbit. The box on node $i$ is $\alpha_i(h)$, and the ranks are the coefficients of $h$ in the simple coroots. For example
+$h=(1,1,1,1)$ for $(2^4,1)$ gives boxes $(0,0,0,1)$ and ranks $(1,2,3,2)$. For every larger orbit the total rank from this rule is larger than $D$, so it does not give the orbit.
+
+\section*{4. The orbits one by one}
+\orb{$(9)$}{regular, special, $\rho=(1^8)$, $D=16$, $H=1+36t^{2}+665t^{4}+8400t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\Sp(3)}\nd{6}{\SO(8)}\bx{6}{8}}}
+\hd{Theory.} This is $T[\Sp(4)]$, with eight half-hypermultiplets on $\SO(8)$.
+
+\hd{Why.} The closure is the whole nilpotent cone, and no block of a generic nilpotent matrix is degenerate. So node $n$ has the maximal rank $\lfloor n/2\rfloor$, and for even $n$ the Pfaffian of $X_n$ makes it an $\SO(n)$ node. On the cone the Casimirs of $\so_9$ vanish, and therefore
+$H=(1-t^4)(1-t^8)(1-t^{12})(1-t^{16})/(1-t^2)^{36}$.
+
+\hd{Literature.} Known. $T[\Sp(4)]$ is due to Gaiotto and Witten \ct{1}, and the orbit is in Table 8 of \ct{5}.
+
+\orb{$(7,1^2)$}{subregular, special, $\rho=(2,1^6)$, $D=15$, $H=1+36t^{2}+665t^{4}+8400t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\Sp(3)}\bx{5}{1}\nd{6}{\SO(7)}\bx{6}{6}}}
+\hd{Why.} $X^7=0$, so $e_8(X_8)=(X^8)_{99}=0$ and node 8 loses one flux. $X^6$ has rank one, $X^6=vv^{\sf T}$, and $e_6(X_8)=(X^6)_{99}=v_9^2$. Because the orbit has two more odd Jordan blocks, $v$ is defined only up to a sign. So $v_9$ is not a function on the orbit, and the node is $\SO(7)$ and not $\SO(6)$.
+
+\hd{Other forms.} $\dots-\Sp(3)[2]-\Ort(6)[4]$, with $\rho=(2^2,1^4)$, has the same monopole formula. With $\SO(6)$ in place of $\Ort(6)$ the nine functions $v_i$ appear at order $t^6$ (8409 functions instead of 8400), and the Coulomb branch is a double cover.
+
+\hd{Literature.} Known in the $\Ort(6)$ form, Table 8 of \ct{5}. The $\SO(7)$ form is drawn in Fig.~8 of \ct{8}, where only its Higgs branch is studied.
+
+\orb{$(5,3,1)$}{special, $\rho=(2^3,1^2)$, $D=14$, $H=1+36t^{2}+665t^{4}+8400t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\Sp(3)}\bx{5}{3}\nd{6}{\SO(5)}\bx{6}{2}}}
+\hd{Why.} $X^5=0$, so node 8 has two fluxes. Again $X^4=vv^{\sf T}$ and $e_4(X_8)=v_9^2$ with $v$ defined up to a sign, so the node is $\SO(5)$ and not $\SO(4)$. Node 7 keeps three fluxes. Its $e_6$ is not the square of a function on the orbit, so it is $\Sp(3)$.
+
+\hd{Other forms.} $\dots-\Sp(3)[4]-\Ort(4)$, with $\rho=(2^4)$, and $\dots-\SO(6)-\Ort(6)-\Ort(4)$ with integer fluxes have the same monopole formula. The second one has an edge between two orthogonal nodes. With $\SO(4)$ in place of $\Ort(4)$ there are 674 functions at order $t^4$ instead of 665, and one gets a double cover.
+
+\hd{Literature.} Known in the $\Ort(4)$ form, Table 8 of \ct{5}. The $\SO(5)$ form is drawn in Fig.~8 of \ct{8} for its Higgs branch.
+
+\orb{$(5,2^2)$}{special, $\rho=(3^2,1^2)$, $D=13$, $H=1+36t^{2}+674t^{4}+8715t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\bx{4}{2}\nd{5}{\Sp(2)}\nd{6}{\SO(4)}\bx{6}{2}}}
+\hd{Why.} Once more $X^4=vv^{\sf T}$ and $e_4(X_8)=v_9^2$. But now 5 is the only odd part of $\lambda$, and $v$ is a single-valued function on the orbit. So node 8 is $\SO(4)$, with $v_9$ as its Pfaffian, and not $\SO(5)$ or $\Ort(4)$.
+
+\hd{Normalisation.} $v$ is a function on the orbit but not a polynomial in $X$. That is why there are 674 functions at order $t^4$ and not the 665 that polynomials in $X$ give, and it means that the closure is not normal. $(5,2^2)$ is the only such orbit of $\so_9$ (Kraft and Procesi). At the smaller orbit $(5,1^4)$ two branches of the
+closure meet, with $v$ and $-v$ for the same $X$. A Coulomb branch is always normal (Braverman, Finkelberg and Nakajima), so it can only be the normalisation of this closure.
+
+\hd{Literature.} The quiver is drawn in Fig.~8 of \ct{8} for its Higgs branch. A general remark there (Fig.~12) relates the Coulomb branches of such quivers to the dual special orbits. That would be $(5,2^2)$ here, but the paper does not discuss the case or mention normality. \ct{5} leaves the orbit out because its closure is not normal.
+The Hilbert series of the normalisation is in Table 2 of \ct{6} and equals mine, and eq.~(3.22) there has the extra vector at order $t^4$. Table 10 of \ct{3} notes the same effect for $(3,2^2)$ of $\so_7$. I found no paper that says that this quiver gives the normalisation of $(5,2^2)$.
+
+\orb{$(4^2,1)$}{non-special, $D=13$, $H=1+36t^{2}+665t^{4}+8400t^{6}+\cdots$}{\alt{A&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\nd{5}{\SO(6)}\bx{5}{2}\nd{6}{\Sp(1)}}\\B&\ql{\csA}}}
+\hd{Why.} $X^4=0$, so node 8 has one flux, with $e_2(X_8)=(X^2)_{99}$, and is $\Sp(1)$. On node 7 one finds $e_6(X_7)=\big((X^3)_{89}\big)^2$. The root is a polynomial in $X$, so this node is $\SO(6)$, like node 6, and the quiver has an edge between two $\SO(6)$ nodes.
+
+\hd{A. Chain.} All fluxes are integers, and the box excludes any other lattice. The edge between the $\SO(6)$ nodes contributes $\sum_{i,j}|m_i\pm q_j|$, just as an edge $\SO(6)-\Sp(3)$ would, but there is no such half-hypermultiplet.
+
+\hd{B. Lagrangian with Chern--Simons levels.} This is an $\mathcal N=4$ theory in which every edge joins $\SO$ to $\Sp$. Subscripts are Chern--Simons levels, and ``tw'' is a twisted half-hypermultiplet. A node with a level contributes $\hf V$. The two ends of the edge ``tw'' between $\Sp(r)_k$ and $\SO(2r)_{-2k}$ have equal fluxes $m$ and
+contribute $2k\sum_i|m_i|$ and one common factor $P$, that of $\SO(2r)$. Here $k=2$, and
+\[\hf V_{\Sp(3)}+\hf V_{\SO(6)}+4\sum_i|m_i|=V_{\SO(6)}+2\sum_i|m_i| .\]
+So the pair acts as one node $\SO(6)$ with box 2, and term by term B is A. The edge between two $\SO(6)$ nodes in A is thus the ordinary half-hypermultiplet between $\SO(6)$ and $\Sp(3)_2$ in B. In branes there are D3 branes on an O3 plane, eight half NS5 branes and one half $(1,4)$ fivebrane, and the Coulomb branch is the one where the D3 branes move
+along the NS5 branes. Dividing the group by its common $\Z_2$ adds half-odd fluxes and gives a double cover (681 functions at $t^4$). The Lagrangian and the rule for the pair are derived in sections 9 to 11 of \texttt{monopole\_formula\_lattice.pdf} in the same folder.
+
+\hd{Other quivers.} A theory of vector and hypermultiplets needs the levels, by an anomaly argument. At a generic point of the orbit $\mathrm{Spin}(9)$ is broken to an $\Sp(1)$, under which the 13 free twisted hypermultiplets form $8\cdot\mathbf 1+3\cdot\mathbf 2+4\cdot\mathbf 3$. With index 1 for $\mathbf 2$ and 4 for $\mathbf 3$ the total is $3+16=19$, which is odd,
+so this $\Sp(1)$ has a parity anomaly. A theory without levels is invariant under time reversal, and because $\Sp(1)\subset\mathrm{Spin}(9)$ has embedding index 2, it can only give an even number. This is a physical argument, not a theorem, and it says nothing about double edges. I found no quiver with double edges among about 490 million trees.
+
+\hd{Literature.} Not found, in either form. \ct{4} and \ct{5} list the orbit without a Coulomb quiver, \ct{5} because it is non-special, and \ct{17} only has quivers for slices of its special piece. Edges between two $\Sp$ nodes occur in \ct{13}, but they stand for full hypermultiplets, which contribute twice as much. \ct{16} studies Chern--Simons theories from the same kind
+of branes, without these orbits.
+
+\orb{$(5,1^4)$}{special, $\rho=(4,1^4)$, $D=12$, $H=1+36t^{2}+665t^{4}+8316t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\bx{3}{1}\nd{4}{\SO(5)}\nd{5}{\Sp(2)}\nd{6}{\SO(5)}\bx{6}{4}}}
+\hd{Why.} $X$ has rank 4, so no block has more than two pairs of eigenvalues, and all nodes from $n=4$ on have rank 2. Only nodes 2 and 4 have a Pfaffian. On node 8, $e_4(X_8)=v_9^2$ with $X^4=vv^{\sf T}$ and $v$ defined up to a sign, so it is $\SO(5)$.
+
+\hd{Other forms.} $\dots-\SO(5)-\Sp(2)[1]-\Ort(4)[2]$, with $\rho=(4,2,1^2)$. With $\SO(4)$ in place of $\Ort(4)$ there are 674 functions at order $t^4$ instead of 665, and one gets a double cover.
+
+\hd{Literature.} Known in the $\Ort(4)$ form, Table 8 of \ct{5}. The $\SO(5)$ form is drawn in Fig.~8 of \ct{8} for its Higgs branch.
+
+\orb{$(3^3)$}{special, $\rho=(3^2,2)$, $D=12$, $H=1+36t^{2}+665t^{4}+8364t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\nd{4}{\SO(6)}\bx{4}{2}\nd{5}{\Sp(2)}\bx{5}{1}\nd{6}{\SO(3)}}}
+\hd{Why.} $X^3=0$, and $X^2$ is a symmetric matrix of rank 3. Its minors in the lower right corner fix the last three nodes: ${\rm Pf}(X_6)^2=\det(X^2)_{789}$, \ $e_4(X_7)=(X^2)_{88}(X^2)_{99}-(X^2)_{89}^2$ \ and \ $e_2(X_8)=(X^2)_{99}$. So their ranks are 3, 2, 1. The last two expressions are not squares, and the nodes are $\Sp(2)$ and $\SO(3)$.
+
+\hd{Literature.} Known in this form, Table 9 of \ct{5}. Also in Fig.~8 of \ct{8}.
+
+\orb{$(3^2,1^3)$}{special, $\rho=(4,2^2)$, $D=11$, $H=1+36t^{2}+665t^{4}+8280t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\bx{3}{1}\nd{4}{\SO(5)}\nd{5}{\Sp(2)}\bx{5}{2}\nd{6}{\SO(3)}}}
+\hd{Why.} The formulas for $(3^3)$ still hold, but $X^2$ now has rank 2. So $\det(X^2)_{789}=0$, and node 6 loses one flux. Its $e_4$ is not a square, and the node is $\SO(5)$. Nodes 7 and 8 keep their groups and get other boxes, because node 6 is smaller.
+
+\hd{Literature.} Known in this form, Table 9 of \ct{5}. Also in Fig.~8 of \ct{8}.
+
+\orb{$(3,2^2,1^2)$}{special, $\rho=(4^2)$, $D=10$, $H=1+36t^{2}+665t^{4}+8280t^{6}+\cdots$}{\qb{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\Sp(2)}\bx{3}{2}\nd{4}{\Ort(4)}\nd{5}{\Sp(1)}\nd{6}{\Ort(2)}\draw[thin] (4,0.2)--(4,0.36)--(6,0.36)--(6,0.2);\node[font=\scriptsize] at (5.0,0.58) {$\mathrm S(\Ort(4)\times\Ort(2))$};}}
+\hd{Why.} $X^2$ has rank one, $X^2=vv^{\sf T}$. Its $2\times2$ minors vanish, so node 7 has one flux. Node 8 has $e_2(X_8)=v_9^2$, and node 6 has $e_4(X_6)=w^2$ with $w=v_7X_{89}-v_8X_{79}+v_9X_{78}$. The sign of $v$ is not fixed, and $w$ changes sign with it. So neither $v_9$ nor $w$ is a function on the orbit, but their product is.
+
+\hd{Group.} This is the only quiver in Table 1 with a group that is not connected. $\SO(4)$ and $\SO(2)$ are extended by one common reflection, under which both Pfaffians are odd and their product is even. The fluxes are integers, and $H=\hf(H_++H_-)$. $H_+$ is the monopole formula with $\SO(4)\times\SO(2)$. In $H_-$ the last flux of both nodes is zero,
+and the factor $(1-t^{2j})^{-1}$ for the Pfaffian of $j$ zero fluxes becomes $(1+t^{2j})^{-1}$. If one uses the sign rule of \ct{15}, the reflection must also flip one of the two half-hypermultiplets in the box of $\Sp(2)$, see section 3.
+
+\hd{Other forms.} With $\SO(4)\times\SO(2)$ there are nine more currents, 45 in total, and the Coulomb branch is $(2^4,1^2)$ of $\so_{10}$. So $(3,2^2,1^2)$ is a $\Z_2$ quotient of that orbit. With unitary nodes the same quotient is $\U(1)-\U(2)-\U(3)$ with two equal legs $\U(2)[1]$ that are exchanged. I searched for a quiver with connected
+groups (trees of $\SO$ and $\Sp$ nodes with up to three double edges, or with $\U$ nodes and up to two) and found none.
+
+\hd{Literature.} Known in this form and with this group: Table 9 and section 6 of \ct{5}, and eq.~(6.4) of \ct{14}. The unitary form is in Table 11 of \ct{17}.
+
+\orb{$(2^4,1)$}{non-special, $D=8$, $H=1+36t^{2}+621t^{4}+6776t^{6}+\cdots$}{\alt{A&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\nd{2}{\SO(4)}\nd{3}{\SO(4)}\nd{4}{\Sp(1)}\nd{5}{\SO(2)}}\\B&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\nd{0}{\U(1)}\nd{1}{\U(2)}\nd{2}{\U(3)}\nd{3}{\U(2)}\bx{3}{1}}\\C&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\draw (3,0)--(4,0);\nd{0}{\U(1)}\nd{1}{\U(2)}\nd{2}{\U(3)}\nd{3}{\Sp(1)}\nd{4}{\SO(2)}}\\D&\ql{\csB}}}
+\hd{A. Chain.} Here $X^2=0$. Then $X_n$ and the complementary block of size $9-n$ have the same non-zero eigenvalues. So node 8 is absent, and the chain is its own mirror image. Explicitly, $e_4(X_5)={\rm Pf}(X_{6789})^2$ and $e_2(X_7)=(X_{89})^2$, so nodes 5 and 7 are $\SO(4)$ and $\SO(2)$, and the middle edge joins two $\SO(4)$ nodes. \hd{Lattice.} The integer lattice is a choice. Nothing in the quiver forbids half-odd fluxes on all nodes at once. This copy adds $16t^2+432t^4+\dots$ and gives the minimal orbit of $F_4$, of which $(2^4,1)$ is a $\Z_2$ quotient.
+
+\hd{B. Unitary quiver.} This is the affine $F_4$ quiver with its short end node $\U(1)$ turned into a flavour. Again half-odd fluxes, now on $\U(1)$, $\U(2)$ and $\U(3)$, are allowed and left out. With them it gives the minimal orbit of $F_4$.
+
+\hd{C. Mixed quiver.} This is the affine $F_4$ quiver as well, with the decoupled $\U(1)$ removed in another way. Shift the fluxes so that the short $\U(2)$ has fluxes $(a,-a)$. It then becomes $\Sp(1)$, the $\U(1)$ next to it becomes $\SO(2)$, and every term of the monopole formula stays the same. The fluxes of $\Sp(1)$ and $\SO(2)$ are integers, and those of
+$\U(1),\U(2),\U(3)$ are all integer or all half-odd. In the form B this is the part of the lattice, with integer and half-odd fluxes on the long nodes, in which the two fluxes of the short $\U(2)$ have an even sum.
+
+\hd{D. Chern--Simons form.} As for $(4^2,1)$, now with $k=1$. The pair acts as one node $\SO(4)$ without a box, so term by term this is quiver A.
+
+\hd{Literature.} B is known: Fig.~9 of \ct{4}, eq.~(4.11) of \ct{7}, Table 4 and eq.~(4.5) of \ct{9}, where the $\Z_2$ quotient is explained, and Table 11 of \ct{17}. I did not find A, C or D. For the similar orbits $(2^{2k},1^3)$ of $\so_{4k+3}$, \ct{12} says that no orthosymplectic quiver is known, because they are non-special. That the lattice of a quiver without flavours
+is a choice is the subject of \ct{10}.
+
+\orb{$(3,1^6)$}{special, $\rho=(6,1^2)$, $D=7$, $H=1+36t^{2}+539t^{4}+4914t^{6}+\cdots$}{\alt{A&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\draw (5,0)--(6,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\bx{1}{1}\nd{2}{\SO(3)}\nd{3}{\Sp(1)}\nd{4}{\SO(3)}\nd{5}{\Sp(1)}\nd{6}{\SO(3)}\bx{6}{2}}\\B&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\nd{0}{\U(2)}\bx{0}{2}\nd{1}{\U(2)}\nd{2}{\U(2)}\nd{3}{\U(1)}}}}
+\hd{Why.} $X$ has rank 2, so every block has one pair of eigenvalues. Node 2 is $\SO(2)$ because $X_{12}$ is a function. On the others only $e_2(X_n)$ is one, and $\Sp(1)$ and $\SO(3)$ alternate. On node 8, $e_2(X_8)=v_9^2$ with $X^2=vv^{\sf T}$ and $v$ defined up to a sign.
+
+\hd{Other forms.} $\dots-\Sp(1)[1]-\Ort(2)$, with $\rho=(6,2)$. With $\SO(2)$ in place of $\Ort(2)$ there are 45 currents, and the Coulomb branch is the minimal orbit of $\so_{10}$. So $(3,1^6)$ is a $\Z_2$ quotient of that orbit. B follows from the rule in section 3 with $h=(2,0,0,0)$. A third form, $\U(1)-\U(2)[1]-\U(2)-\U(2)$ with an adjoint
+hypermultiplet on the last node, is in \ct{17}.
+
+\hd{Literature.} A is known in the $\Ort(2)$ form, Table 9 of \ct{5}, and the $\SO(3)$ form is drawn in Fig.~8 of \ct{8} for its Higgs branch. B is known: Fig.~9 of \ct{4} and eq.~(4.12) of \ct{7}. The form with the adjoint is eq.~(3.1) of \ct{17}.
+
+\orb{$(2^2,1^5)$}{minimal, non-special, $D=6$, $H=1+36t^{2}+495t^{4}+4004t^{6}+\cdots$}{\alt{A&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\dbl{4}{3}\dbl{4}{5}\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\bx{1}{1}\nd{2}{\SO(3)}\nd{3}{\Sp(1)}\bx{3}{1}\nd{4}{\Sp(1)}\nd{5}{\SO(2)}}\\B&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\nd{0}{\SO(2)}\nd{1}{\Sp(1)}\bx{1}{2}\nd{2}{\Sp(1)}\bx{2}{2}\nd{3}{\Sp(1)}\bx{3}{2}\nd{4}{\Sp(1)}\bx{4}{2}\nd{5}{\SO(2)}}\\C&\ql{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\dbl{2}{3}\nd{0}{\U(1)}\nd{1}{\U(2)}\bx{1}{1}\nd{2}{\U(2)}\nd{3}{\U(1)}}}}
+\hd{Why.} $X$ has rank 2 and $X^2=0$. So all ranks are one, node 8 is absent, and the chain is its own mirror image, with $\SO(2)$ at both ends because $e_2(X_7)=(X_{89})^2$. The four nodes in between have only a Casimir of degree 2. Four such nodes cannot alternate between two $\SO(2)$ nodes, and there are two ways out.
+
+\hd{A. Double edges.} $\Sp(1)$, $\SO(3)$, $\Sp(1)$ alternate, and the last of the four nodes is a long $\Sp(1)$ with flux $T$. If its neighbours have fluxes $m$ and $q$, it contributes, with $N=2T$,
+\[-4|T|+|2T\pm m|+|2T\pm q|=-2|N|+|N\pm m|+|N\pm q| ,\]
+which is what a node $\Sp(1)[2]$ with flux $N$ and ordinary edges contributes. The double edges thus stand in for edges between two nodes of the same type. $T$ runs over $\hf\Z$ and all other fluxes over $\Z$. Both halves are needed and give 18 currents each.
+
+\hd{The double edge as a fold.} If the edge $\Sp(1)\Rightarrow\SO(2)$ is replaced by two $\SO(2)$ nodes with ordinary edges, the Coulomb branch is the minimal orbit of $\so_{10}$ (checked through $t^{20}$, with integer fluxes and with half-odd fluxes on the long $\Sp(1)$ and both $\SO(2)$ together). The double edge identifies the two legs.
+
+\hd{B. Chain.} All four nodes are $\Sp(1)$ with box 2, and three edges join two $\Sp(1)$ nodes. Term by term this is A. If $N_0,\dots,N_5$ are the absolute values of the six fluxes, then $\Delta=\sum_{i=0}^4\max(N_i,N_{i+1})-\sum_{i=1}^4N_i$.
+With $2n-4$ nodes in the middle, A and B in the same way give the minimal orbit of $\so_{2n+1}$ (checked for $n=3,4,5,6$).
+
+\hd{C. Unitary quiver.} This is the affine $B_4$ quiver with one $\U(1)$ at the fork turned into a flavour.
+
+\hd{Literature.} C is known: section 5 of \ct{2}, for one instanton, Fig.~9 of \ct{4} and eq.~(4.7) of \ct{7}. I did not find A or B. Related quivers of another shape are known for other minimal orbits: a star for $\so_7$ in eq.~(2.7) of \ct{11}, which is also a fold, and stars for $\so_{11}$ and $\so_{19}$ in Table 7 of \ct{18}, whose family does not contain $\so_9$.
+
+\orb{$(1^9)$}{zero orbit, special, $\rho=(8)$, $H=1$}{}
+There are no gauge nodes, and the Coulomb branch is a point.
+
+
+\section*{5. Checks, and what is not proved}\sloppy
+\hd{All orders in $t$.} If every flux is cut into unit steps, $\Delta$ is additive, and the monopole formula becomes a finite triangular system of linear equations. Its solution is a rational function with a known bound on the degree, and so is the series of the orbit. I compared the two up to that bound with exact integers, for each quiver of Table 1
+without Chern--Simons levels and for the four $\Ort(2r)$ forms. They are equal, so the series agree to all orders. For the quivers of Table 1 the bound lies between $t^{88}$ and $t^{4142}$.
+
+\hd{The series of the orbits.} With $x=t^2$ the ring of functions on an orbit has $H=N(x)/(1-x)^{2D}$, with $N$ palindromic of degree $D$. It was computed from the Jacobson--Morozov resolution, without using any quiver.
+\begin{center}\small\renewcommand{\arraystretch}{1.08}\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrl@{\hspace{26pt}}lrl@{}}\multicolumn{6}{c}{\textbf{Table 3. Coefficients of $N$ up to the middle.}}\\\toprule
+$\lambda$ & $D$ & $N$ & $\lambda$ & $D$ & $N$\\\midrule
+$(9)$ & 16 & $1,\,4,\,9,\,16,\,24,\,32,\,39,\,44,\,46$ & $(3^{3})$ & 12 & $1,\,12,\,77,\,316,\,882,\,1648,\,2032$\\
+$(7,1^{2})$ & 15 & $1,\,6,\,20,\,50,\,95,\,145,\,189,\,214$ & $(3^{2},1^{3})$ & 11 & $1,\,14,\,104,\,426,\,1072,\,1683$\\
+$(5,3,1)$ & 14 & $1,\,8,\,35,\,112,\,284,\,565,\,856,\,982$ & $(3,2^{2},1^{2})$ & 10 & $1,\,16,\,135,\,680,\,1802,\,2484$\\
+$(5,2^{2})$ & 13 & $1,\,10,\,63,\,291,\,920,\,1925,\,2742$ & $(2^{4},1)$ & 8 & $1,\,20,\,165,\,600,\,924$\\
+$(4^{2},1)$ & 13 & $1,\,10,\,54,\,210,\,606,\,1295,\,1904$ & $(3,1^{6})$ & 7 & $1,\,22,\,126,\,280$\\
+$(5,1^{4})$ & 12 & $1,\,12,\,77,\,268,\,593,\,908,\,1034$ & $(2^{2},1^{5})$ & 6 & $1,\,24,\,129,\,220$\\
+\bottomrule\end{tabular}\end{center}
+For the eight orbits that are in \ct{5} the series printed there are the same.
+
+\hd{Other checks.} A second program that sums the whole lattice and the whole Weyl group agrees through $t^{10}$. For the chains of $\SO$ and $\Sp$ nodes the flux of the first $\SO(2)$ is the $\so_9$ weight along $e_1$, and the series graded by it agrees with the orbit through $t^{10}$.
+
+\hd{Not proved.}
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item Equal Hilbert series do not prove that two spaces are equal.
+\item The picture of section 3 was tested on random matrices and is not a derivation of the monopole formula.
+\item The Chern--Simons quivers use a rule for the pair of nodes with levels that is derived in section 9 of \texttt{monopole\_formula\_lattice.pdf} and checked there numerically for small groups and fluxes.
+\item ``No quiver with double edges found'' for $(4^2,1)$ refers to a search among about 490 million trees. Loops were not searched.
+\end{itemize}
+The scripts and their output are in \texttt{coulomb/code/so9\_all\_orbits}.
+
+\section*{References}
+\begin{list}{}{\setlength{\leftmargin}{22pt}\setlength{\labelwidth}{20pt}\setlength{\labelsep}{4pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{1pt}\small\raggedright}
+\rf{1}{D. Gaiotto, E. Witten, \emph{S-duality of boundary conditions in $\mathcal N=4$ super Yang--Mills theory}}{0807.3720}
+\rf{2}{S. Cremonesi, G. Ferlito, A. Hanany, N. Mekareeya, \emph{Coulomb branch and the moduli space of instantons}}{1408.6835}
+\rf{3}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \emph{$T^\sigma_\rho(G)$ theories and their Hilbert series}}{1410.1548}
+\rf{4}{A. Hanany, R. Kalveks, \emph{Quiver theories for moduli spaces of classical group nilpotent orbits}}{1601.04020}
+\rf{5}{S. Cabrera, A. Hanany, Z. Zhong, \emph{Nilpotent orbits and the Coulomb branch of $T^\sigma(G)$ theories: special orthogonal vs orthogonal gauge group factors}}{1707.06941}
+\rf{6}{A. Hanany, R. Kalveks, \emph{Quiver theories and formulae for nilpotent orbits of exceptional algebras}}{1709.05818}
+\rf{7}{S. Cabrera, A. Hanany, \emph{Quiver subtractions}}{1803.11205}
+\rf{8}{S. Cabrera, A. Hanany, R. Kalveks, \emph{Quiver theories and formulae for Slodowy slices of classical algebras}}{1807.02521}
+\rf{9}{A. Hanany, A. Zajac, \emph{Ungauging schemes and Coulomb branches of non-simply laced quiver theories}}{2002.05716}
+\rf{10}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Magnetic lattices for orthosymplectic quivers}}{2007.04667}
+\rf{11}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Folding orthosymplectic quivers}}{2107.00754}
+\rf{12}{M. Sperling, Z. Zhong, \emph{Balanced B and D-type orthosymplectic quivers. Magnetic quivers for product theories}}{2111.00026}
+\rf{13}{S. Bennett, A. Hanany, G. Kumaran, \emph{Orthosymplectic quotient quiver subtraction}}{2409.15419}
+\rf{14}{S. Bennett, A. Hanany, \emph{O/SO gauge groups, BC quivers and O3 planes}}{2503.05443}
+\rf{15}{W. Harding, N. Mekareeya, Z. Zhong, \emph{Orthosymplectic quivers: indices, Hilbert series, and generalised symmetries}}{2505.03875}
+\rf{16}{F. Marino, S. Moura Soys\"uren, M. Sperling, \emph{Orthosymplectic Chern--Simons matter theories: global forms, dualities, and vacua}}{2509.11733}
+\rf{17}{S. Bennett, A. Hanany, R. Kalveks, \emph{Quiver maps, nilpotent orbits and special pieces of nilcones}}{2603.22433}
+\rf{18}{M. Akhond, S. Bennett, A. Hanany, \emph{$\mathrm{Spin}(N)$ magnetic quivers}}{2608.11482}
+\end{list}
+\end{document}
