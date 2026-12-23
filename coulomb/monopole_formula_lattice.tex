@@ -3,6 +3,7 @@
 \usepackage{lmodern}
 \usepackage[hmargin=1.8cm,top=1.4cm,bottom=1.6cm]{geometry}
 \usepackage{amsmath,amssymb,booktabs,tikz,array,needspace,hyperref}
+\allowdisplaybreaks
 \usetikzlibrary{decorations.markings,decorations.pathmorphing,arrows}
 \newcommand{\Z}{\mathbb{Z}}\newcommand{\hf}{\tfrac12}
 \newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
@@ -45,6 +46,7 @@ it is used in rows 3, 4 and 6 of the companion note and nowhere else.
 \item The lattice rules are tested sector by sector (section 4). In nine quivers, every assignment of $\Z$ or $\Z+\hf$ to
 the nodes was summed. Every sector that breaks a rule contains odd powers of $t$, and the sectors that obey the rules do not. Integrality of $2\Delta$ does not select the lattice: $2\Delta$ is an integer in all of them.
 \item The rules are compared with the lattice of arXiv:2107.00754. They contain its eq.~(2.4) and go beyond it in two ways.
+\item \textbf{New on 23 December.} Section 9 derives the rule for the pairs of nodes with a Chern--Simons level (companion note, section 2b) from the superconformal index, for all ranks that occur there, and works it out for $(2^2,1)$ and $(4^2,1)$.
 \item Examples 5 and 6 are two quivers for the orbit $(2^4,1)$ of $\so_9$. Both have further copies of the lattice that obey the rules and are left out. With them both give $\OF$. The parts left out
 agree term by term through $t^{16}$.
 \end{itemize}
@@ -127,7 +129,7 @@ double $u_3(x)\Rightarrow c_1(\sigma)$ & $\sum_i\pmabs{2x_i}{\sigma}$ & only in 
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item \textbf{Normal edge.} Between an orthogonal and a symplectic node it is a half-hypermultiplet in $W_X\otimes W_Y$, and $E_1=\hf\sum|\rho(m,n)|$ over its weights $\rho$.
 Between two nodes of the same type $W_X\otimes W_Y$ is a real representation, which has no half-hypermultiplet. The formula is used all the same. Such an edge is a rule for $\Delta$, as the double edge is, and has no Lagrangian. The
-exception is $d_k-d_1$, a hypermultiplet of charge 1. In 17 chains the edge stands for an ordinary edge to a pair of nodes with a Chern--Simons level (companion note, section 2b).
+exception is $d_k-d_1$, a hypermultiplet of charge 1. In 17 chains the edge stands for an ordinary edge to a pair of nodes with a Chern--Simons level (section 9).
 \item \textbf{Double edge.} Only the edge term changes: the long weights are doubled. $V$ and $P$ of both nodes stay as in
 section 2. The arrow points from the long node to the short node. This is what folding two identical legs gives
 (arXiv:2107.00754): two legs with the same flux $\nu$, attached to a node with flux $m$, contribute
@@ -162,7 +164,7 @@ allowed sectors, apart from the two extra choices of rule 6.
 summed. The companion note lists this quiver by quiver in its section 4. There are three cases.
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item All allowed sectors: rows 1 to 8 and 10 to 12 of the companion note.
-\item The integer sector alone: every chain of its section 2, the quivers of its section 2b, its row 13 and the product family of its section 6. The chains also have an allowed half-odd sector, which is left out. For the 80 chains with a box it would be a
+\item The integer sector alone: every chain of its section 2, the quivers of its section 2b (section 9 below), its row 13 and the product family of its section 6. The chains also have an allowed half-odd sector, which is left out. For the 80 chains with a box it would be a
 modification in the sense of rule 5; for the ten without a box it would not.
 \item Two of four: row 9, which is Example 6. The two extra choices of rule 6 are left out.
 \end{itemize}
@@ -380,4 +382,44 @@ brute force. The second uses \texttt{ospdp.py} and also repeats the $\so_{11}$ q
 \texttt{second\_program.py} (the sum over the whole lattice and the whole Weyl group, without chambers and without the tables of section 2) and \texttt{flux\_by\_flux.py} (the series at fixed flux of the first $d_1$).
 \end{itemize}
 \textbf{Not checked here:} the orders quoted for the other quivers of the companion note, and the reference series, which are from \texttt{refs.py} (Weyl dimension formula) and from the companion note.}
+\section*{9. Two nodes with a Chern--Simons level}
+Each quiver of section 2b of the companion note contains one pair $(c_r)_k\sim(d_R)_{-2k}$ with $k\ge1$: $\Sp(r)$ at level $k$ and $\SO(2R)$ at level $-2k$, or both signs reversed, joined by a twisted half-hypermultiplet in the bifundamental.
+Ordinary half-hypermultiplets join the two nodes to the rest of the quiver, where all levels are 0.
+
+\textbf{Rule.} The two nodes have the same flux $m\in\Z^s$, $s=\min(r,R)$. The other $|r-R|$ fluxes of the larger node are zero. The pair adds to $2\Delta$
+\[\hf V_{c_r}(m)+\hf V_{d_R}(m)+2k\,A(m)=-2\sum_{i<j}\pmabs{m_i}{m_j}+\big(2k-2-2|r-R|\big)A(m) .\]
+It has one chamber and one factor $P$, those of $d_R$ if $R\le r$ and those of $c_r$ if $R>r$. The edges to the neighbours are the normal edges of section 3, zeros included.
+So the pair acts as one node, $d_R$ with $2k-2-2|r-R|$ half-hypers if $R\le r$, or $c_r$ with $2k+2-2|r-R|$ if $R>r$, and the neighbour of the larger node gets $2|r-R|$ more. This turns a quiver of section 2b into a chain of section 2.
+
+\textbf{Derivation.} The superconformal index counts states with $\Delta=R_H+R_C+j_3$ by $h^{\Delta-R_C}\,c^{\Delta-R_H}$. The operators of this branch have $\Delta=R_C$, so their series is the limit $h\to0$ with $c=t^2$ (arXiv:1403.6107). For a quiver without levels the limit is the formula of section 1.
+Take it now with independent integer fluxes $m$ of $c_r$ and $n$ of $d_R$. Call twice the power of $h$ the \emph{cost}. Only cost 0 survives.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Bare monopole.} A node with a level has no massless adjoint chiral multiplet. Its vector multiplet therefore gives $\hf V$ to the power of $t$ and $\hf V$ to the cost. With the twisted half-hypermultiplet the cost is
+\[\hf V_{c_r}(m)+\hf V_{d_R}(n)+\sum_{i,j}\pmabs{m_i}{n_j}=\int_0^\infty\!\big(F^2-aF\big)\,dx,\qquad a=2(r-R)+1 ,\]
+where $F(x)$ is the number of $i$ with $|m_i|>x$ minus the number of $j$ with $|n_j|>x$. It can be negative. The nodes of level 0 and the ordinary half-hypermultiplets have cost 0.
+\item \emph{Charges.} The levels give the bare monopole the charges $2km_i$ and $-2kn_j$ under the Cartan $\U(1)$s, and the modes of the fields have to cancel them. A mode of the twisted field with weight $w=\pm m_i\pm n_j$ costs at least $|w|$, a W-boson with root $\alpha$ costs $|\alpha|$, and a mode of
+an ordinary half-hypermultiplet costs at least 1. Let $\varphi(x)=x$ for $|x|\le1$ and $\varphi(x)=\pm1$ for $\pm x\ge1$. Then $\varphi$ is odd, $|\varphi|\le1$ and $|\varphi(x)-\varphi(y)|\le|x-y|$. So a mode with charges $q_i$, $q'_j$ costs at least $|\sum_iq_i\,\varphi(m_i)+\sum_jq'_j\,\varphi(n_j)|$,
+and all modes together cost at least
+\[2k\,\Big|\sum_im_i\varphi(m_i)-\sum_jn_j\varphi(n_j)\Big|=2k\,|A(m)-A(n)|=2k\,\Big|\int F\,dx\Big| ,\]
+because $x\,\varphi(x)=|x|$ for every integer $x$.
+\item \emph{Sum.} The total cost is at least $\int F^2dx+(2k-|a|)\,\big|\int F\,dx\big|$. \textbf{If $|2(r-R)+1|\le2k$, it is positive unless $F=0$}, that is, unless $m$ and $n$ agree up to signs and zeros. In the quivers used, $|a|=1$ for $r=R$ and for $R=r+1$; the one case with $r=R+1$, $(6^2,3)$ of $\so_{15}$, has $|a|=3$ and $2k=6$.
+\item \emph{Equal fluxes.} Only the massless twisted fields are left. A block of $j$ equal fluxes $v\ne0$ has the group $\U(j)\times\U(j)$ and two $j\times j$ matrices $A$, $B$. The polynomials with the charge that is needed are $(\det A)^{2kv}$ times a polynomial in $\mathrm{Tr}(AB)^l$, $l=1,\dots,j$. They give $t^{2kvj}\prod_{l\le j}(1-t^{2l})^{-1}$.
+A block of zeros has the group $\Sp(r_0)\times\SO(2R_0)$ and a $2r_0\times2R_0$ matrix $X$. If $R_0\le r_0$, the invariants of $\Sp(r_0)$ are the entries of $X^TJX$, an arbitrary antisymmetric matrix, and the Casimirs of $\SO(2R_0)$ remain. If $R_0>r_0$, the invariants of $\SO(2R_0)$ are the entries of $XX^T$, an arbitrary symmetric matrix, and the Casimirs of $\Sp(r_0)$ remain.
+\end{itemize}
+This is the rule, for all ranks with $|2(r-R)+1|\le2k$.
+
+\textbf{Lattice.} All fluxes are integers: the full lattice of the product of the groups drawn, not modified. There is no box, so all fluxes together could also be half-odd, which means dividing the gauge group by the $\Z_2$ that acts trivially. This copy is left out. If $r=R$, as in 10 of the 17 quivers, the rule holds for it as well, and it adds spinors of $\so_N$. In the other 7 quivers ($R=r+1$, or $r=R+1$ with $k=3$) the same estimate, with $x\,\varphi(x)=\tfrac14$ at $|x|=\hf$, gives it a positive cost everywhere, so it adds nothing to this branch.
+
+\textbf{The smallest case,} $(2^2,1)$ of $\so_5$, is $d_1(a)-(c_1)_1\sim(d_1)_{-2}$ with one common flux $m$. Here $2\Delta=\pmabs am=2\max(|a|,|m|)$ and $P=(1-t^2)^{-2}$. There are $8j$ points $(a,m)\in\Z^2$ with maximum $j\ge1$, so to all orders
+\[H=\frac{1}{(1-t^2)^2}\Big(1+\sum_{j\ge1}8j\,t^{2j}\Big)=\frac{1+6t^2+t^4}{(1-t^2)^4} ,\]
+the series of $\mathbb C^4/\Z_2$, which is this orbit closure. The copy left out, $(a,m)\in(\Z+\hf)^2$, gives $4t(1+t^2)/(1-t^2)^4$. Both together give $1/(1-t)^4$, which is $\mathbb C^4$.
+
+\Needspace{9\baselineskip}\textbf{$(4^2,1)$ of $\so_9$} is $d_1(a)-c_1(n)-d_2(p)-c_2(q)-d_3(x)-(c_3)_2\sim(d_3)_{-4}-c_1(n')$ with the common flux $m=(m_1,m_2,m_3)$ of the pair:
+\begin{align*}
+2\Delta={}&\pmabs na-4|n|+\sum_i\pmabs n{p_i}-2\pmabs{p_1}{p_2}+\sum_{i,j}\pmabs{p_i}{q_j}-2\pmabs{q_1}{q_2}-4\sum_j|q_j|+\sum_{j,k}\pmabs{q_j}{x_k}\\
+&-2\sum_{k<l}\pmabs{x_k}{x_l}+\sum_{k,l}\pmabs{x_k}{m_l}+\underbrace{2\sum_l|m_l|-2\sum_{k<l}\pmabs{m_k}{m_l}}_{\text{the pair, }k=2}+\sum_l\pmabs{m_l}{n'}-4|n'| .
+\end{align*}
+All 13 fluxes are integers, and the pair has the chamber and the factor $P$ of $d_3$. The series, $1+36t^2+665t^4+8400t^6+\dots$, is that of the orbit through $t^{20}$. With the half-odd copy the coefficient of $t^4$ would be $681=665+16$.
+
+{\small\textbf{Check} (\texttt{chern\_simons/pair\_integral.py}): the gauge integral with all massive modes, for all small fluxes and twelve choices of $(r,R,k)$ within the bound (nine for half-odd fluxes), agrees with the rule. For $\Sp(2)_1\sim\SO(2)_{-2}$, where $3>2$, the rule fails, as it should.\par}
 \end{document}

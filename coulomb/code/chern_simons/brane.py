@@ -1,10 +1,9 @@
 """2n NS5 branes and one (1,2k) fivebrane on an O3 plane: T[Sp(n)] with Sp(n) gauged at level k.
 Moving the (1,2k) brane to the left past NS5 branes gives equivalent quivers; the one used is the one whose ranks on the two sides of the
 (1,2k) brane are closest.  Its Coulomb branch is compared with the largest orbit of so(2n+1) whose Jordan blocks are all at most 2k.
-usage:  python3 brane.py 5 5      n up to 5, through t^10"""
+Every n from 2 to 9 and every k from 1 to n:  through t^10 for n <= 5, through t^8 above.  About a minute with 4 processes."""
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.join(HERE, '..', 'nonspecial_orbits')]
-import time
 from fractions import Fraction as Fr
 from csm_quiver import *
 from jm import hseries
@@ -47,13 +46,11 @@ def largest(N,p):
         for x in range(min(mx,rem),0,-1): rec(rem-x,x,cur+[x])
     rec(N,p,[]); return best
 def special(l): return all(sum(1 for y in l if y%2 and y<e)%2==0 for e in set(l) if e%2==0)
+def job(a):
+    n,k=a; K=5 if n<=5 else 4; lam=largest(2*n+1,2*k); q=pick(n,k); ok=hilbert(q,K)==list(hseries('so',lam,K))
+    return ok,'so(%d) k=%d %-20s %-11s %s t^%d   %s'%(2*n+1,k,','.join(map(str,lam)),'special' if special(lam) else 'NON-SPECIAL','agrees through' if ok else 'DIFFERS before',2*K,text(q))
 if __name__=='__main__':
-    nmax=int(sys.argv[1]); K0=int(sys.argv[2])
-    for n in range(int(sys.argv[3]) if len(sys.argv)>3 else 2,nmax+1):
-        for k in range(1,n+1):
-            lam=largest(2*n+1,2*k);
-            q=pick(n,k); K=K0 if n<=5 else K0-1
-            t=time.time()
-            try: h=hilbert(q,K); e=list(hseries('so',lam,K)); i=next((i for i in range(K+1) if h[i]!=e[i]),None); msg='ok to t^%d'%(2*K) if i is None else 'differs at t^%d: %s vs %s'%(2*i,h[:4],e[:4])
-            except AssertionError as ex: msg='bad: %s'%(ex,)
-            print('so(%d) k=%d %-22s %-11s %s   %s (%.0fs)'%(2*n+1,k,','.join(map(str,lam)),'special' if special(lam) else 'NON-SPECIAL',msg,text(q),time.time()-t),flush=True)
+    from multiprocessing import Pool
+    with Pool(4) as p: res=p.map(job,[(n,k) for n in range(2,10) for k in range(1,n+1)],chunksize=1)
+    for ok,line in res: print(line)
+    print('%d of %d agree'%(sum(ok for ok,_ in res),len(res)))

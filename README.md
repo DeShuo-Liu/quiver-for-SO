@@ -5,7 +5,7 @@ they quote.
 
 ## New on 23 December
 
-All of this is in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf).
+The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf).
 
 - **(4,4,1) of so(9)** has a Lagrangian with Chern-Simons levels (section 2b):
 
@@ -15,6 +15,10 @@ All of this is in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summar
   are the levels. It agrees with the exact series of the orbit through t^20. All fluxes are integers.
 - The same construction gives **16 of the 90 non-special orbits up to so(17)**, among them (2^6,1), (2^6,1^3) and
   (2^8,1), and also (2^8,1^3) of so(19). All agree through t^12 (table in section 2b).
+- **The general pattern:** T[Sp(n)] with its Sp(n) symmetry gauged at level k gives the largest orbit of so(2n+1)
+  whose parts are all at most 2k. Checked for all n from 2 to 9 and k up to n, through t^8 at least.
+- The rule for two nodes with a level is derived in section 9 of
+  [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf).
 - **Unitary quivers with one double edge** for (2^{2k},1^{N-4k}), N odd: row 13 of section 3. For example
   `u1 - u2 - u3 - u4 - u5 => u3[1]` for (2^6,1). This is a standard type of quiver, not claimed as new.
 - **Correction:** section 7 said before that no quiver with a double edge was known for these orbits. That was wrong.
@@ -22,7 +26,7 @@ All of this is in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summar
 | Note | Pages | Contents |
 |---|---|---|
 | [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf) | 6 | *New Coulomb quivers with ordinary and non-simply laced edges: what works.* Section 2: a chain with ordinary edges for every non-special orbit of so(N), checked for all 90 of them from so(5) to so(17). Section 2b: Lagrangians with Chern-Simons levels for 16 of them. Section 3: thirteen rows of quivers, all but one with a non-simply laced edge. Section 4: the magnetic lattice of every quiver, and where it differs from the standard one. Section 6: a family whose Coulomb branch is a product of two orbit closures. Section 7: what was not found. |
-| [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 7 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. |
+| [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 8 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. |
 
 The LaTeX source of each note is next to its PDF. The list of all 90 chains is
 [`coulomb/code/nonspecial_orbits/all_90_quivers.txt`](coulomb/code/nonspecial_orbits/all_90_quivers.txt).
