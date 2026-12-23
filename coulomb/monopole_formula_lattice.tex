@@ -11,7 +11,7 @@
 \newcommand{\Oh}[2]{\overline{\mathcal O}_{(#1)}(\so_{#2})}
 \newcommand{\OF}{\overline{\mathcal O}_{\min}(\mathfrak f_4)}
 \newcommand{\pmabs}[2]{|#1\pm#2|}
-\tikzset{q/.style={circle,draw,inner sep=0pt,minimum size=5.2pt},lb/.style={font=\scriptsize,inner sep=1.8pt},
+\tikzset{q/.style={circle,draw,inner sep=0pt,minimum size=5.2pt},tw/.style={densely dashed},lb/.style={font=\scriptsize,inner sep=1.8pt},
  fl/.style={rectangle,draw,inner sep=0pt,minimum size=5.5pt},
  nsl/.style={double,double distance=1.7pt,postaction={decorate,decoration={markings,mark=at position 0.66 with {\arrow[scale=0.9]{angle 60}}}}},
  rd/.style={decorate,decoration={snake,amplitude=0.9pt,segment length=3.6pt}}}
@@ -46,7 +46,8 @@ it is used in rows 3, 4 and 6 of the companion note and nowhere else.
 \item The lattice rules are tested sector by sector (section 4). In nine quivers, every assignment of $\Z$ or $\Z+\hf$ to
 the nodes was summed. Every sector that breaks a rule contains odd powers of $t$, and the sectors that obey the rules do not. Integrality of $2\Delta$ does not select the lattice: $2\Delta$ is an integer in all of them.
 \item The rules are compared with the lattice of arXiv:2107.00754. They contain its eq.~(2.4) and go beyond it in two ways.
-\item \textbf{New on 23 December.} Section 9 derives the rule for the pairs of nodes with a Chern--Simons level (companion note, section 2b) from the superconformal index, for all ranks that occur there, and works it out for $(2^2,1)$ and $(4^2,1)$.
+\item \textbf{New on 23 December.} Section 9 derives the rule for the pairs of nodes with a Chern--Simons level (companion note, section 2b) from the superconformal index, for all ranks that occur there, and works it out for $(2^2,1)$ and $(4^2,1)$. Section 10 writes the Lagrangian of $(4^2,1)$ and shows how its
+supersymmetry grows from $\mathcal N=3$ to $\mathcal N=4$. Section 11 says what the Coulomb branch is in such a theory and lists every term of the monopole formula that changes.
 \item Examples 5 and 6 are two quivers for the orbit $(2^4,1)$ of $\so_9$. Both have further copies of the lattice that obey the rules and are left out. With them both give $\OF$. The parts left out
 agree term by term through $t^{16}$.
 \end{itemize}
@@ -384,7 +385,7 @@ brute force. The second uses \texttt{ospdp.py} and also repeats the $\so_{11}$ q
 \textbf{Not checked here:} the orders quoted for the other quivers of the companion note, and the reference series, which are from \texttt{refs.py} (Weyl dimension formula) and from the companion note.}
 \section*{9. Two nodes with a Chern--Simons level}
 Each quiver of section 2b of the companion note contains one pair $(c_r)_k\sim(d_R)_{-2k}$ with $k\ge1$: $\Sp(r)$ at level $k$ and $\SO(2R)$ at level $-2k$, or both signs reversed, joined by a twisted half-hypermultiplet in the bifundamental.
-Ordinary half-hypermultiplets join the two nodes to the rest of the quiver, where all levels are 0.
+Ordinary half-hypermultiplets join the two nodes to the rest of the quiver, where all levels are 0. The Lagrangian is in section 10, the definition of the branch in section 11.
 
 \textbf{Rule.} The two nodes have the same flux $m\in\Z^s$, $s=\min(r,R)$. The other $|r-R|$ fluxes of the larger node are zero. The pair adds to $2\Delta$
 \[\hf V_{c_r}(m)+\hf V_{d_R}(m)+2k\,A(m)=-2\sum_{i<j}\pmabs{m_i}{m_j}+\big(2k-2-2|r-R|\big)A(m) .\]
@@ -398,17 +399,17 @@ Take it now with independent integer fluxes $m$ of $c_r$ and $n$ of $d_R$. Call 
 \[\hf V_{c_r}(m)+\hf V_{d_R}(n)+\sum_{i,j}\pmabs{m_i}{n_j}=\int_0^\infty\!\big(F^2-aF\big)\,dx,\qquad a=2(r-R)+1 ,\]
 where $F(x)$ is the number of $i$ with $|m_i|>x$ minus the number of $j$ with $|n_j|>x$. It can be negative. The nodes of level 0 and the ordinary half-hypermultiplets have cost 0.
 \item \emph{Charges.} The levels give the bare monopole the charges $2km_i$ and $-2kn_j$ under the Cartan $\U(1)$s, and the modes of the fields have to cancel them. A mode of the twisted field with weight $w=\pm m_i\pm n_j$ costs at least $|w|$, a W-boson with root $\alpha$ costs $|\alpha|$, and a mode of
-an ordinary half-hypermultiplet costs at least 1. Let $\varphi(x)=x$ for $|x|\le1$ and $\varphi(x)=\pm1$ for $\pm x\ge1$. Then $\varphi$ is odd, $|\varphi|\le1$ and $|\varphi(x)-\varphi(y)|\le|x-y|$. So a mode with charges $q_i$, $q'_j$ costs at least $|\sum_iq_i\,\varphi(m_i)+\sum_jq'_j\,\varphi(n_j)|$,
+an ordinary half-hypermultiplet costs at least 1. Let $\eta(x)=x$ for $|x|\le1$ and $\eta(x)=\pm1$ for $\pm x\ge1$. Then $\eta$ is odd, $|\eta|\le1$ and $|\eta(x)-\eta(y)|\le|x-y|$. So a mode with charges $q_i$, $q'_j$ costs at least $|\sum_iq_i\,\eta(m_i)+\sum_jq'_j\,\eta(n_j)|$,
 and all modes together cost at least
-\[2k\,\Big|\sum_im_i\varphi(m_i)-\sum_jn_j\varphi(n_j)\Big|=2k\,|A(m)-A(n)|=2k\,\Big|\int F\,dx\Big| ,\]
-because $x\,\varphi(x)=|x|$ for every integer $x$.
+\[2k\,\Big|\sum_im_i\eta(m_i)-\sum_jn_j\eta(n_j)\Big|=2k\,|A(m)-A(n)|=2k\,\Big|\int F\,dx\Big| ,\]
+because $x\,\eta(x)=|x|$ for every integer $x$.
 \item \emph{Sum.} The total cost is at least $\int F^2dx+(2k-|a|)\,\big|\int F\,dx\big|$. \textbf{If $|2(r-R)+1|\le2k$, it is positive unless $F=0$}, that is, unless $m$ and $n$ agree up to signs and zeros. In the quivers used, $|a|=1$ for $r=R$ and for $R=r+1$; the one case with $r=R+1$, $(6^2,3)$ of $\so_{15}$, has $|a|=3$ and $2k=6$.
 \item \emph{Equal fluxes.} Only the massless twisted fields are left. A block of $j$ equal fluxes $v\ne0$ has the group $\U(j)\times\U(j)$ and two $j\times j$ matrices $A$, $B$. The polynomials with the charge that is needed are $(\det A)^{2kv}$ times a polynomial in $\mathrm{Tr}(AB)^l$, $l=1,\dots,j$. They give $t^{2kvj}\prod_{l\le j}(1-t^{2l})^{-1}$.
-A block of zeros has the group $\Sp(r_0)\times\SO(2R_0)$ and a $2r_0\times2R_0$ matrix $X$. If $R_0\le r_0$, the invariants of $\Sp(r_0)$ are the entries of $X^TJX$, an arbitrary antisymmetric matrix, and the Casimirs of $\SO(2R_0)$ remain. If $R_0>r_0$, the invariants of $\SO(2R_0)$ are the entries of $XX^T$, an arbitrary symmetric matrix, and the Casimirs of $\Sp(r_0)$ remain.
+A block of zeros has the group $\Sp(r_0)\times\SO(2R_0)$ and a $2R_0\times2r_0$ matrix $T_0$. If $R_0\le r_0$, the invariants of $\Sp(r_0)$ are the entries of $T_0JT_0^T$, an arbitrary antisymmetric matrix, and the Casimirs of $\SO(2R_0)$ remain. If $R_0>r_0$, the invariants of $\SO(2R_0)$ are the entries of $T_0^TT_0$, an arbitrary symmetric matrix, and the Casimirs of $\Sp(r_0)$ remain.
 \end{itemize}
 This is the rule, for all ranks with $|2(r-R)+1|\le2k$.
 
-\textbf{Lattice.} All fluxes are integers: the full lattice of the product of the groups drawn, not modified. There is no box, so all fluxes together could also be half-odd, which means dividing the gauge group by the $\Z_2$ that acts trivially. This copy is left out. If $r=R$, as in 10 of the 17 quivers, the rule holds for it as well, and it adds spinors of $\so_N$. In the other 7 quivers ($R=r+1$, or $r=R+1$ with $k=3$) the same estimate, with $x\,\varphi(x)=\tfrac14$ at $|x|=\hf$, gives it a positive cost everywhere, so it adds nothing to this branch.
+\textbf{Lattice.} All fluxes are integers: the full lattice of the product of the groups drawn, not modified. There is no box, so all fluxes together could also be half-odd, which means dividing the gauge group by the $\Z_2$ that acts trivially. This copy is left out. If $r=R$, as in 10 of the 17 quivers, the rule holds for it as well, and it adds spinors of $\so_N$. In the other 7 quivers ($R=r+1$, or $r=R+1$ with $k=3$) the same estimate, with $x\,\eta(x)=\tfrac14$ at $|x|=\hf$, gives it a positive cost everywhere, so it adds nothing to this branch.
 
 \textbf{The smallest case,} $(2^2,1)$ of $\so_5$, is $d_1(a)-(c_1)_1\sim(d_1)_{-2}$ with one common flux $m$. Here $2\Delta=\pmabs am=2\max(|a|,|m|)$ and $P=(1-t^2)^{-2}$. There are $8j$ points $(a,m)\in\Z^2$ with maximum $j\ge1$, so to all orders
 \[H=\frac{1}{(1-t^2)^2}\Big(1+\sum_{j\ge1}8j\,t^{2j}\Big)=\frac{1+6t^2+t^4}{(1-t^2)^4} ,\]
@@ -422,4 +423,96 @@ the series of $\mathbb C^4/\Z_2$, which is this orbit closure. The copy left out
 All 13 fluxes are integers, and the pair has the chamber and the factor $P$ of $d_3$. The series, $1+36t^2+665t^4+8400t^6+\dots$, is that of the orbit through $t^{20}$. With the half-odd copy the coefficient of $t^4$ would be $681=665+16$.
 
 {\small\textbf{Check} (\texttt{chern\_simons/pair\_integral.py}): the gauge integral with all massive modes, for all small fluxes and twelve choices of $(r,R,k)$ within the bound (nine for half-odd fluxes), agrees with the rule. For $\Sp(2)_1\sim\SO(2)_{-2}$, where $3>2$, the rule fails, as it should.\par}
+\section*{10. The Lagrangian of $(4^2,1)$ and its $\mathcal N=4$ supersymmetry}
+The quiver of section 9, with a name for the field on each edge and for the adjoint field of each node:
+\begin{center}\begin{tikzpicture}[baseline=-2.5pt,x=1.95cm,y=0.8cm]
+\gx{a0}{0,0}{\SO(2)}{\varphi_1}\gx{a1}{1,0}{\Sp(1)}{\varphi_2}\gx{a2}{2,0}{\SO(4)}{\varphi_3}\gx{a3}{3,0}{\Sp(2)}{\varphi_4}\gx{a4}{4,0}{\SO(6)}{\varphi_5}
+\gx{a5}{5,0}{\Sp(3)_k}{\Phi}\gx{a6}{6,0}{\SO(6)'_{-2k}}{\Phi'}\gx{a7}{7,0}{\Sp(1)'}{\varphi_6}
+\foreach \x/\y/\n in {0/1/X_1,1/2/X_2,2/3/X_3,3/4/X_4,4/5/X_5,6/7/Y} \draw (a\x)--node[lb,above]{$\n$}(a\y);
+\draw[tw] (a5)--node[lb,above]{$T$}(a6);
+\end{tikzpicture}\end{center}
+Here $k=2$, but the formulas hold for all $k$, and the same steps work for the other quivers of section 2b of the companion note.
+
+\textbf{Fields.} In $\mathcal N=2$ language an edge between $\SO(2R)$ and $\Sp(r)$ is a $2R\times2r$ matrix $Z$ of chiral multiplets with $Z\to OZg^{-1}$. With $J$ the invariant form of $\Sp(r)$, its moment maps are $M_Z=ZJZ^T\in\so(2R)$ and $N_Z=JZ^TZ\in\mathfrak{sp}(r)$.
+They obey two identities, which do all the work below:
+\[\mathrm{tr}\,M_Z^2=\mathrm{tr}\,N_Z^2,\qquad M_Z\,Z=Z\,N_Z .\]
+Each node has a vector multiplet $(A,\sigma,\dots)$ and one adjoint chiral multiplet. I write $M_i,N_i$ for the moment maps of $X_i$.
+
+\textbf{Lagrangian.} With $Z$ running over $X_1,\dots,X_5,T,Y$, with $A$, $A'$ the gauge fields of the two nodes with a level, and $\mathrm{CS}(A)=\mathrm{tr}\big(A\,dA+\tfrac23A^3-\bar\lambda\lambda+2D\sigma\big)$, the trace being that of $6\times6$ matrices, and with $e^V$ for the action of the two groups at the ends of $Z$,
+\[\mathcal L=\frac k{4\pi}\big[\mathrm{CS}(A)-\mathrm{CS}(A')\big]+\sum_{a=1}^{6}\frac1{g_a^2}\,\mathcal L_{\rm YM}[A_a,\varphi_a]+\int\!d^4\theta\,\sum_Z\mathrm{tr}\,Z^\dagger e^{V}Z+\Big(\int\!d^2\theta\,W+\text{h.c.}\Big),\]
+\begin{align*}
+W={}&\hf\,\mathrm{tr}\,\varphi_1M_1+\hf\,\mathrm{tr}\,\varphi_2(N_1+N_2)+\hf\,\mathrm{tr}\,\varphi_3(M_2+M_3)+\hf\,\mathrm{tr}\,\varphi_4(N_3+N_4)+\hf\,\mathrm{tr}\,\varphi_5(M_4+M_5)+\hf\,\mathrm{tr}\,\varphi_6N_Y\\
+&+\hf\,\mathrm{tr}\,\Phi\,(N_5+N_T)-\frac k{8\pi}\,\mathrm{tr}\,\Phi^2+\hf\,\mathrm{tr}\,\Phi'(M_T+M_Y)+\frac k{8\pi}\,\mathrm{tr}\,\Phi'^2 .
+\end{align*}
+Level $K$ of $\SO(6)'$ means $\frac K{8\pi}\mathrm{CS}(A')$, so $-\frac k{4\pi}$ is level $-2k$. The terms $\mathrm{tr}\,\Phi^2$ and $\mathrm{tr}\,\Phi'^2$ are the superpartners of the Chern--Simons terms. With the coefficient $k/8\pi$ (as in arXiv:0806.1218) the theory has $\mathcal N=3$ supersymmetry for all $k$ and $g_a$.
+
+\textbf{How the twisted half-hypermultiplet couples.} It couples as every other edge does: through the gauge fields in $e^V$ and through $\hf\mathrm{tr}(\Phi N_T+\Phi'M_T)$. ``Twisted'' only says how the R-symmetry $\mathrm{SU}(2)_H\times\mathrm{SU}(2)_C$ of $\mathcal N=4$ acts on it:
+\begin{center}\small\begin{tabular}{@{}lccc@{}}\toprule
+ & scalars & fermions & $(R_H,R_C)$ of the chiral field\\\midrule
+$X_1,\dots,X_5,\ Y$ & $(\mathbf2,\mathbf1)$ & $(\mathbf1,\mathbf2)$ & $(\hf,0)$\\
+$T$ & $(\mathbf1,\mathbf2)$ & $(\mathbf2,\mathbf1)$ & $(0,\hf)$\\
+$(\sigma_a,\varphi_a)$ of a node of level 0 & $(\mathbf1,\mathbf3)$ & $(\mathbf2,\mathbf2)$ & $(0,1)$\\\bottomrule
+\end{tabular}\end{center}
+$\mathcal N=3$ supersymmetry contains only the diagonal $\mathrm{SU}(2)$, which does not tell $T$ from an $X_i$. The difference appears with the $\mathcal N=4$ symmetry, which exists for this assignment and not for $T$ in the first line.
+
+\Needspace{6\baselineskip}\textbf{From $\mathcal N=3$ to $\mathcal N=4$.} $\mathcal N=4$ requires every term of $W$ to have $R_H=1$ and $R_C=1$.
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item \emph{Remove $\Phi$ and $\Phi'$.} Their equations give $\Phi=\frac{2\pi}k(N_5+N_T)$ and $\Phi'=-\frac{2\pi}k(M_T+M_Y)$, so
+\[W=\hf\sum_{a=1}^6\mathrm{tr}\,\varphi_a\mu_a+\frac\pi{2k}\Big[\mathrm{tr}\,(N_5+N_T)^2-\mathrm{tr}\,(M_T+M_Y)^2\Big],\qquad\mu_1=M_1,\ \mu_2=N_1+N_2,\ \dots,\ \mu_6=N_Y .\]
+The terms $\mathrm{tr}\,\varphi_a\mu_a$, $\mathrm{tr}\,N_5N_T$ and $\mathrm{tr}\,M_TM_Y$ have $(R_H,R_C)=(1,1)$. The other four do not: $\mathrm{tr}\,N_T^2$ and $\mathrm{tr}\,M_T^2$ have $(0,2)$, $\mathrm{tr}\,N_5^2$ and $\mathrm{tr}\,M_Y^2$ have $(2,0)$.
+\item \emph{The two terms with $T^4$ cancel,} because $\mathrm{tr}\,N_T^2=\mathrm{tr}\,M_T^2$. This is why the levels are $k$ and $-2k$. It is the condition of Gaiotto and Witten (arXiv:0804.2907) for this pair.
+\item \emph{The terms $X_5^4$ and $Y^4$ are absorbed} by a change of variables at the nodes of level 0:
+\begin{align*}
+\varphi_5&=\hat\varphi_5-\tfrac\pi k(M_5-M_4), & \varphi_4&=\hat\varphi_4-\tfrac\pi k(N_4-N_3), & \varphi_3&=\hat\varphi_3-\tfrac\pi k(M_3-M_2),\\
+\varphi_2&=\hat\varphi_2-\tfrac\pi k(N_2-N_1), & \varphi_1&=\hat\varphi_1-\tfrac\pi kM_1, & \varphi_6&=\hat\varphi_6+\tfrac\pi kN_Y .
+\end{align*}
+The first shift replaces $\mathrm{tr}\,N_5^2=\mathrm{tr}\,M_5^2$ by $\mathrm{tr}\,M_4^2=\mathrm{tr}\,N_4^2$, the second replaces that by $\mathrm{tr}\,N_3^2=\mathrm{tr}\,M_3^2$, and so on; $\varphi_1$ removes the last one, $\mathrm{tr}\,M_1^2$. In other words, the nodes of level 0 make $N_5$ nilpotent and $M_Y^2=0$. The real scalars $\sigma_a$ shift in the same way with the real moment maps.
+\item \emph{Result:}
+\[W=\hf\sum_{a=1}^6\mathrm{tr}\,\hat\varphi_a\mu_a+\frac\pi k\big(\mathrm{tr}\,N_5N_T-\mathrm{tr}\,M_TM_Y\big),\]
+with $\pi/k=\pi/2$ for $(4^2,1)$. Every term has $R_H=R_C=1$. So $R_H-R_C$ is conserved. It commutes with the supercharges of $\mathcal N=2$ superspace but not with the $\mathrm{SU}(2)$ of $\mathcal N=3$, and the two together generate $\mathrm{SU}(2)_H\times\mathrm{SU}(2)_C$. Both factors act differently on the scalars and the fermions of an edge, so the supercharges carry both: they form $(\mathbf2,\mathbf2)$, which is $\mathcal N=4$.
+\end{enumerate}
+\textbf{Where this holds.} The shifts change the kinetic terms $\frac1{g_a^2}|D\varphi_a|^2$. At finite $g_a$ the Lagrangian therefore has $\mathcal N=3$, and $\mathcal N=4$ holds for $g_a\to\infty$, that is, at low energies. The index does not depend on $g_a$, so the monopole formula is not affected.
+
+{\small\textbf{Check} (\texttt{chern\_simons/lagrangian.py}): all identities of this section on random matrices, and the full scalar potential $\sum_Z\big(|\sigma Z-Z\sigma|^2+|\varphi Z+Z\varphi|^2\big)$ and all Yukawa terms of the quiver at $g_a=\infty$, for $k=1,2,3$. They are invariant under $\mathrm{SU}(2)_H$ and $\mathrm{SU}(2)_C$ separately, to 14 digits.
+The invariance fails, as it should, with $T$ an ordinary half-hypermultiplet, with levels $k$ and $-4k$, or without the shifts, and $\mathcal N=3$ fails if the quartic part of $W$ is multiplied by 2 or $\hf$.\par}
+
+\section*{11. The Coulomb branch with levels, and what changes in the formula}
+\textbf{Definition.} Take $g_a\to\infty$, so that the R-symmetry is $\mathrm{SU}(2)_H\times\mathrm{SU}(2)_C$. The Coulomb branch is the variety whose functions are the gauge-invariant chiral operators with $R_H=0$, monopole operators included. $\mathrm{SU}(2)_H$ acts trivially on it, and $\mathrm{SU}(2)_C$ rotates its complex structures. These operators have $\Delta=R_C$, and $H(t)=\sum t^{2\Delta}$ counts them; it is the limit of the index in section 9. Without levels this is the usual definition. With levels, the scalars of $T$ have $R_H=0$ as well, so they belong to this branch.
+
+\textbf{Which fields have a value.} On this branch $X_1=\dots=X_5=Y=0$.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Nodes of level 0:} as usual, commuting values of the triplets $(\sigma_a,\varphi_a)$, and the dual photons. This gives $1+1+2+2+3+1=10$ quaternionic dimensions.
+\item \emph{Nodes with a level:} they have no scalars of their own. The equations of motion set $\Phi=\frac{2\pi}kN_T$ and $\Phi'=-\frac{2\pi}kM_T$. The result of section 10 can be written as
+\[W=\hf\sum_{\text{all 8 nodes}}\mathrm{tr}\,\hat\varphi\,\mu,\qquad\hat\Phi=\tfrac{2\pi}kN_T,\quad\hat\Phi'=-\tfrac{2\pi}kM_T,\]
+where $\mu$ contains only the $X_i$ and $Y$. This is the superpotential of an ordinary $\mathcal N=4$ quiver in which the adjoint scalars of the two nodes are the moment maps of $T$.
+\item \emph{Vacuum equations for $T$:} the F-terms hold for every $T$, since $M_TT=TN_T$. The D-terms $\sigma'T=T\sigma$, with $\sigma,\sigma'$ the real moment maps of $T$, hold only if a gauge transformation brings $T$ to three blocks $(a_i,b_i)$, $i=1,2,3$. Here $a_i$ and $b_i$ have opposite charges, $(1,-1)$ and $(-1,1)$, under the $i$-th Cartan $\U(1)$s of $\Sp(3)$ and $\SO(6)'$. So $\hat\Phi$ and $\hat\Phi'$ have the same eigenvalues, proportional to $\pm a_ib_i$: one common set of Cartan values for two nodes.
+\item \emph{Photons:} the diagonal $\U(1)$ of each $i$ is unbroken and has level $2k-2k=0$, so its photon can be dualised. The other $\U(1)$ is broken to $\Z_{2k}$. Away from the walls each $i$ therefore gives $\mathbb C^2/\Z_{2k}$, with the functions $a_ib_i$, $a_i^{2k}$, $b_i^{2k}$, the last two attached to a monopole of flux $\pm1$. This gives 3 more dimensions, $10+3=13$, the dimension of the orbit closure.
+\end{itemize}
+
+\textbf{What is a convention, what is derived, and what is only tested.}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{The name is a convention.} The $\mathcal N=4$ algebra does not tell $H$ from $C$. As usual, I call ``Coulomb'' the branch on which the vector multiplets of level 0 have values, although the matter field $T$ has a value there too. In arXiv:2503.02744 it is the A branch, on which D3 branes move along the NS5 branes.
+\item \emph{The definition is a physical one.} The mathematical construction by Braverman, Finkelberg and Nakajima, arXiv:1601.03586, has no levels, and I know of none that includes them. Counting monopole operators dressed by the massless matter around them is the method of arXiv:1607.05728.
+\item \emph{The formula is derived} in section 9 from the index, for the counting only: it does not give the products of the operators.
+\item \emph{That the branch is the closure of $(4^2,1)$ is tested,} by comparing the series through $t^{20}$. It is not proved.
+\end{itemize}
+{\small\textbf{Check} (part 4 of \texttt{chern\_simons/lagrangian.py}): eight random solutions of $\sigma'T=T\sigma$ all have the form of three blocks: $N_T$ is a normal matrix, and there are 42 zero modes, 12 from the blocks and 36 from the gauge group, minus 3 for its unbroken part and 3 counted twice.\par}
+
+\Needspace{16\baselineskip}\textbf{What changes in the monopole formula.} A fermion of weight $w$ gives the bare monopole of flux $m$ the charges $-\hf|w(m)|$ times its own $(R_H,R_C)$. These are $(\hf,\hf)$ for the gaugini, $(-\hf,\hf)$ for the fermions of $\varphi$, $(0,-\hf)$ for those of an $X_i$ and $(-\hf,0)$ for those of $T$. This gives the first three lines.
+\begin{center}\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{5.1cm}>{\raggedright\arraybackslash}p{8.8cm}@{}}\toprule
+ & all levels 0 & a pair $(c_r)_k\sim(d_R)_{-2k}$ with fluxes $m$, $n$\\\midrule
+vector multiplet & $V$: one half from the gaugini, one half from the fermions of $\varphi$ & $\hf V_{c_r}(m)+\hf V_{d_R}(n)$: the fermions of $\Phi$, $\Phi'$ are massive and drop out\\
+edges & $E$ for every half-hypermultiplet & $E$ for the ordinary ones, unchanged; nothing for $T$\\
+$2R_H$ of the bare monopole & $\hf V-\hf V=0$, no condition & $\hf V_{c_r}(m)+\hf V_{d_R}(n)+\sum_{i,j}\pmabs{m_i}{n_j}$, which has to be 0 in the end\\
+gauge charge & none & $2km_i$ and $-2kn_j$, from the levels; fields must cancel it\\
+fluxes & independent at every node & only $T$ can cancel the charge at $R_H=0$, and only if $n=m$ (section 9): one common flux\\
+dressing by matter & none & $2k|m_i|$ factors $a_i$ or $b_i$, each with $2\Delta=1$: this adds $2k\,A(m)$\\
+factor $P$ & Casimirs of $\varphi$, one factor per node & Casimirs of $N_T$, one factor for the pair: that of $d_R$ if $R\le r$, that of $c_r$ if $R>r$\\
+lattice & fluxes of the gauge group & the same: all integers for the product of the groups drawn; $n=m$ is a result, not a change of lattice\\\bottomrule
+\end{tabular}\end{center}
+For $(4^2,1)$ the part of $2\Delta$ that belongs to the pair and to the edge between its nodes changes as follows. The rest of the formula is the standard one.
+\begin{align*}
+\text{levels }0,0,\text{ ordinary edge}:&\quad V_{c_3}(m)+V_{d_3}(n)+\sum_{i,j}\pmabs{m_i}{n_j},\quad m,n\text{ independent, two factors }P;\\
+\text{levels }2,-4,\text{ twisted edge}:&\quad \hf V_{c_3}(m)+\hf V_{d_3}(m)+4\sum_i|m_i|,\quad n=m,\text{ one factor }P .
+\end{align*}
 \end{document}

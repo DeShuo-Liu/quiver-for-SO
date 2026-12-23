@@ -17,8 +17,12 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
   (2^8,1), and also (2^8,1^3) of so(19). All agree through t^12 (table in section 2b).
 - **The general pattern:** T[Sp(n)] with its Sp(n) symmetry gauged at level k gives the largest orbit of so(2n+1)
   whose parts are all at most 2k. Checked for all n from 2 to 9 and k up to n, through t^8 at least.
-- The rule for two nodes with a level is derived in section 9 of
-  [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf).
+- [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) explains the theory behind it:
+  - section 9 derives the rule for two nodes with a level from the superconformal index;
+  - section 10 writes down the Lagrangian of (4,4,1), how the twisted half-hypermultiplet couples, and how the N=3
+    supersymmetry of the Lagrangian becomes N=4 at low energies;
+  - section 11 defines the Coulomb branch when nodes have levels, says which parts are convention, derivation or
+    numerical test, and lists term by term what changes in the monopole formula.
 - **Unitary quivers with one double edge** for (2^{2k},1^{N-4k}), N odd: row 13 of section 3. For example
   `u1 - u2 - u3 - u4 - u5 => u3[1]` for (2^6,1). This is a standard type of quiver, not claimed as new.
 - **Correction:** section 7 said before that no quiver with a double edge was known for these orbits. That was wrong.
@@ -26,7 +30,7 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
 | Note | Pages | Contents |
 |---|---|---|
 | [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf) | 6 | *New Coulomb quivers with ordinary and non-simply laced edges: what works.* Section 2: a chain with ordinary edges for every non-special orbit of so(N), checked for all 90 of them from so(5) to so(17). Section 2b: Lagrangians with Chern-Simons levels for 16 of them. Section 3: thirteen rows of quivers, all but one with a non-simply laced edge. Section 4: the magnetic lattice of every quiver, and where it differs from the standard one. Section 6: a family whose Coulomb branch is a product of two orbit closures. Section 7: what was not found. |
-| [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 8 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. |
+| [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 11 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. Section 10: the Lagrangian of (4,4,1) and its N=4 supersymmetry. Section 11: the Coulomb branch with levels, and what changes in the formula. |
 
 The LaTeX source of each note is next to its PDF. The list of all 90 chains is
 [`coulomb/code/nonspecial_orbits/all_90_quivers.txt`](coulomb/code/nonspecial_orbits/all_90_quivers.txt).
@@ -86,7 +90,7 @@ Python 3 with numpy is needed.
 ```
 cd coulomb/code
 bash nonspecial_orbits/run_all.sh       # every check of the chains (about seven minutes on eight cores)
-bash chern_simons/run_all.sh            # the quivers of section 2b (about four minutes)
+bash chern_simons/run_all.sh            # the quivers of section 2b and the Lagrangian of (4,4,1) (about five minutes)
 python3 unitary_bn.py                   # row 13 (about two minutes)
 python3 newquivers_checks.py            # rows 1 to 12, the controls and remark 2 (about half a minute)
 python3 newquivers_checks.py products   # the product family of section 6 (about a quarter of an hour, 4 processes)

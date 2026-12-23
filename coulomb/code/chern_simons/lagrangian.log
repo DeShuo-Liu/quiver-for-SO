@@ -1,0 +1,33 @@
+1. Superpotential, random fields (relative errors)
+   tr M^2 = tr N^2 on every edge               3e-15
+   M Z = Z N on every edge                     6e-17
+   W with Phi, Phi' integrated out             2e-16
+   W before and after the shifts               2e-16
+   F-terms used below = derivative of W        2e-13
+   level-0 moment maps zero: N_5^6 = 0         2e-19
+                             M_Y^2 = 0         7e-17
+2. N=3 at the two nodes with a level: relative change under one SU(2)          potential   Yukawa
+   coefficients of the note                                                   7e-16      3e-14
+   control: quartic superpotential x 1/2                                      2e-01      2e-01
+   control: quartic superpotential x 2                                        3e-01      2e+01
+3. N=4 of the whole quiver, g = infinity: relative change                      potential   Yukawa
+   k = 2                                                        SU(2)_H      1e-15      9e-16
+   k = 2                                                        SU(2)_C      2e-16      9e-16
+   k = 1                                                        SU(2)_H      7e-16      1e-15
+   k = 1                                                        SU(2)_C      2e-16      2e-15
+   k = 3                                                        SU(2)_H      4e-16      5e-15
+   k = 3                                                        SU(2)_C      3e-16      2e-15
+   control: T an ordinary half-hyper                            SU(2)_H      1e-02      1e+01
+   control: T an ordinary half-hyper                            SU(2)_C      2e-02      7e+00
+   control: levels k and -4k                                    SU(2)_H      1e-01      9e-01
+   control: levels k and -4k                                    SU(2)_C      1e-01      3e-01
+   control: phi, sigma not shifted                              SU(2)_H      5e-02      4e-01
+   control: phi, sigma not shifted                              SU(2)_C      5e-02      1e+00
+   control: level-0 moment maps not zero                        SU(2)_H      1e-02      2e-01
+   control: level-0 moment maps not zero                        SU(2)_C      7e-02      2e-01
+4. Vacuum equations at X = Y = 0, in units of |T|^3
+   random T:                F-term 1e-16, D-term 5e-01
+   three blocks (a_i, b_i): F-term 7e-17, D-term 4e-17
+   N_T and M_T have the same eigenvalues: 5e-16
+   8 random solutions: N_T is a normal matrix up to 2e-15; zero modes [42], expected 12 + 36 - 3 - 3 = 42 for three blocks
+identities and symmetries: largest error 2e-13;  controls: smallest violation 1e-02;  as expected
