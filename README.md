@@ -1,9 +1,13 @@
 # Coulomb quivers for nilpotent orbit closures of so(N)
 
-Two notes, dated 20 December 2026 and revised on 23 December, with the scripts and logs behind every series
-they quote.
+Two notes on the quivers, dated 20 December 2026 and revised on 23 December, with the scripts and logs behind every
+series they quote, and a third one with the Hasse diagrams of the orbits.
 
 ## New on 23 December
+
+- **Hasse diagrams** of all nilpotent orbits of so(5) to so(17), with the transverse slice on every line:
+  [`coulomb/so_hasse_diagrams.pdf`](coulomb/so_hasse_diagrams.pdf). The slices as a plain list:
+  [`coulomb/code/hasse/slices.txt`](coulomb/code/hasse/slices.txt).
 
 The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf).
 
@@ -31,6 +35,7 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
 |---|---|---|
 | [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf) | 6 | *New Coulomb quivers with ordinary and non-simply laced edges: what works.* Section 2: a chain with ordinary edges for every non-special orbit of so(N), checked for all 90 of them from so(5) to so(17). Section 2b: Lagrangians with Chern-Simons levels for 16 of them. Section 3: thirteen rows of quivers, all but one with a non-simply laced edge. Section 4: the magnetic lattice of every quiver, and where it differs from the standard one. Section 6: a family whose Coulomb branch is a product of two orbit closures. Section 7: what was not found. |
 | [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 11 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. Section 10: the Lagrangian of (4,4,1) and its N=4 supersymmetry. Section 11: the Coulomb branch with levels, and what changes in the formula. |
+| [`coulomb/so_hasse_diagrams.pdf`](coulomb/so_hasse_diagrams.pdf) | 6 | *Hasse diagrams of the nilpotent orbits of so(N), with transverse slices.* One page with the conventions, the table of slices of Kraft and Procesi, and the rule that gives the slice from the two partitions. Then one diagram for each N from 5 to 17, with the dimensions, and with a star on the non-special orbits. |
 
 The LaTeX source of each note is next to its PDF. The list of all 90 chains is
 [`coulomb/code/nonspecial_orbits/all_90_quivers.txt`](coulomb/code/nonspecial_orbits/all_90_quivers.txt).
@@ -42,6 +47,8 @@ t^12 with the exact series of the orbit. A family in section 3 is checked only f
 An ordinary edge between two nodes of the same type (SO with SO, or Sp with Sp) is a rule for the dimension
 Delta, as the non-simply laced edge is. It has no Lagrangian. In the chains of section 2b it stands for an ordinary
 SO - Sp edge to a pair of nodes with Chern-Simons levels, and the quiver is a Lagrangian theory.
+
+The Hasse diagrams are different: the closure order and the slices are known theorems, which the script applies.
 
 ## Magnetic lattice
 
@@ -70,6 +77,7 @@ SO - Sp edge to a pair of nodes with Chern-Simons levels, and the quiver is a La
 coulomb/
   new_quivers_summary.tex, .pdf        the list of quivers
   monopole_formula_lattice.tex, .pdf   the formula and the lattice
+  so_hasse_diagrams.tex, .pdf          the Hasse diagrams with transverse slices
   code/
     ospdp.py                 evaluator: monopole formula for orthosymplectic quivers, function hs(...)
     nonspecial_orbits/       the chains of section 2 and their checks; see its README.txt
@@ -81,6 +89,8 @@ coulomb/
     summary_checks.py, mixed.py, product_family/
                              earlier scripts that formula_note/run_all.sh runs again
     refs.py                  reference series of the orbit closures (Weyl dimension formula)
+    hasse/                   orbits.py: orbits, closure order, slices and their checks -> orbits.log, slices.txt
+                             draw.py: the drawings -> diagrams.tex
 ```
 
 ## Running the checks
@@ -96,10 +106,11 @@ python3 newquivers_checks.py            # rows 1 to 12, the controls and remark 
 python3 newquivers_checks.py products   # the product family of section 6 (about a quarter of an hour, 4 processes)
 python3 lattice_rows.py                 # the lattice of rows 1 to 12 (seconds)
 bash formula_note/run_all.sh            # every check of the formula note (about a quarter of an hour)
+python3 hasse/orbits.py                 # orbits, closure order and slices of the Hasse diagrams (one second)
 ```
 
-`newquivers_checks.py`, `lattice_rows.py` and `unitary_bn.py` print to the terminal; the `.log` files next to them hold
-the output. The three `run_all.sh` rewrite the logs of their folders.
+`newquivers_checks.py`, `lattice_rows.py`, `unitary_bn.py` and `hasse/orbits.py` print to the terminal; the `.log` files
+next to them hold the output. The three `run_all.sh` rewrite the logs of their folders.
 
 To rebuild a PDF, run `pdflatex` three times on its `.tex` file in `coulomb/`.
 

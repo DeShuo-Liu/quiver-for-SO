@@ -1,0 +1,92 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.3cm,bottom=1.45cm,footskip=17pt]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,array,enumitem,tikz,hyperref}
+\hypersetup{hidelinks,pdftitle={Hasse diagrams of the nilpotent orbits of so(N) with transverse slices}}
+\newcommand{\so}{\mathfrak{so}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\orb}{\mathcal{O}}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}
+\newcommand{\file}[1]{\texttt{#1}}
+\newcommand{\sect}[1]{\par\vspace{6pt}{\large\bfseries #1}\par\nopagebreak\vspace{2pt}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlist{itemsep=2pt,parsep=0pt,topsep=1pt,partopsep=0pt,leftmargin=1.5em}\setlist[itemize,1]{label={$\bullet$}}
+% the diagrams: \hasse{N}, written by code/hasse/draw.py
+\tikzset{orb/.style={inner sep=0pt,font=\fontsize{9}{11}\selectfont},sl/.style={inner sep=0pt,font=\fontsize{7.5}{9}\selectfont},
+ dm/.style={inner sep=0pt,anchor=east,font=\fontsize{8}{10}\selectfont}}
+\input{code/hasse/diagrams.tex}
+\newcommand{\hasse}[1]{\begin{tabular}[t]{@{}c@{}}{\large$\so_{#1}$}\\[7pt]\begin{tikzpicture}[line width=0.35pt,baseline=(current bounding box.north)]\csname hasse#1\endcsname\end{tikzpicture}\end{tabular}}
+% page size: \sheet{width}{height}
+\newcommand{\sheet}[2]{\clearpage\pdfpagewidth=#1\pdfpageheight=#2\paperwidth=#1\paperheight=#2\newgeometry{layoutwidth=#1,layoutheight=#2,hmargin=1.2cm,top=1.2cm,bottom=1.35cm,footskip=16pt}}
+\begin{document}
+\begin{center}{\Large Hasse diagrams of the nilpotent orbits of $\so_N$, with transverse slices}\\[3pt]23 December 2026\quad$\cdot$\quad$\so_5$ to $\so_{17}$\end{center}
+
+Each diagram contains all nilpotent orbits of $\so_N$ under $\SO(N)$, ordered by inclusion of their closures, with the largest orbit at the top.
+A line joins $\orb$ (above) to $\orb'$ (below) when $\orb'$ lies in the closure of $\orb$ and no other orbit lies between them.
+The label on the line is the \textbf{transverse slice}: the singularity of $\overline{\orb}$ at a point of $\orb'$, up to smooth equivalence.
+The slices are those found by Kraft and Procesi~[1]; [3] has a short summary.
+
+\sect{How to read the diagrams}
+\begin{itemize}
+\item An orbit is named by its partition $\lambda$ of $N$, the sizes of the Jordan blocks. Even parts occur an even number of times.
+The order is the dominance order: $\lambda\ge\mu$ when $\lambda_1+\dots+\lambda_i\ge\mu_1+\dots+\mu_i$ for every $i$.
+\item The number on the left is the quaternionic dimension of the orbits in that row,
+$\dim_{\mathbb H}\orb_\lambda=\tfrac14\bigl(N(N-1)-\sum_i(\lambda^T_i)^2+n_{\rm odd}\bigr)$. Here $\lambda^T$ is the transposed partition and $n_{\rm odd}$ the number of odd parts of $\lambda$.
+\item A partition with even parts only stands for two orbits of $\SO(N)$, marked I and II. Together they are one orbit of $\Ort(N)$.
+\item A star marks a non-special orbit. There are 90 of them up to $\so_{17}$, where the diagrams stop. They are the orbits of section~2 of the note \file{new\_quivers\_summary}.
+\item Horizontal positions have no meaning, and lines that cross do not meet.
+\end{itemize}
+
+\sect{The slices}
+\begin{center}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lll@{}}\toprule
+label & slice & $\dim_{\mathbb H}$\\\midrule
+$A_k$ & $\C^2/\Z_{k+1}$ & $1$\\
+$D_k$ & $\C^2$ divided by the binary dihedral group of order $4(k-2)$ & $1$\\
+$2A_k$ & two copies of $A_k$ that meet in one point: $\overline{\orb}$ has two branches along $\orb'$ & $1$\\
+$b_k$ & closure of the minimal nilpotent orbit of $\so_{2k+1}$ & $2k-2$\\
+$c_k$ & closure of the minimal nilpotent orbit of $\mathfrak{sp}_{2k}$, which is $\C^{2k}/\Z_2$ & $k$\\
+$d_k$ & closure of the minimal nilpotent orbit of $\so_{2k}$ & $2k-3$\\\bottomrule
+\end{tabular}\end{center}
+Some of these coincide: $D_3=A_3$, $b_2=c_2$, and $d_3$ is the minimal orbit closure of $\mathfrak{sl}_4$, often called $a_3$.
+
+\sect{How to find the slice from the two partitions}
+Compare $\lambda$ (above) and $\mu$ (below) row by row, a missing row counting as $0$. Keep the rows from the first one that differs to the last one that differs.
+Let $P$ be the first and $Q$ the last of these rows of $\lambda$.
+\begin{center}\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}llll@{}}\toprule
+rows of $\lambda$ & become in $\mu$ & when & slice\\\midrule
+$P,\ Q$ & $P-1,\ Q+1$ & $P,Q$ odd, $P-Q=2$ & $A_1$\\
+$P,\ Q$ & $P-2,\ Q+2$ & $P,Q$ odd, $P-Q\ge4$ & $D_{(P-Q)/2+1}$\\
+$P,\ Q,\ Q$ & $P-2,\ Q+1,\ Q+1$ & $P$ odd, $Q$ even, $P-Q\ge3$ & $A_{P-Q-2}$\\
+$P,\ P,\ Q$ & $P-1,\ P-1,\ Q+2$ & $P$ even, $Q$ odd, $P-Q\ge3$ & $A_{P-Q-2}$\\
+$P,\ P,\ Q,\ Q$ & $P-1,\ P-1,\ Q+1,\ Q+1$ & $P,Q$ even & $2A_{P-Q-1}$\\
+$P,\ (P-1)^{2k-2},\ P-2$ & $(P-1)^{2k}$ & $P$ odd, $k\ge2$ & $c_k$\\
+$P,\ P,\ (P-1)^{2k-3},\ P-2,\ P-2$ & $(P-1)^{2k+1}$ & $P$ even, $k\ge2$ & $b_k$\\
+$P,\ P,\ (P-1)^{2k-4},\ P-2,\ P-2$ & $(P-1)^{2k}$ & $P$ even, $k\ge3$ & $d_k$\\\bottomrule
+\end{tabular}\end{center}
+For example, $(3^2,1^2)\to(3,2^2,1)$ changes the rows $3,1$ into $2,2$, so the slice is $A_1$.
+If $\lambda$ has even parts only, the two copies in $2A_k$ belong to the orbits I and II, and each of the two has the slice $A_k$.
+
+\sect{How this was checked}
+All 596 pairs of neighbouring partitions were computed from the dominance order. Each label was found twice: with the procedure of~[1]
+(remove the rows and columns that $\lambda$ and $\mu$ have in common, then look up what is left) and with the table above, which also agrees with the rule in section~9.3 of~[2].
+The dimension of every slice equals the difference of the two numbers on the left, and the diagram of $\so_8$ is invariant under triality.
+The program is in \file{coulomb/code/hasse}, with a plain list of all slices in \file{slices.txt}.
+
+{\small[1] H.~Kraft, C.~Procesi, \emph{On the geometry of conjugacy classes in classical groups}, Comment.\ Math.\ Helv.\ 57 (1982) 539--602.\\
+{}[2] S.~Cabrera, A.~Hanany, \emph{Branes and the Kraft--Procesi transition: classical case}, \href{https://arxiv.org/abs/1711.02378}{arXiv:1711.02378}.\\
+{}[3] B.~Fu, D.~Juteau, P.~Levy, E.~Sommers, \emph{Generic singularities of nilpotent orbit closures}, \href{https://arxiv.org/abs/1502.05770}{arXiv:1502.05770}.\par}
+
+\sheet{21cm}{29.7cm}\centering
+\hasse{5}\hfill\hasse{6}\hfill\hasse{7}\hfill\hasse{8}
+
+\vspace{0.9cm}
+\hfill\hasse{9}\hfill\hasse{10}\hfill\mbox{}
+\clearpage
+\hfill\hasse{11}\hfill\hasse{12}\hfill\mbox{}
+\clearpage
+\hfill\hasse{13}\hfill\hasse{14}\hfill\mbox{}
+\sheet{29.7cm}{42cm}\centering
+\hfill\hasse{15}\hfill\hasse{16}\hfill\mbox{}
+\clearpage
+\hasse{17}
+\end{document}
