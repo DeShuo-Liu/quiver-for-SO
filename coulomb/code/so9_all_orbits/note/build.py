@@ -3,6 +3,7 @@ import subprocess,re,os,sys
 from math import comb
 here=os.path.dirname(os.path.abspath(__file__)); up=os.environ.get('SO9CODE',os.path.join(here,'..')); sys.path.insert(0,up)
 from so9_all import *
+from jm import special
 import nodetypes
 os.chdir(here)
 import json
@@ -34,7 +35,7 @@ for i,t in LIT:
     lam=TABLE[i][0] if isinstance(i,int) else {'A':(4,4,1),'B':(2,2,2,2,1)}[i]; D=dimorb('so',lam)//2; new=lam!=prev; prev=lam
     p=pics[i] if isinstance(i,int) else {'A':r'\csA','B':r'\csB'}[i]
     if isinstance(i,int): assert sum(x[1] for x in TABLE[i][1])==D
-    rows.append(('$%s$ & %d & '%(comp(lam),D) if new else ' & & ')+LET.get(i,'')+r' & \qp{%s} & %s\\'%(p,t))
+    rows.append(('$%s$ & %d & '%(comp(lam)+('' if special('so',lam) else r'^{\ast}'),D) if new else ' & & ')+LET.get(i,'')+r' & \qp{%s} & %s\\'%(p,t))
 rows.append(r'$(1^9)$ & 0 & & a point, no gauge nodes & \\')
 ORB=[(9,),(7,1,1),(5,3,1),(5,2,2),(4,4,1),(5,1,1,1,1),(3,3,3),(3,3,1,1,1),(3,2,2,1,1),(2,2,2,2,1),(3,1,1,1,1,1,1),(2,2,1,1,1,1,1)]
 types=[]

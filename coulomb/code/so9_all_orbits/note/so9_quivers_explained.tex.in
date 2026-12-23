@@ -68,7 +68,8 @@ $(2^2,1^5)$, whose box is on a long node. The letters refer to Table 1. The depa
 \end{itemize}
 
 \clearpage
-\begin{center}\textbf{Table 1. The quivers.} $D$ is half the complex dimension of the orbit and equals the rank of the quiver.\\[4pt]
+\begin{center}\textbf{Table 1. The quivers.} $D$ is half the complex dimension of the orbit and equals the rank of the quiver.\\
+A star ($\ast$) marks the non-special orbits.\\[4pt]
 \small\setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lrll>{\raggedright\arraybackslash}m{5.0cm}@{}}\toprule
 $\lambda$ & $D$ & & quiver & in the literature?\\\midrule
