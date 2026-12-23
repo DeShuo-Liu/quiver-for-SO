@@ -12,5 +12,9 @@ __pycache__/
 /coulomb/*.fdb_latexmk
 /coulomb/*.synctex.gz
 
+# Written by the search of so(8)
+/coulomb/code/so8_all_orbits/search/scanE
+/coulomb/code/so8_all_orbits/search/L_*.txt
+
 # macOS
 .DS_Store

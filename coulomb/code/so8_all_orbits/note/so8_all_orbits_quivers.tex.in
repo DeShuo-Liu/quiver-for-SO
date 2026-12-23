@@ -1,0 +1,121 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.3cm,bottom=1.5cm,footskip=0.7cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
+\newcommand{\qp}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.27cm,y=0.8cm]\path (0,-0.56) (0,0.74);#1\end{tikzpicture}}
+\newcommand{\qq}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.27cm,y=0.8cm]\path (0,-0.66) (0,0.78);#1\end{tikzpicture}}
+\newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,0) {};\node[font=\scriptsize,inner sep=0pt] at (#1,-0.36) {$#2$};}
+\newcommand{\nl}[3]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,#2) {};\node[font=\scriptsize,inner sep=0pt,anchor=east] at ({#1-0.1},#2) {$#3$};}
+\newcommand{\nr}[3]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,#2) {};\node[font=\scriptsize,inner sep=0pt,anchor=west] at ({#1+0.1},#2) {$#3$};}
+\newcommand{\bx}[2]{\draw (#1,0.1)--(#1,0.38);\node[rectangle,draw,fill=white,font=\tiny,inner sep=1.2pt,minimum size=6.5pt] at (#1,0.5) {#2};}
+\newcommand{\fx}[2]{\node[rectangle,draw,fill=white,font=\tiny,inner sep=1.2pt,minimum size=6.5pt] at (#1,0) {#2};}
+\newcommand{\fe}[1]{\node[font=\tiny,inner sep=1pt] at (#1,0.17) {full};}
+% double edge from the long node at x=#1 to the short node at x=#2
+\newcommand{\dbl}[2]{\draw (#1,0.05)--(#2,0.05) (#1,-0.05)--(#2,-0.05);
+ \draw ({(#1)+0.44*((#2)-(#1))},0.15)--({(#1)+0.58*((#2)-(#1))},0)--({(#1)+0.44*((#2)-(#1))},-0.15);}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-8pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\newcommand{\file}[1]{\texttt{#1}}
+\begin{document}
+\begin{center}{\Large Coulomb quivers for all nilpotent orbit closures of $\so_8$}\\[3pt]23 December 2026\end{center}
+
+\section*{1. The quivers}
+$\so_8$ has 12 nilpotent orbits for 10 partitions, because the very even partitions $(4^2)$ and $(2^4)$ belong to two orbits each. Table 1 has a quiver for each of them. Its Coulomb branch has the Hilbert series of the orbit closure, to all orders in $t$ (section 4).
+$D$ is half the complex dimension and equals the rank of the quiver. A star ($\ast$) marks the only non-special orbit. A box is a number of half-hypermultiplets, or of flavours on a $\U(r)$ node. The arrow on a double edge points from the long to the short node.
+\begin{center}\textbf{Table 1}\\[3pt]\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrllll@{}}\toprule
+$\lambda$ & $D$ & $\rho$ & quiver & fluxes & in the literature?\\\midrule
+@@MAIN@@
+$(1^8)$ & 0 & $(7,1)$ & a point, no gauge nodes & & \\\bottomrule
+\end{tabular}\end{center}
+\hd{Special orbits.} The first quiver of each is $T_\rho[\SO(8)]$. Count the nodes from the right, starting with 1 if there are six nodes and with 2 if there are five: the box on the $j$-th node is the number of parts of $\rho$ that equal $j$. Every edge is a half-hypermultiplet between $\SO$ and $\Sp$, so these are
+$\mathcal N=4$ gauge theories. The two forms for $(3^2,1^2)$ have the same monopole formula. With $\SO(4)$ instead of $\Ort(4)$ the coefficient of $t^4$ is 433 \ct{2} and not 405, and the space is a double cover. The two quivers for $(2^4)$ and $(2^2,1^4)$ with $\U(r)$ nodes are ordinary $\mathcal N=4$ theories as well.
+
+\hd{Very even orbits.} A Coulomb branch is irreducible, so a quiver gives one of the two orbits and never their union. The unions have the coefficients 4032 at $t^6$ for $(4^2)$ and 370 at $t^4$ for $(2^4)$, where the quivers give 4004 and 335. The orbits I and II are exchanged by a reflection
+of $\Ort(8)$. It relabels the $\so_8$ currents and leaves the Coulomb branch as it is, so the same quiver serves for both.
+
+\hd{Triality} permutes $(5,1^3),(4^2)^{\rm I},(4^2)^{\rm II}$ and also $(3,1^5),(2^4)^{\rm I},(2^4)^{\rm II}$. The three closures in each set are isomorphic, so every quiver of one is a quiver of the other two. The remaining orbits are invariant.
+
+\section*{2. The non-special orbit $(3,2^2,1)$}
+Its closure is the closure of the minimal orbit of $F_4$ divided by $\Z_2\times\Z_2$ (Brylinski and Kostant). No quiver for it was known in 2020 \ct{5}, and I found none in later papers. Table 1 has two. Neither is a gauge theory with ordinary matter, and both need a choice of lattice or group:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item[(a)] \hd{A.} One common reflection acts on the last $\SO(4)$ and the last $\SO(2)$, so their group is $\mathrm S(\Ort(4)\times\Ort(2))$. Then $H=\hf(H_++H_-)$. $H_+$ uses $\SO(4)$ and $\SO(2)$. In $H_-$ both nodes have $m_r=0$, and the factor $1/(1-t^{2j})$ for the Pfaffian of their zero block of size
+$j$ becomes $1/(1+t^{2j})$. The edge $\SO(4)-\Ort(4)$ is an ordinary edge of the monopole formula, but no half-hypermultiplet exists in this representation. All fluxes are integers. Half-odd fluxes on all nodes are also allowed and are left out: with them the quiver gives $(2^4,1)$ of $\so_9$. Without the
+reflection the integer fluxes give $(2^4,1)$ of $\so_9$ as well.
+\item[(b)] \hd{B.} Four lattice copies are allowed, because $\U(3)$ (with the $\U(2)$ and $\U(1)$ on its left) and the $\U(1)$ on the right can have half-odd fluxes independently. The orbit needs two of them: all fluxes integer, or half-odd on all four $\U$ nodes, which is the shift $s$. All four copies together give $(2^4,1)$ of $\so_9$.
+\end{itemize}
+A is also the chain for this orbit in section~2 of \file{new\_quivers\_summary.pdf}. B is row~9 there, a quiver for $(2^4,1)$ of $\so_9$, with its last node made long. Remark~4 of section~5 there calls B ``not new'' because its Coulomb branch is a $\Z_2$ quotient of that of row~9, not because I found B in the literature.
+
+If the node $\Ort(4)$ of A is replaced by a pair $\Sp(2)_1\sim\Ort(4)_{-2}$ with Chern--Simons levels and a twisted half-hypermultiplet, as in quiver D of $(2^4,1)$ in section~4 of \file{so9\_quivers\_explained.pdf}, the monopole formula does not change and every edge joins $\SO$ to $\Sp$. I derived this rule for connected groups only (section~9 of \file{monopole\_formula\_lattice.pdf}), so with the common
+reflection this Lagrangian is a proposal.
+
+\section*{3. Monopole formula and lattice}
+\[H(t)=\sum_{\rm fluxes}t^{2\Delta}P(t;m),\qquad 2\Delta=\sum_{\rm nodes}V+\sum_{\rm boxes}f\sum_i|m_i|+\sum_{\rm edges}E ,\qquad |x\pm y|:=|x+y|+|x-y| .\]
+\begin{center}\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}ll@{}}\toprule
+$\SO(2r)$ and $\SO(2r+1)$ & $V=-2\sum_{i<j}|m_i\pm m_j|$, \ and $-2\sum_i|m_i|$ more for $\SO(2r+1)$\\
+$\Sp(r)$ and $\U(r)$ & $V=-2\sum_{i<j}|m_i\pm m_j|-4\sum_i|m_i|$, \ and $V=-2\sum_{i<j}|m_i-m_j|$\\
+ordinary edge, fluxes $m$ and $q$ & $E=\hf\sum_{w,w'}|w+w'|$ with $w\in\{\pm m_i\}$, $w'\in\{\pm q_j\}$, and also $0$ for $\SO(2r+1)$\\
+ordinary edge $\U-\U$, and full edge & $E=\sum_{i,j}|m_i-q_j|$, \ and twice the value of the ordinary edge\\
+double edge, $m$ on the long node & the same with $m$ replaced by $2m$\\\bottomrule
+\end{tabular}\end{center}
+The sum runs over the fluxes modulo the Weyl group, and $P$ is the standard product over the Casimir invariants of the unbroken group. In Table 1 the fluxes are integers and there is no constraint between the nodes, except in B. A box or an $\SO(2r+1)$ node makes this the only lattice that the matter allows, since half-odd
+fluxes would give some field half-integer charge. That covers all special orbits.
+
+\section*{4. Checks and limits}
+\begin{center}\small\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{3.4pt}\begin{tabular}{@{}lrll@{}}\toprule
+orbit & $D$ & $(1-x)^{2D}H$ with $x=t^2$ & $H$\\\midrule
+@@SERIES@@
+\bottomrule\end{tabular}\end{center}
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item \hd{Series.} For all 28 quivers I computed $H$ exactly, without a cutoff on the fluxes, and it equals the series in this table to all orders in $t$. A second program that sums the whole lattice and the whole Weyl group agrees through $t^{10}$. The series agree with Table 15 of \ct{3}, which lists the union of the two orbits for $(4^2)$ and for $(2^4)$. All closures of $\so_8$ orbits are normal, so no
+normalisation is involved.
+\item \hd{Not proved.} Equal Hilbert series do not prove that two spaces are equal.
+\item \hd{Ranks and groups.} As for $\so_9$ (section~3 of \file{so9\_quivers\_explained.pdf}), node $n=2,\dots,7$ of the chains (including A) carries the non-zero eigenvalues of the upper left $n\times n$ block of the nilpotent matrix. It is $\SO(2r)$ exactly if the product of these eigenvalues is, up to sign, the square of a function on the orbit. I tested this on random matrices and have not proved it.
+\item \hd{Literature.} ``Not found'' means not in the more than 30 papers whose full text I searched and not in web searches up to 23 December 2026. It does not show that a quiver is new.
+\end{itemize}
+
+\section*{5. The search, and further quivers for the small orbits}
+The search described below finds these in addition to Table 1, and none for the larger orbits. The fluxes are all integer, or half-odd on the nodes in the fourth column and integer on the others. This is the full lattice that the matter allows. Without the second copy each quiver would give a $\Z_2$ quotient of the orbit closure.
+\begin{center}\begin{minipage}{\textwidth}\centering\textbf{Table 2}\\[3pt]\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrlll@{}}\toprule
+$\lambda$ & $D$ & quiver & half-odd copy on & in the literature?\\\midrule
+@@MOREA@@
+\midrule
+@@MOREB@@
+\bottomrule
+\end{tabular}\end{minipage}\end{center}
+An edge marked ``full'' is a full hypermultiplet between two $\Sp(1)$ nodes. A box at the end of a double edge has charges $2m$ instead of $m$. In \ct{7} the fifth quiver is drawn with a $\U(1)$ node in place of this box. In the last row the edge $\Sp(1)-\Sp(1)$ without mark counts like an $\SO-\Sp$ edge and is not a hypermultiplet.
+I leave out rewritings that do not change the monopole formula, such as a long $\U(1)$ at the end of a leg with flux in $\hf\Z$, which is the same as an ordinary $\U(1)$.
+
+\clearpage\noindent\hd{The search.} I enumerated tree quivers with $\SO$, $\Sp$ and $\U(r)$ nodes, ordinary and double edges, and at least balanced nodes. For each tree I tried the full allowed lattice and every smaller choice of lattice copies that is closed under addition. The bounds are:
+\begin{center}\small\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4.2pt}\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+$D$ & 5 & 6 & 8 & 9 & 10 & 11 & 12\\\midrule
+trees & 301,052 & 607,477 & 10,064,462 & 54,229,052 & 20,562,979 & 35,495,873 & 33,970,866\\
+double edges, at most & 4 & 3 & 3 & 3 & 2 & 2 & 1\\
+total over-balance, at most & 8 & 6 & 6 & 6 & 4 & 4 & 4\\
+rank of $\SO$ and $\Sp$ nodes, at most & 5 & 6 & 8 & 9 & 8 & 6 & 6\\
+rank of $\U$ nodes, at most & 5 & 6 & 6 & 6 & 6 & 5 & 5\\
+different quivers found & 7 & 13 & 1 & 1 & 2 & 1 & 1\\\bottomrule
+\end{tabular}\end{center}
+Over-balance counts half-hypermultiplets, or flavours on $\U$ nodes, in steps of two. For $D\le10$ full edges are included, and for $D\le6$ triple edges too. The one quiver found for $D=8$ is B. Loops were not covered, and disconnected groups only in A and in the second form of $(3^2,1^2)$. The first filter of the search, the coefficient of $t^2$, uses a limited range of fluxes. A larger range gave the same quivers for $D=5,6,8$. The program and all hits are in \file{code/so8\_all\_orbits/search}.
+
+\section*{References}
+{\small\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+\rf{1}{D. Gaiotto, E. Witten, \emph{S-duality of boundary conditions in $\mathcal N=4$ super Yang--Mills theory}}{0807.3720}
+\rf{2}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \emph{$T^\sigma_\rho(G)$ theories and their Hilbert series}, Tables 12 and 13}{1410.1548}
+\rf{3}{A. Hanany, R. Kalveks, \emph{Quiver theories for moduli spaces of classical group nilpotent orbits}, Figure 11 and Table 15}{1601.04020}
+\rf{4}{S. Cabrera, A. Hanany, Z. Zhong, \emph{Nilpotent orbits and the Coulomb branch of $T^\sigma(G)$ theories: special orthogonal vs orthogonal gauge group factors}, Table 7}{1707.06941}
+\rf{5}{A. Bourget, A. Hanany, D. Miketa, \emph{Quiver origami: discrete gauging and folding}, case 8 of Table 4 and Figure 4}{2005.05273}
+\rf{6}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Magnetic lattices for orthosymplectic quivers}, section 2.6.1}{2007.04667}
+\rf{7}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Folding orthosymplectic quivers}, equations (2.6), (4.1), (4.2)}{2107.00754}
+\rf{8}{M. Akhond, S. Bennett, A. Hanany, \emph{$\mathrm{Spin}(N)$ magnetic quivers}, equation (3.1)}{2608.11482}
+\end{itemize}}
+\end{document}

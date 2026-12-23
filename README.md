@@ -1,10 +1,14 @@
 # Coulomb quivers for nilpotent orbit closures of so(N)
 
 Two notes on the quivers, dated 20 December 2026 and revised on 23 December, with the scripts and logs behind every
-series they quote, one with the Hasse diagrams of the orbits, and one that explains a quiver for every orbit of so(9).
+series they quote, one with the Hasse diagrams of the orbits, one that explains a quiver for every orbit of so(9), and
+one with quivers for every orbit of so(8).
 
 ## New on 23 December
 
+- **Every orbit of so(8):** [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) gives a quiver for
+  each of the 12 nilpotent orbits and says which ones were found in the literature. Section 2 explains the two quivers for
+  (3,2^2,1), the only non-special orbit. Table 2 has 15 further quivers for the small orbits (2^2,1^4), (3,1^5) and (2^4).
 - **Every orbit of so(9), one by one:** [`coulomb/so9_quivers_explained.pdf`](coulomb/so9_quivers_explained.pdf) gives a
   quiver for each of the 13 nilpotent orbit closures. It explains where the ranks, groups, flavours and the lattice come
   from, and says for each quiver whether it was found in the literature. For (5,2^2), whose closure is not normal, the
@@ -41,6 +45,7 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
 | [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 11 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. Section 10: the Lagrangian of (4,4,1) and its N=4 supersymmetry. Section 11: the Coulomb branch with levels, and what changes in the formula. |
 | [`coulomb/so_hasse_diagrams.pdf`](coulomb/so_hasse_diagrams.pdf) | 6 | *Hasse diagrams of the nilpotent orbits of so(N), with transverse slices.* One page with the conventions, the table of slices of Kraft and Procesi, and the rule that gives the slice from the two partitions. Then one diagram for each N from 5 to 17, with the dimensions, and with a star on the non-special orbits. |
 | [`coulomb/so9_quivers_explained.pdf`](coulomb/so9_quivers_explained.pdf) | 8 | *Coulomb quivers for the nilpotent orbit closures of so(9), one by one.* Table 1: the quivers, and whether each was found in the literature. Section 2: how to read them, and their lattices. Section 3: where the ranks, groups and flavours come from. Section 4: the orbits in turn. Section 5: the checks, and what is not proved. |
+| [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(8).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the two quivers for (3,2^2,1). Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 15 further quivers for the small orbits. |
 
 The LaTeX source of each note is next to its PDF. The list of all 90 chains is
 [`coulomb/code/nonspecial_orbits/all_90_quivers.txt`](coulomb/code/nonspecial_orbits/all_90_quivers.txt).
@@ -53,8 +58,8 @@ An ordinary edge between two nodes of the same type (SO with SO, or Sp with Sp) 
 Delta, as the non-simply laced edge is. It has no Lagrangian. In the chains of section 2b it stands for an ordinary
 SO - Sp edge to a pair of nodes with Chern-Simons levels, and the quiver is a Lagrangian theory.
 
-For the quivers of `so9_quivers_explained.pdf` without Chern-Simons levels the series agree to all orders. That still
-does not prove that the spaces are equal.
+For all quivers of `so8_all_orbits_quivers.pdf`, and for those of `so9_quivers_explained.pdf` without Chern-Simons levels,
+the series agree to all orders. That still does not prove that the spaces are equal.
 
 The Hasse diagrams are different: the closure order and the slices are known theorems, which the script applies.
 
@@ -73,6 +78,10 @@ The Hasse diagrams are different: the closure order and the slices are known the
   standard lattice: the long Sp(1) of (2^2,1^5) A has flux in (1/2)Z, and the U fluxes of (2^4,1) C are all integer or all
   half-odd. For (2^4,1) A and B half-odd fluxes are allowed too and are left out: with them the space is the minimal
   orbit of F4.
+- In `so8_all_orbits_quivers.pdf` the quivers of the special orbits in Table 1 are summed over integer fluxes, the only ones
+  that their matter allows. The two quivers for (3,2^2,1) use only a part of the allowed fluxes, because with all of them the
+  space is an orbit of so(9): A uses the integer ones, B two of the four lattice copies. The quivers of Table 2 use the full
+  standard lattice, integer fluxes and one half-odd copy.
 
 ## Conventions
 
@@ -91,6 +100,7 @@ coulomb/
   monopole_formula_lattice.tex, .pdf   the formula and the lattice
   so_hasse_diagrams.tex, .pdf          the Hasse diagrams with transverse slices
   so9_quivers_explained.tex, .pdf      a quiver for every orbit of so(9)
+  so8_all_orbits_quivers.tex, .pdf     quivers for every orbit of so(8)
   code/
     ospdp.py                 evaluator: monopole formula for orthosymplectic quivers, function hs(...)
     nonspecial_orbits/       the chains of section 2 and their checks; see its README.txt
@@ -105,11 +115,13 @@ coulomb/
     hasse/                   orbits.py: orbits, closure order, slices and their checks -> orbits.log, slices.txt
                              draw.py: the drawings -> diagrams.tex
     so9_all_orbits/          the quivers of so(9), their checks and the source of the note; see its README.txt
+    so8_all_orbits/          the same for so(8), with the search over tree quivers; see its README.txt
 ```
 
 ## Running the checks
 
-Python 3 with numpy is needed. A few scripts in `so9_all_orbits/` also need python-flint or mpmath.
+Python 3 with numpy is needed. `so8_all_orbits/` and a few scripts in `so9_all_orbits/` also need python-flint or
+mpmath.
 
 ```
 cd coulomb/code
@@ -122,6 +134,7 @@ python3 lattice_rows.py                 # the lattice of rows 1 to 12 (seconds)
 bash formula_note/run_all.sh            # every check of the formula note (about a quarter of an hour)
 python3 hasse/orbits.py                 # orbits, closure order and slices of the Hasse diagrams (one second)
 python3 so9_all_orbits/exact.py         # the quivers of so(9), to all orders (about two minutes)
+python3 so8_all_orbits/so8_all.py       # the quivers of so(8), to all orders (under a minute)
 ```
 
 `newquivers_checks.py`, `lattice_rows.py`, `unitary_bn.py` and `hasse/orbits.py` print to the terminal; the `.log` files
