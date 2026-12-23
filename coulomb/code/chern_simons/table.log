@@ -1,0 +1,56 @@
+so(9) (4,4,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)_2 ~ SO(6)_-4 - Sp(1)
+   [1, 36, 665, 8400, 81531, 647681, 4380135, 25902909, 136582779, 651724315, 2847327615] agrees with the exact series through t^20  1s
+so(5) (2,2,1)
+   SO(2) - Sp(1)_1 ~ SO(2)_-2
+   [1, 10, 35, 84, 165, 286, 455] agrees with the exact series through t^12  0s
+so(7) (2,2,1,1,1)
+   SO(2) - Sp(1) - SO(4)_2 ~ Sp(1)_-1 - SO(2)
+   [1, 21, 168, 825, 3003, 8918, 22848] agrees with the exact series through t^12  0s
+so(9) (2,2,2,2,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2)_1 ~ SO(4)_-2 - Sp(1) - SO(2)
+   [1, 36, 621, 6776, 53160, 324648, 1628913] agrees with the exact series through t^12  0s
+so(9) (4,4,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)_2 ~ SO(6)_-4 - Sp(1)
+   [1, 36, 665, 8400, 81531, 647681, 4380135] agrees with the exact series through t^12  0s
+so(11) (2,2,2,2,1,1,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)_2 ~ Sp(2)_-1 - SO(4) - Sp(1) - SO(2)
+   [1, 55, 1474, 25233, 310970, 2965710, 22994114] agrees with the exact series through t^12  0s
+so(11) (4,4,3)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)_4 ~ Sp(4)_-2 - SO(6) - Sp(1)
+   [1, 55, 1539, 29205, 422664, 4973550, 49540667] agrees with the exact series through t^12  0s
+so(13) (2,2,2,2,2,2,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)_1 ~ SO(6)_-2 - Sp(2) - SO(4) - Sp(1) - SO(2)
+   [1, 78, 2990, 75152, 1393119, 20320924, 243181003] agrees with the exact series through t^12  0s
+so(13) (4,4,3,1,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)_4 ~ Sp(4)_-2 - SO(6) - Sp(1)
+   [1, 78, 3080, 82082, 1660568, 27195882, 375488126] agrees with the exact series through t^12  2s
+so(13) (6,6,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)_3 ~ SO(10)_-6 - Sp(2)
+   [1, 78, 3080, 82082, 1660658, 27203098, 375780224] agrees with the exact series through t^12  5s
+so(15) (2,2,2,2,2,2,1,1,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)_2 ~ Sp(3)_-1 - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+   [1, 105, 5445, 186004, 4704390, 93883293, 1539459830] agrees with the exact series through t^12  0s
+so(15) (4,4,3,3,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5)_2 ~ SO(12)_-4 - Sp(4) - SO(6) - Sp(1)
+   [1, 105, 5564, 198380, 5353410, 116617305, 2135835535] agrees with the exact series through t^12  6s
+so(15) (6,6,3)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6)_3 ~ SO(10)_-6 - Sp(2)
+   [1, 105, 5564, 198380, 5353529, 116629681, 2136486856] agrees with the exact series through t^12  19s
+so(17) (2,2,2,2,2,2,2,2,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)_1 ~ SO(8)_-2 - Sp(3) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+   [1, 136, 9163, 407880, 13498442, 354335896, 7686723859] agrees with the exact series through t^12  3s
+so(17) (4,4,4,4,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6)_2 ~ SO(12)_-4 - Sp(4) - SO(6) - Sp(1)
+   [1, 136, 9315, 428400, 14882157, 416516336, 9782393759] agrees with the exact series through t^12  35s
+so(17) (6,6,5)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - SO(14)_6 ~ Sp(7)_-3 - SO(10) - Sp(2)
+   [1, 136, 9315, 428400, 14882309, 416536856, 9783788814] agrees with the exact series through t^12  57s
+so(17) (8,8,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - SO(14) - Sp(7)_4 ~ SO(14)_-8 - Sp(3)
+   [1, 136, 9315, 428400, 14882309, 416536856, 9783788966] agrees with the exact series through t^12  89s
+so(19) (2,2,2,2,2,2,2,2,1,1,1)
+   SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)_2 ~ Sp(4)_-1 - SO(8) - Sp(3) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2)
+   [1, 171, 14516, 815745, 34145964, 1135713676, 31266511910] agrees with the exact series through t^12  3s
+(4,4,1), flux cutoff raised from 7 to 10: the series through t^14 does not change
+18 of 18 agree

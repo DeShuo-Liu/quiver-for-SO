@@ -11,6 +11,7 @@
 \newcommand{\pmabs}[2]{|#1\pm#2|}
 \newcommand{\file}[1]{\texttt{#1}}
 \tikzset{q/.style={circle,draw,inner sep=0pt,minimum size=5.2pt},lb/.style={font=\scriptsize,inner sep=1.8pt},
+ tw/.style={densely dashed},
  fl/.style={rectangle,draw,inner sep=0pt,minimum size=5.5pt},fb/.style={rectangle,draw,font=\tiny,inner sep=1.1pt,minimum size=6.2pt},
 }
 % \dedge{a}{b}: non-simply laced edge from the long node a to the short node b, drawn as two parallel lines and an arrow
@@ -34,11 +35,13 @@
 \setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000 \widowpenalty=10000
 \setlist{itemsep=1pt,parsep=0pt,topsep=0pt,partopsep=0pt,leftmargin=1.5em}\setlist[itemize,1]{label={$\bullet$}}
 \begin{document}
-\begin{center}{\Large New Coulomb quivers with ordinary and non-simply laced edges: what works}\\[3pt]20 December 2026, revised 22 December: section 2 is new, section 4 states the lattice of every quiver\end{center}
+\begin{center}{\Large New Coulomb quivers with ordinary and non-simply laced edges: what works}\\[3pt]20 December 2026, revised 23 December: section 2b and row 13 of section 3 are new, section 7 is corrected\end{center}
 
-{\sloppy This note lists the orthosymplectic quivers found in this project whose monopole formula reproduces the Hilbert series of a
-nilpotent orbit closure of $\so_N$. All edges are ordinary or non-simply laced.
+{\sloppy This note lists the quivers found in this project whose monopole formula reproduces the Hilbert series of a
+nilpotent orbit closure of $\so_N$. All edges are ordinary or non-simply laced, apart from one twisted half-hypermultiplet in each quiver of section~2b.
 Section~2 gives one chain with ordinary edges for every non-special orbit, checked for all 90 of them from $\so_5$ to $\so_{17}$.
+\textbf{New on 23 December:} section~2b gives a Lagrangian with Chern--Simons levels for 16 of these orbits, among them $(4^2,1)$ of $\so_9$, and $(2^6,1)$, $(2^6,1^3)$ and $(2^8,1)$.
+Row~13 of section~3 is a unitary quiver with one double edge for every $(2^{2k},1^{N-4k})$ with $N$ odd.
 Section~3 lists the quivers with a non-simply laced edge. Section~4 says which fluxes are summed in each quiver, and where this differs from the standard lattice.
 
 All agreements are numerical: ``$t^k$'' means that the monopole formula and the target series agree through that order, with $t^2\leftrightarrow\Delta=1$.
@@ -55,7 +58,9 @@ are $f=1$ and $3$, and $c_1$ on $d_k$ or $b_k$ is $f=2$\\
 \tikz[baseline=-2.5pt]{\draw (0,0)--(0.75,0);}\ \ ordinary edge & $2\Delta\supset\hf\sum_{w}\sum_{w'}|w+w'|$, where $w$, $w'$ run over the weights of the two nodes: $\pm m_i$, and also $0$ for $b_k$.
 The same formula is used between nodes of different type and of the same type ($d_k-d_l$, $c_k-c_l$). Between unitary nodes (row~9) it is $\sum_{i,j}|m_i-n_j|$\\
 \tikz[baseline=-2.5pt]{\dedge[0pt]{0,0}{0.75,0}}\ \ non-simply laced edge & $2\Delta\supset\hf\sum_{w}\sum_{w'}|2w+w'|$: the weights $w$ of the \emph{long} node are doubled; the vector
-multiplets are not changed. The arrow points from the long to the short node\\\bottomrule
+multiplets are not changed. The arrow points from the long to the short node\\
+\tikz[baseline=-2.5pt]{\draw[tw] (0,0)--(0.75,0);}\ \ dashed edge, or $\sim$ & twisted half-hypermultiplet in the bifundamental, only between two nodes with a Chern--Simons level (section~2b)\\
+$(c_r)_k$,\ \ $(d_r)_{2k}$ & $\Sp(r)$ at Chern--Simons level $k$, $\SO(2r)$ at level $2k$. All other nodes have level 0\\\bottomrule
 \end{tabular}}
 
 Nodes are told apart by their labels only.
@@ -116,6 +121,46 @@ except in $(5,3,2^2,1)$, where $o_2'$ has its own. A star marks a chain without 
 alternating. For none of the 90 non-special orbits is this possible: an edge between two nodes of the same type remains (\file{alternate.py}).
 \end{itemize}
 
+\textbf{Special orbits} give nothing new: their chains can be written with orthogonal and symplectic nodes alternating, which are ordinary Lagrangian quivers of the $T_\rho^\sigma$ type of Gaiotto and Witten.
+For example $(5,3,1)$ of $\so_9$ is $d_1-c_1-d_2-c_2-d_3-c_3[4]-o_2$, with all fluxes in $\Z$: $1+36t^2+665t^4+8400t^6+81575t^8+\dots$ ($t^{20}$). The last node has to be $\Ort(4)$; with $\SO(4)$ the coefficient of $t^4$ is 674.
+
+\Needspace{12\baselineskip}\sect{2b. Lagrangians with Chern--Simons levels for 16 of these orbits, among them $(4^2,1)$}
+In 16 of the 90 chains the edge between two nodes of the same type can be resolved into a pair of nodes with a Chern--Simons level. This gives an $\mathcal N=4$ gauge theory in which every edge joins an $\SO$ and an $\Sp$ node.
+\textbf{For $(4^2,1)$ of $\so_9$} it is
+\begin{center}\begin{tikzpicture}[baseline=-2.5pt,x=1.35cm,y=0.8cm]
+\foreach \x/\n in {0/d_1,1/c_1,2/d_2,3/c_2,4/d_3,5/{(c_3)_2},6/{(d_3)_{-4}},7/c_1} \node[q,label={[lb]below:$\n$}] (a\x) at (\x,0) {};
+\foreach \x/\y in {0/1,1/2,2/3,3/4,4/5,6/7} \draw (a\x)--(a\y);
+\draw[tw] (a5)--(a6);
+\end{tikzpicture}\\[2pt]
+$\SO(2)-\Sp(1)-\SO(4)-\Sp(2)-\SO(6)-\Sp(3)_2\sim\SO(6)_{-4}-\Sp(1)$\\[3pt]
+$1+36t^2+665t^4+8400t^6+81531t^8+647681t^{10}+4380135t^{12}+\dots$ agrees with the orbit through $t^{20}$.
+\end{center}
+There are no boxes. In branes: D3 on an O3 plane between $2n$ half NS5 branes and one half $(1,2k)$ fivebrane, for $\so_{2n+1}$. ``Coulomb branch'' means the branch on which the D3 branes move along the NS5 branes.
+
+\textbf{Monopole formula.} Nodes of level 0 and full lines contribute as in section~1. For a pair $(c_r)_{\pm k}\sim(d_{r'})_{\mp2k}$ the Gauss law makes the fluxes of the two nodes equal; if $r\ne r'$, the extra fluxes are zero. The pair then contributes
+\[\hf V_{\Sp(r)}(m)+\hf V_{\SO(2r')}(m)+2k\sum_i|m_i|\qquad\text{to }2\Delta,\]
+with $V$ the usual vector multiplets, and it has one dressing factor, that of $\SO(2r')$ if $r'\le r$ and that of $\Sp(r)$ if $r'>r$. Term by term this is one node: $d_r$ with $2k-2$ half-hypers if $r'=r$; $c_r$ with $2k$ half-hypers if $r'=r+1$; and $d_{r'}$ with $2k-4$ if $r'=r-1$, which occurs only for $(6^2,3)$. If $r\ne r'$, the neighbour of the larger node
+gets two half-hypers more. So each quiver below is the chain of section~2 for the same orbit, read as a Lagrangian (\file{same\_as\_chain.py}).
+
+\textbf{Lattice.} Every flux of every node is an integer: the full lattice of the product of the groups drawn, with no modification. Since there is no box, all fluxes could also be half-odd, which means dividing the gauge group by its common $\Z_2$.
+This copy is left out. For $(4^2,1)$ it would add the spinor of $\so_9$ at $t^4$, 681 in place of 665.
+
+\textbf{All orbits found.} The dots on the left stand for the full row $d_1-c_1-d_2-c_2-\cdots$. Every line agrees with the exact series through $t^{12}$. The full quivers are in \file{coulomb/code/chern\_simons/table.log}, and the scripts named in this section are in the same folder.
+\begin{center}\footnotesize\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{2.5pt}\setlength{\medmuskip}{1.5mu}\setlength{\thickmuskip}{2.5mu}
+\begin{tabular}{@{}ll@{\hspace{0.3cm}}ll@{}}\toprule
+$(2^2,1)$, $\so_5$ & $d_1-(c_1)_1\sim(d_1)_{-2}$ & $(2^6,1^3)$, $\so_{15}$ & $d_1-\cdots-c_3-(d_4)_2\sim(c_3)_{-1}-d_3-c_2-d_2-c_1-d_1$\\
+$(2^2,1^3)$, $\so_7$ & $d_1-c_1-(d_2)_2\sim(c_1)_{-1}-d_1$ & $(4^2,3^2,1)$, $\so_{15}$ & $d_1-\cdots-d_5-(c_5)_2\sim(d_6)_{-4}-c_4-d_3-c_1$\\
+$(2^4,1)$, $\so_9$ & $d_1-c_1-d_2-(c_2)_1\sim(d_2)_{-2}-c_1-d_1$ & $(6^2,3)$, $\so_{15}$ & $d_1-\cdots-d_6-(c_6)_3\sim(d_5)_{-6}-c_2$\\
+$\mathbf{(4^2,1)}$, $\so_9$ & $d_1-\cdots-d_3-(c_3)_2\sim(d_3)_{-4}-c_1$ & $(2^8,1)$, $\so_{17}$ & $d_1-\cdots-d_4-(c_4)_1\sim(d_4)_{-2}-c_3-d_3-\cdots-d_1$\\
+$(2^4,1^3)$, $\so_{11}$ & $d_1-\cdots-c_2-(d_3)_2\sim(c_2)_{-1}-d_2-c_1-d_1$ & $(4^4,1)$, $\so_{17}$ & $d_1-\cdots-d_6-(c_6)_2\sim(d_6)_{-4}-c_4-d_3-c_1$\\
+$(4^2,3)$, $\so_{11}$ & $d_1-\cdots-c_3-(d_4)_4\sim(c_4)_{-2}-d_3-c_1$ & $(6^2,5)$, $\so_{17}$ & $d_1-\cdots-c_6-(d_7)_6\sim(c_7)_{-3}-d_5-c_2$\\
+$(2^6,1)$, $\so_{13}$ & $d_1-\cdots-d_3-(c_3)_1\sim(d_3)_{-2}-c_2-d_2-c_1-d_1$ & $(8^2,1)$, $\so_{17}$ & $d_1-\cdots-d_7-(c_7)_4\sim(d_7)_{-8}-c_3$\\
+$(4^2,3,1^2)$, $\so_{13}$ & $d_1-\cdots-c_4-(d_5)_4\sim(c_4)_{-2}-d_3-c_1$ & $(2^8,1^3)$, $\so_{19}$ & $d_1-\cdots-c_4-(d_5)_2\sim(c_4)_{-1}-d_4-c_3-\cdots-d_1$\\
+$(6^2,1)$, $\so_{13}$ & $d_1-\cdots-d_5-(c_5)_3\sim(d_5)_{-6}-c_2$ & \\\bottomrule
+\end{tabular}\end{center}
+The rule for the pair was tested by doing the gauge integral over both nodes for every pair of small fluxes, for ranks up to $(2,3)$ (\file{pair\_integral.py}). For the larger pairs it is an extrapolation.
+For the other 74 non-special orbits up to $\so_{17}$ I have no Lagrangian of this kind.
+
 \sect{3. Quivers with a non-simply laced edge}
 Row 6 has ordinary edges only. ``Long'' is the node at the tail of an arrow. Every row was computed at two flux cutoffs with \file{newquivers\_checks.py}. A family was checked only for the values of $n$ shown.
 
@@ -170,7 +215,12 @@ Row 6 has ordinary edges only. ``Long'' is the node at the tail of an arrow. Eve
 12 & $\Omin{2n}$\newline $n\ge4$ &
 \tp{\gn{a}{0,0}{d_1}\gn{h}{1.1,0}{c_1}\gn{b}{2.2,0}{c_1}\gn{c}{3.0,0}{b_1}\node (e) at (3.8,0) {$\cdots$};\gn{f}{4.6,0}{b_1}\gn{g}{5.4,0}{c_1}\gn{k}{6.5,0}{c_1}\gn{i}{7.6,0}{d_1}\fn{x}{2.2,0.7}{b_0}\fn{y}{5.4,0.7}{b_0}\dedge{h}{a}\dedge{h}{b}\draw (b)--(c)--(e)--(f)--(g);\draw (b)--(x);\draw (g)--(y);\dedge{k}{g}\dedge{k}{i}}
 \nt{$n-4$ nodes $b_1$; for $n=4$ both $b_0$ sit on the one short $c_1$\newline \textbf{=} section 2 with $k=1$, term by term (remark 2)}
-& each long $c_1$: $\Z\cup(\Z+\hf)$ (four sectors); all other nodes $\Z$ & $n\le6$: $t^{12}$\newline $n=7,8$: $t^{10}$\\[2pt]\bottomrule
+& each long $c_1$: $\Z\cup(\Z+\hf)$ (four sectors); all other nodes $\Z$ & $n\le6$: $t^{12}$\newline $n=7,8$: $t^{10}$\\[2pt]\midrule
+\multicolumn{5}{@{}l}{\emph{Unitary nodes only, non-special orbits (23 December)}}\\[6pt]
+13 & $\Oh{2^{2k},1^{N-4k}}{N}$\newline $N=2n+1\ge4k+1$ &
+\tp{\gn{a}{0,0}{u_1}\gn{b}{0.8,0}{u_2}\node (e) at (1.6,0) {$\cdots$};\gn{c}{2.5,0}{u_{2k-1}}\gn{d}{3.6,0}{u_{2k}}\gn{f}{4.6,0}{u_{2k}}\node (g) at (5.4,0) {$\cdots$};\gn{h}{6.2,0}{u_{2k}}\gn{i}{7.4,0}{u_k}\node[fb] (x) at (3.6,0.65) {1};\draw (a)--(b)--(e)--(c)--(d)--(f)--(g)--(h);\draw (d)--(x);\dedge{h}{i}}
+\nt{$n$ nodes, all balanced; the box, one hypermultiplet of $\U(2k)$, is on node $2k$, which is the last node $u_k$ if $N=4k+1$.\newline $(2^6,1)$: $u_1-u_2-u_3-u_4-u_5\Rightarrow u_3[1]$;\quad $(2^6,1^3)$: $u_1-\dots-u_6[1]\Rightarrow u_3$.\newline The standard balanced quiver of Dynkin type $B_n$; not claimed as new}
+& all $\Z$ \ (section 4 for the copy left out if $N=4k+1$) & $k=2$, $N\le11$: $t^{10}$\newline $k=3$, $N\le15$ and $k=4$, $N\le19$: $t^8$\\[2pt]\bottomrule
 \end{longtable}}
 
 \Needspace{8\baselineskip}\sect{4. The magnetic lattice, quiver by quiver}
@@ -181,6 +231,9 @@ integer. It is \emph{standard} if every weight of every box is an integer as wel
 quiver & allowed & standard & summed & \\\midrule
 section 2, the 80 chains with a box & 2 & 1 & 1 & all fluxes in $\Z$: the standard lattice\\
 section 2, the 10 chains without a box & 2 & 2 & 1 & all fluxes in $\Z$; the half-odd copy is \textbf{left out}\\
+section 2b, the 17 quivers with levels & 2 & 2 & 1 & all fluxes in $\Z$; the half-odd copy is \textbf{left out}\\
+row 13, $N\ge4k+3$ & -- & 1 & 1 & all fluxes in $\Z$: the standard lattice\\
+row 13, $N=4k+1$ & -- & 2 & 1 & all fluxes in $\Z$; one copy is \textbf{left out} (see below)\\
 rows 1, 2, 5, 7, 8, 10, 11 & 2 & 2 & 2 & the full standard lattice\\
 row 12 & 4 & 4 & 4 & the full standard lattice\\
 row 9 & 4 & 4 & 2 & two copies with fluxes in $\Z\pm\tfrac14$ are \textbf{left out}\\
@@ -193,6 +246,8 @@ What is special is the shared parity of the nodes $\Ort(2r)$. It changes the gau
 flux by flux: the flux of the first $d_1$ is the weight of $\so_N$ along $e_1$, and for 48 orbits the series at each value of it agrees with the exact one through $t^8$ (\file{flux\_by\_flux.py}).
 \item \emph{The ten chains without a box} are those of $(2^2,1)$, $(3,2^2,1)$, $(2^4,1)$, $(3,2^4,1)$, $(5,3,2^2,1)$, $(2^6,1)$, $(4^2,3,2^2,1)$, $(3,2^6,1)$, $(5,3,2^4,1)$ and $(2^8,1)$. There all fluxes may also be half-odd, which would mean dividing the gauge group
 by the $\Z_2$ that acts trivially. This copy must be left out: with it $d_1-d_1$ gives $\C^4$ and $d_1-c_1-d_2-d_2-c_1-d_1$ gives $\overline{\mathcal O}_{\min}(\mathfrak f_4)$, which are double covers of $(2^2,1)$ and $(2^4,1)$ (\file{lattice.py}).
+\item \emph{Section 2b and row 13} use the integer lattice of the product of the groups drawn. In section~2b the half-odd copy belongs to the quotient by the common $\Z_2$. In row~13 with $N=4k+1$ the box is on the short node, so the fluxes of all long nodes
+could be half-odd. For $(2^4,1)$, $(2^6,1)$ and $(2^8,1)$ this copy starts with the spinor of $\so_N$, $16t^2$, $64t^3$ and $256t^4$, and it is not part of the orbit (\file{unitary\_bn.py}).
 \item \emph{Rows 3, 4 and 6 are modified.} Half-odd fluxes of $d_2$ give the hypermultiplet in its box half-odd charges. This is consistent only with a background flux $\hf$ for the flavour symmetry of the box. With the standard
 fluxes alone, rows 3 and 4 give $\Oh{3,1^3}{6}$ and row 6 gives $\Oh{3,1^5}{8}$ ($t^{12}$), of which $\Omin7$ and $\Omin9$ are double covers.
 \item \emph{Row 9.} The two copies left out have the fluxes of $u_1,u_2,u_3$ in $\Z+\tfrac14$ or $\Z+\tfrac34$ and those of $c_1$, $d_1$ in $\Z+\hf$. With them the quiver gives $\overline{\mathcal O}_{\min}(\mathfrak f_4)$ ($t^{12}$).
@@ -202,11 +257,12 @@ fluxes alone, rows 3 and 4 give $\Oh{3,1^3}{6}$ and row 6 gives $\Oh{3,1^5}{8}$ 
 \Needspace{5\baselineskip}\sect{5. Remarks}
 \begin{enumerate}
 \item \emph{What is new.} The chains of section~2 and rows 3--6, 8, 9 and 11 were found here by computation; I did not find them in the papers I read, which I read as text without the figures. For non-special orbits, arXiv:1707.06941 gives no
-quiver, and arXiv:2111.00026 says after eq.~(2.23) that no orthosymplectic quiver is known whose Coulomb branch is a single orbit $(2^{2k},1^3)$ of $\so_{4k+3}$. Rows 2 and 7 are in the literature, and row 8 is the fold of a known star.
+quiver, and arXiv:2111.00026 says after eq.~(2.23) that no orthosymplectic quiver is known whose Coulomb branch is a single orbit $(2^{2k},1^3)$ of $\so_{4k+3}$. Rows 2 and 7 are in the literature, and row 8 is the fold of a known star. The brane systems of section~2b are those of arXiv:2509.11733; I did not find these orbits there. Row 13 is a standard type of quiver.
 \item \emph{Rows 1, 10 and 12 are chains of section~2.} A long $c_1$ with flux $\nu\in\Z\cup(\Z+\hf)$ is a node $c_1$ with two half-hypers and flux $\mu=2\nu\in\Z$: $-4|\nu|=-2|\mu|$ and $\pmabs{2\nu}{x}=\pmabs\mu x$. A node $b_1$ is such a node too, if each
 neighbour gets one half-hyper more. So rows 1 and 12 are $d_1-c_1[2]-\dots-c_1[2]-d_1$ with $N-5$ nodes $c_1$, and row 10 is $d_1-c_1[2]-\dots-c_1[2]-c_1[4]$ with $N-3$ nodes $c_1$, where $c_1[4]=o_1$. All three have integer fluxes only.
 For $k\ge2$ the nodes $c_k[2]$ cannot be turned into double edges in this way.
-\item \emph{Edges between nodes of the same type.} An edge $c_k-c_l$, or $d_k-d_l$ with $k,l\ge2$, is half of a hypermultiplet in a real representation. No Lagrangian theory contains it. Like the double edge it is a rule for $\Delta$. The ``reduced'' (wavy)
+\item \emph{Edges between nodes of the same type.} An edge $c_k-c_l$, or $d_k-d_l$ with $k,l\ge2$, is half of a hypermultiplet in a real representation. No Lagrangian theory contains it. Like the double edge it is a rule for $\Delta$.
+In the 17 chains of section~2b it stands for an ordinary edge to a pair of nodes with a level. The ``reduced'' (wavy)
 edge of the first version of this note is not needed any more: between two nodes $d$ it is the ordinary edge.
 \item \emph{Two quivers that are not new.} Making the last node $d_1$ of rows 8 and 9 long as well, $d_3\Rightarrow c_1\Leftarrow d_1$ and $u_3\Rightarrow c_1\Leftarrow u_1$, and summing two of the four allowed sectors gives
 $(3,2^2,1^3)$ of $\so_{10}$ and $(3,2^2,1)$ of $\so_8$ ($t^{10}$). These are $\Z_2$ quotients of rows 8 and 9; all four sectors give rows 8 and 9 again (\file{double\_edge.py}).
@@ -235,10 +291,13 @@ Two flux cutoffs agree for $k\le3$, and through $t^8$ for $F^+(4,0)$ and $F^-(4,
 they give $4t+80t^3+\dots$. $F^+$ and $F^-(k,1)$ should be the quivers of arXiv:2111.00026, eqs.~(3.7), (3.5), (3.15), which I read
 without its figures; I did not find $F^-(k,m)$ with $m\ge2$ there.
 
-\Needspace{5\baselineskip}\sect{7. Not found}
-A quiver with a genuine double edge for a single orbit $(2^4,1^5)$, $(2^6,1^{2m+1})$ or $(2^8,1^{2m+1})$. For these orbits I only have the chains of section~2. The searches covered trees of nodes $d_r$, $b_r$, $c_r$ in which
-orthogonal and symplectic nodes alternate along ordinary edges, with up to two or three double edges, node ranks up to 6 or 8, and boxes at or slightly above balance. None agreed through $t^6$ with $(2^4,1^5)$ or $(2^6,1)$ of $\so_{13}$, $(2^6,1^3)$ of $\so_{15}$ or $(2^8,1)$
-of $\so_{17}$. Quivers with loops were not covered. The search programs are not part of this repository.
+\Needspace{5\baselineskip}\sect{7. Not found (corrected on 23 December)}
+\begin{itemize}
+\item \emph{Correction.} The version of 22 December said that I had no quiver with a genuine double edge for $(2^4,1^5)$, $(2^6,1^{2m+1})$ and $(2^8,1^{2m+1})$. With unitary nodes there is one, row~13. The earlier searches cut off some fluxes of the short nodes and were repeated without this error.
+\item \emph{Only $\SO$ and $\Sp$ nodes, with a double edge:} still none for $(2^4,1^5)$, $(2^6,1)$, $(2^6,1^3)$, $(2^8,1)$ and $(2^8,1^3)$. The widest search was for $(2^6,1)$, 667 million trees with up to two double edges.
+\item \emph{$(4^2,1)$ with a double edge:} none among 351 million trees of $\SO$ and $\Sp$ nodes, 56 million trees that also have unitary nodes, and 84 million trees that may have a triple edge. None agrees beyond $t^6$.
+\end{itemize}
+The searches covered trees of bounded rank and over-balance. Quivers with loops were not covered. The search programs are not part of this repository.
 
 \Needspace{8\baselineskip}\sect{8. Targets}
 \begin{itemize}

@@ -1,11 +1,27 @@
 # Coulomb quivers for nilpotent orbit closures of so(N)
 
-Two notes, dated 20 December 2026 and revised on 22 December, with the scripts and logs behind every series
+Two notes, dated 20 December 2026 and revised on 23 December, with the scripts and logs behind every series
 they quote.
+
+## New on 23 December
+
+All of this is in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf).
+
+- **(4,4,1) of so(9)** has a Lagrangian with Chern-Simons levels (section 2b):
+
+  `SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)_2 ~ SO(6)_-4 - Sp(1)`
+
+  Here `-` is a half-hypermultiplet and `~` a twisted half-hypermultiplet in the bifundamental, and the subscripts
+  are the levels. It agrees with the exact series of the orbit through t^20. All fluxes are integers.
+- The same construction gives **16 of the 90 non-special orbits up to so(17)**, among them (2^6,1), (2^6,1^3) and
+  (2^8,1), and also (2^8,1^3) of so(19). All agree through t^12 (table in section 2b).
+- **Unitary quivers with one double edge** for (2^{2k},1^{N-4k}), N odd: row 13 of section 3. For example
+  `u1 - u2 - u3 - u4 - u5 => u3[1]` for (2^6,1). This is a standard type of quiver, not claimed as new.
+- **Correction:** section 7 said before that no quiver with a double edge was known for these orbits. That was wrong.
 
 | Note | Pages | Contents |
 |---|---|---|
-| [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf) | 5 | *New Coulomb quivers with ordinary and non-simply laced edges: what works.* Section 2: a chain with ordinary edges for every non-special orbit of so(N), checked for all 90 of them from so(5) to so(17). Section 3: twelve quivers with a non-simply laced edge. Section 4: the magnetic lattice of every quiver, and where it differs from the standard one. Section 6: a family whose Coulomb branch is a product of two orbit closures. Section 7: what was not found. |
+| [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf) | 6 | *New Coulomb quivers with ordinary and non-simply laced edges: what works.* Section 2: a chain with ordinary edges for every non-special orbit of so(N), checked for all 90 of them from so(5) to so(17). Section 2b: Lagrangians with Chern-Simons levels for 16 of them. Section 3: thirteen rows of quivers, all but one with a non-simply laced edge. Section 4: the magnetic lattice of every quiver, and where it differs from the standard one. Section 6: a family whose Coulomb branch is a product of two orbit closures. Section 7: what was not found. |
 | [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 7 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. |
 
 The LaTeX source of each note is next to its PDF. The list of all 90 chains is
@@ -16,12 +32,15 @@ The LaTeX source of each note is next to its PDF. The list of all 90 chains is
 These are agreements of Hilbert series to a finite order, not proofs. The chains of section 2 agree through
 t^12 with the exact series of the orbit. A family in section 3 is checked only for the values of n shown there.
 An ordinary edge between two nodes of the same type (SO with SO, or Sp with Sp) is a rule for the dimension
-Delta, as the non-simply laced edge is. It has no Lagrangian.
+Delta, as the non-simply laced edge is. It has no Lagrangian. In the chains of section 2b it stands for an ordinary
+SO - Sp edge to a pair of nodes with Chern-Simons levels, and the quiver is a Lagrangian theory.
 
 ## Magnetic lattice
 
 - The chains of section 2 are summed over integer fluxes only, with no further condition. In many of them several
   O(2k) nodes share one parity. That is a choice of gauge group, not of lattice.
+- The quivers of section 2b and row 13 are summed over integer fluxes only: the full lattice of the product of the
+  groups drawn, not modified. Where half-odd fluxes would be allowed as well, they are left out, and the note says so.
 - Rows 1, 2, 5, 7, 8, 10, 11 and 12 of section 3 use the full standard lattice, integer and half-odd fluxes.
 - Rows 3, 4 and 6 use a modified lattice: half-odd fluxes on a node with a box, which needs a background flux of
   the flavour symmetry.
@@ -46,6 +65,8 @@ coulomb/
   code/
     ospdp.py                 evaluator: monopole formula for orthosymplectic quivers, function hs(...)
     nonspecial_orbits/       the chains of section 2 and their checks; see its README.txt
+    chern_simons/            the quivers of section 2b and their checks; see its README.txt
+    unitary_bn.py            row 13, with two programs                         -> unitary_bn.log
     newquivers_checks.py     recomputes rows 1 to 12 and the product family    -> newquivers_checks.log
     lattice_rows.py          the allowed and the summed fluxes of rows 1 to 12 -> lattice_rows.log
     formula_note/            checks of the formula note, one .log per script; see its README.txt
@@ -61,14 +82,16 @@ Python 3 with numpy is needed.
 ```
 cd coulomb/code
 bash nonspecial_orbits/run_all.sh       # every check of the chains (about seven minutes on eight cores)
+bash chern_simons/run_all.sh            # the quivers of section 2b (about four minutes)
+python3 unitary_bn.py                   # row 13 (about two minutes)
 python3 newquivers_checks.py            # rows 1 to 12, the controls and remark 2 (about half a minute)
 python3 newquivers_checks.py products   # the product family of section 6 (about a quarter of an hour, 4 processes)
 python3 lattice_rows.py                 # the lattice of rows 1 to 12 (seconds)
 bash formula_note/run_all.sh            # every check of the formula note (about a quarter of an hour)
 ```
 
-`newquivers_checks.py` and `lattice_rows.py` print to the terminal; the `.log` files next to them hold the output.
-The two `run_all.sh` rewrite the logs of their folders.
+`newquivers_checks.py`, `lattice_rows.py` and `unitary_bn.py` print to the terminal; the `.log` files next to them hold
+the output. The three `run_all.sh` rewrite the logs of their folders.
 
 To rebuild a PDF, run `pdflatex` three times on its `.tex` file in `coulomb/`.
 
