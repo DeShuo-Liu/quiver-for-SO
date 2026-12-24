@@ -1,0 +1,99 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.25cm,footskip=0.6cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spp}{\mathfrak{sp}}
+\newcommand{\C}{\mathbb{C}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\hf}{\tfrac12}
+% gauge node and box of half-hypermultiplets at (#1,#2)
+\newcommand{\nd}[3]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,#2) {};\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.33}) {$#3$};}
+\newcommand{\bx}[3]{\draw (#1,{#2+0.1})--(#1,{#2+0.32});\node[rectangle,draw,fill=white,font=\scriptsize,inner sep=1.3pt,minimum size=8pt] at (#1,{#2+0.44}) {#3};}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\topsep}{2pt}\setlength{\partopsep}{0pt}\clubpenalty=10000\widowpenalty=10000
+\newenvironment{pts}{\begin{list}{$\bullet$}{\setlength{\leftmargin}{1.3em}\setlength{\labelwidth}{0.8em}\setlength{\labelsep}{0.5em}\setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}\setlength{\itemsep}{1pt}\setlength{\parsep}{1pt}}}{\end{list}}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-7pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\begin{document}
+\begin{center}{\Large Higgs branch Hasse diagrams of the quivers for the nilpotent cones of $\so_9$ and $\so_8$}\\[3pt]24 December 2026\end{center}
+
+\section*{1. Result}
+I took the two quivers whose Coulomb branches are the full nilpotent cones and Higgsed them step by step until the gauge group is completely broken, using only their F- and D-terms (section 2). The method is that of \ct{1}. That the two Higgs branches are nilpotent cones is known \ct{2}, the quivers on the leaves appear in \ct{3}, and the same two diagrams were found with branes in \ct{5}.
+\begin{pts}
+\item \hd{$\so_9$, orbit $(9)$:} $\SO(2)-\Sp(1)-\SO(4)-\Sp(2)-\SO(6)-\Sp(3)-\SO(8)[8]$. The Higgs branch is the nilpotent cone of $\spp_4$ (rank 4, $8\times8$ matrices), with 14 leaves and 16 lines. See Figure 1.
+\item \hd{$\so_8$, orbit $(7,1)$:} $\SO(2)-\Sp(1)-\SO(4)-\Sp(2)-\SO(6)-\Sp(3)[8]$. The Higgs branch is the nilpotent cone of $\so_8$, with 12 leaves and 15 lines. See Figure 2.
+\end{pts}
+The orthogonal nodes are $\SO(n)$, $\Sp(r)$ has rank $r$, an edge is a half-hypermultiplet, and $[f]$, drawn as a box, stands for $f$ half-hypermultiplets.
+
+\hd{How to read the figures.} Each dot is a symplectic leaf. Its partition is the Jordan type of the meson $M$, the $8\times8$ matrix of gauge invariant flavour bilinears, and a star ($\ast$) marks the non-special ones. The number on the left is the quaternionic dimension of the leaf. The quiver beside a dot is the theory left over there: the
+unbroken gauge group and its massless matter. The origin is at the bottom, and each line upwards is one minimal Higgsing. Its label is the slice from the lower leaf to the upper one: $A_k$ and $D_k$ are $\C^2/\Gamma$, $c_n$ is $\C^{2n}/\Z_2$, and $d_4$ is the closure of the minimal orbit of $\so_8$. I write $A_3$ for $D_3$ and $c_2$ for $b_2$, which are the same spaces.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+%%FIG9%%
+\end{tikzpicture}\\[3pt]
+\textbf{Figure 1.} Higgs branch of the $\so_9$ quiver.
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+%%FIG8%%
+\end{tikzpicture}\\[3pt]
+\textbf{Figure 2.} Higgs branch of the $\so_8$ quiver. A reflection in $\Ort(8)$ exchanges I and II, which have the same quiver.
+\end{center}
+
+\section*{2. The Higgsing rule}
+Count the gauge nodes from the flavour end. Node $i$ has the fundamental $V_i$ of dimension $d_i$, $V_0=\C^8$ is the flavour space, and the half-hypermultiplets are maps $X_i:V_{i-1}\to V_i$ with adjoints $X_i^*$ for the invariant forms. The meson is $M=X_1^*X_1$. The F-terms are $X_iX_i^*=X_{i+1}^*X_{i+1}$ up to signs. The D-terms pick, up to gauge transformations, one point on each closed orbit of the complexified gauge group.
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
+\item \hd{Vacua.} In a vacuum $V_i$ is the orthogonal sum of $U_i=X_i\cdots X_1V_0$ and a rest $W_i$ on which all fields vanish. (The $W_i$ form a semisimple module of the preprojective algebra of type $A$. All its modules are nilpotent, so on a semisimple one the maps are zero.) Up to gauge transformations $M$ fixes the vacuum, and $r_i=\dim U_i$ is the rank of $M^i$.
+\item \hd{Gauge group.} $\SO(d_i)$ is broken to $\SO(d_i-r_i)$ and $\Sp(d_i/2)$ to $\Sp((d_i-r_i)/2)$. Each broken generator eats one hypermultiplet.
+\item \hd{Matter.} What stays massless is a half-hypermultiplet on each edge between unbroken nodes, $w_i=r_{i-1}-2r_i+r_{i+1}$ half-hypermultiplets on node $i$ (with $r_0=8$), and $\hf\sum r_{i-1}r_i-\sum\dim G(r_i)$ neutral hypermultiplets, where $G(r)$ is $\SO(r)$ or $\Sp(r/2)$. The last number is the dimension of the leaf. Since $w_i$ counts the Jordan blocks of size $i$ of $M$, the box on node $i$ is the number of parts equal to $i$ in the partition.
+\item \hd{Allowed vevs.} A vacuum with ranks $r_i$ exists exactly if all $w_i\ge0$ and $r_i$ is even on the $\Sp$ nodes. In these two quivers all such ranks fit, $r_i\le d_i$.
+\item \hd{Steps.} On a leaf, new vevs of ranks $v_i$ are allowed exactly if all $w_i+v_{i-1}-2v_i+v_{i+1}\ge0$ and $v_i$ is even on the $\Sp$ nodes. The minimal ones are the lines upwards. The transverse slice is the Higgs branch of the part that gets the vevs, a small quiver with nodes $\Ort(v_i)$ and $\Sp(v_i/2)$ and with $w_i$ half-hypermultiplets on node $i$.
+\end{enumerate}
+\hd{Example, the first step of the $\so_9$ quiver.} The smallest vev has $v=(1,0,\dots,0)$ and breaks $\SO(8)$ to $\SO(7)$. Of the 32 hypermultiplets of $\SO(8)[8]$, 7 are eaten, 21 become $\SO(7)[6]$ and 4 are neutral, so the leaf $(2,1^6)$ has dimension 4. The edge $\Sp(3)-\SO(8)$ becomes $\Sp(3)-\SO(7)$ and the box of $\Sp(3)[1]$. The slice is the Higgs branch of $\Ort(1)[8]$, which is $\C^8/\Z_2=c_4$.
+
+\section*{3. The slice of every step}
+Table 1 has the small quiver of every step. Their Higgs branches are found as follows.
+
+\hd{One node.} $\Ort(1)[2n]$ is $\C^{2n}$ modulo a sign. For $\Sp(1)[m]$ with $m\ge5$ the meson is an antisymmetric matrix of rank 2 and square 0, which gives the closure of the minimal orbit of $\so_m$.
+
+\hd{Chains.} In all other quivers of the table each $\Sp(1)$ has four half-hypermultiplets, neighbours included, which form two pairs. Its Higgs branch alone is two cones $\C^2/\Z_2$. In coordinates $(z_1,z_2)$ up to sign, the $\SO(2)$ moment maps of the two pairs are $a=z_1z_2$ and $\pm a$, with one sign on each cone. An $\Ort(2)$ node between two $\Sp(1)$ nodes sets their $a$ equal up to sign, and its reflection exchanges the cones on both sides at once. For $k$ nodes $\Sp(1)$ this leaves two copies of $b_+b_-=a^{2k}$, where $b_+$ and $b_-$ are the products of all $z_1^2$ and of all $z_2^2$. This is $2A_{2k-1}$. An $\Ort(1)$ node at one end exchanges the two copies and leaves $A_{2k-1}$. A second one at the other end also divides by $a\to-a$, $b_+\leftrightarrow b_-$, which gives $D_{k+2}$.
+
+\begin{center}\textbf{Table 1.} In the last column $(4^2)$ and $(2^4)$ stand for both I and II.\\[3pt]\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{5.55cm}>{\raggedright\arraybackslash}p{3.2cm}@{}}\toprule
+small quiver & slice & steps of the $\so_9$ quiver & steps of the $\so_8$ quiver\\\midrule
+%%ROWS%%
+\bottomrule
+\end{tabular}\end{center}
+\hd{Two cones.} At $(2^4)$ in Figure 1 the flavour group that acts on the slice is $\Ort(4)$. Its reflections exchange the two cones, so both belong to the one leaf $(3^2,1^2)$, whose closure has two branches at $(2^4)$ and is not normal. In Figure 2 the cones are also exchanged by a reflection, one in $\Ort(8)$. But on $(4^2)$ and $(2^4)$ all boxes are on $\SO$ nodes, so no reflection is unbroken there and the vacua form two leaves, I and II, which the reflection exchanges. Each has one of the cones.
+
+\section*{4. SO or O nodes}
+Both give the same diagrams. On every leaf each orthogonal node has $d_i-r_i\ge1$, so a reflection of $W_i$ leaves the vacuum invariant, and $\SO(d_i)$ and $\Ort(d_i)$ identify the same vacua. This is also why rule 5 has $\Ort(v_i)$. Only the unbroken group changes, from $\SO(d_i-r_i)$ to $\Ort(d_i-r_i)$.
+
+\section*{5. The quivers of the smaller orbits}
+The $\SO-\Sp$ quivers of the special orbits in \emph{so9\_quivers\_explained.pdf} and \emph{so8\_all\_orbits\_quivers.pdf} (folder \emph{coulomb}) are the theories left over on the leaves. (Two of them, marked $\dagger$, have $\Ort$ nodes where the leaf has $\SO$ nodes. By section 4 this changes nothing here.) The Higgs branch of such a theory is the transverse slice to its leaf, so its Hasse diagram is the part of the figure on and above the leaf, with the same slices.
+\begin{center}\small\setlength{\tabcolsep}{3.7pt}
+\begin{tabular}{@{}lcccccccccc@{}}\toprule
+quiver of the $\so_9$ orbit & $(9)$ & $(7,1^2)$ & $(5,3,1)$ & $(5,2^2)$ & $(5,1^4)$ & $(3^3)$ & $(3^2,1^3)$ & $(3,2^2,1^2)^\dagger$ & $(3,1^6)$ & $(1^9)$\\
+leaf in Figure 1 & $(1^8)$ & $(2,1^6)^\ast$ & $(2^3,1^2)^\ast$ & $(3^2,1^2)$ & $(4,1^4)^\ast$ & $(3^2,2)$ & $(4,2^2)$ & $(4^2)$ & $(6,1^2)^\ast$ & $(8)$\\\midrule
+quiver of the $\so_8$ orbit & $(7,1)$ & $(5,3)$ & $(5,1^3)$ & $(4^2)$ & $(3^2,1^2)$ & $(3^2,1^2)^\dagger$ & $(3,1^5)$ & $(2^4)$ & $(2^2,1^4)$ & $(1^8)$\\
+leaf in Figure 2 & $(1^8)$ & $(2^2,1^4)$ & $(3,1^5)$ & $(2^4)$ & $(3,2^2,1)^\ast$ & $(3^2,1^2)$ & $(5,1^3)$ & $(4^2)$ & $(5,3)$ & $(7,1)$\\\bottomrule
+\end{tabular}\end{center}
+The quivers of the non-special orbits are not theories of this kind, and I have not computed their Higgs branches.
+
+\section*{6. What was checked}
+\begin{pts}
+\item \hd{Vacua.} For every partition in the figures I built an explicit vacuum of the full theory. The F- and D-terms vanish to $10^{-12}$, and the massless vectors and hypermultiplets have the numbers and charges of the quiver drawn.
+\item \hd{Slices.} The Hilbert series of the small quivers in Table 1 equal those of the slices (three values of $t$, 15 digits).
+\item \hd{Theories on the leaves.} The Hilbert series of their Higgs branches, with $\SO$ and with $\Ort$ nodes, equal those of the slices to the nilpotent orbits inside the nilpotent cone (two values of $t$, 14 digits).
+\item \hd{Nilpotent orbits.} The leaves, lines and slices agree with Kraft and Procesi \ct{4} and with Tables 15 and 22 of \ct{5}, where $(4^2)$ and $(2^4)$ are one orbit each. I used both only for this comparison. Figure 2 is also the $\so_8$ diagram of \emph{so\_hasse\_diagrams.pdf}. Special means that the odd parts of the transposed partition have even multiplicity.
+\end{pts}
+\section*{References}
+\begin{list}{}{\setlength{\leftmargin}{1.6em}\setlength{\labelwidth}{1.4em}\setlength{\labelsep}{0.4em}\setlength{\itemsep}{0pt}\setlength{\parsep}{1pt}\setlength{\topsep}{0pt}\small}
+\rf{1}{A.~Bourget, S.~Cabrera, J.~F.~Grimminger, A.~Hanany, M.~Sperling, A.~Zajac, Z.~Zhong, \emph{The Higgs mechanism -- Hasse diagrams for symplectic singularities}}{1908.04245}
+\rf{2}{D.~Gaiotto, E.~Witten, \emph{S-duality of boundary conditions in $\mathcal N=4$ super Yang--Mills theory}}{0807.3720}
+\rf{3}{S.~Cabrera, A.~Hanany, R.~Kalveks, \emph{Quiver theories and formulae for Slodowy slices of classical algebras}}{1807.02521}
+\item[\hypertarget{r4}{[4]}] H.~Kraft, C.~Procesi, \emph{On the geometry of conjugacy classes in classical groups}, \href{https://doi.org/10.1007/BF02565876}{Comment.\ Math.\ Helv.\ \textbf{57} (1982) 539}.
+\rf{5}{S.~Cabrera, A.~Hanany, \emph{Branes and the Kraft--Procesi transition: classical case}}{1711.02378}
+\end{list}
+\end{document}

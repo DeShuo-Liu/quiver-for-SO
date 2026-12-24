@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 
 # LaTeX build files next to the notes.
-# The .log files under coulomb/code/ are outputs of the checks and are tracked.
+# The .log files under coulomb/code/ and higgs/code/ are outputs of the checks and are tracked.
 /coulomb/*.aux
 /coulomb/*.log
 /coulomb/*.out
@@ -11,6 +11,13 @@ __pycache__/
 /coulomb/*.fls
 /coulomb/*.fdb_latexmk
 /coulomb/*.synctex.gz
+/higgs/*.aux
+/higgs/*.log
+/higgs/*.out
+/higgs/*.toc
+/higgs/*.fls
+/higgs/*.fdb_latexmk
+/higgs/*.synctex.gz
 
 # Written by the search of so(8)
 /coulomb/code/so8_all_orbits/search/scanE

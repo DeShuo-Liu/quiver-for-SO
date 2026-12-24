@@ -1,0 +1,11 @@
+(7,1)        |F|=6e-15 |D|=7e-13 |X|^2= 18.07  massless vectors  0 (dim H =  0), lightest m^2 0.160  massless hypers  12.0 (predicted  12.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 1e-16)  OK
+(5,3)        |F|=4e-16 |D|=6e-13 |X|^2= 11.71  massless vectors 11 (dim H = 11), lightest m^2 0.221  massless hypers  23.0 (predicted  23.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 1e-16)  OK
+(4^2)        |F|=8e-16 |D|=4e-13 |X|^2= 10.91  massless vectors 14 (dim H = 14), lightest m^2 0.255  massless hypers  26.0 (predicted  26.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 2e-16)  OK
+(5,1^3)      |F|=1e-15 |D|=4e-13 |X|^2=  8.88  massless vectors 16 (dim H = 16), lightest m^2 0.221  massless hypers  28.0 (predicted  28.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 1e-16)  OK
+(3^2,1^2)    |F|=0e+00 |D|=2e-16 |X|^2=  5.66  massless vectors 29 (dim H = 29), lightest m^2 0.354  massless hypers  41.0 (predicted  41.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 0e+00)  OK
+(3,2^2,1)    |F|=2e-17 |D|=2e-16 |X|^2=  4.83  massless vectors 33 (dim H = 33), lightest m^2 0.354  massless hypers  45.0 (predicted  45.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 8e-17)  OK
+(2^4)        |F|=2e-17 |D|=0e+00 |X|^2=  4.00  massless vectors 38 (dim H = 38), lightest m^2 0.500  massless hypers  50.0 (predicted  50.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 8e-17)  OK
+(3,1^5)      |F|=0e+00 |D|=2e-16 |X|^2=  2.83  massless vectors 40 (dim H = 40), lightest m^2 0.354  massless hypers  52.0 (predicted  52.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 0e+00)  OK
+(2^2,1^4)    |F|=0e+00 |D|=0e+00 |X|^2=  2.00  massless vectors 45 (dim H = 45), lightest m^2 0.500  massless hypers  57.0 (predicted  57.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 8e-17)  OK
+(1^8)        |F|=0e+00 |D|=0e+00 |X|^2=  0.00  massless vectors 56 (dim H = 56), lightest m^2 0.000  massless hypers  68.0 (predicted  68.0), character ok True, ranks of M^i True (smallest nonzero sv 1e+00, largest zero sv 0e+00)  OK
+so8 all vacua OK 10
