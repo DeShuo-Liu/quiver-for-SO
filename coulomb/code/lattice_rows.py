@@ -7,7 +7,7 @@ Finer classes are not possible: the roots of c_k and of d_k (k > 1) need 2 s = 0
 Every allowed choice is summed with ospdp.hs, and all sets of choices that contain the integer one and add up to the target are listed.
 'table' is the set that the note sums.
 
-usage:  python3 lattice_rows.py        all rows through t^8, about a minute"""
+usage:  python3 lattice_rows.py        all rows through t^8, a few seconds"""
 import itertools, sys, time
 from ospdp import hs
 import newquivers_checks as T

@@ -1,6 +1,6 @@
 # Coulomb quivers for nilpotent orbit closures of so(N)
 
-Two notes on the quivers, dated 20 December 2026 and revised on 23 December, with the scripts and logs behind every
+Two notes on the quivers, dated 20 December 2026 and revised on 23 and 24 December, with the scripts and logs behind every
 series they quote, one with the Hasse diagrams of the orbits, one that explains a quiver for every orbit of so(9), two
 with quivers for every orbit of so(8) and of so(7), and two with the Higgs branch Hasse diagrams of the quivers for the
 nilpotent cones of so(9), so(8) and so(7).
@@ -21,6 +21,14 @@ nilpotent cones of so(9), so(8) and so(7).
   slice. The so(9) quiver gives the nilpotent cone of sp(4) (rank 4), with 14 leaves, and the so(8) quiver that of so(8),
   with 12 leaves. The two diagrams are not new: they agree line by line with those that Cabrera and Hanany found with
   branes ([arXiv:1711.02378](https://arxiv.org/abs/1711.02378), Tables 15 and 22).
+- **Corrections after a check of the whole repository.** No quiver, flux lattice or series has changed, only what is said
+  about them:
+  - [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf): row 13 of section 3 is a known quiver, row 4 is
+    row 3 in another form, and row 9 is a rewriting of a known quiver. Remark 4 of section 5 now counts all allowed fluxes.
+  - [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf): rule 6 of section 4 now covers every
+    quiver in which fluxes in Z+1/4 or Z+3/4 are allowed. The section also says why the sign that
+    [arXiv:2505.03875](https://arxiv.org/abs/2505.03875) attaches to O(2k) nodes plays no role in the chains.
+  - The so(7) and so(8) notes: one sentence on which quivers can have such fluxes.
 
 ## New on 23 December
 
@@ -55,7 +63,8 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
   - section 11 defines the Coulomb branch when nodes have levels, says which parts are convention, derivation or
     numerical test, and lists term by term what changes in the monopole formula.
 - **Unitary quivers with one double edge** for (2^{2k},1^{N-4k}), N odd: row 13 of section 3. For example
-  `u1 - u2 - u3 - u4 - u5 => u3[1]` for (2^6,1). This is a standard type of quiver, not claimed as new.
+  `u1 - u2 - u3 - u4 - u5 => u3[1]` for (2^6,1). They are known: Tables 11 and 12 of
+  [arXiv:2603.22433](https://arxiv.org/abs/2603.22433).
 - **Correction:** section 7 said before that no quiver with a double edge was known for these orbits. That was wrong.
 
 | Note | Pages | Contents |
@@ -99,7 +108,8 @@ checks there confirm them.
   groups drawn, not modified. Where half-odd fluxes would be allowed as well, they are left out, and the note says so.
 - Rows 1, 2, 5, 7, 8, 10, 11 and 12 of section 3 use the full standard lattice, integer and half-odd fluxes.
 - Rows 3, 4 and 6 use a modified lattice: half-odd fluxes on a node with a box, which needs a background flux of
-  the flavour symmetry.
+  the flavour symmetry. The so(7) note draws row 3 with a box at the end of a double edge instead. The formula is the same,
+  and in that form these fluxes are allowed.
 - For the ten chains without a box, and for row 9, further copies of the lattice are allowed. They are left out,
   because with them the space is a different one.
 - The quivers of `so9_quivers_explained.pdf` are summed over integer fluxes, with two exceptions: the long Sp(1) of

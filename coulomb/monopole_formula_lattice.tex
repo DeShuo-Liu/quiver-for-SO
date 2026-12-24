@@ -29,24 +29,24 @@
 \makeatletter\def\@listi{\leftmargin\leftmargini\topsep1pt\parsep1pt\itemsep0pt}\let\@listI\@listi\@listi\makeatother
 \begin{document}
 \begin{center}{\Large The monopole formula and the flux lattice of the new quivers}\\[3pt]
-Nodes, edges, flux lattice and shared parities\\[2pt]20 December 2026, revised 23 December\end{center}
+Nodes, edges, flux lattice and shared parities\\[2pt]20 December 2026, revised 23 and 24 December\end{center}
 
-{\sloppy This note states, in one place, the formula and the lattice with which every Coulomb branch Hilbert series of
-this project is computed. It follows the code in
-\texttt{coulomb/code/}, whose general evaluator is \texttt{ospdp.py}. The list of quivers is in the companion note
-\texttt{new\_quivers\_summary}; here quivers appear only as examples. Every formula below was derived again, and
+{\sloppy This note states, in one place, the formula and the lattice with which the Coulomb branch Hilbert series of the companion note
+\texttt{new\_quivers\_summary} are computed. It follows the code in
+\texttt{coulomb/code/}, whose general evaluator is \texttt{ospdp.py}. The list of quivers is in the companion note; here quivers appear only as examples. The notes
+\texttt{so7\_all\_orbits\_quivers} and \texttt{so8\_all\_orbits\_quivers} use a few more kinds of nodes and edges, which their section 3 explains. Every formula below was derived again, and
 every series quoted was recomputed with a second, independent program, to the orders listed in section 8.\par}
 
 \textbf{Main points.}
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item \textbf{Which lattice.} Most quivers of the companion note use the standard lattice: all fluxes of a node are integers, or, where every charge stays an
-integer, integers and half-odd integers. The chains of its section 2 have integer fluxes only; for the ten chains without a box a half-odd copy would be standard too, and it is left out. The one modification is a half-odd flux on a node with a box (rule 5 of section 4);
+integer, integers and half-odd integers. The chains of its section 2 have integer fluxes only; for the ten chains without a box a half-odd copy would be standard too, and it is left out. A standard copy is also left out in its section 2b, in row 9 and, for $N=4k+1$, in row 13. The one modification is a half-odd flux on a node with a box (rule 5 of section 4);
 it is used in rows 3, 4 and 6 of the companion note and nowhere else.
 \item \textbf{Which group.} In many chains of the companion note several nodes $\Ort(2k)$ share one parity. The lattice is that of $\SO(2k)$; the sum is an average of two sums (section 4 and Example 7).
 \item The lattice rules are tested sector by sector (section 4). In nine quivers, every assignment of $\Z$ or $\Z+\hf$ to
 the nodes was summed. Every sector that breaks a rule contains odd powers of $t$, and the sectors that obey the rules do not. Integrality of $2\Delta$ does not select the lattice: $2\Delta$ is an integer in all of them.
 \item The rules are compared with the lattice of arXiv:2107.00754. They contain its eq.~(2.4) and go beyond it in two ways.
-\item \textbf{New on 23 December.} Section 9 derives the rule for the pairs of nodes with a Chern--Simons level (companion note, section 2b) from the superconformal index, for all ranks that occur there, and works it out for $(2^2,1)$ and $(4^2,1)$. Section 10 writes the Lagrangian of $(4^2,1)$ and shows how its
+\item \textbf{Chern--Simons levels.} Section 9 derives the rule for the pairs of nodes with a Chern--Simons level (companion note, section 2b) from the superconformal index, for all ranks that occur there, and works it out for $(2^2,1)$ and $(4^2,1)$. Section 10 writes the Lagrangian of $(4^2,1)$ and shows how its
 supersymmetry grows from $\mathcal N=3$ to $\mathcal N=4$. Section 11 says what the Coulomb branch is in such a theory and lists every term of the monopole formula that changes.
 \item Examples 5 and 6 are two quivers for the orbit $(2^4,1)$ of $\so_9$. Both have further copies of the lattice that obey the rules and are left out. With them both give $\OF$. The parts left out
 agree term by term through $t^{16}$.
@@ -120,12 +120,13 @@ normal $b_k(m)-c_l(n)$ & $\sum_{i,j}\pmabs{m_i}{n_j}+A(n)$ & the zero weight of 
 normal $d_k(m)-d_1(u)$ & $\sum_i\pmabs{m_i}{u}$ & hypermultiplet in the vector with charge 1 under $d_1$\\
 normal $d_k(m)-d_l(n)$ or $c_k(m)-c_l(n)$ & $\sum_{i,j}\pmabs{m_i}{n_j}$ & nodes of the same type: a rule for $\Delta$, not a matter field\\
 double $c_1(N)\Rightarrow d_1(u)$ & $\pmabs{2N}{u}$ & \\
-double $c_1(N)\Rightarrow c_1(n)$ & $\pmabs{2N}{n}$ & \\
-double $d_k(x)\Rightarrow c_1(\sigma)$ & $\sum_i\pmabs{2x_i}{\sigma}$ & \\
+double $c_k(N)\Rightarrow c_l(n)$ & $\sum_{i,j}\pmabs{2N_i}{n_j}$ & \\
+double $d_k(x)\Rightarrow c_l(\sigma)$ & $\sum_{i,j}\pmabs{2x_i}{\sigma_j}$ & \\
 double $b_k(T)\Rightarrow c_l(n)$ & $\sum_{i,j}\pmabs{2T_i}{n_j}+A(n)$ & only in the product family (companion note, section 6)\\
 reduced $b_k(m)\sim Y(n)$, $Y$ orthogonal & $\sum_{i,j}\pmabs{m_i}{n_j}$ & the normal rule without the zero weights; drawn wavy\\
 unitary $u_k(m)-u_l(n)$ & $\sum_{i,j}|m_i-n_j|$ & \\
-double $u_3(x)\Rightarrow c_1(\sigma)$ & $\sum_i\pmabs{2x_i}{\sigma}$ & only in Example 6; here $W=\{\pm x_i\}$\\\bottomrule
+double $u_3(x)\Rightarrow c_1(\sigma)$ & $\sum_i\pmabs{2x_i}{\sigma}$ & only in Example 6; here $W=\{\pm x_i\}$\\
+double $u_k(x)\Rightarrow u_l(y)$ & $\sum_{i,j}|2x_i-y_j|$ & only in row 13 of the companion note\\\bottomrule
 \end{tabular}\end{center}
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item \textbf{Normal edge.} Between an orthogonal and a symplectic node it is a half-hypermultiplet in $W_X\otimes W_Y$, and $E_1=\hf\sum|\rho(m,n)|$ over its weights $\rho$.
@@ -139,8 +140,8 @@ integers. With this convention the first example of that paper, the star $c_1$ w
 agrees through $t^8$ with the series stated there, $(1+13t^2+28t^4+13t^6+t^8)/(1-t^2)^8$. It is Example 2 below.
 \item \textbf{Reduced edge.} It joins a node $b_k$ to another orthogonal node, and the zero weight is removed by hand. It is not needed in the companion note: a node $b_k$ can be written as $c_k[2]$, which turns its edges
 into normal ones (section 6). Between two nodes $d$ nothing has to be removed, and the edge is the normal one.
-\item Triple edges ($\kappa=3$) and normal edges between a unitary and an orthosymplectic node ($\sum_{i,j}\pmabs{x_i}{n_j}$)
-occur only in searches that found nothing.
+\item Triple edges ($\kappa=3$) occur only in searches; no quiver with one was found. Normal edges between a unitary and an orthosymplectic node ($\sum_{i,j}\pmabs{x_i}{n_j}$)
+do not occur in the companion note, but in some quivers for small orbits of $\so_7$ and $\so_8$ (section 5 of \texttt{so7\_all\_orbits\_quivers} and \texttt{so8\_all\_orbits\_quivers}).
 \end{itemize}
 
 \section*{4. The lattice}
@@ -149,17 +150,17 @@ $s_i=0$, is always summed. The other sectors that may be summed (``allowed'') ar
 \begin{enumerate}\setlength{\itemsep}{0pt}
 \item \textbf{Normal edge:} both ends have the same shift, also when they are of the same type.
 \item \textbf{Node $b_k$:} it is integer, and so is every node joined to it by a normal or a reduced edge.
-\item \textbf{Double edge:} the short end is integer. The long end may be integer or half-odd.
+\item \textbf{Double edge:} the short end is integer, apart from rule 6. The long end may be integer or half-odd.
 \item \textbf{Reduced edge:} both ends have the same shift.
 \item \textbf{Boxes:} a node with an odd number of half-hypermultiplets in its boxes is integer. An even number gives no restriction. \emph{This second half is a modification}: the charges of the box are then half-odd,
 which needs a background flux for its flavour symmetry.
-\item \textbf{Unitary nodes:} both ends of a unitary edge have the same shift. If the long end of a double edge is unitary, there are two more choices, $\Z+\tfrac14$ or $\Z+\tfrac34$ on the long side with half-odd fluxes on the short
-side.
+\item \textbf{Unitary nodes:} both ends of a unitary edge have the same shift. If the long side of a double edge consists of unitary nodes, or is a node $d_1=\U(1)$, there are two more choices, $\Z+\tfrac14$ or $\Z+\tfrac34$ on the long side with half-odd fluxes on the short
+side. If the short side has several long neighbours, all of them must be of this kind, and each has both choices.
 \end{enumerate}
 \textbf{In practice.} Cut the double edges. The quiver falls into parts, and each part has one
 shift. A part is integer if it contains a node $b_k$, a node with an odd number of half-hypermultiplets in its boxes, or the short end of a
 double edge. Every other part is free, independently of the other free parts. With $p$ free parts there are $2^p$
-allowed sectors, apart from the two extra choices of rule 6.
+allowed sectors, apart from the extra choices of rule 6.
 
 \textbf{The sectors summed are part of the data of a quiver.} The rules say which sectors are allowed, not which are
 summed. The companion note lists this quiver by quiver in its section 4. There are three cases.
@@ -182,6 +183,9 @@ $H_+$ is the formula with $d_{k_i}$ in place of $o_{k_i}$, and $H_-$ is the same
 \end{itemize}
 With several independent parities the average runs over all products of reflections. For a single node the average is the node $o_k$ of section 2. Which nodes share a parity is part of the data of a quiver; the rule is in section 2 of the companion
 note.
+
+In arXiv:2505.03875 the reflection of a node $\Ort(2k)$ also multiplies a monopole operator by $(-1)^{\text{flux}}$ of each neighbouring $\Sp$ node. The sums here have no such sign. In every chain of the companion note it can be removed: an $\Sp$ node next to a node $\Ort(2k)$ either lies between two such nodes
+with the same parity, and the signs cancel, or has a box of two half-hypermultiplets, and then the reflection can flip one of them as well, which undoes the sign (section 3 of \texttt{so9\_quivers\_explained}).
 
 \textbf{Where the rules come from.} Rules 1 to 4 and 6 say that every root and every argument of an absolute value in $E$ is an
 integer: $m_i$ for the short roots of $b_k$, $w+w'$ on a normal or reduced edge (with $w=0$ for $b_k$ on a normal edge), and
@@ -207,8 +211,8 @@ $\pm m_i$ of its half-hypermultiplet are integers. The box $c_1$ on $d_k$ is the
 half-odd $p$ one has $\pmabs{p}{\hf}=2|p|$. So this box, which adds $2A(p)$, is the same as a node $d_1$ joined to $d_k$ by a
 normal edge, with its flux frozen at $u=0$ in the integer sector and at $u=\hf$ in the half-odd sector. The box behaves
 like a node that takes part in the shift but is not summed: the half-odd sector comes with a flux $\hf$ of the flavour
-symmetry. An odd number of boxes $b_0$ is a flavour node of type $b$, which has the weight $0$ and cannot be shifted.
-The same identity holds for two boxes $b_0$ on $c_k$. Where rule 5 is used, in rows 3, 4 and 6 of the companion note, the box is always $c_1$ on $d_2$; no other case is tested. In the chains of section 2 of the
+symmetry. It is also the same as one half-hypermultiplet at the short end of a double edge from $d_k$. This has charges $\pm2m_i$ and allows half-odd fluxes; \texttt{so7\_all\_orbits\_quivers} draws row 3 of the companion note in this way. An odd number of boxes $b_0$ is a flavour node of type $b$, which has the weight $0$ and cannot be shifted.
+The same identity holds for two boxes $b_0$ on $c_k$. Where rule 5 is used, in rows 3, 4 and 6 of the companion note, the box is always $c_1$ on $d_2$; no other case occurs there. In the chains of section 2 of the
 companion note a node with a box has integer fluxes, so the question does not arise.
 
 \Needspace{17\baselineskip}

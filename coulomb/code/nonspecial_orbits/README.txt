@@ -20,7 +20,7 @@ The flux lattice
 Structure
   blocks.py           meaning of the ranks (eigenvalues of blocks of a matrix of the orbit), balance        -> logs/blocks.log
   alternate.py        which chains can be written with SO and Sp nodes alternating: exactly the special     -> logs/alternate.log
-  double_edge.py      rows 8 and 9 of the note with their last node made long: Z_2 quotients, not new       -> logs/double_edge.log
+  double_edge.py      rows 8 and 9 of the note, and their Z_2 quotients with the last node made long        -> logs/double_edge.log
 
 Conventions: t^2 <-> Delta = 1; series are lists of the coefficients of t^0, t^2, t^4, ...  An ordinary edge adds (1/2) sum |w + w'| to
 2 Delta, w and w' being the weights of its two nodes, also between two SO nodes or two Sp nodes.  [f] is a box of f half-hypermultiplets.

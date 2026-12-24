@@ -2,9 +2,12 @@
 second_program.py: the whole lattice and the whole Weyl group, here for trees with unitary nodes and double edges.
 
 A coset gives Z or Z + 1/2 to every set of nodes joined by ordinary edges.  It is allowed if every weight 2w + w' of a double edge is an
-integer, w on the long node.  For rows 8 and 9 the sum runs over every allowed coset.  With the last node long there are four allowed
+integer, w on the long node.  Rows 8 and 9 are the sum over the two allowed cosets.  With the last node long there are four allowed
 cosets; summing only two of them gives (3,2^2,1^3) of so(10) and (3,2^2,1) of so(8), all four give rows 8 and 9 again.  So these two are
-Z_2 quotients of rows 8 and 9 and not new quivers."""
+Z_2 quotients of rows 8 and 9.
+The two quivers with unitary nodes allow more, which this script leaves out: unitary fluxes in Z + 1/4 or Z + 3/4 with half-odd fluxes on
+c1.  These are two more cosets for row 9 (../lattice_rows.py) and four more with the last node long
+(../so8_all_orbits/so8_B_lattice.py)."""
 import itertools, time
 from fractions import Fraction
 from functools import lru_cache
@@ -77,8 +80,8 @@ def audit(title, ty, ed, orbit, summed, every, K):
         tot = [a + b for a, b in zip(tot, h)]; one = [a + b for a, b in zip(one, h)] if u else one
         print('   half-odd: %-28s %s%s' % (', '.join(ty[i] for i in range(n) if sh[i]) or 'none', h, '' if u else '   not summed'))
     x = hseries('so', orbit, K); y = hseries('so', every, K)
-    print('   summed %d of %d allowed: %s, %s %s of so(%d) through t^%d' % (len(summed), allowed, one, 'equal to' if one == x else 'NOT', orbit, sum(orbit), 2 * K))
-    if len(summed) < allowed: print('   all %d allowed: %s, %s %s of so(%d)' % (allowed, tot, 'equal to' if tot == y else 'NOT', every, sum(every)))
+    print('   summed %d of the %d allowed with fluxes in Z or Z+1/2: %s, %s %s of so(%d) through t^%d' % (len(summed), allowed, one, 'equal to' if one == x else 'NOT', orbit, sum(orbit), 2 * K))
+    if len(summed) < allowed: print('   all %d of these: %s, %s %s of so(%d)' % (allowed, tot, 'equal to' if tot == y else 'NOT', every, sum(every)))
     print('   %.0fs' % (time.time() - t0), flush=True)
 
 if __name__ == '__main__':
