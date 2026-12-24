@@ -25,5 +25,8 @@ __pycache__/
 # Written by the search of so(7)
 /coulomb/code/so7_all_orbits/search/scan
 
+# Written by the search with all fractions
+/coulomb/code/fine_fluxes/scan_fine
+
 # macOS
 .DS_Store

@@ -1,0 +1,6 @@
+TREE 162 : u1 u1 u1 u1 u1[3] | 0<<1 1<2 0>>3 3>>4
+TREE 108 : u1 u1 u1 u1[6] u1 | 0<<1 1<2 0>>3 3<4
+TREE 162 : u1 u1 u1 u1 u1[9] | 0<<1 1<2 0>>3 3>>4
+TREE 72 : u2 u1 u1 u1[6] | 0<1 0<<2 0>3
+TREE 72 : a2 u1 u1 u1[6] | 0<1 0<<2 0>3
+#TOTAL D=5 rmax=5 emax=14 etot=14 dmax=4 types=dcu ru=5 sameo full fullu adj lmax=3 trip rest=24,36,48,54 : trees 5035363, with finer classes 463196, tested 5, left for other N 0, infinite group 160, good 0, pass t2 0, pass t4 0, pass t6 0, largest order 1, most classes 1, too many subgroups 0, 1s

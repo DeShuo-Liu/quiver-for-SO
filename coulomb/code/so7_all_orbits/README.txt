@@ -18,7 +18,8 @@ signed_perm.py    Weyl group elements as signed permutations
 note/             source of the PDF.  python3 note/build.py writes coulomb/so7_all_orbits_quivers.tex; the drawings are generated
                   from the nodes and edges that so7_all.py tests.  Then run pdflatex three times in coulomb/
 
-search/           the search of section 5 of the note
+search/           the first run of the search of section 5 of the note, with integer and half-odd fluxes.  The second run, with all
+                  fractions, is in ../fine_fluxes
   scan.cpp        enumerates tree quivers
   run.sh          repeats the six runs and the tests of the hits (a few minutes).  Needs GNU g++ with OpenMP
   S_*.txt         the exact series of the orbits, one file for each rank D

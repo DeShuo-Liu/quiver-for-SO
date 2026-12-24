@@ -1,5 +1,5 @@
 """Writes coulomb/so7_all_orbits_quivers.tex from so7_all_orbits_quivers.tex.in.  Every drawing is generated from the nodes and edges that ../so7_all.py tests, so drawing and check cannot differ."""
-import os,sys
+import glob,os,re,sys
 from math import comb
 here=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(here,'..'))
 from so7_all import TABLE,MORE,orbit,half,halves
@@ -88,4 +88,10 @@ ts='\n'.join(r'%s & %d & $%s$ & $%s$\\'%(a,orbit(l)[0],num(l),ser(l,4)) for a,l 
 tex=open(os.path.join(here,'so7_all_orbits_quivers.tex.in')).read()
 for k,v in dict(MAIN=t1(),MOREA=t2(more['A'],r'$(2^2,1^3)\,\ast$',4),MOREB=t2(more['B'],r'$(3,1^4)$',5),MOREC=t2(more['C'],r'$(3,2^2)\,\dagger$',6),SERIES=ts).items():
     assert tex.count('@@%s@@'%k)==1; tex=tex.replace('@@%s@@'%k,v)
+def fine(D):
+    """number of trees that the second search tested with finer fluxes, from the last lines of its logs"""
+    n=[int(re.search(r'tested (\d+)',open(f).read().splitlines()[-1])[1]) for f in glob.glob(os.path.join(FF,'logs','%d_*.txt'%D))]; assert n; return format(sum(n),',')
+FF=os.path.join(here,'..','..','fine_fluxes'); res=[l for l in open(os.path.join(FF,'hits.txt')) if l.startswith('   so7')]
+assert len(res)==5 and all('fails at t^8' in l for l in res) and 'Not in the lists of the first search: none' in open(os.path.join(FF,'hits.txt')).read()       # as the note says
+for D in range(4,10): tex=tex.replace('@@F%d@@'%D,fine(D))
 assert '@@' not in tex; open(os.path.join(here,'..','..','..','so7_all_orbits_quivers.tex'),'w').write(tex)

@@ -1,0 +1,1 @@
+#TOTAL D=9 rmax=9 emax=6 etot=6 dmax=3 types=dcu ru=9 sameo full fullu adj lmax=3 trip rest=24,36,48,54 : trees 132975088, with finer classes 6249204, tested 0, left for other N 0, infinite group 7109, good 0, pass t2 0, pass t4 0, pass t6 0, largest order 1, most classes 1, too many subgroups 0, 13s

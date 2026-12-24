@@ -1,12 +1,13 @@
 """Writes coulomb/so8_all_orbits_quivers.tex from so8_all_orbits_quivers.tex.in.  Every drawing is generated from the nodes and edges that ../so8_all.py tests, so drawing and check cannot differ."""
-import os,sys
+import glob,os,re,sys
 here=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(here,'..'))
 from so8_all import TABLE,MORE,orbit
+from so8_fine import FINE
 def lab(T,r,o): return {'d':r'\Ort(%d)'%(2*r) if o else r'\SO(%d)'%(2*r),'b':r'\SO(%d)'%(2*r+1),'c':r'\Sp(%d)'%r,'u':r'\U(%d)'%r,'a':r'\U(%d)'%r}[T]
 def draw(row,left=(),right=(),end=None,flip=False):
     """left/right: two legs drawn as a fork; end=(node,f): the box of this node is drawn as a flavour f at the end of a double edge; flip: draw from the other end"""
     lam,name,q,e,opt=row; com=opt.get('common',()); nb={i:{} for i in range(len(q))}
-    for i,j,k in e: nb[i][j]=k; nb[j][i]={'-':'-','=':'=','>':'<','<':'>'}[k]
+    for i,j,k in e: nb[i][j]=k; nb[j][i]={'-':'-','=':'=','>':'<','<':'>','>>':'<<','<<':'>>'}[k]
     rest=[i for i in range(len(q)) if i not in left and i not in right]
     if len(rest)==1: path=rest
     else:
@@ -17,7 +18,7 @@ def draw(row,left=(),right=(),end=None,flip=False):
     f=lambda v:('%.2f'%v).rstrip('0').rstrip('.')
     for a,z in zip(path,path[1:]):
         k=nb[a][z]; p,r=f(pos[a]),f(pos[z])
-        s+={'-':r'\draw (%s,0)--(%s,0);'%(p,r),'=':r'\draw (%s,0)--(%s,0);\tw{%s}'%(p,r,f((pos[a]+pos[z])/2)),'>':r'\dbl{%s}{%s}'%(p,r),'<':r'\dbl{%s}{%s}'%(r,p)}[k]
+        s+={'-':r'\draw (%s,0)--(%s,0);'%(p,r),'=':r'\draw (%s,0)--(%s,0);\tw{%s}'%(p,r,f((pos[a]+pos[z])/2)),'>':r'\dbl{%s}{%s}'%(p,r),'<':r'\dbl{%s}{%s}'%(r,p),'>>':r'\tpl{%s}{%s}'%(p,r),'<<':r'\tpl{%s}{%s}'%(r,p)}[k]
     for side,legs in ((-1,left),(1,right)):
         if legs:
             c=path[0] if side<0 else path[-1]; assert all(nb[c][l]=='-' and len(nb[l])==1 for l in legs)
@@ -74,6 +75,7 @@ more6=[(M6[0],dict(left=(1,2),right=(4,5)),'all nodes',r'known \ct{8}'),
  (M6[15],{},r'first two nodes $|$ fourth node','not found'),
  (M6[9],{},r'the two $\Sp(1)$ without box','not found')]
 want=[[[0,1,2,3,4]],[[0,1]],[[0,1,2]],[[1,2]],[[1,2]]]; assert len(M5)==5 and [nodes_half(r[0]) for r in more5]==want
+more5.append((FINE,{},r'none, but $\U(3)$ in $\Z\pm\tfrac13$',r'known \ct{9}'))
 want=[[[0,1,2,3,4,5]],[[0,1,2]],[[0,1,2,3]],[[1,2]],[[1,2]],[[1,2,3]],[[0,1,2,3]],[[1,2,3]],[[2,3]],
  [[0,1,2]],[[0,1,2]],[[0,1,2]],[[0,1,2],[4,5],[0,1,2,4,5]],[[1],[3,4],[1,3,4]],[[0,1],[3],[0,1,3]],[[3,4]]]; assert len(M6)==16 and [nodes_half(r[0]) for r in more6]==want
 t1='\n'.join('%s & %s & %s & %s & %s & %s\\\\%s'%(a,D,'' if rho is None and a.startswith(r'\quad') or (rho is None and not a) else ('--' if rho is None else '$%s$'%rho),draw(r,**lay),fl,lit,'') for i,(a,D,rho,r,lay,fl,lit) in enumerate(main))
@@ -95,5 +97,12 @@ def num(lam):
 NAMES=[(r'$(7,1)$',(7,1)),(r'$(5,3)$',(5,3)),(r'$(5,1^3)$ and $(4^2)^{\rm I,II}$',(4,4)),(r'$(3^2,1^2)$',(3,3,1,1)),(r'$(3,2^2,1)\,\ast$',(3,2,2,1)),(r'$(3,1^5)$ and $(2^4)^{\rm I,II}$',(2,2,2,2)),(r'$(2^2,1^4)$',(2,2,1,1,1,1))]
 assert orbit((5,1,1,1))==orbit((4,4)) and orbit((3,1,1,1,1,1))==orbit((2,2,2,2))
 ts='\n'.join(r'%s & %d & $%s$ & $%s$\\'%(a,orbit(l)[0],num(l),ser(l,3)) for a,l in NAMES)
+def fine(D):
+    """number of trees that the second search tested with finer fluxes, from the last lines of its logs"""
+    n=[int(re.search(r'tested (\d+)',open(f).read().splitlines()[-1])[1]) for f in glob.glob(os.path.join(FF,'logs','%d_*.txt'%D))]; assert n; return format(sum(n),',')
+FF=os.path.join(here,'..','..','fine_fluxes'); res=[l for l in open(os.path.join(FF,'hits.txt')) if l.startswith('   so8') and 'EQUAL' in l]
+bad=[l for l in open(os.path.join(FF,'hits.txt')) if l.startswith('   so8') and 'EQUAL' not in l]; assert len(bad)==3 and all('fails at t^8' in l for l in bad)
+assert len(res)==2 and all('so8 2.2.1.1.1.1  U(3) =3> ' in l for l in res) and 'Not in the lists of the first search: none' in open(os.path.join(FF,'hits.txt')).read()  # as the note says
 tex=open(os.path.join(here,'so8_all_orbits_quivers.tex.in')).read().replace('@@MAIN@@',t1).replace('@@MOREA@@',t2(more5,r'$(2^2,1^4)$',5)).replace('@@MOREB@@',t2(more6,r'\begin{tabular}[c]{@{}l@{}}$(3,1^5)$,\\$(2^4)^{\rm I}$,\\$(2^4)^{\rm II}$\end{tabular}',6)).replace('@@SERIES@@',ts)
+for D in (5,6,8,9,10,11,12): tex=tex.replace('@@F%d@@'%D,fine(D))
 assert '@@' not in tex; open(os.path.join(here,'..','..','..','so8_all_orbits_quivers.tex'),'w').write(tex)

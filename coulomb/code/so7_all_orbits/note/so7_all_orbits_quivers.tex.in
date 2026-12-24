@@ -91,17 +91,20 @@ $\lambda$ & $D$ & quiver & half-odd copies on & in the literature?\\\midrule
 A box at the end of a double edge has charges $2m$ instead of $m$. In the second row it is a single half-hypermultiplet of $\SO(4)$, which exists only as a term of the monopole formula and not as matter. An edge $\times2$ between two $\Sp(1)$ nodes is a full hypermultiplet. The first row is the affine diagram of Table 1 with the $\U(1)$ removed at the $\U(2)$ node, so it is the same theory. In \ct{7} the third row
 arises from the affine diagram of $\so_8$ by gauging the exchange of two $\U(1)$ nodes, which replaces them by $\U(2)$ with a loop. It gives $(3,1^4)$ as the $\Z_2$ quotient of the minimal orbit of $\so_8$, and it is an ordinary gauge theory. I leave out rewritings with the same monopole formula, such as a $\U(1)$ or $\Sp(1)$ node whose edges are all long, with flux in $\hf\Z$, and the other places where an overall $\U(1)$ can be removed.
 
-\clearpage\noindent\hd{The search.} I enumerated tree quivers with $\SO$, $\Sp$ and $\U(r)$ nodes, $\U(r)$ nodes with a loop, ordinary edges, edges $\times2$ and double edges, and at least balanced nodes. For each tree I tried all allowed lattice copies with integer and half-odd fluxes, and every smaller choice of them that is closed under addition. Smaller fractions, such as $\Z\pm\tfrac14$, were not tried. They need a $\U(r)$ or $\SO(2)$ node at the long end of a double or triple edge. The bounds are:
+\clearpage\noindent\hd{The search.} I enumerated tree quivers with $\SO$, $\Sp$ and $\U(r)$ nodes, $\U(r)$ nodes with a loop, ordinary edges, edges $\times2$, double and triple edges, and at least balanced nodes. The first run tried, for every tree, all allowed lattice copies with integer and half-odd fluxes, and every smaller choice of them that is closed under addition. The second run did the same with all fractions for the trees that allow finer fluxes, such as $\Z\pm\tfrac14$. These trees have a $\U(r)$ or $\SO(2)$ node at the long end of a double or triple edge. The bounds are:
 \begin{center}\small\renewcommand{\arraystretch}{1.15}
-\setlength{\tabcolsep}{7pt}\begin{tabular}{@{}lrrrrrr@{}}\toprule
+\setlength{\tabcolsep}{6pt}\begin{tabular}{@{}lrrrrrr@{}}\toprule
 $D$ & 4 & 5 & 6 & 7 & 8 & 9\\\midrule
-trees & 1,044,636 & 5,035,363 & 11,283,146 & 28,273,022 & 12,507,774 & 66,944,566\\
-double edges, at most & 3 & 4 & 5 & 5 & 3 & 3\\
-total over-balance, at most & 20 & 14 & 10 & 8 & 6 & 6\\
+first run: trees & 1,044,636 & 5,035,363 & 11,283,146 & 28,273,022 & 12,507,774 & 66,944,566\\
+\quad double or triple edges, at most & 3 & 4 & 5 & 5 & 3 & 3\\
+\quad total over-balance, at most & 20 & 14 & 10 & 8 & 6 & 6\\
+second run: trees with finer fluxes & @@F4@@ & @@F5@@ & @@F6@@ & @@F7@@ & @@F8@@ & @@F9@@\\
+\quad double or triple edges, at most & 3 & 4 & 5 & 5 & 5 & 3\\
+\quad total over-balance, at most & 20 & 14 & 10 & 8 & 8 & 6\\
 different quivers found & 3 & 11 & 19 & 2 & 1 & 1\\\bottomrule
 \end{tabular}\end{center}
-Over-balance counts half-hypermultiplets, or flavours on $\U$ nodes, in steps of two. For $D\le7$ triple edges are included. The ranks of the nodes are not restricted. Quivers that differ by a rewriting or by the node at which an overall $\U(1)$ is removed are counted once. The false match of section~4 is not counted. The filters use fluxes up to $2k$ at $t^{2k}$ on nodes of rank three or more, and larger ones on the others. Closed loops of nodes were not covered, and disconnected groups only in the second forms in Table 1. The program, all hits and the exact test
-of each are in \file{code/so7\_all\_orbits/search}.
+Over-balance counts half-hypermultiplets, or flavours on $\U$ nodes, in steps of two. Triple edges are included for $D\le7$, and in the second run for all $D$. The ranks of the nodes are not restricted. Quivers that differ by a rewriting or by the node at which an overall $\U(1)$ is removed are counted once. The false match of section~4 is not counted. The second run finds no further quiver: five of its matches through $t^6$ fail at $t^8$, and the others are rewritings of quivers from the first run. The filters use fluxes up to $2k$ at $t^{2k}$ on nodes of rank three or more, and larger ones on the others. Closed loops of nodes were not covered, and disconnected groups only in the second forms in Table 1. The programs, all hits and the exact test
+of each are in \file{code/so7\_all\_orbits/search} (first run) and \file{code/fine\_fluxes} (second run).
 
 \section*{References}
 {\small\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}

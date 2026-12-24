@@ -4,8 +4,8 @@
 \usepackage[hidelinks]{hyperref}
 \newcommand{\Z}{\mathbb{Z}}\newcommand{\hf}{\tfrac12}
 \newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
-\newcommand{\qp}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.27cm,y=0.8cm]\path (0,-0.56) (0,0.74);#1\end{tikzpicture}}
-\newcommand{\qq}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.27cm,y=0.8cm]\path (0,-0.66) (0,0.78);#1\end{tikzpicture}}
+\newcommand{\qp}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.27cm,y=0.8cm]\path (0,-0.54) (0,0.70);#1\end{tikzpicture}}
+\newcommand{\qq}[1]{\begin{tikzpicture}[baseline=-2.5pt,x=1.27cm,y=0.8cm]\path (0,-0.64) (0,0.72);#1\end{tikzpicture}}
 \newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,0) {};\node[font=\scriptsize,inner sep=0pt] at (#1,-0.36) {$#2$};}
 \newcommand{\nl}[3]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,#2) {};\node[font=\scriptsize,inner sep=0pt,anchor=east] at ({#1-0.1},#2) {$#3$};}
 \newcommand{\nr}[3]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,#2) {};\node[font=\scriptsize,inner sep=0pt,anchor=west] at ({#1+0.1},#2) {$#3$};}
@@ -16,6 +16,9 @@
 % double edge from the long node at x=#1 to the short node at x=#2
 \newcommand{\dbl}[2]{\draw (#1,0.05)--(#2,0.05) (#1,-0.05)--(#2,-0.05);
  \draw ({(#1)+0.44*((#2)-(#1))},0.15)--({(#1)+0.58*((#2)-(#1))},0)--({(#1)+0.44*((#2)-(#1))},-0.15);}
+% triple edge, in the same way
+\newcommand{\tpl}[2]{\draw (#1,0.075)--(#2,0.075) (#1,0)--(#2,0) (#1,-0.075)--(#2,-0.075);
+ \draw ({(#1)+0.44*((#2)-(#1))},0.17)--({(#1)+0.58*((#2)-(#1))},0)--({(#1)+0.44*((#2)-(#1))},-0.17);}
 \newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
 \newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
 \newcommand{\hd}[1]{\textbf{\boldmath #1}}
@@ -27,7 +30,7 @@
 
 \section*{1. The quivers}
 $\so_8$ has 12 nilpotent orbits for 10 partitions, because the very even partitions $(4^2)$ and $(2^4)$ belong to two orbits each. Table 1 has a quiver for each of them. Its Coulomb branch has the Hilbert series of the orbit closure, to all orders in $t$ (section 4).
-$D$ is half the complex dimension and equals the rank of the quiver. A star ($\ast$) marks the only non-special orbit. A box is a number of half-hypermultiplets, or of flavours on a $\U(r)$ node. The arrow on a double edge points from the long to the short node.
+$D$ is half the complex dimension and equals the rank of the quiver. A star ($\ast$) marks the only non-special orbit. A box is a number of half-hypermultiplets, or of flavours on a $\U(r)$ node. The arrow on a double or triple edge points from the long to the short node.
 \begin{center}\textbf{Table 1}\\[3pt]\small\setlength{\tabcolsep}{5pt}
 \begin{tabular}{@{}lrllll@{}}\toprule
 $\lambda$ & $D$ & $\rho$ & quiver & fluxes & in the literature?\\\midrule
@@ -76,7 +79,7 @@ $\Sp(r)$ and $\U(r)$ & $V=-2\sum_{i<j}|m_i\pm m_j|-4\sum_i|m_i|$, \ and $V=-2\su
 $\U(r)$ with a loop (an adjoint) & $V=0$\\
 ordinary edge, fluxes $m$ and $q$ & $E=\hf\sum_{w,w'}|w+w'|$ with $w\in\{\pm m_i\}$, $w'\in\{\pm q_j\}$, and also $0$ for $\SO(2r+1)$\\
 ordinary edge $\U-\U$, and edge marked $\times2$ & $E=\sum_{i,j}|m_i-q_j|$, \ and twice the value of the ordinary edge\\
-double edge, $m$ on the long node & the same with $m$ replaced by $2m$\\\bottomrule
+double or triple edge, $m$ on the long node & the same with $m$ replaced by $2m$ or $3m$\\\bottomrule
 \end{tabular}\end{center}
 The sum runs over the fluxes modulo the Weyl group, and $P$ is the standard product over the Casimir invariants of the unbroken group. In Table 1 the fluxes are integers and there is no constraint between the nodes, except in B. A box or an $\SO(2r+1)$ node makes this the only lattice that the matter allows, since half-odd
 fluxes would give some field half-integer charge. That covers all special orbits.
@@ -94,16 +97,16 @@ $(3,1^5)$ and $(2^4)^{\rm I,II}$ & 6 & $(1+x)^{2}(1+14x+36x^{2}+14x^{3}+x^{4})$ 
 $(2^2,1^4)$ & 5 & $(1+x)(1+17x+48x^{2}+17x^{3}+x^{4})$ & $1+28t^{2}+300t^{4}+1925t^{6}+\cdots$\\
 \bottomrule\end{tabular}\end{center}
 \begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
-\item \hd{Series.} For all 34 quivers I computed $H$ exactly, without a cutoff on the fluxes, and it equals the series in this table to all orders in $t$. A second program that sums the whole lattice and the whole Weyl group agrees through $t^{10}$. The series agree with Table 15 of \ct{3}, which lists the union of the two orbits for $(4^2)$ and for $(2^4)$. All closures of $\so_8$ orbits are normal, so no
+\item \hd{Series.} For all 35 quivers I computed $H$ exactly, without a cutoff on the fluxes, and it equals the series in this table to all orders in $t$. A second program that sums the whole lattice and the whole Weyl group agrees through $t^{10}$. The series agree with Table 15 of \ct{3}, which lists the union of the two orbits for $(4^2)$ and for $(2^4)$. All closures of $\so_8$ orbits are normal, so no
 normalisation is involved.
-\item \hd{Symmetry.} A third program (\file{code/so7\_all\_orbits/refined\_so8\_so9.py}) keeps the topological charges of the $\U(r)$ and $\SO(2)$ nodes. For all 34 quivers the charges of the 28 operators at $t^2$ are those of the roots of $\so_8$, and through $t^{10}$ the series with charges is the character of the orbit closure.
+\item \hd{Symmetry.} A third program (\file{code/so7\_all\_orbits/refined\_so8\_so9.py}, and \file{so8\_fine.py} for the last quiver of Table~2) keeps the topological charges of the $\U(r)$ and $\SO(2)$ nodes. For all 35 quivers the charges of the 28 operators at $t^2$ are those of the roots of $\so_8$, and through $t^{10}$ the series with charges is the character of the orbit closure.
 \item \hd{Not proved.} Equal Hilbert series do not prove that two spaces are equal.
 \item \hd{Ranks and groups.} As for $\so_9$ (section~3 of \file{so9\_quivers\_explained.pdf}), node $n=2,\dots,7$ of the chains (including A) carries the non-zero eigenvalues of the upper left $n\times n$ block of the nilpotent matrix. It is $\SO(2r)$ exactly if the product of these eigenvalues is, up to sign, the square of a function on the orbit. I tested this on random matrices and have not proved it.
 \item \hd{Literature.} ``Not found'' means not in the more than 30 papers whose full text I searched and not in web searches up to 24 December 2026. It does not show that a quiver is new.
 \end{itemize}
 
 \section*{5. The search, and further quivers for the small orbits}
-The search described below finds the quivers of Tables 2 and 3 in addition to Table 1, and none for the larger orbits. Their fluxes are all integer, or half-odd on the nodes in the column ``half-odd copies on'' and integer on the others. A bar separates two sets of nodes that can be half-odd independently, which makes four copies. This is the full lattice that the matter allows. Without the half-odd copies each quiver would give a quotient of the orbit closure.
+The search described below finds the quivers of Tables 2 and 3 in addition to Table 1, and none for the larger orbits. The fluxes are all integer, or half-odd on the nodes in the column ``half-odd copies on'' and integer on the others. A bar separates two sets of nodes that can be half-odd independently, which makes four copies. In the last row of Table~2 the $\U(3)$ fluxes lie in $\Z$, $\Z+\tfrac13$ or $\Z-\tfrac13$. This is the full lattice that the matter allows, and with the integer copy alone each quiver would give a quotient of the orbit closure.
 A box at the end of a double edge has charges $2m$ instead of $m$.
 \begin{center}\begin{minipage}{\textwidth}\centering\textbf{Table 2}\\[3pt]\small\setlength{\tabcolsep}{6pt}
 \begin{tabular}{@{}lrlll@{}}\toprule
@@ -113,24 +116,26 @@ $(2^2,1^4)$ & 5 & \qq{\draw (0.75,0)--(0,0.45);\nl{0}{0.45}{\SO(2)}\draw (0.75,0
  &  & \qq{\dbl{0.75}{1.75}\draw (1.75,0)--(2.75,0);\draw (0.75,0)--(0,0.45);\nl{0}{0.45}{\SO(2)}\draw (0.75,0)--(0,-0.45);\nl{0}{-0.45}{\SO(2)}\nd{0.75}{\Sp(1)}\nd{1.75}{\Sp(1)}\bx{1.75}{2}\nd{2.75}{\SO(2)}} & the first three nodes & not found\\
  &  & \qp{\dbl{1}{0}\draw (1,0)--(2,0);\dbl{2}{3}\nd{0}{\U(1)}\nd{1}{\U(2)}\nd{2}{\Sp(1)}\nd{3}{\U(1)}} & $\U(2)$ and $\Sp(1)$ & known \ct{7}\\
  &  & \qp{\dbl{1}{0}\draw (1,0)--(2,0);\nd{0}{\U(1)}\nd{1}{\U(2)}\nd{2}{\U(2)}\dbl{2}{2.86}\fx{2.93}{1}} & both $\U(2)$ & known \ct{7}\\
+ &  & \qp{\tpl{0}{1}\nd{0}{\U(3)}\nd{1}{\U(2)}\bx{1}{1}} & none, but $\U(3)$ in $\Z\pm\tfrac13$ & known \ct{9}\\
 \bottomrule
 \end{tabular}\end{minipage}\end{center}
 The first quiver is the affine diagram of $\so_8$ with the overall $\U(1)$ removed at the $\U(2)$ node. In Table 1 it is removed at a $\U(1)$ node, which is the same theory. The fourth and the fifth are likewise one quiver, $\U(1)\Leftarrow\U(2)-\U(2)\Rightarrow\U(1)$ in \ct{7}, with the overall $\U(1)$ removed at a $\U(2)$ node and at a $\U(1)$ node.
+The last one is the twisted affine diagram of \ct{9}, with nodes $\U(3)$, $\U(2)$ and $\U(1)$, and with the overall $\U(1)$ removed at the short $\U(1)$ node. With integer fluxes alone that gives a $\Z_3$ quotient (Table~6 of \ct{9}), which the copies in $\Z\pm\tfrac13$ undo.
 
-\hd{The search.} I enumerated tree quivers with $\SO$, $\Sp$ and $\U(r)$ nodes, $\U(r)$ nodes with a loop, ordinary edges, edges $\times2$ and double edges, and at least balanced nodes. For each tree I tried all allowed lattice copies with integer and half-odd fluxes, and every smaller choice of them that is closed under addition. Smaller fractions, such as the $\Z\pm\tfrac14$ of B, were not tried. They need a $\U(r)$ or $\SO(2)$ node at the long end of a double or triple edge. The bounds are:
-\begin{center}\small\renewcommand{\arraystretch}{1.15}
-\setlength{\tabcolsep}{3.6pt}\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\hd{The search.} I enumerated tree quivers with $\SO$, $\Sp$ and $\U(r)$ nodes, $\U(r)$ nodes with a loop, ordinary edges, edges $\times2$, double and triple edges, and at least balanced nodes. A first run tried, for every tree, all allowed lattice copies with integer and half-odd fluxes, and every smaller choice of them that is closed under addition. A second run did the same with all fractions for the trees that allow finer fluxes, such as the $\Z\pm\tfrac14$ of B. Such trees have a $\U(r)$ or $\SO(2)$ node at the long end of a double or triple edge. The bounds are:
+\begin{center}\footnotesize\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{3.8pt}\begin{tabular}{@{}lrrrrrrr@{}}\toprule
 $D$ & 5 & 6 & 8 & 9 & 10 & 11 & 12\\\midrule
-trees & 5,035,363 & 11,283,146 & 213,201,989 & 66,944,566 & 24,313,931 & 103,603,132 & 122,419,643\\
-double edges, at most & 4 & 5 & 5 & 3 & 2 & 2 & 1\\
+first run: trees & 5,035,363 & 11,283,146 & 213,201,989 & 66,944,566 & 24,313,931 & 103,603,132 & 122,419,643\\
+\quad double or triple edges, at most & 4 & 5 & 5 & 3 & 2 & 2 & 1\\
+second run: trees with finer fluxes & 463,036 & 962,091 & 14,415,310 & 6,242,095 & 1,240,963 & 2,926,826 & 11,542,788\\
+\quad double or triple edges, at most & 4 & 5 & 5 & 3 & 2 & 2 & 2\\
 total over-balance, at most & 14 & 10 & 8 & 6 & 4 & 4 & 4\\
-different quivers found & 5 & 19 & 1 & 1 & 2 & 1 & 1\\\bottomrule
+different quivers found & 6 & 19 & 1 & 1 & 2 & 1 & 1\\\bottomrule
 \end{tabular}\end{center}
-Over-balance counts half-hypermultiplets, or flavours on $\U$ nodes, in steps of two. For $D\le8$ triple edges are included. The ranks of the nodes are not restricted. Closed loops of nodes were not covered, and disconnected groups only in A and in the second form of $(3^2,1^2)$. The filters compare the series through $t^6$. At $t^{2k}$ they use fluxes up to $2k$ on nodes of rank three or more, and larger ones on the others. Every quiver that passes them was then tested without a cutoff.
+Over-balance counts half-hypermultiplets, or flavours on $\U$ nodes, in steps of two. Triple edges are included for $D\le8$, and in the second run for $D\le10$. The ranks of the nodes are not restricted. Closed loops of nodes were not covered, and disconnected groups only in A and in the second form of $(3^2,1^2)$. The filters compare the series through $t^6$. At $t^{2k}$ they use fluxes up to $2k$ on nodes of rank three or more, and larger ones on the others. Every quiver that passes them was then tested without a cutoff.
 
-Two quivers are counted once if they differ by the node at which an overall $\U(1)$ is removed, or by a rewriting that does not change the monopole formula, such as a long $\U(1)$ at the end of a leg with flux in $\hf\Z$, which is the same as an ordinary $\U(1)$. Tables 1 to 3 contain every quiver found. The one for $D=8$ is B.
-
-The version of 23 December had no loops, and no edges $\times2$ at $\U$ and $\SO(2)$ nodes. That is why it missed the six quivers in Table 3 that have one of them. The program, all hits and the exact test of each are in \file{code/so8\_all\_orbits/search}.
+Two quivers are counted once if they differ by the node at which an overall $\U(1)$ is removed, or by a rewriting that does not change the monopole formula, such as a long $\U(1)$ at the end of a leg with flux in $\hf\Z$, which is the same as an ordinary $\U(1)$. Tables 1 to 3 contain every quiver found. The one for $D=8$ is B. The second run adds only the last row of Table~2. Two more quivers with finer fluxes, one for $(3^2,1^2)$ and one for $(4^2)$ and $(5,1^3)$, agree through $t^6$ and fail at $t^8$. All other matches are rewritings of quivers from the first run. The programs, all hits and the exact test of each are in \file{code/so8\_all\_orbits/search} and, for the second run, in \file{code/fine\_fluxes}.
 \begin{center}\begin{minipage}{\textwidth}\centering\textbf{Table 3}\\[3pt]\small\setlength{\tabcolsep}{6pt}
 \begin{tabular}{@{}lrlll@{}}\toprule
 $\lambda$ & $D$ & quiver & half-odd copies on & in the literature?\\\midrule
@@ -155,7 +160,7 @@ $\lambda$ & $D$ & quiver & half-odd copies on & in the literature?\\\midrule
 An edge marked $\times2$ counts twice: it is a full hypermultiplet between two $\Sp(1)$ nodes or between $\SO(2)$ and $\Sp(1)$, and two hypermultiplets between $\U(1)$ and $\U(2)$. A loop is an adjoint hypermultiplet. In the last row the edge $\Sp(1)-\Sp(1)$ without mark counts like an $\SO-\Sp$ edge and is not a hypermultiplet.
 
 \section*{References}
-{\small\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+{\small\sloppy\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
 \rf{1}{D. Gaiotto, E. Witten, \emph{S-duality of boundary conditions in $\mathcal N=4$ super Yang--Mills theory}}{0807.3720}
 \rf{2}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \emph{$T^\sigma_\rho(G)$ theories and their Hilbert series}, Tables 12 and 13}{1410.1548}
 \rf{3}{A. Hanany, R. Kalveks, \emph{Quiver theories for moduli spaces of classical group nilpotent orbits}, Figure 11 and Table 15}{1601.04020}
@@ -164,5 +169,6 @@ An edge marked $\times2$ counts twice: it is a full hypermultiplet between two $
 \rf{6}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Magnetic lattices for orthosymplectic quivers}, section 2.6.1}{2007.04667}
 \rf{7}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Folding orthosymplectic quivers}, equations (2.6), (4.1), (4.2)}{2107.00754}
 \rf{8}{M. Akhond, S. Bennett, A. Hanany, \emph{$\mathrm{Spin}(N)$ magnetic quivers}, equation (3.1)}{2608.11482}
+\rf{9}{A. Hanany, A. Zajac, \emph{Ungauging schemes and Coulomb branches of non-simply laced quiver theories}, Table 6}{2002.05716}
 \end{itemize}}
 \end{document}

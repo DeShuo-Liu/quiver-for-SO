@@ -1,0 +1,7 @@
+D=4: 0 trees, exponents -; 0 subgroups with the t^2 coefficient of an orbit, 0 agree through t^6
+D=5: 5 trees, exponents [72, 108, 162]; 3 subgroups with the t^2 coefficient of an orbit, 0 agree through t^6
+D=6: 39 trees, exponents [72, 81, 108, 162, 486]; 84 subgroups with the t^2 coefficient of an orbit, 0 agree through t^6
+D=7: 69 trees, exponents [72, 108, 162]; 56 subgroups with the t^2 coefficient of an orbit, 0 agree through t^6
+D=8: 290 trees, exponents [32, 72, 81, 108, 162, 216]; 335 subgroups with the t^2 coefficient of an orbit, 0 agree through t^6
+D=9: 0 trees, exponents -; 0 subgroups with the t^2 coefficient of an orbit, 0 agree through t^6
+D=10: 0 trees, exponents -; 0 subgroups with the t^2 coefficient of an orbit, 0 agree through t^6

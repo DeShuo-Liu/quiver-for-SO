@@ -21,6 +21,10 @@ nilpotent cones of so(9), so(8) and so(7).
   slice. The so(9) quiver gives the nilpotent cone of sp(4) (rank 4), with 14 leaves, and the so(8) quiver that of so(8),
   with 12 leaves. The two diagrams are not new: they agree line by line with those that Cabrera and Hanany found with
   branes ([arXiv:1711.02378](https://arxiv.org/abs/1711.02378), Tables 15 and 22).
+- **Finer fluxes:** the tree searches for so(7), so(8) and (4,4,1) of so(9) summed integer and half-odd fluxes only. They were
+  repeated with all fractions ([`coulomb/code/fine_fluxes`](coulomb/code/fine_fluxes)). This gives one more quiver, for
+  (2^2,1^4) of so(8): U(3) with a triple edge to U(2)[1], where the U(3) fluxes lie in Z, Z+1/3 and Z-1/3. It is a known quiver,
+  [arXiv:2002.05716](https://arxiv.org/abs/2002.05716). There is nothing new for the non-special orbits.
 - **Corrections after a check of the whole repository.** No quiver, flux lattice or series has changed, only what is said
   about them:
   - [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf): row 13 of section 3 is a known quiver, row 4 is
@@ -34,8 +38,8 @@ nilpotent cones of so(9), so(8) and so(7).
 
 - **Every orbit of so(8):** [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) gives a quiver for
   each of the 12 nilpotent orbits and says which ones were found in the literature. Section 2 explains the two quivers for
-  (3,2^2,1), the only non-special orbit. Tables 2 and 3 have 21 further quivers for the small orbits (2^2,1^4), (3,1^5) and
-  (2^4). Six of them were added on 24 December, after a wider search.
+  (3,2^2,1), the only non-special orbit. Tables 2 and 3 have 22 further quivers for the small orbits (2^2,1^4), (3,1^5) and
+  (2^4). Seven of them were added on 24 December, after wider searches.
 - **Every orbit of so(9), one by one:** [`coulomb/so9_quivers_explained.pdf`](coulomb/so9_quivers_explained.pdf) gives a
   quiver for each of the 13 nilpotent orbit closures. It explains where the ranks, groups, flavours and the lattice come
   from, and says for each quiver whether it was found in the literature. For (5,2^2), whose closure is not normal, the
@@ -73,7 +77,7 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
 | [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 11 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. Section 10: the Lagrangian of (4,4,1) and its N=4 supersymmetry. Section 11: the Coulomb branch with levels, and what changes in the formula. |
 | [`coulomb/so_hasse_diagrams.pdf`](coulomb/so_hasse_diagrams.pdf) | 6 | *Hasse diagrams of the nilpotent orbits of so(N), with transverse slices.* One page with the conventions, the table of slices of Kraft and Procesi, and the rule that gives the slice from the two partitions. Then one diagram for each N from 5 to 17, with the dimensions, and with a star on the non-special orbits. |
 | [`coulomb/so9_quivers_explained.pdf`](coulomb/so9_quivers_explained.pdf) | 8 | *Coulomb quivers for the nilpotent orbit closures of so(9), one by one.* Table 1: the quivers, and whether each was found in the literature. Section 2: how to read them, and their lattices. Section 3: where the ranks, groups and flavours come from. Section 4: the orbits in turn. Section 5: the checks, and what is not proved. |
-| [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(8).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the two quivers for (3,2^2,1). Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 21 further quivers for the small orbits. |
+| [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(8).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the two quivers for (3,2^2,1). Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 22 further quivers for the small orbits. |
 | [`coulomb/so7_all_orbits_quivers.pdf`](coulomb/so7_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(7).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the orbit (3,2^2), whose closure is not normal. Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 17 further quivers for the small orbits. |
 | [`higgs/so9_so8_higgs_hasse.pdf`](higgs/so9_so8_higgs_hasse.pdf) | 3 | *Higgs branch Hasse diagrams of the quivers for the nilpotent cones of so(9) and so(8).* Figures 1 and 2: the two diagrams, with the quiver left over on every leaf, the slice on every line, and a star on the non-special leaves. Section 2: the Higgsing rule. Section 3: the slice of every step. Section 4: SO or O nodes. Section 5: the quivers of the other special orbits, whose diagrams are the upper parts of the same two figures. Section 6: the checks. |
 | [`higgs/so7_higgs_hasse.pdf`](higgs/so7_higgs_hasse.pdf) | 1 | *Higgs branch Hasse diagram of the quiver for the nilpotent cone of so(7).* Figure 1: the diagram, drawn in the same way. Section 2: the steps and their slices. Section 3: the Coulomb branch of the quiver on every leaf. Section 4: the checks. |
@@ -120,6 +124,7 @@ checks there confirm them.
   that their matter allows. The two quivers for (3,2^2,1) use only a part of the allowed fluxes: A uses the integer
   ones, B two of the eight lattice copies. With all of them A gives (2^4,1) of so(9), and B the minimal orbit of F4. The
   quivers of Tables 2 and 3 use the full standard lattice, integer fluxes and one or three half-odd copies.
+  In the last row of Table 2 the two further copies have the U(3) fluxes in Z+1/3 and Z-1/3 instead.
 - Every quiver of `so7_all_orbits_quivers.pdf` uses the full standard lattice, with nothing left out or added. In Table 1 all
   fluxes are integers, except on the long Sp(1) of (2^2,1^3), whose flux is in (1/2)Z. Table 2 names the half-odd copies.
 
@@ -129,7 +134,7 @@ checks there confirm them.
   labels only.
 - A number f in a box is f half-hypermultiplets. A box `b_0` on `c_k` is f = 1; a box `c_1` on `d_k` is f = 2.
 - The arrow of a non-simply laced edge points from the long node to the short node, and the weights of the
-  long node are doubled in the edge term.
+  long node are doubled in the edge term, or tripled for a triple edge.
 - The series are in powers of t with t^2 standing for Delta = 1.
 
 ## Layout
@@ -158,6 +163,7 @@ coulomb/
     so9_all_orbits/          the quivers of so(9), their checks and the source of the note; see its README.txt
     so8_all_orbits/          the same for so(8), with the search over tree quivers; see its README.txt
     so7_all_orbits/          the same for so(7); see its README.txt
+    fine_fluxes/             the search with all fractions, for so(7), so(8) and (4^2,1) of so(9); see its README.txt
 higgs/
   so9_so8_higgs_hasse.tex, .pdf        Higgs branch Hasse diagrams of the quivers for the nilpotent cones of so(9) and so(8)
   so7_higgs_hasse.tex, .pdf            the same for so(7)
@@ -182,6 +188,7 @@ bash formula_note/run_all.sh            # every check of the formula note (about
 python3 hasse/orbits.py                 # orbits, closure order and slices of the Hasse diagrams (one second)
 python3 so9_all_orbits/exact.py         # the quivers of so(9), to all orders (about two minutes)
 python3 so8_all_orbits/so8_all.py       # the quivers of so(8), to all orders (under a minute)
+python3 so8_all_orbits/so8_fine.py 5    # the quiver of so(8) with a triple edge (seconds)
 python3 so7_all_orbits/so7_all.py       # the quivers of so(7), to all orders (seconds)
 bash ../../higgs/code/hasse/run_all.sh  # every check of the Higgs branch diagrams of so(9) and so(8) (under a minute)
 bash ../../higgs/code/hasse_so7/run_all.sh  # the same for so(7) (seconds)
@@ -195,4 +202,5 @@ To rebuild a PDF, run `pdflatex` three times on its `.tex` file in `coulomb/` or
 ## Not included
 
 The scripts and logs of the searches that found no quiver (section 7 of the summary, and those quoted in
-`so9_quivers_explained.pdf`) are not part of this repository.
+`so9_quivers_explained.pdf`) are not part of this repository, except the search with all fractions in
+`coulomb/code/fine_fluxes`.

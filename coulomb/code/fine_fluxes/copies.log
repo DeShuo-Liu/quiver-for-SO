@@ -1,0 +1,51 @@
+U(3) =3> U(2)[1]                         copy (0, 0)  [1, 14, 118, 693]  direct sum agrees
+U(3) =3> U(2)[1]                         copy (1/3, 0)  [0, 7, 91, 616]  direct sum agrees
+U(3) =3> U(2)[1]                         copy (2/3, 0)  [0, 7, 91, 616]  direct sum agrees
+U(1) - U(2)[2] <3= U(1)                  copy (0, 0, 0)  [1, 9, 44, 175]  direct sum agrees
+U(1) - U(2)[2] <3= U(1)                  copy (0, 0, 1/3)  [0, 3, 30, 150]  direct sum agrees
+U(1) - U(2)[2] <3= U(1)                  copy (0, 0, 2/3)  [0, 3, 30, 150]  direct sum agrees
+U(1) - U(2)[2] <3= U(1)                  copy (1/2, 1/2, 1/6)  [0, 3, 24, 120]  direct sum agrees
+U(1) - U(2)[2] <3= U(1)                  copy (1/2, 1/2, 1/2)  [0, 0, 16, 110]  direct sum agrees
+U(1) - U(2)[2] <3= U(1)                  copy (1/2, 1/2, 5/6)  [0, 3, 24, 120]  direct sum agrees
+U(1)[12] = U(1) <= U(2)+adj              copy (0, 0, 0)  [1, 5, 28, 95]  direct sum agrees
+U(1)[12] = U(1) <= U(2)+adj              copy (0, 0, 1/2)  [0, 5, 24, 95]  direct sum agrees
+U(1)[12] = U(1) <= U(2)+adj              copy (1/3, 1/3, 1/6)  [0, 0, 1, 5]  direct sum agrees
+U(1)[12] = U(1) <= U(2)+adj              copy (1/3, 1/3, 2/3)  [0, 0, 0, 5]  direct sum agrees
+U(1)[12] = U(1) <= U(2)+adj              copy (2/3, 2/3, 1/3)  [0, 0, 0, 5]  direct sum agrees
+U(1)[12] = U(1) <= U(2)+adj              copy (2/3, 2/3, 5/6)  [0, 0, 1, 5]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 0, 0, 0)  [1, 5, 20, 101]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 0, 0, 1/3)  [0, 3, 20, 92]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 0, 0, 2/3)  [0, 3, 20, 92]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 1/3, 0, 0)  [0, 3, 20, 92]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 1/3, 0, 1/3)  [0, 1, 17, 89]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 1/3, 0, 2/3)  [0, 1, 17, 89]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 2/3, 0, 0)  [0, 3, 20, 92]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 2/3, 0, 1/3)  [0, 1, 17, 89]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (0, 2/3, 0, 2/3)  [0, 1, 17, 89]  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 1/6, 1/2, 1/6)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 1/6, 1/2, 1/2)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 1/6, 1/2, 5/6)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 1/2, 1/2, 1/6)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 1/2, 1/2, 1/2)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 1/2, 1/2, 5/6)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 5/6, 1/2, 1/6)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 5/6, 1/2, 1/2)  None  direct sum agrees
+U(1) =3> Sp(1)[2] - Sp(1)[2] <3= U(1)    copy (1/2, 5/6, 1/2, 5/6)  None  direct sum agrees
+U(1) = U(1) =3> Sp(1)[2] => U(1)         copy (0, 0, 0, 0)  [1, 7, 32, 111]  direct sum agrees
+U(1) = U(1) =3> Sp(1)[2] => U(1)         copy (1/6, 1/6, 1/2, 0)  [0, 3, 20, 84]  direct sum agrees
+U(1) = U(1) =3> Sp(1)[2] => U(1)         copy (1/3, 1/3, 0, 0)  [0, 1, 13, 71]  direct sum agrees
+U(1) = U(1) =3> Sp(1)[2] => U(1)         copy (1/2, 1/2, 1/2, 0)  [0, 0, 6, 54]  direct sum agrees
+U(1) = U(1) =3> Sp(1)[2] => U(1)         copy (2/3, 2/3, 0, 0)  [0, 1, 13, 71]  direct sum agrees
+U(1) = U(1) =3> Sp(1)[2] => U(1)         copy (5/6, 5/6, 1/2, 0)  [0, 3, 20, 84]  direct sum agrees
+U(1) =3> Sp(1) <= SO(4)[2]               copy (0, 0, 0)  [1, 5, 34]  direct sum agrees
+U(1) =3> Sp(1) <= SO(4)[2]               copy (0, 0, 1/2)  [0, 2, 20]  direct sum agrees
+U(1) =3> Sp(1) <= SO(4)[2]               copy (0, 1/3, 0)  [0, 5, 35]  direct sum agrees
+U(1) =3> Sp(1) <= SO(4)[2]               copy (0, 1/3, 1/2)  [0, 2, 22]  direct sum agrees
+U(1) =3> Sp(1) <= SO(4)[2]               copy (0, 2/3, 0)  [0, 5, 35]  direct sum agrees
+U(1) =3> Sp(1) <= SO(4)[2]               copy (0, 2/3, 1/2)  [0, 2, 22]  direct sum agrees
+U(1) =3> Sp(1)[2] => SO(3)[2]            copy (0, 0, 0)  [1, 2, 6, 15]  direct sum agrees
+U(1) =3> Sp(1)[2] => SO(3)[2]            copy (0, 1/3, 0)  [0, 1, 3, 11]  direct sum agrees
+U(1) =3> Sp(1)[2] => SO(3)[2]            copy (0, 2/3, 0)  [0, 1, 3, 11]  direct sum agrees
+U(1) =3> Sp(1)[2] => SO(3)[2]            copy (1/2, 1/6, 0)  None  direct sum agrees
+U(1) =3> Sp(1)[2] => SO(3)[2]            copy (1/2, 1/2, 0)  None  direct sum agrees
+U(1) =3> Sp(1)[2] => SO(3)[2]            copy (1/2, 5/6, 0)  None  direct sum agrees

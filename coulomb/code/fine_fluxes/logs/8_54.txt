@@ -1,0 +1,1 @@
+#TOTAL D=8 rmax=8 emax=8 etot=8 dmax=5 types=dcu ru=8 sameo full fullu adj lmax=3 trip N=54 skip=24,36,48 : trees 213201989, with finer classes 5040310, tested 1119, left for other N 277, infinite group 14373, good 1099, pass t2 283, pass t4 1, pass t6 0, largest order 54, most classes 324, too many subgroups 0, 16s
