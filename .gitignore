@@ -20,8 +20,7 @@ __pycache__/
 /higgs/*.synctex.gz
 
 # Written by the search of so(8)
-/coulomb/code/so8_all_orbits/search/scanE
-/coulomb/code/so8_all_orbits/search/L_*.txt
+/coulomb/code/so8_all_orbits/search/scan
 
 # Written by the search of so(7)
 /coulomb/code/so7_all_orbits/search/scan

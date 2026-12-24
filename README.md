@@ -26,7 +26,8 @@ nilpotent cones of so(9), so(8) and so(7).
 
 - **Every orbit of so(8):** [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) gives a quiver for
   each of the 12 nilpotent orbits and says which ones were found in the literature. Section 2 explains the two quivers for
-  (3,2^2,1), the only non-special orbit. Table 2 has 15 further quivers for the small orbits (2^2,1^4), (3,1^5) and (2^4).
+  (3,2^2,1), the only non-special orbit. Tables 2 and 3 have 21 further quivers for the small orbits (2^2,1^4), (3,1^5) and
+  (2^4). Six of them were added on 24 December, after a wider search.
 - **Every orbit of so(9), one by one:** [`coulomb/so9_quivers_explained.pdf`](coulomb/so9_quivers_explained.pdf) gives a
   quiver for each of the 13 nilpotent orbit closures. It explains where the ranks, groups, flavours and the lattice come
   from, and says for each quiver whether it was found in the literature. For (5,2^2), whose closure is not normal, the
@@ -63,7 +64,7 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
 | [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 11 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. Section 10: the Lagrangian of (4,4,1) and its N=4 supersymmetry. Section 11: the Coulomb branch with levels, and what changes in the formula. |
 | [`coulomb/so_hasse_diagrams.pdf`](coulomb/so_hasse_diagrams.pdf) | 6 | *Hasse diagrams of the nilpotent orbits of so(N), with transverse slices.* One page with the conventions, the table of slices of Kraft and Procesi, and the rule that gives the slice from the two partitions. Then one diagram for each N from 5 to 17, with the dimensions, and with a star on the non-special orbits. |
 | [`coulomb/so9_quivers_explained.pdf`](coulomb/so9_quivers_explained.pdf) | 8 | *Coulomb quivers for the nilpotent orbit closures of so(9), one by one.* Table 1: the quivers, and whether each was found in the literature. Section 2: how to read them, and their lattices. Section 3: where the ranks, groups and flavours come from. Section 4: the orbits in turn. Section 5: the checks, and what is not proved. |
-| [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(8).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the two quivers for (3,2^2,1). Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 15 further quivers for the small orbits. |
+| [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(8).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the two quivers for (3,2^2,1). Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 21 further quivers for the small orbits. |
 | [`coulomb/so7_all_orbits_quivers.pdf`](coulomb/so7_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(7).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the orbit (3,2^2), whose closure is not normal. Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 17 further quivers for the small orbits. |
 | [`higgs/so9_so8_higgs_hasse.pdf`](higgs/so9_so8_higgs_hasse.pdf) | 3 | *Higgs branch Hasse diagrams of the quivers for the nilpotent cones of so(9) and so(8).* Figures 1 and 2: the two diagrams, with the quiver left over on every leaf, the slice on every line, and a star on the non-special leaves. Section 2: the Higgsing rule. Section 3: the slice of every step. Section 4: SO or O nodes. Section 5: the quivers of the other special orbits, whose diagrams are the upper parts of the same two figures. Section 6: the checks. |
 | [`higgs/so7_higgs_hasse.pdf`](higgs/so7_higgs_hasse.pdf) | 1 | *Higgs branch Hasse diagram of the quiver for the nilpotent cone of so(7).* Figure 1: the diagram, drawn in the same way. Section 2: the steps and their slices. Section 3: the Coulomb branch of the quiver on every leaf. Section 4: the checks. |
@@ -101,14 +102,14 @@ checks there confirm them.
   the flavour symmetry.
 - For the ten chains without a box, and for row 9, further copies of the lattice are allowed. They are left out,
   because with them the space is a different one.
-- The quivers of `so9_quivers_explained.pdf` are summed over integer fluxes, with two exceptions, both with the full
-  standard lattice: the long Sp(1) of (2^2,1^5) A has flux in (1/2)Z, and the U fluxes of (2^4,1) C are all integer or all
-  half-odd. For (2^4,1) A and B half-odd fluxes are allowed too and are left out: with them the space is the minimal
-  orbit of F4.
+- The quivers of `so9_quivers_explained.pdf` are summed over integer fluxes, with two exceptions: the long Sp(1) of
+  (2^2,1^5) A has flux in (1/2)Z, which is its full standard lattice, and the U fluxes of (2^4,1) C are all integer or all
+  half-odd. For (2^4,1) A, B and C more fluxes are allowed and are left out: with them the space is the minimal orbit of F4.
+  In A and B they are half-odd. In C they are half-odd on Sp(1) and SO(2) and in Z+1/4 or Z+3/4 on the U nodes.
 - In `so8_all_orbits_quivers.pdf` the quivers of the special orbits in Table 1 are summed over integer fluxes, the only ones
-  that their matter allows. The two quivers for (3,2^2,1) use only a part of the allowed fluxes, because with all of them the
-  space is an orbit of so(9): A uses the integer ones, B two of the four lattice copies. The quivers of Table 2 use the full
-  standard lattice, integer fluxes and one half-odd copy.
+  that their matter allows. The two quivers for (3,2^2,1) use only a part of the allowed fluxes: A uses the integer
+  ones, B two of the eight lattice copies. With all of them A gives (2^4,1) of so(9), and B the minimal orbit of F4. The
+  quivers of Tables 2 and 3 use the full standard lattice, integer fluxes and one or three half-odd copies.
 - Every quiver of `so7_all_orbits_quivers.pdf` uses the full standard lattice, with nothing left out or added. In Table 1 all
   fluxes are integers, except on the long Sp(1) of (2^2,1^3), whose flux is in (1/2)Z. Table 2 names the half-odd copies.
 

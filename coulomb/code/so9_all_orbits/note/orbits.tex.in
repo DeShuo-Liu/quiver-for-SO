@@ -80,7 +80,7 @@ groups (trees of $\SO$ and $\Sp$ nodes with up to three double edges, or with $\
 \hd{B. Unitary quiver.} This is the affine $F_4$ quiver with its short end node $\U(1)$ turned into a flavour. Again half-odd fluxes, now on $\U(1)$, $\U(2)$ and $\U(3)$, are allowed and left out. With them it gives the minimal orbit of $F_4$.
 
 \hd{C. Mixed quiver.} This is the affine $F_4$ quiver as well, with the decoupled $\U(1)$ removed in another way. Shift the fluxes so that the short $\U(2)$ has fluxes $(a,-a)$. It then becomes $\Sp(1)$, the $\U(1)$ next to it becomes $\SO(2)$, and every term of the monopole formula stays the same. The fluxes of $\Sp(1)$ and $\SO(2)$ are integers, and those of
-$\U(1),\U(2),\U(3)$ are all integer or all half-odd. In the form B this is the part of the lattice, with integer and half-odd fluxes on the long nodes, in which the two fluxes of the short $\U(2)$ have an even sum.
+$\U(1),\U(2),\U(3)$ are all integer or all half-odd. In the form B this is the part of the lattice, with integer and half-odd fluxes on the long nodes, in which the two fluxes of the short $\U(2)$ have an even sum. The part with an odd sum is allowed as well and is left out. In C its fluxes are half-odd on $\Sp(1)$ and $\SO(2)$ and in $\Z\pm\tfrac14$ on the $\U$ nodes, and with it the quiver gives the minimal orbit of $F_4$.
 
 \hd{D. Chern--Simons form.} As for $(4^2,1)$, now with $k=1$. The pair acts as one node $\SO(4)$ without a box, so term by term this is quiver A.
 

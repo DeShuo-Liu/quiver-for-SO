@@ -1,6 +1,7 @@
 """Second, independent check of the so(8) table: whole flux lattice, whole Weyl group, no Weyl chamber and no list of Casimir degrees,
    H = 1/|W| sum_{w in W} sum_{w m = m} t^(2 Delta(m)) / det(1 - t^2 w).
-Goes through every lattice copy on which every weight of the matter, box included, is an integer, and says which copies the table sums."""
+Goes through every lattice copy with integer or half-odd fluxes on which every weight of the matter, box included, is an integer, and says which
+copies the table sums.  (B, for (3,2^2,1), also allows fluxes in Z+1/4 and Z+3/4: see so8_B_lattice.py.)"""
 import itertools,sys,time,numpy as np
 from fractions import Fraction
 from functools import lru_cache
@@ -15,32 +16,33 @@ def node(kind,r,f,B,K,shift,part):
     vals=[x for x in range(-2*B,2*B+1) if x%2==shift]; M=np.array(list(itertools.product(vals,repeat=r)),dtype=np.int64); n=len(M)
     V=f*abs(M).sum(1); C=np.zeros((n,K+1),dtype=object); W=0
     for i in range(r):
-        for j in range(i+1,r): V=V-2*abs(M[:,i]-M[:,j])-(0 if kind=='u' else 2*abs(M[:,i]+M[:,j]))
-    V=V-{'c':4,'b':2,'d':0,'u':0}[kind]*abs(M).sum(1)
+        for j in range(i+1,r):
+            if kind!='a': V=V-2*abs(M[:,i]-M[:,j])-(0 if kind=='u' else 2*abs(M[:,i]+M[:,j]))      # an adjoint of U(r) cancels the vector multiplet
+    V=V-{'c':4,'b':2,'d':0,'u':0,'a':0}[kind]*abs(M).sum(1)
     for p,s in signed_perms(r):
         neg=sum(x<0 for x in s)
-        if kind=='u' and neg: continue
+        if kind in 'ua' and neg: continue
         if kind=='d' and neg%2!=(1 if part=='odd' else 0): continue
         W+=1; fix=np.ones(n,dtype=bool)
         for i in range(r): fix&=(M[:,p[i]]==s[i]*M[:,i])
         if fix.any(): C[fix]+=np.array(inv_series(det_poly(p,s),K),dtype=object)
-    key=np.sort(M,axis=1) if kind=='u' else np.sort(abs(M),axis=1)
+    key=np.sort(M,axis=1) if kind in 'ua' else np.sort(abs(M),axis=1)
     A,inv=np.unique(key,axis=0,return_inverse=True); inv=np.asarray(inv).reshape(-1)
     CC=np.zeros((len(A),K+1),dtype=object); np.add.at(CC,inv,C); VV=np.zeros(len(A),dtype=np.int64); VV[inv]=V
     return A,VV,CC,W
 def weights(kind,M):
-    """twice w(m) for the weights of the vector (fundamental for u)"""
+    """twice w(m) for the weights of the vector (fundamental for u and a)"""
     out=[M[:,i] for i in range(M.shape[1])]
-    if kind!='u': out+=[-x for x in out]
+    if kind not in 'ua': out+=[-x for x in out]
     if kind=='b': out.append(np.zeros(len(M),dtype=np.int64))
     return out
 AB={'-':(1,1),'=':(1,1),'>':(2,1),'<':(1,2)}; FL={'-':'-','=':'=','>':'<','<':'>'}
 def edge(kp,P,k,Q,e):
     a,b=AB[e]; E=np.zeros((len(P),len(Q)),dtype=np.int64)
     for x in weights(kp,P):
-        for y in weights(k,Q): E+=abs(a*x[:,None]+(-1 if kp==k=='u' else 1)*b*y[None,:])
+        for y in weights(k,Q): E+=abs(a*x[:,None]+(-1 if kp in 'ua' and k in 'ua' else 1)*b*y[None,:])
     if e=='=': E*=2
-    if kp=='u' or k=='u': return E                                          # hypermultiplets in fundamental x vector
+    if kp in 'ua' or k in 'ua': return E                                          # hypermultiplets in fundamental x vector
     assert not (E%2).any(); return E//2                                       # half-hypermultiplets
 def coset(nodes,edges,sh,K,part):
     n=len(nodes); nb={i:[] for i in range(n)}; norm=Fraction(1)
@@ -49,7 +51,7 @@ def coset(nodes,edges,sh,K,part):
     def rec(i,p):
         """fluxes of node i with everything that hangs from it: representatives, lowest exponent, coefficients"""
         nonlocal norm
-        T,r,f=nodes[i]; B=2*K if T=='u' or any(short) else K
+        T,r,f=nodes[i]; B=2*K if T in 'ua' or any(short) else K
         M,V,C,W=node(T,r,f,B,K,sh[i],part.get(i,0)); norm/=W; base,co=V.copy(),C.copy()
         for j,k in nb[i]:
             if j==p: continue

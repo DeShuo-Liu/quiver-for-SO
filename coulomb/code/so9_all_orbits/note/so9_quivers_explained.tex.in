@@ -23,7 +23,7 @@
 \setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
 \makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-10pt}{3pt}{\normalfont\Large\bfseries}}\makeatother
 \begin{document}
-\begin{center}{\LARGE Coulomb quivers for the nilpotent orbit closures of $\so_9$, one by one}\\[4pt]23 December 2026\end{center}
+\begin{center}{\LARGE Coulomb quivers for the nilpotent orbit closures of $\so_9$, one by one}\\[4pt]23 December 2026, revised 24 December 2026\end{center}
 
 \section*{1. Summary}
 Table 1 gives quivers for all 13 nilpotent orbit closures of $\so_9$ and says which of them I found in the literature. The Hilbert series of each Coulomb branch equals that of the orbit to all orders in $t$ (section 5).
@@ -62,8 +62,8 @@ In $\U(r)$, $k$ equal fluxes give $\prod_{j=1}^k(1-t^{2j})^{-1}$.
 $(2^2,1^5)$, whose box is on a long node. The letters refer to Table 1. The departures are:
 \begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}
 \item $(2^2,1^5)$ A: the flux of the long $\Sp(1)$ runs over $\hf\Z$. This is the full lattice that the edges allow.
-\item $(2^4,1)$ C: the $\U$ fluxes are all integer or all half-odd. Again this is the full lattice.
-\item $(2^4,1)$ A and B: half-odd fluxes would also be allowed, and they are left out. This is a choice, and the orbit needs it.
+\item $(2^4,1)$ C: the $\U$ fluxes are all integer or all half-odd.
+\item $(2^4,1)$ A, B and C: more fluxes would be allowed, and they are left out. This is a choice, and the orbit needs it. In A and B they are half-odd. In C they are half-odd on $\Sp(1)$ and $\SO(2)$ and in $\Z\pm\tfrac14$ on the $\U$ nodes.
 \item Chern--Simons forms, $(4^2,1)$ B and $(2^4,1)$ D: the fluxes are integers, which is the full lattice of the product group. Dividing the group by its common $\Z_2$ is also possible and gives a double cover.
 \end{itemize}
 

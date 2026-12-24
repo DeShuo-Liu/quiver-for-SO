@@ -2,29 +2,31 @@
 import os,sys
 here=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(here,'..'))
 from so8_all import TABLE,MORE,orbit
-def lab(T,r,o): return {'d':r'\Ort(%d)'%(2*r) if o else r'\SO(%d)'%(2*r),'b':r'\SO(%d)'%(2*r+1),'c':r'\Sp(%d)'%r,'u':r'\U(%d)'%r}[T]
-def draw(row,left=(),right=(),end=None):
-    """left/right: two legs drawn as a fork; end=(node,f): the box of this node is drawn as a flavour f at the end of a double edge"""
+def lab(T,r,o): return {'d':r'\Ort(%d)'%(2*r) if o else r'\SO(%d)'%(2*r),'b':r'\SO(%d)'%(2*r+1),'c':r'\Sp(%d)'%r,'u':r'\U(%d)'%r,'a':r'\U(%d)'%r}[T]
+def draw(row,left=(),right=(),end=None,flip=False):
+    """left/right: two legs drawn as a fork; end=(node,f): the box of this node is drawn as a flavour f at the end of a double edge; flip: draw from the other end"""
     lam,name,q,e,opt=row; com=opt.get('common',()); nb={i:{} for i in range(len(q))}
     for i,j,k in e: nb[i][j]=k; nb[j][i]={'-':'-','=':'=','>':'<','<':'>'}[k]
     rest=[i for i in range(len(q)) if i not in left and i not in right]
     if len(rest)==1: path=rest
     else:
         ends=[i for i in rest if sum(j in rest for j in nb[i])==1]; assert len(ends)==2
-        i=[x for x in ends if (set(left)<=set(nb[x]) if left else x==min(ends))][0]; path=[i]
+        i=[x for x in ends if (set(left)<=set(nb[x]) if left else x==(max(ends) if flip else min(ends)))][0]; path=[i]
         while len(path)<len(rest): path.append([j for j in nb[path[-1]] if j in rest and j not in path][0])
     x0=0.75 if left else 0; pos={i:x0+n for n,i in enumerate(path)}; s=''
     f=lambda v:('%.2f'%v).rstrip('0').rstrip('.')
     for a,z in zip(path,path[1:]):
         k=nb[a][z]; p,r=f(pos[a]),f(pos[z])
-        s+={'-':r'\draw (%s,0)--(%s,0);'%(p,r),'=':r'\draw (%s,0)--(%s,0);\fe{%s}'%(p,r,f((pos[a]+pos[z])/2)),'>':r'\dbl{%s}{%s}'%(p,r),'<':r'\dbl{%s}{%s}'%(r,p)}[k]
+        s+={'-':r'\draw (%s,0)--(%s,0);'%(p,r),'=':r'\draw (%s,0)--(%s,0);\tw{%s}'%(p,r,f((pos[a]+pos[z])/2)),'>':r'\dbl{%s}{%s}'%(p,r),'<':r'\dbl{%s}{%s}'%(r,p)}[k]
     for side,legs in ((-1,left),(1,right)):
         if legs:
             c=path[0] if side<0 else path[-1]; assert all(nb[c][l]=='-' and len(nb[l])==1 for l in legs)
             for l,y in zip(legs,(0.45,-0.45)):
                 p=pos[c]+0.75*side; s+=r'\draw (%s,0)--(%s,%s);\%s{%s}{%s}{%s}'%(f(pos[c]),f(p),y,'nl' if side<0 else 'nr',f(p),y,lab(q[l][0],q[l][1],False))
     for i in path:
-        T,r,fl=q[i]; s+=r'\nd{%s}{%s}'%(f(pos[i]),lab(T,r,i in com))
+        T,r,fl=q[i]
+        if T=='a': assert not fl; s+=r'\lp{%s}'%f(pos[i])
+        s+=r'\nd{%s}{%s}'%(f(pos[i]),lab(T,r,i in com))
         if fl and not (end and end[0]==i): s+=r'\bx{%s}{%d}'%(f(pos[i]),fl)
     if end:
         i,n=end; assert i==path[-1] and q[i][2]==2*n; s+=r'\dbl{%s}{%s}\fx{%s}{%d}'%(f(pos[i]),f(pos[i]+0.86),f(pos[i]+0.93),n)
@@ -46,13 +48,14 @@ main=[  # orbit as printed, key, layout, rho, fluxes, literature
  (r'$(2^2,1^4)$',5,'(5,3)',R[(2,2,1,1,1,1),'chain'],{},r'$\Z^5$',r'known \ct{4}'),
  ('','',None,R[(2,2,1,1,1,1),'D4 shape'],dict(left=(2,3)),r'$\Z^5$',r'known \ct{3}'),
 ]
-def nodes_half(row,left=(),right=()):
-    return [i for i,z in enumerate(row[4]['shifts'][1]) if z]
+def nodes_half(row):
+    """the nodes with half-odd fluxes, for every copy after the integer one"""
+    return [[i for i,z in enumerate(s) if z] for s in row[4]['shifts'][1:]]
 M5=[r for r in MORE if r[0]==(2,2,1,1,1,1)]; M6=[r for r in MORE if r[0]==(2,2,2,2)]
 more5=[(M5[0],dict(left=(1,2),right=(3,4)),'all nodes',r'known \ct{6}, \ct{7}'),
  (M5[1],{},r'$\SO(4)$ and the left $\SO(2)$',r'known \ct{7}'),
  (M5[2],dict(left=(1,2)),r'the first three nodes','not found'),
- (M5[3],{},r'$\U(2)$ and $\Sp(1)$','not found'),
+ (M5[3],{},r'$\U(2)$ and $\Sp(1)$',r'known \ct{7}'),
  (M5[4],dict(end=(2,1)),r'both $\U(2)$',r'known \ct{7}')]
 more6=[(M6[0],dict(left=(1,2),right=(4,5)),'all nodes',r'known \ct{8}'),
  (M6[1],dict(left=(1,2)),'the first three nodes','not found'),
@@ -63,9 +66,16 @@ more6=[(M6[0],dict(left=(1,2),right=(4,5)),'all nodes',r'known \ct{8}'),
  (M6[5],dict(left=(1,2)),'the first four nodes','not found'),
  (M6[6],{},r'$\U(2)$ and both $\Sp(1)$','not found'),
  (M6[7],{},r'the two $\Sp(1)$ without box','not found'),
+ (M6[10],dict(end=(0,1),flip=True),'all nodes','not found'),
+ (M6[11],{},'the first three nodes','not found'),
+ (M6[12],{},'the first three nodes','not found'),
+ (M6[13],dict(left=(1,2)),r'first three nodes $|$ last two nodes','not found'),
+ (M6[14],{},r'left $\Sp(1)$ $|$ right $\Sp(1)$, $\U(2)$','not found'),
+ (M6[15],{},r'first two nodes $|$ fourth node','not found'),
  (M6[9],{},r'the two $\Sp(1)$ without box','not found')]
-want={0:[0,1,2,3,4],1:[0,1],2:[0,1,2],3:[1,2],4:[1,2]}; assert all(nodes_half(more5[i][0])==w for i,w in want.items())
-want=[[0,1,2,3,4,5],[0,1,2],[0,1,2,3],[1,2],[1,2],[1,2,3],[0,1,2,3],[1,2,3],[2,3],[3,4]]; assert [nodes_half(r[0]) for r in more6]==want
+want=[[[0,1,2,3,4]],[[0,1]],[[0,1,2]],[[1,2]],[[1,2]]]; assert len(M5)==5 and [nodes_half(r[0]) for r in more5]==want
+want=[[[0,1,2,3,4,5]],[[0,1,2]],[[0,1,2,3]],[[1,2]],[[1,2]],[[1,2,3]],[[0,1,2,3]],[[1,2,3]],[[2,3]],
+ [[0,1,2]],[[0,1,2]],[[0,1,2]],[[0,1,2],[4,5],[0,1,2,4,5]],[[1],[3,4],[1,3,4]],[[0,1],[3],[0,1,3]],[[3,4]]]; assert len(M6)==16 and [nodes_half(r[0]) for r in more6]==want
 t1='\n'.join('%s & %s & %s & %s & %s & %s\\\\%s'%(a,D,'' if rho is None and a.startswith(r'\quad') or (rho is None and not a) else ('--' if rho is None else '$%s$'%rho),draw(r,**lay),fl,lit,'') for i,(a,D,rho,r,lay,fl,lit) in enumerate(main))
 t1=t1.replace('[0pt]','')
 def t2(L,a,D): return '\n'.join('%s & %s & %s & %s & %s\\\\'%(a if i==0 else '',D if i==0 else '',draw(r,**lay),w,lit) for i,(r,lay,w,lit) in enumerate(L))

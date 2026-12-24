@@ -1,7 +1,8 @@
 """Coulomb branch quivers for every nilpotent orbit closure of so(8): the table, and the monopole formula to all orders in t.
 
   H(t) = sum over fluxes t^(2 Delta) P(t;m)   for tree quivers.
-  node  ('d',r,f): SO(2r)   ('b',r,f): SO(2r+1)   ('c',r,f): Sp(r)   ('u',r,f): U(r);   f = half-hypers in the vector/fundamental (for u: flavours)
+  node  ('d',r,f): SO(2r)   ('b',r,f): SO(2r+1)   ('c',r,f): Sp(r)   ('u',r,f): U(r)   ('a',r,f): U(r) with an adjoint;
+        f = half-hypers in the vector/fundamental (for u and a: flavours)
   edge  (i,j,k):  k = '-' ordinary, '=' ordinary counted twice (a full hypermultiplet between two Sp nodes), '>' double with i long, '<' double with j long
   2 Delta = nodes  d: -2 sum|m_i+-m_j|, b: the same -2 sum|m_i|, c: the same -4 sum|m_i|, u: -2 sum|m_i-m_j|;  box f sum|m_i|;
             edges  1/2 sum_{w,w'} |a w(m)+b w'(q)|, (a,b)=(1,1),(2,1),(1,2);  u-u: sum|a m_i-b q_j|;  u-(d,b,c): sum over m_i and all weights w'
@@ -23,7 +24,7 @@ from math import comb,gcd
 from functools import reduce
 from flint import fmpz_series,ctx
 from jm import hseries,dimorb
-d=lambda r,f=0:('d',r,f); c=lambda r,f=0:('c',r,f); b=lambda r,f=0:('b',r,f); u=lambda r,f=0:('u',r,f)
+d=lambda r,f=0:('d',r,f); c=lambda r,f=0:('c',r,f); b=lambda r,f=0:('b',r,f); u=lambda r,f=0:('u',r,f); a=lambda r,f=0:('a',r,f)
 def chain(q,e=None):
     e=e or '-'*(len(q)-1); return [(i,i+1,k) for i,k in enumerate(e)]
 def tree(n,s):
@@ -51,9 +52,12 @@ TABLE=[
  row((2,2,1,1,1,1),'D4 shape',[u(2,1),u(1),u(1),u(1)],'0-1 0-2 0-3'),
 ]
 half=lambda n,*z:[(0,)*n,tuple(int(i in z) for i in range(n))]            # all fluxes integer, or half-odd on the nodes z
+def halves(n,y,z):                                                          # the same, independently for two groups of nodes
+    return [tuple(int(i in w) for i in range(n)) for w in ((),y,z,y+z)]
 # Further forms found by the tree search.  Only the two smallest non-zero orbits have any.  (3,1^5) and (2^4) are one variety by triality, so the
-# (2,2,2,2) rows belong to both.  In the two rows 'one to a flavour' the box f=2 or 4 takes half-odd fluxes: it stands for a flavour at the end of a
+# (2,2,2,2) rows belong to both.  In the three rows 'one to a flavour' the box f=2 or 4 takes half-odd fluxes: it stands for a flavour at the end of a
 # double edge, 1 flavour of U(2) or 2 half-hypers of Sp(1) with charge 2m, which gives the same exponent.
+# The last six rows have an edge counted twice at an SO(2) or U(1) node, or a U(2) node with an adjoint.
 MORE=[
  row((2,2,1,1,1,1),'four SO(2) legs',[c(1),d(1),d(1),d(1),d(1)],'0-1 0-2 0-3 0-4',shifts=half(5,0,1,2,3,4)),
  row((2,2,1,1,1,1),'one double edge',[d(1),d(2),c(1),d(1)],'->-',shifts=half(4,0,1)),
@@ -70,9 +74,15 @@ MORE=[
  row((2,2,2,2),'full hyper, two double edges',[d(1),c(1,2),c(1),c(1),c(1,2),d(1)],'-<=>-',shifts=half(6,2,3)),
  row((2,2,2,2),'two double edges, one to a flavour',[u(1),u(2),u(2),c(1,4)],'<--',shifts=half(4,1,2,3)),
  row((2,2,2,2),'full hyper, two double edges, edge Sp-Sp',[d(1),c(1,2),c(1,2),c(1),c(1),d(1)],'--<=>',shifts=half(6,3,4)),
+ row((2,2,2,2),'adjoint, one double edge, to a flavour',[u(2,2),u(2),a(2)],'--',shifts=half(3,0,1,2)),
+ row((2,2,2,2),'edge x2, one double edge',[d(1),c(1),d(2),c(1),d(1)],'=->-',shifts=half(5,0,1,2)),
+ row((2,2,2,2),'edge x2, one double edge',[u(1),u(2),c(1),c(1,2),d(1)],'=->-',shifts=half(5,0,1,2)),
+ row((2,2,2,2),'edge x2, two double edges',[c(1),d(1),d(1),c(1,2),c(1),d(1)],'0-1 0-2 0>3 4>3 4=5',shifts=halves(6,(0,1,2),(4,5))),
+ row((2,2,2,2),'adjoint, three double edges',[d(1),c(1),c(1,2),c(1),a(2)],'<><-',shifts=halves(5,(1,),(3,4))),
+ row((2,2,2,2),'edge x2, three double edges',[d(1),c(1),c(1,2),c(1),c(1,2),d(1)],'=><>-',shifts=halves(6,(0,1),(3,))),
 ]
-NM={'d':lambda r:'SO(%d)'%(2*r),'b':lambda r:'SO(%d)'%(2*r+1),'c':lambda r:'Sp(%d)'%r,'u':lambda r:'U(%d)'%r}
-SY={'-':' - ','=':' = ','>':' => ','<':' <= '}; FL={'-':'-','=':'=','>':'<','<':'>'}
+NM={'a':lambda r:'U(%d)+adj'%r,'d':lambda r:'SO(%d)'%(2*r),'b':lambda r:'SO(%d)'%(2*r+1),'c':lambda r:'Sp(%d)'%r,'u':lambda r:'U(%d)'%r}
+SY={'-':' - ','=':' = ','>':' => ','<':' <= ','>>':' =3> ','<<':' <3= '}; FL={'-':'-','=':'=','>':'<','<':'>','>>':'<<','<<':'>>'}
 def nm(n): return NM[n[0]](n[1])+('[%d]'%n[2] if n[2] else '')
 def show(nodes,edges):
     """a chain as a chain; otherwise a tree written from its centre, legs in braces"""
@@ -93,7 +103,7 @@ def setup(nodes,edges,shift):
     from fractions import Fraction as F
     while todo:
         for e in todo:
-            i,j,k=e; q={'-':1,'=':1,'>':2,'<':F(1,2)}[k]                    # s_i/s_j
+            i,j,k=e; q={'-':1,'=':1,'>':2,'<':F(1,2),'>>':3,'<<':F(1,3)}[k]                    # s_i/s_j
             if i in s: s[j]=F(s[i])/q
             elif j in s: s[i]=F(s[j])*q
             else: continue
@@ -102,31 +112,32 @@ def setup(nodes,edges,shift):
     return s,[(2*a,a*z) for a,z in zip(s,shift)]                            # L_i in  (period) Z + (offset)
 def energy(nodes,edges,s,k):
     """8 Delta for one level of the scaled fluxes"""
-    e=0; occ=[(a if isinstance(a,int) else sum(a)) for a in k]
+    e=0; Z=3 if any('>>' in d[2] or '<<' in d[2] for d in edges) else 1; occ=[(a if isinstance(a,int) else sum(a)) for a in k]
     for (T,r,f),a,q,w in zip(nodes,k,occ,s):
-        if T=='u': v=-sum(p*(r-p) for p in a)*2
+        if T=='a': v=0
+        elif T=='u': v=-sum(p*(r-p) for p in a)*2
         else: v=-4*(comb(r,2)-comb(r-q,2))-{'d':0,'b':2,'c':4}[T]*q
-        v+=f*q; assert 2*v%w==0; e+=2*v//w
+        v+=f*q; assert 2*Z*v%w==0; e+=2*Z*v//w
     for i,j,kd in edges:
         (T,r,_),(U,p,_)=nodes[i],nodes[j]; w=min(s[i],s[j])
-        if T=='u' and U=='u': v=sum(a*(p-b)+(r-a)*b for a,b in zip(k[i],k[j]))
+        if T in 'ua' and U in 'ua': v=sum(a*(p-b)+(r-a)*b for a,b in zip(k[i],k[j]))
         else:
             v=2*(r*p-(r-occ[i])*(p-occ[j]))
             if T=='b': v+=occ[j]
             if U=='b': v+=occ[i]
         if kd=='=': v*=2
-        assert 2*v%w==0; e+=2*v//w
+        assert 2*Z*v%w==0; e+=2*Z*v//w
     return e
 def states(nodes):
     ax=[]
-    for T,r,f in nodes: ax.append([(p,q) for p in range(r+1) for q in range(r+1-p)] if T=='u' else list(range(r+1)))
+    for T,r,f in nodes: ax.append([(p,q) for p in range(r+1) for q in range(r+1-p)] if T in 'ua' else list(range(r+1)))
     S=list(itertools.product(*ax)); w=lambda k:sum(a if isinstance(a,int) else sum(a) for a in k); S.sort(key=w); return S
 def solve(nodes,edges,shift,minus=(),M=None):
     """one lattice copy as a power series in u; returns (series, order of x in u, bound on the degree of the denominator)"""
     s,step=setup(nodes,edges,shift); S=states(nodes); E={k:energy(nodes,edges,s,k) for k in S}
     per=reduce(lambda a,b:a*b//gcd(a,b),[p for p,_ in step]); assert all(E[k]>0 for k in S[1:]),'not a good quiver'
     g=reduce(gcd,[p for p,_ in step]+[q for _,q in step]); step=[(p//g,q//g) for p,q in step]; per//=g; E={k:v*g for k,v in E.items()}
-    h=reduce(gcd,E.values(),8); E={k:v//h for k,v in E.items()}; X=8//h
+    Z=24 if any('>>' in d[2] or '<<' in d[2] for d in edges) else 8; h=reduce(gcd,E.values(),Z); E={k:v//h for k,v in E.items()}; X=Z//h
     hop=[[(l-q)%p==0 for p,q in step] for l in range(per)]                # may node i end at a level l = residue mod per?
     vals=sorted(set(E.values())-{0}); den=0
     low=lambda k:[k[:i]+((a-1,) if isinstance(a,int) else (t,))+k[i+1:] for i,a in enumerate(k) for t in ([None] if isinstance(a,int) else [(a[0]-1,a[1]),(a[0],a[1]-1)]) if (a>0 if isinstance(a,int) else min(t)>=0)]
@@ -135,14 +146,14 @@ def solve(nodes,edges,shift,minus=(),M=None):
             best={}
             for k in S: best[k]=max([best[j] for j in low(k)],default=0)+(E[k]==v)
             den+=v*per*max(best.values())
-        for T,r,f in nodes: den+=X*sum(range(1,r+1) if T=='u' else [2*x for x in range(1,r+1)])
+        for T,r,f in nodes: den+=X*sum(range(1,r+1) if T in 'ua' else [2*x for x in range(1,r+1)])
         return den,X
     ctx.cap=M+1
     geo=lambda q:fmpz_series([1 if i%q==0 else 0 for i in range(M+1)],M+1)
     fac=[fmpz_series([1],M+1)]; evn=[fmpz_series([1],M+1)]
     for q in range(1,max(r for _,r,_ in nodes)+1): fac.append(fac[-1]*geo(X*q)); evn.append(evn[-1]*geo(2*X*q))
     def zero(T,z,neg):
-        if T=='u': return fac[z]
+        if T in 'ua': return fac[z]
         if T in 'bc': return evn[z]
         if z==0: return None if neg else fmpz_series([2],M+1)
         if neg: return evn[z]*fmpz_series([1]+[0]*(X*z-1)+[-1],M+1)       # 1/(1+x^z) instead of 1/(1-x^z)

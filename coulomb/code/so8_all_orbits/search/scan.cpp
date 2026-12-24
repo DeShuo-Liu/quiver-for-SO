@@ -7,7 +7,7 @@
 using namespace std;
 typedef int16_t i16; typedef int32_t i32; typedef int64_t i64; typedef uint64_t u64; typedef uint8_t u8; typedef int8_t i8;
 static const int KM=24;
-struct TypeInfo{char T;int r;int need;string name;};
+struct TypeInfo{char T;int r;int need;string name;int adj=0;};
 static vector<TypeInfo> TY;
 struct Pts{int n=0;vector<vector<int>> x;vector<int> V,F;vector<array<i32,KM+1>> P;};
 struct Level{int K2;vector<array<Pts,2>> pts;mutable vector<atomic<vector<i16>*>> em;};          // em: edge matrices, index below
@@ -37,7 +37,7 @@ static void makepts(Pts&p,int t,int s,int B,int K2,int SM){
   for(auto&x:p.x){
     int V=0,F=0;for(int i=0;i<r;i++){F+=abs(x[i]);for(int j=i+1;j<r;j++)V-=(T=='u')?2*abs(x[i]-x[j]):2*(abs(x[i]+x[j])+abs(x[i]-x[j]));}
     if(T=='b')V-=2*F;if(T=='c')V-=4*F;
-    p.V.push_back(V);p.F.push_back(F);
+    if(TY[t].adj)V=0;p.V.push_back(V);p.F.push_back(F);
     vector<int> degs;map<int,int> cnt;for(int v:x)cnt[T=='u'?v:abs(v)]++;
     for(auto&kv:cnt){int v=kv.first,c=kv.second;
       if(T=='u'||v!=0)for(int j=1;j<=c;j++)degs.push_back(j);
@@ -66,14 +66,14 @@ static const vector<i16>& getem(const Level&L,int a,int sa,int b,int sb,int k){
 struct Child{i32 open;u8 kind;i8 e;};
 struct Open{u8 tau,rank,nd,ex,ncomp;i16 slack;vector<Child> ch;u64 h;vector<i16> gb[2];vector<i32> gc[2];};
 static vector<Open> OP;static vector<vector<int>> byrank;
-static int R,RMAX,EMAX,ETOT,DMAX;static bool FULL=false,TRIP=false,SAMEO=false;static int MINPAR=2;static string TYPES="dbc";static int RU=4;
-static int S0=5,S1=7,S2=9,S3=11,S4=13;
+static int R,RMAX,EMAX,ETOT,DMAX;static bool FULL=false,TRIP=false,SAMEO=false,FULLU=false,ADJ=false;static int MINPAR=2;static string TYPES="dbc";static int RU=4;
+static int S0=8,S1=7,S2=9,S3=11,S4=13;
 static u64 mix(u64 x){x^=x>>30;x*=0xbf58476d1ce4e5b9ULL;x^=x>>27;x*=0x94d049bb133111ebULL;x^=x>>31;return x;}
 static u64 childhash(int open,int kind,int e){return mix(OP[open].h*0x9E3779B97F4A7C15ULL+kind*1000003ULL+e*7919ULL+12345);}
 static bool allowed(int a,int b,int k){
   char A=TY[a].T,B=TY[b].T;bool so_a=(A=='d'||A=='b'),so_b=(B=='d'||B=='b');
   if(k==0){if(A=='u'||B=='u')return true;if(so_a!=so_b)return true;return SAMEO;}
-  if(k==3)return FULL&&!(A=='u'||B=='u'); if(k==4||k==5)return TRIP;return true;}
+  if(k==3)return (A=='u'||B=='u')?FULLU:FULL; if(k==4||k==5)return TRIP;return true;}
 static bool isSO(int t){return TY[t].T=='d'||TY[t].T=='b';}
 // closed branch function: F(s_par,pattern,point of parent)
 static void closeF(const Level&L,const Open&o,const vector<i16>*gb,const vector<i32>*gc,int par,int kind,int f,vector<i16>&fb,vector<i32>&fc,int sp){
@@ -196,19 +196,20 @@ int main(int argc,char**argv){
   // fastscan R RMAX EMAX ETOT DMAX targets.txt log.txt [opts: types=dbcu full trip sameo ru=4 count nocheck]
   R=atoi(argv[1]);RMAX=atoi(argv[2]);EMAX=atoi(argv[3]);ETOT=atoi(argv[4]);DMAX=atoi(argv[5]);
   for(int n=0;n<=5;n++)initsub(n);bool countonly=false;int dmin=0;string centres="";
-  for(int i=8;i<argc;i++){string o=argv[i];if(o=="full")FULL=true;else if(o=="trip")TRIP=true;else if(o=="sameo")SAMEO=true;else if(o=="count")countonly=true;else if(o.substr(0,5)=="lmax=")LMAX=atoi(o.c_str()+5);else if(o.substr(0,3)=="ds="){int d=atoi(o.c_str()+3);S0+=d;S1+=d;S2+=d;S3+=d;S4+=d;}
+  for(int i=8;i<argc;i++){string o=argv[i];if(o=="full")FULL=true;else if(o=="trip")TRIP=true;else if(o=="sameo")SAMEO=true;else if(o=="fullu")FULLU=true;else if(o=="adj")ADJ=true;else if(o=="count")countonly=true;else if(o.substr(0,5)=="lmax=")LMAX=atoi(o.c_str()+5);else if(o.substr(0,3)=="ds="){int d=atoi(o.c_str()+3);S0+=d;S1+=d;S2+=d;S3+=d;S4+=d;}
     else if(o.substr(0,6)=="types=")TYPES=o.substr(6);else if(o.substr(0,3)=="ru=")RU=atoi(o.c_str()+3);else if(o.substr(0,5)=="dmin=")dmin=atoi(o.c_str()+5);
     else if(o.substr(0,8)=="centres=")centres=","+o.substr(8)+",";}
   bool hasu=TYPES.find('u')!=string::npos;if(hasu)MINPAR=1;
   for(char T:TYPES)for(int r=1;r<=(T=='u'?RU:RMAX);r++){if(hasu&&T=='d'&&r==1)continue;
     int need=T=='d'?4*r-2:T=='b'?4*r:T=='c'?4*r+2:2*r;TY.push_back({T,r,need,string(1,T)+to_string(r)});}
+  if(ADJ)for(int r=2;r<=RU;r++)TY.push_back({'u',r,2,"a"+to_string(r),1});
   int nt=TY.size();
   {ifstream f(argv[6]);string line;while(getline(f,line)){if(line.empty()||line[0]=='#')continue;istringstream s(line);Target t;s>>t.name;i64 v;while(s>>v)t.t.push_back(v);TG.push_back(t);T2SET.push_back(t.t[1]);}}
   sort(T2SET.begin(),T2SET.end());T2SET.erase(unique(T2SET.begin(),T2SET.end()),T2SET.end());
   LOG=fopen(argv[7],"a");
   double t0=omp_get_wtime();
-  initlevel(LV[0],4,{4,3,3,2,2,2,2,2},S0);
-  if(!countonly){initlevel(LV[1],8,{6,5,4,4,4,4,4,4},S1);initlevel(LV[2],12,{8,7,6,6,6,6,6,6},S2);if(LMAX>=4)initlevel(LV[3],16,{10,9,8,8,8,8,8,8},S3);if(LMAX>=5)initlevel(LV[4],20,{12,11,10,10,10,10,10,10},S4);}
+  initlevel(LV[0],4,{8,4,2,2,2,2,2,2,2,2,2,2},1000);
+  if(!countonly){initlevel(LV[1],8,{12,8,4,4,4,4,4,4,4,4,4,4},1000);initlevel(LV[2],12,{16,10,6,6,6,6,6,6,6,6,6,6},1000);if(LMAX>=4)initlevel(LV[3],16,{10,9,8,8,8,8,8,8},S3);if(LMAX>=5)initlevel(LV[4],20,{12,11,10,10,10,10,10,10},S4);}
   // open branches
   int HR=R/2;byrank.resize(R+1);
   const Level&L0=LV[0];int K=L0.K2,W=K+1;

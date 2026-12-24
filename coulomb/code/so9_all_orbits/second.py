@@ -1,6 +1,7 @@
 """Second, independent check of the so(9) table: whole flux lattice, whole Weyl group, no Weyl chamber and no list of Casimir degrees,
    H = 1/|W| sum_{w in W} sum_{w m = m} t^(2 Delta(m)) / det(1 - t^2 w).
-Goes through every allowed lattice copy (coset).  A copy is allowed if every weight of the matter, box included, is an integer on it."""
+Goes through every allowed lattice copy (coset) with integer or half-odd fluxes.  A copy is allowed if every weight of the matter, box included, is an
+integer on it.  (C, for (2^4,1), also allows fluxes in Z+1/4 and Z+3/4: see f4rewrite.py.)"""
 import itertools,sys,time,numpy as np
 from fractions import Fraction
 from functools import lru_cache

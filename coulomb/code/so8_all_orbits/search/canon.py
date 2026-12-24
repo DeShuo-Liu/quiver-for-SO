@@ -7,7 +7,7 @@ def parse(line):
     m=re.match(r'HIT t(\d+) (\S+) : (.*?) \|(.*?) ; lattice(.*)$',line.strip()); o,name,nod,edg,lat=m.groups()
     N=[]
     for w in nod.split():
-        a=re.match(r'([dbcu])(\d+)(?:\[(\d+)\])?$',w); N.append((a[1],int(a[2]),int(a[3] or 0)))
+        a=re.match(r'([dbcua])(\d+)(?:\[(\d+)\])?$',w); N.append((a[1],int(a[2]),int(a[3] or 0)))
     E=[]
     for w in edg.split():
         a=re.match(r'(\d+)(-|>>|<<|>|<|=)(\d+)$',w); E.append((int(a[1]),a[2],int(a[3])))
@@ -16,8 +16,8 @@ S={'-':(1,1,1),'>':(2,1,1),'<':(1,2,1),'=':(1,1,2),'>>':(3,1,1),'<<':(1,3,1)}
 def canon(N,E,lat):
     n=len(N); k=[]; ty=[]
     for T,r,f in N:
-        ty.append({'d':'D','b':'C','c':'C','u':'U'}[T] if not (T in 'du' and r==1) else 'T')     # T: SO(2)=U(1)
-        k.append(F({'d':f,'b':f-2,'c':f-4,'u':f}[T]))
+        ty.append({'d':'D','b':'C','c':'C','u':'U','a':'A'}[T] if not (T in 'du' and r==1) else 'T')     # T: SO(2)=U(1)
+        k.append(F({'d':f,'b':f-2,'c':f-4,'u':f,'a':f}[T]))
     ed=[]
     for i,s,j in E:
         a,b,m=S[s]; ed.append([i,j,a,b,m])
@@ -42,7 +42,7 @@ def canon(N,E,lat):
         return '%s%d(%s)'%(ty[i],N[i][1],k[i])+'{'+','.join(sorted('%d:%d*%d'%(a,b,m)+st(j,i) for j,a,b,m in nb[i] if j!=p))+'}'
     return min(st(i,-1) for i in range(n)),res
 def score(N,E):
-    same=sum((N[i][0] in 'db')==(N[j][0] in 'db') and 'u' not in (N[i][0],N[j][0]) and not (N[i][:2]==('d',1) or N[j][:2]==('d',1)) for i,s,j in E)
+    same=sum((N[i][0] in 'db')==(N[j][0] in 'db') and not {'u','a'}&{N[i][0],N[j][0]} and not (N[i][:2]==('d',1) or N[j][:2]==('d',1)) for i,s,j in E)
     return (same,sum(s in('>','<','>>','<<') for _,s,_ in E),sum(s=='=' for _,s,_ in E),len(N))
 if __name__=='__main__':
     G=defaultdict(list)

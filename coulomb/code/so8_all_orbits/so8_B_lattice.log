@@ -1,0 +1,11 @@
+U(1),U(2),U(3) in Z+0/4   Sp(1) in Z+0/4   last U(1) in Z+0/4    [1, 16, 213, 2016, 14760]
+U(1),U(2),U(3) in Z+2/4   Sp(1) in Z+0/4   last U(1) in Z+2/4    [0, 12, 192, 1960, 14592]
+U(1),U(2),U(3) in Z+0/4   Sp(1) in Z+0/4   last U(1) in Z+2/4    [0, 2, 102, 1372, 11840]
+U(1),U(2),U(3) in Z+2/4   Sp(1) in Z+0/4   last U(1) in Z+0/4    [0, 6, 114, 1428, 11968]
+U(1),U(2),U(3) in Z+1/4   Sp(1) in Z+2/4   last U(1) in Z+1/4    [0, 4, 108, 1400, 11904]
+U(1),U(2),U(3) in Z+1/4   Sp(1) in Z+2/4   last U(1) in Z+3/4    [0, 4, 108, 1400, 11904]
+U(1),U(2),U(3) in Z+3/4   Sp(1) in Z+2/4   last U(1) in Z+1/4    [0, 4, 108, 1400, 11904]
+U(1),U(2),U(3) in Z+3/4   Sp(1) in Z+2/4   last U(1) in Z+3/4    [0, 4, 108, 1400, 11904]
+two copies, as in the note         [1, 28, 405, 3976, 29352]  equals (3,2^2,1) of so(8)
+the four with integer Sp(1) flux   [1, 36, 621, 6776, 53160]  equals (2^4,1) of so(9)
+all eight                          [1, 52, 1053, 12376, 100776]  equals the minimal orbit of F4

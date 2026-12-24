@@ -26,6 +26,12 @@
 2222     SO(2) - Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] - SO(2)                              charged nodes 2, 28 currents: roots; refined series AGREES through t^10
 2222     U(1) <= U(2) - U(2) - Sp(1)[4]                                                     charged nodes 3, 28 currents: roots; refined series AGREES through t^10
 2222     SO(2) - Sp(1)[2] - Sp(1)[2] <= Sp(1) = Sp(1) => SO(2)                              charged nodes 2, 28 currents: roots; refined series AGREES through t^10
+2222     U(2)[2] - U(2) - U(2)+adj                                                          charged nodes 3, 28 currents: roots; refined series AGREES through t^10
+2222     SO(2) = Sp(1) - SO(4) => Sp(1) - SO(2)                                             charged nodes 2, 28 currents: roots; refined series AGREES through t^10
+2222     U(1) = U(2) - Sp(1) => Sp(1)[2] - SO(2)                                            charged nodes 3, 28 currents: roots; refined series AGREES through t^10
+2222     Sp(1) {- SO(2) , - SO(2) , => Sp(1)[2] <= Sp(1) = SO(2)}                           charged nodes 3, 28 currents: roots; refined series AGREES through t^10
+2222     SO(2) <= Sp(1) => Sp(1)[2] <= Sp(1) - U(2)+adj                                     charged nodes 2, 28 currents: roots; refined series AGREES through t^10
+2222     SO(2) = Sp(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - SO(2)                             charged nodes 2, 28 currents: roots; refined series AGREES through t^10
 9        SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[8]                           charged nodes 1, 36 currents: roots; refined series AGREES through t^6
 711      SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[1] - SO(7)[6]                        charged nodes 1, 36 currents: roots; refined series AGREES through t^6
 531      SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[3] - SO(5)[2]                        charged nodes 1, 36 currents: roots; refined series AGREES through t^6

@@ -1,59 +1,142 @@
- 1 2.2.1.1.1.1  U(2)[1] {- U(1) , - U(1) , - U(1)}                             1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
- 2 2.2.1.1.1.1  Sp(1) {- U(1) , - U(1) , - U(1) , - U(1)}                      1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]   EQUAL to all orders
- 3 2.2.1.1.1.1  U(1) - SO(4) => Sp(1) - U(1)                                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 0, 0)]   EQUAL to all orders
- 4 2.2.1.1.1.1  U(2)[1] {- U(1) , - U(1) , <= U(1)}                            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 0, 1)]   EQUAL to all orders
- 5 2.2.1.1.1.1  Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - U(1)}                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0)]   EQUAL to all orders
- 6 2.2.1.1.1.1  U(1) - SO(4) => Sp(1) <= U(1)                                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (1, 1, 0, 0), (0, 0, 0, 1), (1, 1, 0, 1)]   EQUAL to all orders
- 7 2.2.1.1.1.1  U(2)[1] {- U(1) , <= U(1) , <= U(1)}                           1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1), (0, 0, 1, 1)]   EQUAL to all orders
- 8 2.2.1.1.1.1  U(1) <= U(2) - Sp(1) => U(1)                                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 0, 1, 0)]   EQUAL to all orders
- 9 2.2.1.1.1.1  Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= U(1)}                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0), (0, 0, 0, 0, 1), (1, 1, 1, 0, 1)]   EQUAL to all orders
-10 2.2.1.1.1.1  U(1) - Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0)]   EQUAL to all orders
-11 2.2.1.1.1.1  U(2)[1] {<= U(1) , <= U(1) , <= U(1)}                          1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0), (0, 0, 0, 1), (0, 1, 0, 1), (0, 0, 1, 1), (0, 1, 1, 1)]   EQUAL to all orders
-12 2.2.1.1.1.1  U(1) - Sp(1)[2] <= Sp(1) => Sp(1)[2] <= U(1)                   1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0), (0, 0, 0, 0, 1), (1, 0, 0, 0, 1)]   EQUAL to all orders
-13 2.2.1.1.1.1  U(1) <= Sp(1) => Sp(1)[2] <= Sp(1) => U(1)                     1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 1, 0, 0, 0), (0, 0, 0, 1, 0), (0, 1, 0, 1, 0)]   EQUAL to all orders
-14 2.2.1.1.1.1  U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] <= U(1)                  1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0), (0, 0, 1, 0, 0), (1, 0, 1, 0, 0), (0, 0, 0, 0, 1), (1, 0, 0, 0, 1), (0, 0, 1, 0, 1), (1, 0, 1, 0, 1)]   EQUAL to all orders
-15 2.2.1.1.1.1  U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) => U(1)                    2 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 1, 0)]   EQUAL to all orders
-16 2.2.1.1.1.1  U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => U(1)                   2 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 1, 0), (0, 0, 1, 1, 0)]   EQUAL to all orders
-17 2.2.1.1.1.1  U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)                   1 forms  full lattice  same-type edges 2  copies 1 of 1    EQUAL to all orders
-18 2.2.1.1.1.1  U(1) <= U(2) - U(2)[2]                                         1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0), (1, 0, 1)]   EQUAL to all orders
-19 3.1.1.1.1.1  U(2) {- U(1) , - U(1) , - U(2)[2]}                             1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
-20 3.1.1.1.1.1  U(1) - Sp(1) - SO(4)[2] - Sp(1) - U(1)                         1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
-21 3.1.1.1.1.1  Sp(1) {- U(1) , - U(1) , = Sp(1) {- U(1) , - U(1)}}            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]   EQUAL to all orders
-22 3.1.1.1.1.1  U(2) {- U(1) , - U(2)[2] , <= U(1)}                            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 1, 0)]   EQUAL to all orders
-23 3.1.1.1.1.1  U(1) - Sp(1) - SO(4)[2] - Sp(1) <= U(1)                        1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 0, 1)]   EQUAL to all orders
-24 3.1.1.1.1.1  U(2) {- Sp(1) => Sp(1)[4] , - U(1) , - U(1)}                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 0)]   EQUAL to all orders
-25 3.1.1.1.1.1  Sp(1) {- U(1) , - U(1) , = Sp(1) => Sp(1)[2] - U(1)}           1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 0, 0)]   EQUAL to all orders
-26 3.1.1.1.1.1  U(2) {- U(2)[2] , <= U(1) , <= U(1)}                           1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0)]   EQUAL to all orders
-27 3.1.1.1.1.1  Sp(1)[4] <= Sp(1) - SO(4) => Sp(1) - U(1)                      1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 0, 0, 0)]   EQUAL to all orders
-28 3.1.1.1.1.1  U(1) => Sp(1) - SO(4)[2] - Sp(1) <= U(1)                       1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 0, 1), (0, 0, 1, 0, 1)]   EQUAL to all orders
-29 3.1.1.1.1.1  U(1) <= U(2) - Sp(1) = Sp(1) => U(1)                           1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 1, 0)]   EQUAL to all orders
-30 3.1.1.1.1.1  Sp(1) {- U(1) , - U(1) , = Sp(1) => Sp(1)[2] <= U(1)}          1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 1, 1), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 1, 1)]   EQUAL to all orders
-31 3.1.1.1.1.1  U(1) - Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] - U(1)            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0)]   EQUAL to all orders
-32 3.1.1.1.1.1  Sp(1)[4] <= Sp(1) - SO(4) => Sp(1) <= U(1)                     1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 0, 0, 0), (0, 0, 0, 0, 1), (1, 1, 0, 0, 1)]   EQUAL to all orders
-33 3.1.1.1.1.1  Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= Sp(1) => Sp(1)[4]}     1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 1, 1, 1), (0, 1, 0, 1, 1, 1)]   EQUAL to all orders
-34 3.1.1.1.1.1  U(1) => Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] - U(1)           1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 0, 0)]   EQUAL to all orders
-35 3.1.1.1.1.1  U(1) <= U(2) - Sp(1) => Sp(1)[2] - Sp(1)[4]                    1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 0, 0)]   EQUAL to all orders
-36 3.1.1.1.1.1  U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) = Sp(1) => U(1)            1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 1, 0)]   EQUAL to all orders
-37 3.1.1.1.1.1  U(1) <= Sp(1) = Sp(1) => Sp(1)[2] - Sp(1)[2] <= U(1)           1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 1, 0, 0, 0, 1)]   EQUAL to all orders
-38 3.1.1.1.1.1  Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - Sp(1)[2] - Sp(1)[4]}    1 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0)]   EQUAL to all orders
-39 3.1.1.1.1.1  Sp(1)[4] - Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)     6 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0)]   EQUAL to all orders
-40 3.1.1.1.1.1  Sp(1)[4] <= Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[2] <= U(1)    3 forms  full lattice  same-type edges 2  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1), (0, 1, 0, 0, 0, 1)]   EQUAL to all orders
-41 3.1.1.1.1.1  U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[4]    2 forms  full lattice  same-type edges 2  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 0, 1, 1, 0, 0)]   EQUAL to all orders
-42 3.1.1.1.1.1  U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[4]    1 forms  full lattice  same-type edges 2  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 0, 0, 0)]   EQUAL to all orders
-43 3.1.1.1.1.1  U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[4]    1 forms  full lattice  same-type edges 4  copies 1 of 1    EQUAL to all orders
-44 3.1.1.1.1.1  U(1) <= U(2) - U(2) - Sp(1)[4]                                 1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0, 0), (1, 0, 1, 1)]   EQUAL to all orders
-45 3.1.1.1.1.1  U(1) <= U(2) - Sp(1) => Sp(1)[2] <= Sp(1)[4]                   1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 4 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 0, 0), (0, 0, 0, 0, 1), (1, 0, 1, 0, 1)]   EQUAL to all orders
-46 3.1.1.1.1.1  Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]}   1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 4 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 1, 1, 0, 0, 1)]   EQUAL to all orders
-47 3.1.1.1.1.1  U(1) - Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]    1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 4 of 2 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 0, 0, 0, 0, 1)]   EQUAL to all orders
-48 3.2.2.1      U(1) => Sp(1) <= U(3) - U(2) - U(1)                            1 forms  part of the lattice  same-type edges 0  copies 2 of 4 [(0, 0, 0, 0, 0), (1, 0, 1, 1, 1)]   EQUAL to all orders
-49 3.3.1.1      Sp(1) => Sp(2)[4] - Sp(2)[2] - SO(4) - Sp(1) - U(1)            2 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0)]   EQUAL to all orders
-50 3.3.1.1      Sp(1) => Sp(2)[4] - Sp(2)[2] - SO(4) - Sp(1) <= U(1)           1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 0, 0, 1), (0, 0, 1, 0, 0, 1)]   EQUAL to all orders
-51 3.3.1.1      Sp(1)[2] - Sp(2)[4] - Sp(2)[2] - SO(4) - Sp(1) - U(1)          1 forms  full lattice  same-type edges 2  copies 1 of 1    EQUAL to all orders
-52 5.1.1.1      U(1) - Sp(1) - SO(4) - Sp(2) - SO(6)[4] - Sp(1)                1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
-53 5.1.1.1      U(1) => Sp(1) - SO(4) - Sp(2) - SO(6)[4] - Sp(1)               1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0)]   EQUAL to all orders
-54 5.1.1.1      U(1) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[6]          1 forms  full lattice  same-type edges 2  copies 1 of 1    EQUAL to all orders
-55 5.1.1.1      Sp(2)[6] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) <= U(1)         1 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1)]   EQUAL to all orders
-56 5.3          U(1) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2)[4]             1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
-57 5.3          U(1) => Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2)[4]            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0)]   EQUAL to all orders
-58 7.1          U(1) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[8]                1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
-59 7.1          U(1) => Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[8]               1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0)]   EQUAL to all orders
+ 1 so8_2.2.1.1.1.1 U(2)[1] {- U(1) , - U(1) , - U(1)}                                     1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+ 2 so8_2.2.1.1.1.1 Sp(1) {- U(1) , - U(1) , - U(1) , - U(1)}                              1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]   EQUAL to all orders
+ 3 so8_2.2.1.1.1.1 U(1) - SO(4) => Sp(1) - U(1)                                           1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 0, 0)]   EQUAL to all orders
+ 4 so8_2.2.1.1.1.1 U(2)[1] {- U(1) , - U(1) , <= U(1)}                                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 0, 1)]   EQUAL to all orders
+ 5 so8_2.2.1.1.1.1 Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - U(1)}                           1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0)]   EQUAL to all orders
+ 6 so8_2.2.1.1.1.1 U(1) - SO(4) => Sp(1) <= U(1)                                          1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (1, 1, 0, 0), (0, 0, 0, 1), (1, 1, 0, 1)]   EQUAL to all orders
+ 7 so8_2.2.1.1.1.1 U(2)[1] {- U(1) , <= U(1) , <= U(1)}                                   1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1), (0, 0, 1, 1)]   EQUAL to all orders
+ 8 so8_2.2.1.1.1.1 U(1) <= U(2) - Sp(1) => U(1)                                           1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 0, 1, 0)]   EQUAL to all orders
+ 9 so8_2.2.1.1.1.1 Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= U(1)}                          1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0), (0, 0, 0, 0, 1), (1, 1, 1, 0, 1)]   EQUAL to all orders
+10 so8_2.2.1.1.1.1 U(1) - Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)                            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0)]   EQUAL to all orders
+11 so8_2.2.1.1.1.1 U(2)[1] {<= U(1) , <= U(1) , <= U(1)}                                  1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0), (0, 0, 0, 1), (0, 1, 0, 1), (0, 0, 1, 1), (0, 1, 1, 1)]   EQUAL to all orders
+12 so8_2.2.1.1.1.1 U(1) - Sp(1)[2] <= Sp(1) => Sp(1)[2] <= U(1)                           1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0), (0, 0, 0, 0, 1), (1, 0, 0, 0, 1)]   EQUAL to all orders
+13 so8_2.2.1.1.1.1 U(1) <= Sp(1) => Sp(1)[2] <= Sp(1) => U(1)                             1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 1, 0, 0, 0), (0, 0, 0, 1, 0), (0, 1, 0, 1, 0)]   EQUAL to all orders
+14 so8_2.2.1.1.1.1 U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] <= U(1)                          1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0), (0, 0, 1, 0, 0), (1, 0, 1, 0, 0), (0, 0, 0, 0, 1), (1, 0, 0, 0, 1), (0, 0, 1, 0, 1), (1, 0, 1, 0, 1)]   EQUAL to all orders
+15 so8_2.2.1.1.1.1 U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) => U(1)                            2 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 1, 0)]   EQUAL to all orders
+16 so8_2.2.1.1.1.1 U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => U(1)                           2 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 1, 0), (0, 0, 1, 1, 0)]   EQUAL to all orders
+17 so8_2.2.1.1.1.1 U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)                           1 forms  full lattice  same-type edges 2  copies 1 of 1    EQUAL to all orders
+18 so8_2.2.1.1.1.1 U(1) <= U(2) - U(2)[2]                                                 1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0), (1, 0, 1)]   EQUAL to all orders
+19 so8_3.1.1.1.1.1 U(2) {- U(1) , - U(1) , - U(2)[2]}                                     1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+20 so8_3.1.1.1.1.1 U(1) - U(2)[1] - U(2) = U(1)                                           1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+21 so8_3.1.1.1.1.1 U(1) - Sp(1) - SO(4)[2] - Sp(1) - U(1)                                 1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+22 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , - U(2) = U(1)}                                1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]   EQUAL to all orders
+23 so8_3.1.1.1.1.1 U(2) {- Sp(1) = U(1) , - U(1) , - U(1)}                                1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]   EQUAL to all orders
+24 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , = Sp(1) {- U(1) , - U(1)}}                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]   EQUAL to all orders
+25 so8_3.1.1.1.1.1 U(2) {- U(1) , - U(2)[2] , <= U(1)}                                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 1, 0)]   EQUAL to all orders
+26 so8_3.1.1.1.1.1 U(2)+adj - U(2) - Sp(1) => U(1)                                        1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 1, 0)]   EQUAL to all orders
+27 so8_3.1.1.1.1.1 U(1) <= U(2) - Sp(1) - U(2)+adj                                        1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 0, 1, 1)]   EQUAL to all orders
+28 so8_3.1.1.1.1.1 U(1) = U(2) - U(2)[1] <= U(1)                                          1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 0, 1)]   EQUAL to all orders
+29 so8_3.1.1.1.1.1 U(1) - Sp(1) - SO(4)[2] - Sp(1) <= U(1)                                1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 0, 1)]   EQUAL to all orders
+30 so8_3.1.1.1.1.1 U(1) = Sp(1) - SO(4) => Sp(1) - U(1)                                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0)]   EQUAL to all orders
+31 so8_3.1.1.1.1.1 U(2) {- Sp(1) => Sp(1)[4] , - U(1) , - U(1)}                           1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 0)]   EQUAL to all orders
+32 so8_3.1.1.1.1.1 U(1) = U(2) - Sp(1) => Sp(1)[2] - U(1)                                 1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0)]   EQUAL to all orders
+33 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , = Sp(1) => Sp(1)[2] - U(1)}                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 0, 0)]   EQUAL to all orders
+34 so8_3.1.1.1.1.1 U(2) {- U(2)[2] , <= U(1) , <= U(1)}                                   1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0)]   EQUAL to all orders
+35 so8_3.1.1.1.1.1 Sp(1)[4] <= Sp(1) - SO(4) => Sp(1) - U(1)                              1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 0, 0, 0)]   EQUAL to all orders
+36 so8_3.1.1.1.1.1 U(1) => Sp(1) - SO(4)[2] - Sp(1) <= U(1)                               1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 0, 1), (0, 0, 1, 0, 1)]   EQUAL to all orders
+37 so8_3.1.1.1.1.1 U(1) = Sp(1) - SO(4) => Sp(1) <= U(1)                                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0), (0, 0, 0, 0, 1), (1, 1, 1, 0, 1)]   EQUAL to all orders
+38 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] <= Sp(1) - U(2) = U(1)                                1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 0, 0, 1, 1), (0, 0, 1, 0, 0), (1, 0, 1, 1, 1)]   EQUAL to all orders
+39 so8_3.1.1.1.1.1 U(1) <= U(2) - Sp(1) = Sp(1) => U(1)                                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 1, 0)]   EQUAL to all orders
+40 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= Sp(1) = U(1)}                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0), (0, 0, 0, 0, 1, 1), (1, 1, 1, 0, 1, 1)]   EQUAL to all orders
+41 so8_3.1.1.1.1.1 U(1) - Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] - U(1)                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0)]   EQUAL to all orders
+42 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , = Sp(1) => Sp(1)[2] <= U(1)}                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 1, 1), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 1, 1)]   EQUAL to all orders
+43 so8_3.1.1.1.1.1 Sp(1)[4] <= Sp(1) - SO(4) => Sp(1) <= U(1)                             1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 0, 0, 0), (0, 0, 0, 0, 1), (1, 1, 0, 0, 1)]   EQUAL to all orders
+44 so8_3.1.1.1.1.1 U(1) <= Sp(1) => Sp(1)[2] <= Sp(1) - U(2)+adj                          1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 1, 0, 0, 0), (0, 0, 0, 1, 1), (0, 1, 0, 1, 1)]   EQUAL to all orders
+45 so8_3.1.1.1.1.1 U(1) = Sp(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)                   2 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 1, 1, 1, 0, 0)]   EQUAL to all orders
+46 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= Sp(1) => Sp(1)[4]}             1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 1, 1, 1), (0, 1, 0, 1, 1, 1)]   EQUAL to all orders
+47 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] - U(1)                   1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 0, 0)]   EQUAL to all orders
+48 so8_3.1.1.1.1.1 Sp(1)[4] <= Sp(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)              6 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 1, 0, 1, 0, 0)]   EQUAL to all orders
+49 so8_3.1.1.1.1.1 U(1) <= Sp(1) = Sp(1) => Sp(1)[2] <= Sp(1) => U(1)                     2 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 1, 0, 0, 0, 0), (0, 0, 0, 0, 1, 0), (1, 1, 0, 0, 1, 0)]   EQUAL to all orders
+50 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] <= U(1)                  1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 0, 0), (0, 0, 0, 0, 0, 1), (1, 0, 0, 1, 0, 1), (0, 0, 1, 0, 0, 1), (1, 0, 1, 1, 0, 1)]   EQUAL to all orders
+51 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] <= Sp(1) = U(1)                  1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 0, 0, 0), (0, 0, 0, 0, 1, 1), (1, 0, 0, 0, 1, 1), (0, 0, 1, 0, 1, 1), (1, 0, 1, 0, 1, 1)]   EQUAL to all orders
+52 so8_3.1.1.1.1.1 U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) - U(2)+adj                         1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 1, 1)]   EQUAL to all orders
+53 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) - U(2)+adj                        1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 1, 1), (0, 0, 1, 1, 1)]   EQUAL to all orders
+54 so8_3.1.1.1.1.1 U(1) <= U(2) - Sp(1) => Sp(1)[2] - Sp(1)[4]                            1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 0, 0)]   EQUAL to all orders
+55 so8_3.1.1.1.1.1 U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) = Sp(1) => U(1)                    1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 1, 0)]   EQUAL to all orders
+56 so8_3.1.1.1.1.1 U(1) <= Sp(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) = U(1)                   1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 1, 1), (0, 1, 0, 0, 1, 1)]   EQUAL to all orders
+57 so8_3.1.1.1.1.1 U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] <= Sp(1) = U(1)                  1 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 1, 1)]   EQUAL to all orders
+58 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - Sp(1)[2] - Sp(1)[4]}            1 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0)]   EQUAL to all orders
+59 so8_3.1.1.1.1.1 Sp(1)[4] - Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)             6 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0)]   EQUAL to all orders
+60 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[4]            2 forms  full lattice  same-type edges 2  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 0, 1, 1, 0, 0)]   EQUAL to all orders
+61 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[4]            1 forms  full lattice  same-type edges 2  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 0, 0, 0)]   EQUAL to all orders
+62 so8_3.1.1.1.1.1 U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[4]            1 forms  full lattice  same-type edges 4  copies 1 of 1    EQUAL to all orders
+   so8_3.1.1.1.1.1 U(1) - Sp(1) = U(1)[1] =3> U(1) =3> U(1) <= U(1)                               fails  ['']
+   so8_3.1.1.1.1.1 U(1) {<3= U(1)[1] => U(1)[1] , = U(1) , =3> U(1) <= U(1)}                      fails  ['']
+   so8_3.1.1.1.1.1 U(1)[1] <= U(1)[1] =3> U(1) =3> U(1) <= U(1) = U(1)                            fails  ['']
+   so8_3.1.1.1.1.1 U(1) {<3= U(1) <3= U(1)[1] => U(1)[1] , <= U(1) , = U(1)}                      fails  ['']
+   so8_3.1.1.1.1.1 U(1) = U(1)[1] <= U(1)[1] =3> U(1) =3> U(1) <= U(1)                            fails  ['']
+   so8_3.1.1.1.1.1 U(1)[1] {= U(1) , =3> U(1) =3> U(1) <= U(1) , => U(1)[1]}                      fails  ['']
+   so8_3.1.1.1.1.1 U(1) => U(1) <3= U(1) <3= U(1)[1] = Sp(1) <= U(1)                              fails  ['']
+63 so8_3.1.1.1.1.1 U(2)[2] - U(2) - U(2)+adj                                              1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0), (1, 1, 1)]   EQUAL to all orders
+64 so8_3.1.1.1.1.1 U(1) <= U(2) - U(2) - Sp(1)[4]                                         1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0, 0), (1, 0, 1, 1)]   EQUAL to all orders
+65 so8_3.1.1.1.1.1 U(1) <= U(2) - Sp(1) => Sp(1)[2] <= Sp(1)[4]                           1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 4 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 0, 0), (0, 0, 0, 0, 1), (1, 0, 1, 0, 1)]   EQUAL to all orders
+66 so8_3.1.1.1.1.1 Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]}           1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 4 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 1, 1, 0, 0, 1)]   EQUAL to all orders
+67 so8_3.1.1.1.1.1 U(1) - Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]            1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 4 of 2 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 0, 0, 0, 0, 1)]   EQUAL to all orders
+68 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] <= Sp(1)[4]           1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 8 of 4 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 0, 1, 1, 0, 0), (0, 0, 0, 0, 0, 1), (0, 0, 1, 0, 0, 1), (0, 0, 0, 1, 0, 1), (0, 0, 1, 1, 0, 1)]   EQUAL to all orders
+69 so8_3.1.1.1.1.1 U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]           1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 8 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 0, 0, 0, 0, 1), (0, 0, 1, 0, 0, 1), (1, 0, 1, 0, 0, 1)]   EQUAL to all orders
+70 so8_3.2.2.1    U(1) => Sp(1) <= U(3) - U(2) - U(1)                                    1 forms  part of the lattice  same-type edges 0  copies 2 of 4 [(0, 0, 0, 0, 0), (1, 0, 1, 1, 1)]   EQUAL to all orders
+   so8_3.2.2.1    Sp(1) {- Sp(1)[4] - Sp(1)[2] <= Sp(1)[2] , <3= U(1) , = Sp(1) <= Sp(1) - U(1)} fails at t^8 [1, 28, 405, 3976, 29315, 171983]
+   so8_3.2.2.1    Sp(1)[2] {- U(1)[1] <= U(1) , <3= Sp(1) , => Sp(1)[2] - Sp(1) <3= SO(4)}       fails  ['odd powers of t']
+71 so8_3.3.1.1    Sp(1) => Sp(2)[4] - Sp(2)[2] - SO(4) - Sp(1) - U(1)                    2 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0)]   EQUAL to all orders
+72 so8_3.3.1.1    Sp(1) => Sp(2)[4] - Sp(2)[2] - SO(4) - Sp(1) <= U(1)                   1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 0, 0, 1), (0, 0, 1, 0, 0, 1)]   EQUAL to all orders
+73 so8_3.3.1.1    Sp(1)[2] - Sp(2)[4] - Sp(2)[2] - SO(4) - Sp(1) - U(1)                  1 forms  full lattice  same-type edges 2  copies 1 of 1    EQUAL to all orders
+   so8_3.3.1.1    Sp(1) {- Sp(1) => Sp(1) - Sp(2)[8] , - Sp(1)[4] , - Sp(1)[4] <= Sp(1) <= Sp(1)[2]} fails  ['']
+   so8_3.3.1.1    Sp(1) {- Sp(1) {<= Sp(1) <= Sp(1)[4] , = Sp(1)[4]} , - Sp(1)[2] <= Sp(1) - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 28, 405, 3976, 30165, 185745]
+   so8_3.3.1.1    Sp(1)[4] - Sp(1) => Sp(1) => Sp(1)[2] - Sp(1)[4] - Sp(1)[2] <= Sp(1) = Sp(1) - Sp(1)[6] fails at t^8 [1, 28, 405, 3976, 29463, 175124]
+   so8_3.3.1.1    Sp(1) {- Sp(1) {- Sp(1)[4] , <= Sp(1)[4]} , - Sp(1)[4] {- Sp(1) => U(1) , - Sp(1)[4]} , <= Sp(1)[2]} fails at t^8 [1, 28, 405, 3976, 29239, 173025]
+   so8_3.3.1.1    Sp(1) {- Sp(1)[2] <= Sp(1) - U(1) , - Sp(1)[2] {- Sp(1) = Sp(1)[4] , - Sp(1)[4]} , - U(1)[2]} fails at t^8 [1, 28, 405, 3976, 29507, 177080]
+   so8_3.3.1.1    Sp(1) {- Sp(1)[2] <= Sp(1) - U(1) , - Sp(1)[2] {- Sp(1) = Sp(1)[4] , - Sp(1)[4]} , = Sp(1)[2]} fails at t^8 [1, 28, 405, 3976, 29507, 177080]
+   so8_3.3.1.1    U(2)+adj {- U(1) , - U(1) - Sp(1)[2] - U(1) , <= U(2) , => U(1)}               fails  ['odd powers of t']
+   so8_3.3.1.1    Sp(1) {- Sp(1) => Sp(1)[2] = Sp(1)[2] , - Sp(1)[2] => U(1) - U(2)+adj[1] , - U(1)} fails at t^8 [1, 28, 405, 3976, 29711, 179882]
+   so8_3.3.1.1    Sp(1) {- Sp(1) => Sp(1)[2] - U(1)[2] , - Sp(1)[2] => U(1) - U(2)+adj[1] , - U(1)} fails at t^8 [1, 28, 405, 3976, 29711, 179882]
+   so8_3.3.1.1    Sp(1) {- Sp(1) => Sp(1)[4] , - U(1) - Sp(1)[4] - Sp(1)[2] - U(1) , <= Sp(1)[2] - U(1)} fails at t^8 [1, 28, 405, 3976, 29606, 178313]
+   so8_3.3.1.1    Sp(1) {- Sp(1) => Sp(1)[4] , - U(1) <= Sp(1)[2] - Sp(1)[2] - U(1) , <= Sp(1)[2] - U(1)} fails at t^8 [1, 28, 405, 3976, 30142, 186209]
+   so8_3.3.1.1    Sp(1) {- Sp(1) => Sp(1)[2] = Sp(1)[2] , - Sp(1)[2] => U(1) - Sp(1)[2] - Sp(1)[4] , - U(1)} fails at t^8 [1, 28, 405, 3976, 29711, 179882]
+   so8_3.3.1.1    Sp(1) {- Sp(1) => Sp(1)[2] - U(1)[2] , - Sp(1)[2] => U(1) - Sp(1)[2] - Sp(1)[4] , - U(1)} fails at t^8 [1, 28, 405, 3976, 29711, 179882]
+   so8_3.3.1.1    U(2)[2] - Sp(1) - Sp(1) => Sp(1)[6] => Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[4] fails  ['']
+   so8_3.3.1.1    Sp(1) {- Sp(1)[2] - U(1)[1] - U(1) {<= Sp(1)[2] , <= U(1)} , - Sp(1)[6] , <= Sp(1) - Sp(1)[4]} fails at t^8 [1, 28, 405, 3976, 29767, 180001]
+   so8_3.3.1.1    Sp(1) {- Sp(1) {- Sp(1)[4] , = Sp(1)[2]} , - Sp(1)[4] {<= Sp(1) - U(1) , <= Sp(1)[2]} , <= Sp(1)[2]} fails at t^8 [1, 28, 405, 3976, 29742, 180467]
+   so8_3.3.1.1    Sp(1) {- Sp(1) {- Sp(1)[4] , - U(1)[2]} , - Sp(1)[4] {<= Sp(1) - U(1) , <= Sp(1)[2]} , <= Sp(1)[2]} fails at t^8 [1, 28, 405, 3976, 29742, 180467]
+   so8_3.3.1.1    U(2)[2] - Sp(1) - Sp(1)[2] - Sp(1)[6] => Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[4] fails at t^8 [1, 28, 405, 3976, 29776, 180560]
+   so8_3.3.1.1    Sp(1) {- Sp(1)[4] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1) , - U(1) , - U(1)[4]} fails at t^8 [1, 28, 405, 3976, 29806, 181616]
+74 so8_5.1.1.1    U(1) - Sp(1) - SO(4) - Sp(2) - SO(6)[4] - Sp(1)                        1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+75 so8_5.1.1.1    U(1) => Sp(1) - SO(4) - Sp(2) - SO(6)[4] - Sp(1)                       1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0)]   EQUAL to all orders
+76 so8_5.1.1.1    U(1) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[2] - Sp(2)[6]                  1 forms  full lattice  same-type edges 2  copies 1 of 1    EQUAL to all orders
+77 so8_5.1.1.1    Sp(2)[6] - Sp(2)[2] - Sp(2)[2] - SO(4) - Sp(1) <= U(1)                 1 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1)]   EQUAL to all orders
+   so8_5.1.1.1    Sp(1)[2] => Sp(1) = Sp(1)[2] - Sp(1) - Sp(2) => SO(4)[2] - Sp(1) - U(1)        fails at t^8 [1, 28, 405, 4004, 30677, 193652]
+   so8_5.1.1.1    Sp(1) {- Sp(1)[2] - Sp(1) {- U(1) , - U(1)} , - Sp(1)[4] , => Sp(1)[2] <= Sp(1) - Sp(2)[8]} fails at t^8 [1, 28, 405, 4004, 30728, 190507]
+   so8_5.1.1.1    Sp(1) {- Sp(1) - U(2)[2] , - Sp(1)[2] - Sp(1)[4] , - Sp(1)[2] => Sp(1)[2] {- Sp(1)[4] , - Sp(1)[4]}} fails at t^8 [1, 28, 405, 4004, 30861, 196071]
+   so8_5.1.1.1    Sp(1) {- Sp(1) - Sp(2)[6] - Sp(1) - Sp(1) => Sp(1)[4] , - Sp(1)[4] - Sp(1)[4] , - U(1)[2]} fails at t^8 [1, 28, 405, 4004, 30620, 192259]
+78 so8_5.3        U(1) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2)[4]                     1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+79 so8_5.3        U(1) => Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2)[4]                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0)]   EQUAL to all orders
+   so8_5.3        SO(4) {- Sp(1) - Sp(1)[2] <= Sp(1)[2] , - Sp(1) => Sp(1) - U(3)[4] , - Sp(1)[2]} fails at t^8 [1, 28, 405, 4032, 31657, 207328]
+   so8_5.3        SO(4) {- Sp(1) - Sp(1)[2] <= Sp(1)[2] , - Sp(1)[2] , - Sp(1)[2] - Sp(1) - U(3)[4]} fails at t^8 [1, 28, 405, 4032, 31387, 202045]
+   so8_5.3        Sp(1)[2] {- Sp(1) => Sp(1) - U(2)[2] , - Sp(1)[2] - SO(4) <= Sp(2)[2] , - U(1)} fails at t^8 [1, 28, 405, 4032, 31742, 209228]
+   so8_5.3        U(1) - Sp(1) - SO(4)[2] - Sp(1) - Sp(1)[6] <= Sp(1) <= Sp(1) - Sp(1) - Sp(2)[8] fails at t^8 [1, 28, 405, 4032, 30955, 194964]
+   so8_5.3        U(1) - Sp(1) - SO(4)[2] - Sp(1) - Sp(1)[6] - Sp(1)[2] <= Sp(1) - Sp(1) - Sp(2)[8] fails at t^8 [1, 28, 405, 4032, 30955, 194884]
+   so8_5.3        Sp(1) {- Sp(1)[2] - SO(4) - SO(4)[2] , - Sp(1)[2] - U(1) , <= Sp(1) - Sp(1)[4] <= Sp(1)[2]} fails at t^8 [1, 28, 405, 4032, 31277, 201240]
+   so8_5.3        Sp(1) {- Sp(1) => Sp(1)[2] - U(2)[2] , - Sp(1)[2] - Sp(1)[2] - Sp(2)[8] , - Sp(1)[2] - U(1)} fails at t^8 [1, 28, 405, 4032, 30873, 193637]
+   so8_5.3        Sp(1)[4] - Sp(1)[2] - Sp(1) => Sp(1) - Sp(2)[8] - Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[2] - U(1) fails at t^8 [1, 28, 405, 4032, 30921, 194489]
+   so8_5.3        Sp(1) {- Sp(1)[2] - Sp(1)[2] - Sp(1)[6] , - Sp(1)[4] , - Sp(2)[6] - Sp(1) - Sp(1) - U(2)+adj} fails at t^8 [1, 28, 405, 4032, 31391, 200981]
+   so8_5.3        Sp(1) {- Sp(1) {- Sp(1)[2] {- Sp(1)[4] , - Sp(1)[4]} , => Sp(1)[4]} , - Sp(1)[2] - Sp(1) - Sp(2)[8] , <= Sp(1)[2]} fails at t^8 [1, 28, 405, 4032, 31251, 199327]
+   so8_5.3        Sp(1) {- Sp(1)[2] - Sp(1)[2] - Sp(1)[6] , - Sp(1)[4] , - Sp(2)[6] - Sp(1) - Sp(1) => Sp(1)[2] - Sp(1)[4]} fails at t^8 [1, 28, 405, 4032, 31391, 200981]
+80 so8_7.1        U(1) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3)[8]                        1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+81 so8_7.1        Sp(3)[8] - SO(6) - Sp(2) - SO(4) - Sp(1) <= U(1)                       1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1)]   EQUAL to all orders
+   so8_7.1        SO(4) {- Sp(1) - Sp(1)[2] <= Sp(1)[2] , - Sp(1) - Sp(2)[4] - U(3)[2] , - Sp(1)[2]} fails at t^8 [1, 28, 405, 4032, 31423, 203150]
+   so8_7.1        Sp(1)[4] <= Sp(1) - Sp(1)[2] - Sp(1) = Sp(1) - Sp(2)[2] - U(3)[2] - U(2)[1]    fails at t^8 [1, 28, 405, 4032, 31518, 205723]
+   so8_7.1        U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - SO(4)[2] <= Sp(2) - Sp(1) - Sp(1) - U(2)[2] fails at t^8 [1, 28, 405, 4032, 31251, 201690]
+   so8_7.1        Sp(1) {- Sp(1) - Sp(2)[2] => SO(4)[2] , - Sp(1)[2] - Sp(1) - U(2)[2] - Sp(1)[2] , - U(1)} fails at t^8 [1, 28, 405, 4032, 31478, 204181]
+   so8_7.1        Sp(1) {- Sp(1) => Sp(1)[2] - U(2)[2] , - Sp(1)[2] - Sp(1) - Sp(3)[12] , - Sp(1)[2] - U(1)} fails at t^8 [1, 28, 405, 4032, 30873, 193638]
+   so8_7.1        Sp(1) {- Sp(1) - Sp(2)[6] - Sp(2)[6] , - Sp(1) => Sp(1)[2] - U(2)[2] , - Sp(1)[2] - U(1)} fails at t^8 [1, 28, 405, 4032, 30903, 194297]
+   so8_7.1        Sp(1) {- Sp(1) {- Sp(1) - SO(4)[4] , - U(1)} , - Sp(1)[2] - SO(4)[4] , - Sp(1)[2] {- Sp(1)[4] , - Sp(1)[4]}} fails at t^8 [1, 28, 405, 4032, 31357, 202005]
+   so8_7.1        Sp(1) {- Sp(1)[2] - Sp(1) - Sp(2)[10] , - Sp(1)[4] , - Sp(2)[6] - Sp(1) - Sp(1) - U(2)+adj} fails at t^8 [1, 28, 405, 4032, 31395, 201115]
+   so8_7.1        Sp(1) {- Sp(1) => U(1) , - Sp(1)[2] - Sp(2)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] - SO(4)[4] , - Sp(1)[4]} fails at t^8 [1, 28, 405, 4032, 31392, 202251]
+   so8_7.1        Sp(1) {- Sp(1)[2] - Sp(1) - Sp(2)[10] , - Sp(1)[4] , - Sp(2)[6] - Sp(1) - Sp(1) => Sp(1)[2] - Sp(1)[4]} fails at t^8 [1, 28, 405, 4032, 31395, 201115]
+   so8_7.1        Sp(1) {- Sp(1) => Sp(1)[2] - U(2)[2] , - Sp(1)[2] - Sp(1) - Sp(3)[12] , - Sp(1)[2] - U(1)} fails at t^8 [1, 28, 405, 4032, 30875, 193702]
+   so8_7.1        Sp(1) {- Sp(1) => Sp(1)[2] - U(2)[2] , - Sp(1)[2] - Sp(1) - Sp(3)[12] , - Sp(1)[2] - U(1)} fails  ['odd powers of t']
+   so8_7.1        Sp(1) {- Sp(1) {- Sp(1) - SO(4)[4] , - U(1)} , - Sp(1)[2] - SO(4)[4] , - Sp(1)[2] {- Sp(1)[4] , - Sp(1)[4]}} fails  ['odd powers of t']
+   so8_7.1        Sp(1) {- Sp(1)[2] - Sp(1)[2] - Sp(1)[4] , - Sp(1)[2] - Sp(1)[2] => Sp(1)[2] - SO(4) - Sp(2)[6] , - Sp(1)[4]} fails at t^8 [1, 28, 405, 4032, 31591, 206743]
+   so8_7.1        Sp(1) {- Sp(1)[2] - Sp(1) - Sp(2)[10] , - Sp(1)[4] , - Sp(2)[6] - Sp(1) - Sp(1) - U(2)+adj} fails  ['odd powers of t']
+   so8_7.1        Sp(1) {- Sp(1)[2] - Sp(1) - Sp(2)[10] , - Sp(1)[4] , - Sp(2)[6] - Sp(1) - Sp(1) => Sp(1)[2] - Sp(1)[4]} fails  ['odd powers of t']
+   so8_7.1        Sp(1) {- Sp(1)[2] - Sp(1) - Sp(2)[10] , - Sp(1)[4] , - Sp(2)[6] - Sp(1) - Sp(1) => Sp(1)[2] - Sp(1)[4]} fails  ['odd powers of t']
+141 groups, 81 equal to the orbit

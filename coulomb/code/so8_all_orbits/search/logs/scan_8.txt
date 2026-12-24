@@ -1,0 +1,4 @@
+HIT t6 so8_3.2.2.1 : c1[2] c1 u1[1] u1 c1[2] c1 d2 | 0<<1 0-2 2<3 0>4 4-5 5<<6 ; lattice {0,6}
+HIT t6 so8_3.2.2.1 : c1 u1 c1[4] c1[2] c1[2] c1 c1 u1 | 0<<1 0-2 2-3 3<4 0=5 5<6 6-7 ; lattice {0}
+HIT t6 so8_3.2.2.1 : u3 c1 u1 u2 u1 | 0>1 1<2 0-3 3-4 ; lattice {0,5}
+#TOTAL R=8 rmax=8 emax=8 etot=8 dmax=5 types=dcu full=1 trip=1 sameo=1 : trees 213201989, good 145896499, pass t2 31428379, pass t4 26509, pass t6 3, 575s

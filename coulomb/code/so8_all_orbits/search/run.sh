@@ -1,16 +1,10 @@
 #!/bin/sh
-# the runs in the table of section 5 of the note.  scanE: R RMAX EMAX ETOT DMAX targets log [options]
-#   R total rank, RMAX largest rank of an SO/Sp node, EMAX/ETOT over-balance per node/in total, DMAX number of double or triple edges,
-#   ru= largest rank of a U node, sameo: edges between nodes of the same type, full: ordinary edges counted twice, trip: triple edges
-cd "$(dirname "$0")" && g++ -O3 -march=native -fopenmp -o scanE scanE.cpp || exit 1
-rm -f L_*.txt
-./scanE 5 5 8 8 4 S_5.txt L_5.txt types=dcu ru=5 sameo full trip lmax=5 | grep TOTAL
-./scanE 6 6 6 6 3 S_6.txt L_6.txt types=dcu ru=6 sameo full trip lmax=5 | grep TOTAL
-./scanE 8 8 6 6 3 S_8.txt L_8.txt types=dcu ru=6 sameo full lmax=5 | grep TOTAL
-./scanE 9 9 6 6 3 S_9.txt L_9.txt types=dcu ru=6 sameo full lmax=5 | grep TOTAL
-./scanE 10 8 4 4 2 S_10.txt L_10.txt types=dcu ru=6 sameo full lmax=5 | grep TOTAL
-./scanE 11 6 4 4 2 S_11.txt L_11.txt types=dcu ru=5 sameo lmax=5 | grep TOTAL
-./scanE 12 6 4 4 1 S_12.txt L_12.txt types=dcu ru=5 sameo lmax=5 | grep TOTAL
-cat L_*.txt | grep "HIT t10" > hits.txt
-for r in 5 6 8 9 10 11 12; do echo "D = $r"; python3 canon.py L_$r.txt | grep "best: t10"; done > classes.txt
-python3 forms.py hits.txt > forms.txt
+# Repeats the tree search of section 5 of the note (about a quarter of an hour on four cores).  Arguments of scan: D, largest rank of a node, largest over-balance of
+# one node, total over-balance, number of double edges, target series, log.  Options: node types SO(2r), Sp(r), U(r) (SO(2r+1)[f] has the formula of Sp(r)[f+2]);
+# ru: largest U(r); full, fullu: edges counted twice between Sp nodes and at U or SO(2) nodes; adj: U(r) with an adjoint; trip: triple edges;
+# sameo: edges SO-SO and Sp-Sp; lmax=3: compare through t^6.  All survivors are then tested without a flux cutoff by forms.py.
+cd "$(dirname "$0")" && g++ -O3 -march=native -fopenmp -std=c++17 -o scan scan.cpp || exit 1; mkdir -p logs
+for a in "5 5 14 14 4 trip" "6 6 10 10 5 trip" "9 9 6 6 3" "10 10 4 4 2" "11 11 4 4 2" "12 12 4 4 1" "8 8 8 8 5 trip"; do set -- $a
+ rm -f logs/scan_$1.txt; ./scan $1 $2 $3 $4 $5 S_$1.txt logs/scan_$1.txt types=dcu ru=$1 sameo full fullu adj lmax=3 $6 2>&1 | grep TOTAL; echo "survivors for D=$1: $(grep -c HIT logs/scan_$1.txt)"; done
+cat logs/scan_*.txt | grep HIT > hits.txt
+python3 forms.py hits.txt > forms.txt; python3 refined_hits.py hits.txt > refined.txt; python3 classes.py hits.txt forms.txt > classes.txt; tail -1 forms.txt; cat refined.txt

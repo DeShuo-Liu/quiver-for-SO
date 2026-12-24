@@ -3,7 +3,7 @@ Coulomb quivers for all nilpotent orbit closures of so(7): scripts and output
 
 They belong to coulomb/so7_all_orbits_quivers.pdf.  Python 3 with numpy and python-flint is needed.
 
-so7_all.py        the 40 quivers of the note (TABLE = Table 1; MORE = Table 2 and the 12 quivers of the so(8) note that give (3,2^2))
+so7_all.py        the 40 quivers of the note (TABLE = Table 1; MORE = Table 2 and the 12 others of the so(8) note that give (3,2^2))
                   and the monopole formula to all orders in t, compared with the exact Hilbert series of the orbits    -> so7_all.log
 so7_refined.py    independent check, python3 so7_refined.py 5 goes through t^10: whole flux lattice, whole Weyl group, and the
                   topological charges of the U(r) and SO(2) nodes.  The charges at t^2 must be the roots of so(7), and the

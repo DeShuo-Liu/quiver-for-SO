@@ -4,8 +4,8 @@ They belong to coulomb/so9_quivers_explained.pdf, which explains every quiver an
 so9_all.py             the table of quivers and the monopole formula.     python3 so9_all.py 10      through t^20
 closed.py              H = N(x)/(1-x)^(2D), x = t^2: N for every orbit, and the test of every quiver through x^K.
                                                                           python3 closed.py 20       through t^40
-second.py              second program: whole lattice, whole Weyl group; lists every lattice copy that the matter allows
-                       and says which ones are summed.                    python3 second.py 5        through t^10
+second.py              second program: whole lattice, whole Weyl group; lists every lattice copy with integer or half-odd fluxes
+                       that the matter allows and says which ones are summed.  python3 second.py 5   through t^10
 grade9.py              the flux of the first SO(2) is the weight along e1 of so(9).   python3 grade9.py 5
 orthogonal_choice.py   SO(2r) or O(2r) at the end of four quivers, and all choices for (3,2^2,1^2).   python3 orthogonal_choice.py 6
 published.py           comparison with table 18 of arXiv:1707.06941 (numerators read from the text of the PDF)
