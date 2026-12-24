@@ -1,0 +1,10 @@
+so7 8 partitions, 8 minimal degenerations: same leaves, lines and slices as from Higgsing
+    (4,2) < (6)  KP: D4  Higgsing: D4
+    (4,1^2) < (4,2)  KP: A1  Higgsing: A1
+    (3^2) < (4,2)  KP: A1  Higgsing: A1
+    (2^3) < (4,1^2)  KP: A1  Higgsing: A1
+    (2^3) < (3^2)  KP: A1  Higgsing: A1
+    (2^2,1^2) < (2^3)  KP: A1  Higgsing: A1
+    (2,1^4) < (2^2,1^2)  KP: c2  Higgsing: c2
+    (1^6) < (2,1^4)  KP: c3  Higgsing: c3
+  non-special: ['(4,1^2)', '(2,1^4)']

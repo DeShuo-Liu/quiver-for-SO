@@ -23,5 +23,8 @@ __pycache__/
 /coulomb/code/so8_all_orbits/search/scanE
 /coulomb/code/so8_all_orbits/search/L_*.txt
 
+# Written by the search of so(7)
+/coulomb/code/so7_all_orbits/search/scan
+
 # macOS
 .DS_Store

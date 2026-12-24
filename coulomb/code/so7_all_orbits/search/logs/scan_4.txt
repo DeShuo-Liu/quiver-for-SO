@@ -1,0 +1,12 @@
+HIT t6 so7_2.2.1.1.1 : c1 u1 u1 u1 | 0-1 0-2 0>3 ; lattice {0,1}
+HIT t6 so7_2.2.1.1.1 : c1[2] u1 c1[2] u1 | 0-1 0-2 2-3 ; lattice {0}
+HIT t6 so7_2.2.1.1.1 : c1[2] u1 c1[2] u1 | 0-1 0-2 2<3 ; lattice {0,2}
+HIT t6 so7_2.2.1.1.1 : c1[2] u1 c1 u1 | 0-1 0<2 2>3 ; lattice {0,2}
+HIT t6 so7_2.2.1.1.1 : c1 u1 d2[2] | 0-1 0<2 ; lattice {0,2}
+HIT t6 so7_2.2.1.1.1 : c1[2] u1 c1[2] u1 | 0<1 0-2 2<3 ; lattice {0,2,4,6}
+HIT t6 so7_2.2.1.1.1 : c1[2] u1 c1 u1 | 0<1 0<2 2>3 ; lattice {0,2,4,6}
+HIT t6 so7_2.2.1.1.1 : c1 u1 d2[2] | 0<1 0<2 ; lattice {0,2,4,6}
+HIT t6 so7_2.2.1.1.1 : u2[2] u1 u1 | 0-1 0-2 ; lattice {0,1}
+HIT t6 so7_2.2.1.1.1 : u2[1] u1 u1 | 0-1 0>2 ; lattice {0}
+HIT t6 so7_2.2.1.1.1 : u2[1] u1 u1 | 0<1 0>2 ; lattice {0,2}
+#TOTAL R=4 rmax=4 emax=20 etot=20 dmax=3 types=dcu full=1 trip=1 sameo=1 : trees 1044636, good 1039306, pass t2 623, pass t4 11, pass t6 11, 0s

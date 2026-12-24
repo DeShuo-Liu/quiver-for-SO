@@ -1,0 +1,8 @@
+so7 (1^6)        O/Sp ranks (0, 0, 0, 0, 0)          t=.35: quiver 1  orbit 1  rel.dev. 2e-16 equal 
+so7 (2,1^4)      O/Sp ranks (1, 0, 0, 0, 0)          t=.35: quiver 1.17958438712  orbit 1.17958438712  rel.dev. 9e-16 equal 
+so7 (2^2,1^2)    O/Sp ranks (2, 0, 0, 0, 0)          t=.35: quiver 1.17298474841  orbit 1.17298474841  rel.dev. 6e-16 equal 
+so7 (2^3)        O/Sp ranks (3, 0, 0, 0, 0)          t=.35: quiver 1.17199956759  orbit 1.17199956759  rel.dev. 4e-16 equal 
+so7 (4,1^2)      O/Sp ranks (3, 2, 1, 0, 0)          t=.35: quiver 1.17511796423  orbit 1.17511796423  rel.dev. 7e-16 equal 
+so7 (3^2)        O/Sp ranks (4, 2, 0, 0, 0)          t=.35: quiver 1.17223992207  orbit 1.17223992207  rel.dev. 6e-16 equal 
+so7 (4,2)        O/Sp ranks (4, 2, 1, 0, 0)          t=.35: quiver 1.1750121863  orbit 1.1750121863  rel.dev. 4e-16 equal 
+so7 (6)          O/Sp ranks (5, 4, 3, 2, 1)          t=.35: quiver 1.1750495694  orbit 1.1750495694  rel.dev. 1e-15 equal 

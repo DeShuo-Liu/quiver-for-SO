@@ -1,0 +1,130 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.25cm,footskip=0.6cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spp}{\mathfrak{sp}}
+\newcommand{\C}{\mathbb{C}}\newcommand{\Z}{\mathbb{Z}}
+% gauge node and box of half-hypermultiplets at (#1,#2)
+\newcommand{\nd}[3]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.5pt] at (#1,#2) {};\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.33}) {$#3$};}
+\newcommand{\bx}[3]{\draw (#1,{#2+0.1})--(#1,{#2+0.32});\node[rectangle,draw,fill=white,font=\scriptsize,inner sep=1.3pt,minimum size=8pt] at (#1,{#2+0.44}) {#3};}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\topsep}{2pt}\setlength{\partopsep}{0pt}\clubpenalty=10000\widowpenalty=10000
+\newenvironment{pts}{\begin{list}{$\bullet$}{\setlength{\leftmargin}{1.3em}\setlength{\labelwidth}{0.8em}\setlength{\labelsep}{0.5em}\setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}\setlength{\itemsep}{1pt}\setlength{\parsep}{1pt}}}{\end{list}}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-7pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\begin{document}
+\begin{center}{\Large Higgs branch Hasse diagram of the quiver for the nilpotent cone of $\so_7$}\\[3pt]24 December 2026\end{center}
+
+\section*{1. Result}
+The quiver is $\SO(2)-\Sp(1)-\SO(4)-\Sp(2)-\SO(6)[6]$. Its Coulomb branch is the full nilpotent cone of $\so_7$, and \hd{its Higgs branch is the nilpotent cone of $\spp_3$} (rank 3, $6\times6$ matrices), with 8 leaves and 8 lines. That it is this cone is known from Gaiotto and Witten, \href{https://arxiv.org/abs/0807.3720}{arXiv:0807.3720}. Cabrera and Hanany found the same diagram with branes, \href{https://arxiv.org/abs/1711.02378}{arXiv:1711.02378}, Table 21. There the two non-special leaves have no brane system.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw (0.00,-7.32)--(0.00,-6.10);\node[anchor=west,inner sep=2pt,font=\small] at (0.00,-6.71) {$c_{3}$};
+\draw (0.00,-6.10)--(0.00,-4.88);\node[anchor=west,inner sep=2pt,font=\small] at (0.00,-5.49) {$c_{2}$};
+\draw (0.00,-4.88)--(0.00,-3.66);\node[anchor=west,inner sep=2pt,font=\small] at (0.00,-4.27) {$A_{1}$};
+\draw (0.00,-3.66)--(-1.30,-2.44);\node[anchor=north east,inner sep=2pt,font=\small] at (-0.65,-3.05) {$A_{1}$};
+\draw (0.00,-3.66)--(1.30,-2.44);\node[anchor=north west,inner sep=2pt,font=\small] at (0.65,-3.05) {$A_{1}$};
+\draw (-1.30,-2.44)--(0.00,-1.22);\node[anchor=south east,inner sep=2pt,font=\small] at (-0.65,-1.83) {$A_{1}$};
+\draw (1.30,-2.44)--(0.00,-1.22);\node[anchor=south west,inner sep=2pt,font=\small] at (0.65,-1.83) {$A_{1}$};
+\draw (0.00,-1.22)--(0.00,-0.00);\node[anchor=west,inner sep=2pt,font=\small] at (0.00,-0.61) {$D_{4}$};
+\fill (0.00,-0.00) circle (2pt);\node[anchor=west,inner sep=0pt] (p6) at (0.18,-0.00) {$(6)$};
+\node[anchor=west,inner sep=0pt,font=\small] at (3.00,-0.00) {gauge group completely broken};
+\node[anchor=east,inner sep=0pt] at (-7.32,-0.00) {9};
+\fill (0.00,-1.22) circle (2pt);\node[anchor=west,inner sep=0pt] (p42) at (0.18,-1.22) {$(4,2)$};
+\draw (3.30,-1.22)--(6.82,-1.22);
+\nd{6.82}{-1.22}{\SO(2)}
+\nd{5.94}{-1.22}{\Sp(1)}
+\bx{5.94}{-1.22}{1}
+\nd{5.06}{-1.22}{\SO(3)}
+\nd{4.18}{-1.22}{\Sp(1)}
+\bx{4.18}{-1.22}{1}
+\nd{3.30}{-1.22}{\SO(2)}
+\node[anchor=east,inner sep=0pt] at (-7.32,-1.22) {8};
+\fill (-1.30,-2.44) circle (2pt);\node[anchor=east,inner sep=0pt] (p411) at (-1.48,-2.44) {$(4,1^2)\,\ast$};
+\draw (-6.82,-2.44)--(-3.30,-2.44);
+\nd{-3.30}{-2.44}{\SO(3)}
+\bx{-3.30}{-2.44}{2}
+\nd{-4.18}{-2.44}{\Sp(1)}
+\nd{-5.06}{-2.44}{\SO(3)}
+\nd{-5.94}{-2.44}{\Sp(1)}
+\bx{-5.94}{-2.44}{1}
+\nd{-6.82}{-2.44}{\SO(2)}
+\fill (1.30,-2.44) circle (2pt);\node[anchor=west,inner sep=0pt] (p33) at (1.48,-2.44) {$(3^2)$};
+\draw (3.30,-2.44)--(6.82,-2.44);
+\nd{6.82}{-2.44}{\SO(2)}
+\nd{5.94}{-2.44}{\Sp(1)}
+\nd{5.06}{-2.44}{\SO(4)}
+\bx{5.06}{-2.44}{2}
+\nd{4.18}{-2.44}{\Sp(1)}
+\nd{3.30}{-2.44}{\SO(2)}
+\node[anchor=east,inner sep=0pt] at (-7.32,-2.44) {7};
+\fill (0.00,-3.66) circle (2pt);\node[anchor=west,inner sep=0pt] (p222) at (0.18,-3.66) {$(2^3)$};
+\draw (3.30,-3.66)--(6.82,-3.66);
+\nd{6.82}{-3.66}{\SO(3)}
+\nd{5.94}{-3.66}{\Sp(2)}
+\bx{5.94}{-3.66}{3}
+\nd{5.06}{-3.66}{\SO(4)}
+\nd{4.18}{-3.66}{\Sp(1)}
+\nd{3.30}{-3.66}{\SO(2)}
+\node[anchor=east,inner sep=0pt] at (-7.32,-3.66) {6};
+\fill (0.00,-4.88) circle (2pt);\node[anchor=west,inner sep=0pt] (p2211) at (0.18,-4.88) {$(2^2,1^2)$};
+\draw (3.30,-4.88)--(6.82,-4.88);
+\nd{6.82}{-4.88}{\SO(4)}
+\bx{6.82}{-4.88}{2}
+\nd{5.94}{-4.88}{\Sp(2)}
+\bx{5.94}{-4.88}{2}
+\nd{5.06}{-4.88}{\SO(4)}
+\nd{4.18}{-4.88}{\Sp(1)}
+\nd{3.30}{-4.88}{\SO(2)}
+\node[anchor=east,inner sep=0pt] at (-7.32,-4.88) {5};
+\fill (0.00,-6.10) circle (2pt);\node[anchor=west,inner sep=0pt] (p21111) at (0.18,-6.10) {$(2,1^4)\,\ast$};
+\draw (3.30,-6.10)--(6.82,-6.10);
+\nd{6.82}{-6.10}{\SO(5)}
+\bx{6.82}{-6.10}{4}
+\nd{5.94}{-6.10}{\Sp(2)}
+\bx{5.94}{-6.10}{1}
+\nd{5.06}{-6.10}{\SO(4)}
+\nd{4.18}{-6.10}{\Sp(1)}
+\nd{3.30}{-6.10}{\SO(2)}
+\node[anchor=east,inner sep=0pt] at (-7.32,-6.10) {3};
+\fill (0.00,-7.32) circle (2pt);\node[anchor=west,inner sep=0pt] (p111111) at (0.18,-7.32) {$(1^6)$};
+\draw (3.30,-7.32)--(6.82,-7.32);
+\nd{6.82}{-7.32}{\SO(6)}
+\bx{6.82}{-7.32}{6}
+\nd{5.94}{-7.32}{\Sp(2)}
+\nd{5.06}{-7.32}{\SO(4)}
+\nd{4.18}{-7.32}{\Sp(1)}
+\nd{3.30}{-7.32}{\SO(2)}
+\node[anchor=east,inner sep=0pt] at (-7.32,-7.32) {0};
+\node[anchor=east,inner sep=0pt] at (-7.32,0.55) {$\dim_{\mathbb H}$};
+\node[anchor=north west,inner sep=0pt,text width=5.6cm,align=left,font=\small] at (-6.85,-3.4) {Each dot is a symplectic leaf. The partition is the Jordan type of the $6\times6$ meson $M$, and $\ast$ marks the non-special ones. The quiver is the theory left over there. A box, or $[f]$ in the text, is $f$ half-hypermultiplets. Each line is a minimal Higgsing from the lower to the upper leaf. Its label is the slice: $A_1$ and $D_4$ are $\C^2/\Gamma$, and $c_n$ is $\C^{2n}/\Z_2$.};
+\end{tikzpicture}\\[3pt]
+\textbf{Figure 1.} Higgs branch of the $\so_7$ quiver.
+\end{center}
+\section*{2. The steps}
+The rule is derived in section 2 of \emph{so9\_so8\_higgs\_hasse.pdf}. Count the nodes from the flavour end, let $d_i$ be the dimension of the fundamental of node $i$, and $r_i=\operatorname{rank}M^i$. The group of node $i$ is broken to $\SO(d_i-r_i)$ or $\Sp((d_i-r_i)/2)$, each broken generator eats one hypermultiplet, and the box left on node $i$ is the number of parts of the partition equal to $i$. The slice is the Higgs branch of the small quiver of the fields that get the new vevs.
+\begin{center}\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llccll@{}}\toprule
+step & groups that break & eaten & new neutral & small quiver & slice\\\midrule
+$(1^6)\to(2,1^4)$ & $\SO(6)\to\SO(5)$ & 5 & 3 & $\Ort(1)[6]$ & $c_{3}$\\
+$(2,1^4)\to(2^2,1^2)$ & $\SO(5)\to\SO(4)$ & 4 & 2 & $\Ort(1)[4]$ & $c_{2}$\\
+$(2^2,1^2)\to(2^3)$ & $\SO(4)\to\SO(3)$ & 3 & 1 & $\Ort(1)[2]$ & $A_{1}$\\
+$(2^3)\to(3^2)$ & $\Sp(2)\to\Sp(1)$, $\SO(3)\to\SO(2)$ & 9 & 1 & $\Sp(1)[3]{-}\Ort(1)$ & $A_{1}$\\
+$(2^3)\to(4,1^2)$ & $\SO(4)\to\SO(3)$, $\Sp(2)\to\Sp(1)$ & 10 & 1 & $\Ort(1){-}\Sp(1)[3]$ & $A_{1}$\\
+$(3^2)\to(4,2)$ & $\SO(4)\to\SO(3)$ & 3 & 1 & $\Ort(1)[2]$ & $A_{1}$\\
+$(4,1^2)\to(4,2)$ & $\SO(3)\to\SO(2)$ & 2 & 1 & $\Ort(1)[2]$ & $A_{1}$\\
+$(4,2)\to(6)$ & all that is left & 11 & 1 & $\Ort(1){-}\Sp(1)[1]{-}\Ort(2){-}\Sp(1)[1]{-}\Ort(1)$ & $D_{4}$\\
+\bottomrule
+\end{tabular}\end{center}
+On every path from the bottom to the top 35 hypermultiplets are eaten and 9 become neutral. These are the dimensions of the gauge group and of the Higgs branch, and together they are the 44 hypermultiplets of the quiver.
+
+\section*{3. The quivers on the leaves}
+The theory on a leaf has the slice to that leaf as Higgs branch, so its Hasse diagram is the part of Figure 1 on and above the leaf. Its Coulomb branch is an orbit closure of $\so_7$ or a double cover (2:1) of one, but never $(2^2,1^3)$.
+\begin{center}\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lcccccccc@{}}\toprule
+leaf & $(1^6)$ & $(2,1^4)^\ast$ & $(2^2,1^2)$ & $(2^3)$ & $(3^2)$ & $(4,1^2)^\ast$ & $(4,2)$ & $(6)$\\
+Coulomb branch & $(7)$ & $(5,1^2)$ & $(5,1^2)$, 2:1 & $(3^2,1)$ & $(3,2^2)$, normalised & $(3,1^4)$ & $(3,1^4)$, 2:1 & $(1^7)$\\\bottomrule
+\end{tabular}\end{center}
+
+\section*{4. Checks}
+The monopole formula agrees with the orbits in the last table through $t^{16}$, in the 2:1 cases with $\Ort$ instead of $\SO$ at the rightmost node. On every leaf I built an explicit vacuum of the full theory, and its massless fields are those of the quiver drawn. The Hilbert series of every small quiver equals that of its slice. I used $\SO$ nodes, and $\Ort$ nodes give the same Higgs branches. The leaves, lines and slices agree with Kraft and Procesi's classification and with Table 21 of Cabrera and Hanany, which I used only for this comparison.
+\end{document}

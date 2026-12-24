@@ -1,0 +1,452 @@
+ 1 so7_2.2.1.1.1  U(1) - U(2)[1] => U(1)                                                 1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+ 2 so7_2.2.1.1.1  Sp(1) {- U(1) , - U(1) , => U(1)}                                      1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 1, 0)]   EQUAL to all orders
+ 3 so7_2.2.1.1.1  U(1) => U(2)[1] => U(1)                                                1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0), (0, 1, 0)]   EQUAL to all orders
+ 4 so7_2.2.1.1.1  U(1) - Sp(1)[2] <= Sp(1) => U(1)                                       2 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 1, 0)]   EQUAL to all orders
+ 5 so7_2.2.1.1.1  U(1) => Sp(1)[2] <= Sp(1) => U(1)                                      2 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0)]   EQUAL to all orders
+ 6 so7_2.2.1.1.1  U(1) - Sp(1)[2] - Sp(1)[2] - U(1)                                      1 forms  full lattice  same-type edges 1  copies 1 of 1    EQUAL to all orders
+ 7 so7_2.2.1.1.1  U(1) - U(2)[2] - U(1)                                                  1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0), (1, 1, 1)]   EQUAL to all orders
+ 8 so7_2.2.1.1.1  U(1) - Sp(1) <= SO(4)[2]                                               1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0), (0, 0, 1)]   EQUAL to all orders
+ 9 so7_2.2.1.1.1  U(1) => Sp(1) <= SO(4)[2]                                              1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 4 of 2 [(0, 0, 0), (0, 1, 0), (0, 0, 1), (0, 1, 1)]   EQUAL to all orders
+10 so7_3.1.1.1.1  U(1) - U(2)[1] - U(2)+adj                                              1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+11 so7_3.1.1.1.1  Sp(1) {- U(1) , - U(1) , - U(2)+adj}                                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 1, 1)]   EQUAL to all orders
+12 so7_3.1.1.1.1  U(1) <= U(2) - U(2)[2]                                                 1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+13 so7_3.1.1.1.1  U(1) => U(2)[1] - U(2)+adj                                             1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0), (0, 1, 0)]   EQUAL to all orders
+14 so7_3.1.1.1.1  U(2)+adj - Sp(1) => Sp(1)[2] - U(1)                                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 0, 0)]   EQUAL to all orders
+15 so7_3.1.1.1.1  U(1) = U(2) - Sp(1) => U(1)                                            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 1, 0)]   EQUAL to all orders
+16 so7_3.1.1.1.1  U(1) <= U(2) - Sp(1) = U(1)                                            1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 0, 1, 1)]   EQUAL to all orders
+17 so7_3.1.1.1.1  Sp(1) {- U(1) , - U(1) , = Sp(1) => U(1)}                              1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 0)]   EQUAL to all orders
+18 so7_3.1.1.1.1  U(2)+adj - Sp(1) => Sp(1)[2] <= U(1)                                   1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (1, 1, 0, 0), (0, 0, 0, 1), (1, 1, 0, 1)]   EQUAL to all orders
+19 so7_3.1.1.1.1  U(1) <= U(2) - Sp(1) => Sp(1)[4]                                       1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 0, 1, 0)]   EQUAL to all orders
+20 so7_3.1.1.1.1  U(1) - Sp(1)[2] <= Sp(1) = Sp(1) => U(1)                               1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 0, 1, 0)]   EQUAL to all orders
+21 so7_3.1.1.1.1  U(1) <= Sp(1) = Sp(1) => Sp(1)[2] <= U(1)                              1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 0, 0, 0), (0, 0, 0, 0, 1), (1, 1, 0, 0, 1)]   EQUAL to all orders
+22 so7_3.1.1.1.1  U(1) <= Sp(1) => Sp(1)[2] <= Sp(1) = U(1)                              1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 1, 0, 0, 0), (0, 0, 0, 1, 1), (0, 1, 0, 1, 1)]   EQUAL to all orders
+23 so7_3.1.1.1.1  Sp(1)[4] <= Sp(1) => Sp(1)[2] <= Sp(1) => U(1)                         1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 1, 0, 0, 0), (0, 0, 0, 1, 0), (0, 1, 0, 1, 0)]   EQUAL to all orders
+24 so7_3.1.1.1.1  Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - Sp(1)[4]}                       1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0)]   EQUAL to all orders
+25 so7_3.1.1.1.1  U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) = U(1)                             1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 1, 1)]   EQUAL to all orders
+26 so7_3.1.1.1.1  Sp(1)[4] - Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)                        1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0)]   EQUAL to all orders
+27 so7_3.1.1.1.1  U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[4]                        4 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 1, 0)]   EQUAL to all orders
+28 so7_3.1.1.1.1  U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) = U(1)                            1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 1, 1), (0, 0, 1, 1, 1)]   EQUAL to all orders
+29 so7_3.1.1.1.1  Sp(1)[4] - Sp(1)[2] <= Sp(1) => Sp(1)[2] <= U(1)                       2 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0), (0, 0, 0, 0, 1), (1, 0, 0, 0, 1)]   EQUAL to all orders
+30 so7_3.1.1.1.1  U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[4]                       3 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 1, 0), (0, 0, 1, 1, 0)]   EQUAL to all orders
+31 so7_3.1.1.1.1  Sp(1)[4] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)                       1 forms  full lattice  same-type edges 3  copies 1 of 1    EQUAL to all orders
+32 so7_3.1.1.1.1  U(1) = U(2) - U(2)[2]                                                  1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0), (1, 1, 1)]   EQUAL to all orders
+33 so7_3.1.1.1.1  U(2) {- Sp(1)[4] , - U(1) , - U(1)}                                    1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0, 0), (1, 1, 1, 1)]   EQUAL to all orders
+34 so7_3.1.1.1.1  Sp(1)[4] - SO(4) => Sp(1) - U(1)                                       1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0, 0), (1, 1, 0, 0)]   EQUAL to all orders
+35 so7_3.1.1.1.1  Sp(1)[4] - SO(4) => Sp(1) <= U(1)                                      1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 4 of 2 [(0, 0, 0, 0), (1, 1, 0, 0), (0, 0, 0, 1), (1, 1, 0, 1)]   EQUAL to all orders
+36 so7_3.1.1.1.1  Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= Sp(1)[4]}                      1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 4 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0), (0, 0, 0, 0, 1), (1, 1, 1, 0, 1)]   EQUAL to all orders
+37 so7_3.1.1.1.1  Sp(1)[4] => Sp(1)[2] <= Sp(1) => Sp(1)[2] <= U(1)                      1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 8 of 4 [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0), (0, 0, 1, 0, 0), (1, 0, 1, 0, 0), (0, 0, 0, 0, 1), (1, 0, 0, 0, 1), (0, 0, 1, 0, 1), (1, 0, 1, 0, 1)]   EQUAL to all orders
+38 so7_3.2.2      U(2) {- U(1) , - U(1) , - U(2)[2]}                                     1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+39 so7_3.2.2      U(1) - U(2)[1] - U(2) = U(1)                                           1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+40 so7_3.2.2      Sp(1) {- U(1) , - U(1) , - U(2) = U(1)}                                1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]   EQUAL to all orders
+41 so7_3.2.2      U(1) - Sp(1) - SO(4)[2] - Sp(1) - U(1)                                 1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+42 so7_3.2.2      U(2) {- Sp(1) = U(1) , - U(1) , - U(1)}                                1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]   EQUAL to all orders
+43 so7_3.2.2      Sp(1) {- U(1) , - U(1) , = Sp(1) {- U(1) , - U(1)}}                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]   EQUAL to all orders
+44 so7_3.2.2      U(2)+adj - U(2) - Sp(1) => U(1)                                        1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 1, 0)]   EQUAL to all orders
+45 so7_3.2.2      U(1) <= U(2) - Sp(1) - U(2)+adj                                        1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 0, 1, 1)]   EQUAL to all orders
+46 so7_3.2.2      U(2) {- U(1) , - U(2)[2] , <= U(1)}                                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 1, 0)]   EQUAL to all orders
+47 so7_3.2.2      U(1) = U(2) - U(2)[1] <= U(1)                                          1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 0, 1)]   EQUAL to all orders
+48 so7_3.2.2      U(1) = Sp(1) - SO(4) => Sp(1) - U(1)                                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0)]   EQUAL to all orders
+49 so7_3.2.2      U(1) - Sp(1) - SO(4)[2] - Sp(1) <= U(1)                                1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 0, 1)]   EQUAL to all orders
+50 so7_3.2.2      U(1) = U(2) - Sp(1) => Sp(1)[2] - U(1)                                 1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0)]   EQUAL to all orders
+51 so7_3.2.2      U(2) {- Sp(1) => Sp(1)[4] , - U(1) , - U(1)}                           1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 0)]   EQUAL to all orders
+52 so7_3.2.2      Sp(1) {- U(1) , - U(1) , = Sp(1) => Sp(1)[2] - U(1)}                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 0, 0)]   EQUAL to all orders
+53 so7_3.2.2      U(2) {- U(2)[2] , <= U(1) , <= U(1)}                                   1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0)]   EQUAL to all orders
+54 so7_3.2.2      U(1) => Sp(1)[2] <= Sp(1) - U(2) = U(1)                                1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 0, 0, 1, 1), (0, 0, 1, 0, 0), (1, 0, 1, 1, 1)]   EQUAL to all orders
+55 so7_3.2.2      Sp(1)[4] <= Sp(1) - SO(4) => Sp(1) - U(1)                              1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 1, 0, 0, 0)]   EQUAL to all orders
+56 so7_3.2.2      U(1) = Sp(1) - SO(4) => Sp(1) <= U(1)                                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 1, 0, 0), (0, 0, 0, 0, 1), (1, 1, 1, 0, 1)]   EQUAL to all orders
+57 so7_3.2.2      U(1) => Sp(1) - SO(4)[2] - Sp(1) <= U(1)                               1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 0, 1), (0, 0, 1, 0, 1)]   EQUAL to all orders
+58 so7_3.2.2      U(1) <= U(2) - Sp(1) = Sp(1) => U(1)                                   1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 1, 0)]   EQUAL to all orders
+59 so7_3.2.2      U(1) - Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] - U(1)                    1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0)]   EQUAL to all orders
+60 so7_3.2.2      Sp(1) {- U(1) , - U(1) , = Sp(1) => Sp(1)[2] <= U(1)}                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 1, 1), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 1, 1)]   EQUAL to all orders
+61 so7_3.2.2      Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= Sp(1) = U(1)}                  1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0), (0, 0, 0, 0, 1, 1), (1, 1, 1, 0, 1, 1)]   EQUAL to all orders
+62 so7_3.2.2      U(1) <= Sp(1) => Sp(1)[2] <= Sp(1) - U(2)+adj                          1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 1, 0, 0, 0), (0, 0, 0, 1, 1), (0, 1, 0, 1, 1)]   EQUAL to all orders
+63 so7_3.2.2      Sp(1)[4] <= Sp(1) - SO(4) => Sp(1) <= U(1)                             1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (1, 1, 0, 0, 0), (0, 0, 0, 0, 1), (1, 1, 0, 0, 1)]   EQUAL to all orders
+64 so7_3.2.2      U(1) => Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] - U(1)                   1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 0, 0)]   EQUAL to all orders
+65 so7_3.2.2      Sp(1) {- U(1) , - U(1) , => Sp(1)[2] <= Sp(1) => Sp(1)[4]}             1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 1, 1, 1), (0, 1, 0, 1, 1, 1)]   EQUAL to all orders
+66 so7_3.2.2      U(1) = Sp(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)                   2 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 1, 1, 1, 0, 0)]   EQUAL to all orders
+67 so7_3.2.2      U(1) <= Sp(1) = Sp(1) => Sp(1)[2] <= Sp(1) => U(1)                     2 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 1, 0, 0, 0, 0), (0, 0, 0, 0, 1, 0), (1, 1, 0, 0, 1, 0)]   EQUAL to all orders
+68 so7_3.2.2      U(1) => Sp(1)[2] <= Sp(1) = Sp(1) => Sp(1)[2] <= U(1)                  1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 1, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 1, 0, 0), (0, 0, 0, 0, 0, 1), (1, 0, 0, 1, 0, 1), (0, 0, 1, 0, 0, 1), (1, 0, 1, 1, 0, 1)]   EQUAL to all orders
+69 so7_3.2.2      U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] <= Sp(1) = U(1)                  1 forms  full lattice  same-type edges 0  copies 8 of 8 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 0, 0, 0), (0, 0, 0, 0, 1, 1), (1, 0, 0, 0, 1, 1), (0, 0, 1, 0, 1, 1), (1, 0, 1, 0, 1, 1)]   EQUAL to all orders
+70 so7_3.2.2      Sp(1)[4] <= Sp(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - U(1)              6 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 1, 0, 1, 0, 0)]   EQUAL to all orders
+71 so7_3.2.2      U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) - U(2)+adj                         1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 1, 1)]   EQUAL to all orders
+72 so7_3.2.2      U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) - U(2)+adj                        1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 1, 1), (0, 0, 1, 1, 1)]   EQUAL to all orders
+73 so7_3.2.2      U(1) <= U(2) - Sp(1) => Sp(1)[2] - Sp(1)[4]                            1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 0, 0)]   EQUAL to all orders
+74 so7_3.2.2      U(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1) = Sp(1) => U(1)                    1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 1, 0)]   EQUAL to all orders
+75 so7_3.2.2      U(1) <= Sp(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) = U(1)                   1 forms  full lattice  same-type edges 1  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 1, 1), (0, 1, 0, 0, 1, 1)]   EQUAL to all orders
+76 so7_3.2.2      Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - Sp(1)[2] - Sp(1)[4]}            1 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0)]   EQUAL to all orders
+77 so7_3.2.2      U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] <= Sp(1) = U(1)                  1 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 1, 1)]   EQUAL to all orders
+78 so7_3.2.2      Sp(1)[4] <= Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)             6 forms  full lattice  same-type edges 2  copies 2 of 2 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0)]   EQUAL to all orders
+79 so7_3.2.2      U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[4]            1 forms  full lattice  same-type edges 2  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 0, 0, 0)]   EQUAL to all orders
+80 so7_3.2.2      U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[4]            2 forms  full lattice  same-type edges 2  copies 4 of 4 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 0, 1, 1, 0, 0)]   EQUAL to all orders
+81 so7_3.2.2      U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[4]            1 forms  full lattice  same-type edges 4  copies 1 of 1    EQUAL to all orders
+   so7_3.2.2      U(1) - Sp(1) = U(1)[1] =3> U(1) =3> U(1) <= U(1)                               fails  ['']
+   so7_3.2.2      U(1) {<3= U(1) <3= U(1)[1] => U(1)[1] , <= U(1) , = U(1)}                      fails  ['']
+   so7_3.2.2      U(1) => U(1) <3= U(1) <3= U(1)[1] = Sp(1) <= U(1)                              fails  ['']
+   so7_3.2.2      U(1)[1] {= U(1) , =3> U(1) =3> U(1) <= U(1) , => U(1)[1]}                      fails  ['']
+   so7_3.2.2      U(1) {<3= U(1)[1] => U(1)[1] , = U(1) , =3> U(1) <= U(1)}                      fails  ['']
+   so7_3.2.2      U(1)[1] <= U(1)[1] =3> U(1) =3> U(1) <= U(1) = U(1)                            fails  ['']
+   so7_3.2.2      U(1) = U(1)[1] <= U(1)[1] =3> U(1) =3> U(1) <= U(1)                            fails  ['']
+82 so7_3.2.2      U(2)[2] - U(2) - U(2)+adj                                              1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0), (1, 1, 1)]   EQUAL to all orders
+83 so7_3.2.2      U(1) <= U(2) - U(2) - Sp(1)[4]                                         1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 2 of 1 [(0, 0, 0, 0), (1, 0, 1, 1)]   EQUAL to all orders
+84 so7_3.2.2      U(1) <= U(2) - Sp(1) => Sp(1)[2] <= Sp(1)[4]                           1 forms  NOT ALLOWED part of the lattice  same-type edges 0  copies 4 of 2 [(0, 0, 0, 0, 0), (1, 0, 1, 0, 0), (0, 0, 0, 0, 1), (1, 0, 1, 0, 1)]   EQUAL to all orders
+85 so7_3.2.2      Sp(1) {- U(1) , - U(1) , => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]}           1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 4 of 2 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 1, 1, 0, 0, 1)]   EQUAL to all orders
+86 so7_3.2.2      U(1) - Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]            1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 4 of 2 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 0, 0, 0, 0, 1)]   EQUAL to all orders
+87 so7_3.2.2      U(1) => Sp(1)[2] <= Sp(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1)[4]           1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 8 of 4 [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (1, 0, 1, 0, 0, 0), (0, 0, 0, 0, 0, 1), (1, 0, 0, 0, 0, 1), (0, 0, 1, 0, 0, 1), (1, 0, 1, 0, 0, 1)]   EQUAL to all orders
+88 so7_3.2.2      U(1) => Sp(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] <= Sp(1)[4]           1 forms  NOT ALLOWED part of the lattice  same-type edges 1  copies 8 of 4 [(0, 0, 0, 0, 0, 0), (0, 0, 1, 0, 0, 0), (0, 0, 0, 1, 0, 0), (0, 0, 1, 1, 0, 0), (0, 0, 0, 0, 0, 1), (0, 0, 1, 0, 0, 1), (0, 0, 0, 1, 0, 1), (0, 0, 1, 1, 0, 1)]   EQUAL to all orders
+89 so7_3.3.1      U(2)[1] - U(3) = U(2)                                                  1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+90 so7_3.3.1      U(1) - Sp(1) - U(3) = U(2)                                             1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 1, 1)]   EQUAL to all orders
+91 so7_3.3.1      Sp(1) = U(3) - U(2) - U(1)                                             1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (1, 1, 1, 1)]   EQUAL to all orders
+   so7_3.3.1      U(1) - Sp(1) - U(2)[1] - U(1) - Sp(1) = U(1)[2]                                fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1) - Sp(1) - U(2)[1] - U(1) = U(1) = Sp(1)[2]                                fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1) {- Sp(1) = U(1)[2] , - U(1) - U(1) - U(1)[1] , - U(1)[1]}                 fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1) {- U(1) - U(1) - U(1)[1] , - U(1)[1] , = U(1) = Sp(1)[2]}                 fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+92 so7_3.3.1      U(1) - Sp(1) - SO(4) - Sp(2)[4] <= Sp(1)                               2 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 0, 1)]   EQUAL to all orders
+   so7_3.3.1      U(1)[1] <3= U(1)[1] - U(2)[1] - U(2) - Sp(1)[2]                                fails at t^8 [1, 21, 230, 1722, 9960, 47364]
+   so7_3.3.1      U(1) => Sp(1) - U(2)[1] - U(1) - Sp(1) = U(1)[2]                               fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1) => Sp(1) - U(2)[1] - U(1) = U(1) = Sp(1)[2]                               fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1)[1] <= U(1)[1] - U(1) - U(1) - U(1)[4] - U(1) - U(1)[1]                    fails at t^8 [1, 21, 230, 1722, 9810, 45504]
+93 so7_3.3.1      U(1) => Sp(1) - SO(4) - Sp(2)[4] <= Sp(1)                              1 forms  full lattice  same-type edges 0  copies 4 of 4 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0), (0, 0, 0, 0, 1), (0, 0, 1, 0, 1)]   EQUAL to all orders
+   so7_3.3.1      U(1)[1] <3= U(1)[1] <= U(2) - U(2) - Sp(1)[2]                                  fails at t^8 [1, 21, 230, 1722, 9960, 47490]
+   so7_3.3.1      U(1)[1] <3= U(1)[1] - U(2)[1] - U(2) <= Sp(1)                                  fails at t^8 [1, 21, 230, 1722, 9960, 47364]
+   so7_3.3.1      U(1) {- Sp(1) = U(1)[2] , - U(1)[1] , <= U(1) - Sp(1) => U(1)}                 fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1) {- Sp(1) = U(1)[2] , - U(1) <= U(1) => U(1)[1] , - U(1)[1]}               fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1) {- U(1)[1] , <= U(1) - Sp(1) => U(1) , = U(1) = Sp(1)[2]}                 fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1) {- U(1) <= U(1) => U(1)[1] , - U(1)[1] , = U(1) = Sp(1)[2]}               fails at t^8 [1, 21, 230, 1722, 9916, 46688]
+   so7_3.3.1      U(1)[1] - U(1) - U(1)[2] - U(1) - U(1) <= U(1)[1] =3> U(1)[1]                  fails  ['odd powers of t']
+   so7_3.3.1      U(1)[1] <3= U(1)[1] <= U(2) - U(2) <= Sp(1)                                    fails at t^8 [1, 21, 230, 1722, 9960, 47490]
+   so7_3.3.1      U(1)[1] <= U(1)[1] - U(1) - U(1) - U(1)[4] <= U(1) => U(1)[1]                  fails at t^8 [1, 21, 230, 1722, 9810, 45504]
+   so7_3.3.1      U(1)[1] <= U(1)[1] - U(1) <= U(1) => U(1)[4] - U(1) - U(1)[1]                  fails at t^8 [1, 21, 230, 1722, 9810, 45504]
+   so7_3.3.1      U(1)[1] - U(1) - U(1)[4] - U(1) <= U(1) => U(1)[1] => U(1)[1]                  fails at t^8 [1, 21, 230, 1722, 9810, 45504]
+   so7_3.3.1      U(1)[1] <= U(1) - Sp(1) => Sp(1) => U(1) = U(1)[2] => U(1)[1]                  fails  ['']
+   so7_3.3.1      Sp(1)[2] = Sp(1)[2] <= Sp(1) => Sp(1)[2] <= Sp(1) - U(1)[2] => U(1)[1]         fails at t^8 [1, 21, 230, 1722, 9862, 46224]
+   so7_3.3.1      U(1)[2] - Sp(1)[2] <= Sp(1) => Sp(1)[2] <= Sp(1) - U(1)[2] => U(1)[1]          fails at t^8 [1, 21, 230, 1722, 9862, 46224]
+   so7_3.3.1      Sp(1)[2] = Sp(1)[2] <= Sp(1) - U(1) => U(1) <= U(1)[2] => U(1)[1]              fails at t^8 [1, 21, 230, 1722, 9862, 46224]
+   so7_3.3.1      U(1)[2] - Sp(1)[2] <= Sp(1) - U(1) => U(1) <= U(1)[2] => U(1)[1]               fails at t^8 [1, 21, 230, 1722, 9862, 46224]
+   so7_3.3.1      U(1)[2] <= Sp(1) - U(1) => U(1) - U(1) <= U(1)[2] => U(1)[1]                   fails at t^8 [1, 21, 230, 1722, 9862, 46224]
+   so7_3.3.1      U(1)[1] <= U(1) => U(1)[2] - U(1) - U(1) <= U(1)[1] =3> U(1)[1]                fails  ['odd powers of t']
+   so7_3.3.1      U(1)[1] - U(1) - U(1)[2] <= U(1) => U(1) <= U(1)[1] =3> U(1)[1]                fails  ['odd powers of t']
+94 so7_3.3.1      U(1) - Sp(1) - SO(4) - Sp(2)[4] - Sp(1)[2]                             1 forms  full lattice  same-type edges 1  copies 1 of 1    EQUAL to all orders
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1)[3] {- U(1)[1] , = U(1)} , <3= Sp(1)}        fails at t^8 [1, 21, 230, 1722, 9828, 45744]
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1)[3] - U(1)[1] = U(1) , <3= Sp(1)}            fails at t^8 [1, 21, 230, 1722, 9828, 45744]
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] = U(1) , - U(1)[3] - U(1)[1] , <3= Sp(1)}            fails at t^8 [1, 21, 230, 1722, 9828, 45744]
+   so7_3.3.1      Sp(1)[2] = Sp(1)[2] - Sp(1)[2] - Sp(1)[2] <= Sp(1) - U(1)[2] => U(1)[1]        fails at t^8 [1, 21, 230, 1722, 9862, 46224]
+   so7_3.3.1      U(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] <= Sp(1) - U(1)[2] => U(1)[1]         fails at t^8 [1, 21, 230, 1722, 9862, 46224]
+   so7_3.3.1      Sp(1)[2] => Sp(1)[2] - Sp(1)[2] - Sp(1) => U(1) = U(1)[2] => U(1)[1]           fails  ['']
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1)[3] {<= U(1) , = U(1)} , <3= Sp(1)}          fails at t^8 [1, 21, 230, 1722, 9842, 45952]
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1)[3] <= U(1) = U(1) , <3= Sp(1)}              fails at t^8 [1, 21, 230, 1722, 9842, 45952]
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] = U(1) , - U(1)[3] <= U(1) , <3= Sp(1)}              fails at t^8 [1, 21, 230, 1722, 9842, 45952]
+   so7_3.3.1      U(1) {- Sp(1) = U(1)[2] , - U(1) - U(1) - U(1)[1] , <3= U(1)[1]}               fails  ['odd powers of t']
+   so7_3.3.1      U(1) {- U(1) - U(1) - U(1)[1] , <3= U(1)[1] , = U(1) = Sp(1)[2]}               fails  ['odd powers of t']
+   so7_3.3.1      U(1)[4] {- U(1) - U(1)[1] , <= U(1) , <= U(2) - Sp(1)[2]}                      fails at t^8 [1, 21, 230, 1722, 9840, 45804]
+   so7_3.3.1      Sp(1) {<= Sp(1) - U(1) , = Sp(1) - U(1)[2] <3= Sp(1) , = Sp(1)[2]}             fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {<= Sp(1) - U(1) , = Sp(1) - U(1)[2] <= Sp(1)[2] , = Sp(1)[2]}           fails at t^8 [1, 21, 230, 1722, 9838, 45884]
+   so7_3.3.1      Sp(1) {- U(1) = U(1)[2] <3= Sp(1) , <= Sp(1) - U(1) , = Sp(1)[2]}              fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) = U(1)[2] <= Sp(1)[2] , <= Sp(1) - U(1) , = Sp(1)[2]}            fails at t^8 [1, 21, 230, 1722, 9838, 45884]
+   so7_3.3.1      Sp(1) {- U(1)[2] , <= Sp(1) - U(1) , = Sp(1) - U(1)[2] <3= Sp(1)}              fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1)[2] , <= Sp(1) - U(1) , = Sp(1) - U(1)[2] <= Sp(1)[2]}            fails at t^8 [1, 21, 230, 1722, 9838, 45884]
+   so7_3.3.1      Sp(1) {- U(1) = U(1)[2] <3= Sp(1) , - U(1)[2] , <= Sp(1) - U(1)}               fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) = U(1)[2] <= Sp(1)[2] , - U(1)[2] , <= Sp(1) - U(1)}             fails at t^8 [1, 21, 230, 1722, 9838, 45884]
+   so7_3.3.1      U(1) {- U(1)[1] , - U(1)[1] - Sp(1) {- U(1) , <= Sp(1)[2]} , => U(1)[5]}       fails  ['odd powers of t']
+   so7_3.3.1      U(1)[4] {- U(1) <= U(1)[2] , <= U(1) , <= U(2) - Sp(1)[2]}                     fails at t^8 [1, 21, 230, 1722, 9840, 45804]
+   so7_3.3.1      Sp(1) {<= Sp(1)[2] , <= Sp(1)[2] - U(1) , <= U(1) {- Sp(1)[4] , - Sp(1)[4]}}   fails at t^8 [1, 21, 230, 1722, 10036, 47844]
+   so7_3.3.1      Sp(1) {- U(1) , <= Sp(1)[2] => Sp(1)[2] => U(1) , = Sp(1) - U(1)}              fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) , <= Sp(1)[4] <= Sp(1) => U(1) , = Sp(1) - U(1)}                 fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) , - U(1) = U(1) , <= Sp(1)[2] => Sp(1)[2] => U(1)}               fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) , - U(1) = U(1) , <= Sp(1)[4] <= Sp(1) => U(1)}                  fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) , - U(1) , <= Sp(1)[2] => Sp(1)[2] => U(1) = U(1)}               fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) , - U(1) , <= Sp(1)[4] <= Sp(1) => U(1) = U(1)}                  fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) , - U(1) => U(1) {- U(1)[1] , => U(1)[5]} , <= Sp(1)[2]}         fails  ['']
+   so7_3.3.1      U(1) {- U(1) <= U(1)[2] = Sp(1) - U(1) , <= Sp(1)[2] , <= U(1)}                fails at t^8 [1, 21, 230, 1722, 9924, 46876]
+   so7_3.3.1      U(1) {- U(1) - U(1)[2] {- U(1)[1] , => U(1)[1]} , <= Sp(1)[2] , <= U(1)}       fails at t^8 [1, 21, 230, 1722, 9900, 46656]
+   so7_3.3.1      U(1)[4] {<= U(1) , <= U(1) => U(1)[1] , <= U(2) - Sp(1)[2]}                    fails at t^8 [1, 21, 230, 1722, 9840, 45804]
+   so7_3.3.1      U(1) <= Sp(1)[2] <= Sp(1)[2] => Sp(1) => Sp(1)[2] = Sp(1) - U(1)               fails  ['odd powers of t']
+   so7_3.3.1      U(1) <= Sp(1)[2] <= Sp(1)[2] => Sp(1) => Sp(1)[2] - U(1) = U(1)                fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {<= Sp(1)[2] , <= Sp(1)[2] - U(1) , <= U(1) {- Sp(1)[4] , <3= Sp(1)}}    fails at t^8 [1, 21, 230, 1722, 10200, 49748]
+   so7_3.3.1      Sp(1) {<= Sp(1)[2] , <= Sp(1)[2] - U(1) , <= U(1) {- Sp(1)[4] , <= Sp(1)[2]}}  fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1) {<3= U(1)[1] , <= U(1)[2]} , <= Sp(1)[2] , <= Sp(1)[2] - U(1)}   fails at t^8 [1, 21, 230, 1722, 10200, 49748]
+   so7_3.3.1      Sp(1) {- U(1) {<= U(1)[2] , <= U(1)[2]} , <= Sp(1)[2] , <= Sp(1)[2] - U(1)}    fails at t^8 [1, 21, 230, 1722, 10036, 47844]
+   so7_3.3.1      Sp(1) {- U(1)[1] <= U(1) , <= Sp(1)[2] , <= U(1)[1] - U(1)[1] <3= Sp(1)}       fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- U(1)[1] <= U(1) , <= Sp(1)[2] , <= U(1)[1] - U(1)[1] <= Sp(1)[2]}     fails at t^8 [1, 21, 230, 1722, 10136, 48968]
+   so7_3.3.1      U(1) <= Sp(1) => Sp(1)[4] => Sp(1) => Sp(1)[2] = Sp(1) - U(1)                  fails  ['odd powers of t']
+   so7_3.3.1      U(1) <= Sp(1) => Sp(1)[4] => Sp(1) => Sp(1)[2] - U(1) = U(1)                   fails  ['odd powers of t']
+   so7_3.3.1      U(1) - Sp(1)[2] <= Sp(1) <= Sp(1)[2] => Sp(1)[2] => U(1) = U(1)                fails  ['odd powers of t']
+   so7_3.3.1      U(1) = U(1) <= Sp(1) => Sp(1)[4] => Sp(1) => Sp(1)[2] - U(1)                   fails  ['odd powers of t']
+   so7_3.3.1      U(1) {- U(1) <= U(1)[2] => U(1)[1] , <= Sp(1)[2] , <= U(1) = U(1)}             fails at t^8 [1, 21, 230, 1722, 9924, 46876]
+   so7_3.3.1      U(1) {- U(1) - U(1)[2] {<= U(1) , => U(1)[1]} , <= Sp(1)[2] , <= U(1)}         fails at t^8 [1, 21, 230, 1722, 9900, 46716]
+   so7_3.3.1      U(1) {- U(1) <= U(1)[2] {= U(1) , => U(1)[1]} , <= Sp(1)[2] , <= U(1)}         fails at t^8 [1, 21, 230, 1722, 9924, 46876]
+   so7_3.3.1      U(1) {- U(1) <= U(1)[2] => U(1)[1] = U(1) , <= Sp(1)[2] , <= U(1)}             fails at t^8 [1, 21, 230, 1722, 9924, 46876]
+   so7_3.3.1      U(1) {- U(1) - U(1)[2] {<3= U(1)[1] , => U(1)[1]} , <= Sp(1)[2] , <= U(1)}     fails  ['odd powers of t']
+   so7_3.3.1      U(1) {- U(1) - U(1)[2] {<= U(1)[2] , => U(1)[1]} , <= Sp(1)[2] , <= U(1)}      fails at t^8 [1, 21, 230, 1722, 9900, 46656]
+   so7_3.3.1      U(1) {- U(1) <= U(1)[2] => U(1)[1] , <= Sp(1)[2] , <= U(1) , = U(1)}           fails at t^8 [1, 21, 230, 1722, 9924, 46876]
+   so7_3.3.1      U(1) {- U(1) {<= Sp(1)[2] , <= U(1)} , <= U(1)[2] => U(1)[1] , = U(1)}         fails at t^8 [1, 21, 230, 1722, 9924, 46876]
+   so7_3.3.1      U(1) => U(1) - U(1)[1] => U(1) <= U(1)[2] = U(1) <3= Sp(1)                     fails  ['odd powers of t']
+   so7_3.3.1      U(1) => U(1) - U(1)[1] => U(1) <= U(1)[2] = U(1) <= Sp(1)[2]                   fails at t^8 [1, 21, 230, 1722, 9988, 47428]
+   so7_3.3.1      U(1)[2] {- U(1) {<= U(1) , => U(1)[1]} , <= U(1) , = U(1) <3= Sp(1)}           fails  ['odd powers of t']
+   so7_3.3.1      U(1)[2] {- U(1) {<= U(1) , => U(1)[1]} , <= U(1) , = U(1) <= Sp(1)[2]}         fails at t^8 [1, 21, 230, 1722, 9988, 47428]
+   so7_3.3.1      Sp(1) {- U(1) , <= Sp(1)[4] - Sp(1)[2] => U(1) , = Sp(1) - U(1)}               fails at t^8 [1, 21, 230, 1722, 9905, 46540]
+   so7_3.3.1      Sp(1) {- U(1) , - U(1) = U(1) , <= Sp(1)[4] - Sp(1)[2] => U(1)}                fails at t^8 [1, 21, 230, 1722, 9905, 46540]
+   so7_3.3.1      Sp(1) {- U(1) , - U(1) , <= Sp(1)[4] - Sp(1)[2] => U(1) = U(1)}                fails at t^8 [1, 21, 230, 1722, 9905, 46540]
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1) {- U(1)[1] , =3> U(1)[3]} , <3= Sp(1)}      fails  ['']
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1)[1] {- U(1)[1] , => U(1)[3]} , <3= Sp(1)}    fails  ['odd powers of t']
+   so7_3.3.1      U(1)[2] - Sp(1) => Sp(1)[2] - Sp(1) => U(1) = U(1)[2] => U(1)[1]               fails  ['']
+   so7_3.3.1      U(1) <= Sp(1)[2] - Sp(1)[4] => Sp(1) => Sp(1)[2] = Sp(1) - U(1)                fails at t^8 [1, 21, 230, 1722, 9905, 46540]
+   so7_3.3.1      U(1) <= Sp(1)[2] - Sp(1)[4] => Sp(1) => Sp(1)[2] - U(1) = U(1)                 fails at t^8 [1, 21, 230, 1722, 9905, 46540]
+   so7_3.3.1      U(1) = U(1) <= Sp(1)[2] - Sp(1)[4] => Sp(1) => Sp(1)[2] - U(1)                 fails at t^8 [1, 21, 230, 1722, 9905, 46540]
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1) {<= U(1) , =3> U(1)[3]} , <3= Sp(1)}        fails  ['']
+   so7_3.3.1      Sp(1) {- Sp(1) => U(1)[2] , - U(1)[1] {<= U(1) , => U(1)[3]} , <3= Sp(1)}      fails  ['odd powers of t']
+   so7_3.3.1      Sp(1) {- Sp(1)[2] <= Sp(1)[4] , <= Sp(1) {- Sp(1)[4] , => U(1)[2]} , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1722, 9952, 47002]
+   so7_3.3.1      Sp(1)[6] - Sp(1) => Sp(1)[2] - Sp(1)[2] - Sp(1)[2] = Sp(1) <3= Sp(1)[4]        fails at t^8 [1, 21, 230, 1722, 9862, 45889]
+   so7_3.3.1      Sp(1) {- Sp(1)[2] - Sp(1)[4] , <= Sp(1) {- Sp(1)[4] , => U(1)[2]} , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1722, 9952, 47002]
+95 so7_5.1.1      U(2)+adj => U(1)[4] - U(2) - U(3)+adj                                  1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0), (0, 0, 1, 0)]   EQUAL to all orders
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(1)[1] - Sp(1) => U(1) , - U(2)[1] => U(1)}           fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(1)[1] => U(1) - U(1)[1] , - U(2)[1] => U(1)}         fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      U(1) {- Sp(1)[4] , - U(2)[1] => U(1) , => U(1)[1] - Sp(1) => U(1)}             fails  ['']
+   so7_5.1.1      U(1) {- Sp(1)[4] , - U(2)[1] => U(1) , => U(1)[1] => U(1) - U(1)[1]}           fails  ['']
+   so7_5.1.1      U(1)[1] {- U(1)[1] - Sp(1) => U(1) , - U(2)[1] => U(1) , <= Sp(1)[2]}          fails at t^8 [1, 21, 230, 1743, 10384, 51741]
+   so7_5.1.1      U(1)[1] {- U(1)[1] => U(1) - U(1)[1] , - U(2)[1] => U(1) , <= Sp(1)[2]}        fails at t^8 [1, 21, 230, 1743, 10384, 51741]
+96 so7_5.1.1      U(1) - Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[6]                             1 forms  full lattice  same-type edges 1  copies 1 of 1    EQUAL to all orders
+97 so7_5.1.1      U(1) => Sp(1) - SO(4) - Sp(2)[2] - Sp(2)[6]                            1 forms  full lattice  same-type edges 1  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 1, 0, 0)]   EQUAL to all orders
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , - U(1)[1] - Sp(1) => U(1)} fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , - U(1)[1] => U(1) - U(1)[1]} fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , => U(1)[1] - Sp(1) => U(1)}  fails at t^8 [1, 21, 230, 1743, 10384, 52013]
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , => U(1)[1] => U(1) - U(1)[1]} fails at t^8 [1, 21, 230, 1743, 10384, 52013]
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , - U(1)[1] - Sp(1) => U(1) , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10384, 51741]
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , - U(1)[1] => U(1) - U(1)[1] , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10384, 51741]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(1)[1] - Sp(1) => U(1) , <= Sp(1) - Sp(1)[2] - U(1)}  fails at t^8 [1, 21, 230, 1743, 10384, 51737]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(1)[1] => U(1) - U(1)[1] , <= Sp(1) - Sp(1)[2] - U(1)} fails at t^8 [1, 21, 230, 1743, 10384, 51737]
+   so7_5.1.1      Sp(1) {- Sp(1)[2] <= Sp(1) = Sp(1) <= Sp(1)[2] , <= SO(4)[2] , = Sp(1)[2]}     fails at t^8 [1, 21, 230, 1743, 10602, 53797]
+   so7_5.1.1      Sp(1) {- Sp(1)[2] <= Sp(1) = Sp(1) <= Sp(1)[2] , - U(1)[2] , <= SO(4)[2]}      fails at t^8 [1, 21, 230, 1743, 10602, 53797]
+   so7_5.1.1      U(1) {- Sp(1)[4] , - U(2)[1] => U(1) , => Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]}     fails at t^8 [1, 21, 230, 1743, 10504, 53273]
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , <= Sp(1)[2] , => U(1)[1] - Sp(1) => U(1)} fails  ['']
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , <= Sp(1)[2] , => U(1)[1] => U(1) - U(1)[1]} fails  ['']
+   so7_5.1.1      U(1) {- Sp(1)[4] , <= Sp(1) - Sp(1)[2] - U(1) , => U(1)[1] - Sp(1) => U(1)}    fails  ['']
+   so7_5.1.1      U(1) {- Sp(1)[4] , <= Sp(1) - Sp(1)[2] - U(1) , => U(1)[1] => U(1) - U(1)[1]}  fails  ['']
+   so7_5.1.1      U(1)[1] {- U(1)[1] - Sp(1) => U(1) , <= Sp(1) - Sp(1)[2] - U(1) , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10392, 51925]
+   so7_5.1.1      U(1)[1] {- U(1)[1] => U(1) - U(1)[1] , <= Sp(1) - Sp(1)[2] - U(1) , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10392, 51925]
+   so7_5.1.1      Sp(1)[4] <= Sp(1) - Sp(1)[2] - Sp(1)[6] - U(1) - U(2)+adj - U(1)               fails at t^8 [1, 21, 230, 1743, 10249, 49801]
+   so7_5.1.1      U(1) <= Sp(1) - Sp(1)[2] - Sp(1)[2] - U(2)[1] <= U(1)[1] - U(1)[1]             fails  ['']
+   so7_5.1.1      U(1)[1] <= U(1)[2] - U(2)[1] - Sp(1)[2] - Sp(1)[2] - Sp(1) => U(1)             fails at t^8 [1, 21, 230, 1743, 10422, 52013]
+   so7_5.1.1      U(1) - Sp(1)[2] - Sp(1) => U(1) - Sp(1)[6] <= Sp(1) - Sp(1)[2] - U(1)          fails at t^8 [1, 21, 230, 1743, 10273, 50177]
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , => Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10504, 53273]
+   so7_5.1.1      U(1) <= Sp(1) - Sp(1)[2] - Sp(1)[2] - U(2) => U(1)[2] => U(1)[1]               fails at t^8 [1, 21, 230, 1743, 10422, 52023]
+   so7_5.1.1      U(1) - Sp(1)[2] - Sp(1) => U(1) <= Sp(1)[4] <= Sp(1) - Sp(1)[2] - U(1)         fails at t^8 [1, 21, 230, 1743, 10313, 50797]
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , <= Sp(1)[2] , => Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10504, 53301]
+   so7_5.1.1      U(1) {- Sp(1)[4] , <= Sp(1) - Sp(1)[2] - U(1) , => Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10504, 53297]
+   so7_5.1.1      U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[6] - U(1) <= Sp(1) - Sp(1)[2] - U(1)        fails at t^8 [1, 21, 230, 1743, 10273, 50173]
+   so7_5.1.1      U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[4] => U(1) <= Sp(1) - Sp(1)[2] - U(1)       fails at t^8 [1, 21, 230, 1743, 10313, 50793]
+   so7_5.1.1      Sp(1) {- Sp(1) {- Sp(1)[4] , - Sp(1)[4]} , - Sp(1)[4] , - U(1)[2] = Sp(1) - Sp(1)[4]} fails at t^8 [1, 21, 230, 1743, 10360, 51155]
+   so7_5.1.1      U(1) {- U(1) <= U(1) , - U(1)[3] - U(2)[2] - U(1) , <= Sp(1)[2]}               fails at t^8 [1, 21, 230, 1743, 10306, 50655]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(2)[1] => U(1) , <= U(1) - Sp(1) => U(1)}             fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(2)[1] => U(1) , <= U(1) => U(1) - U(1)[1]}           fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(1)[1] - Sp(1) => U(1) , <= U(2) => U(1)}             fails at t^8 [1, 21, 230, 1743, 10390, 51875]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , - U(1)[1] => U(1) - U(1)[1] , <= U(2) => U(1)}           fails at t^8 [1, 21, 230, 1743, 10390, 51875]
+   so7_5.1.1      U(1) {- U(1) <= U(1) , - U(1)[3] <= U(2)[1] - U(1) , <= Sp(1)[2]}              fails at t^8 [1, 21, 230, 1743, 10306, 50667]
+   so7_5.1.1      Sp(1)[4] <= Sp(1) - Sp(1) => Sp(1)[6] - U(1) - U(2)+adj - U(1)                 fails at t^8 [1, 21, 230, 1743, 10249, 49821]
+   so7_5.1.1      U(1) {- Sp(1)[2] <= Sp(1) - Sp(1) => Sp(1)[2] = Sp(1)[2] , - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1743, 10358, 51385]
+   so7_5.1.1      U(1) {- Sp(1)[2] <= Sp(1) - Sp(1) => Sp(1)[2] - U(1)[2] , - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1743, 10358, 51385]
+   so7_5.1.1      Sp(1) {- U(1) {- Sp(1)[4] , - Sp(1)[4]} , <= Sp(1) - Sp(1) => Sp(1)[4] , = Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10438, 52041]
+   so7_5.1.1      Sp(1) {- U(1) {- Sp(1)[4] , - Sp(1)[4]} , - U(1)[2] , <= Sp(1) - Sp(1) => Sp(1)[4]} fails at t^8 [1, 21, 230, 1743, 10438, 52041]
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , <= U(1) - Sp(1) => U(1)}  fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , <= U(1) => U(1) - U(1)[1]} fails at t^8 [1, 21, 230, 1743, 10384, 51713]
+   so7_5.1.1      Sp(1) {- U(1) {- Sp(1)[4] , <= Sp(1)[2]} , <= Sp(1) - Sp(1) => Sp(1)[4] , = Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10462, 52509]
+   so7_5.1.1      U(1) {- Sp(1)[4] , - Sp(1)[4] , <= Sp(1) <= Sp(1) - Sp(1) => Sp(1)[2] = Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10358, 51475]
+   so7_5.1.1      U(1) {- Sp(1)[4] , - Sp(1)[4] , <= Sp(1) <= Sp(1) - Sp(1) => Sp(1)[2] - U(1)[2]} fails at t^8 [1, 21, 230, 1743, 10358, 51475]
+   so7_5.1.1      Sp(1) {- U(1) {- Sp(1)[4] , <= Sp(1)[2]} , - U(1)[2] , <= Sp(1) - Sp(1) => Sp(1)[4]} fails at t^8 [1, 21, 230, 1743, 10462, 52509]
+   so7_5.1.1      U(1) {- Sp(1)[2] <= Sp(1) - Sp(1) => Sp(1)[2] = Sp(1)[2] , - Sp(1)[4] , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10382, 51829]
+   so7_5.1.1      U(1) {- Sp(1)[2] <= Sp(1) - Sp(1) => Sp(1)[2] - U(1)[2] , - Sp(1)[4] , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10382, 51829]
+   so7_5.1.1      U(1) {- Sp(1)[4] , - Sp(1)[4] , => U(1) - U(1)[1] <= Sp(1) - Sp(1) => U(1)}    fails at t^8 [1, 21, 230, 1743, 10406, 52049]
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , <= Sp(1)[2] , <= U(1) - Sp(1) => U(1)} fails at t^8 [1, 21, 230, 1743, 10384, 51909]
+   so7_5.1.1      U(1)[1] {- Sp(1)[2] - Sp(1)[2] - U(1) , <= Sp(1)[2] , <= U(1) => U(1) - U(1)[1]} fails at t^8 [1, 21, 230, 1743, 10384, 51909]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , <= Sp(1) - Sp(1)[2] - U(1) , <= U(1) - Sp(1) => U(1)}    fails at t^8 [1, 21, 230, 1743, 10384, 51881]
+   so7_5.1.1      U(1)[1] {- Sp(1)[4] , <= Sp(1) - Sp(1)[2] - U(1) , <= U(1) => U(1) - U(1)[1]}  fails at t^8 [1, 21, 230, 1743, 10384, 51881]
+   so7_5.1.1      U(1) <= Sp(1) - Sp(1)[2] - Sp(1)[2] - U(2)[1] <= U(1)[1] <= U(1)               fails  ['']
+   so7_5.1.1      Sp(1)[4] {- Sp(1)[2] - Sp(1)[2] = Sp(1) <= Sp(1)[2] , <= Sp(1) - U(1) , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1743, 10389, 51854]
+   so7_5.1.1      U(1) {- Sp(1)[4] , - U(2)[1] => U(1) , => U(1)[1] - Sp(1) => Sp(1)[4]}         fails  ['']
+   so7_5.1.1      U(1)[3] {- Sp(1) => Sp(1) - SO(4)[4] , - Sp(1)[2] <= Sp(1)[2] , <= U(1)}       fails at t^8 [1, 21, 230, 1743, 10322, 50563]
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , - Sp(1)[4] , => U(1)[1] - Sp(1) => Sp(1)[4]} fails  ['odd powers of t']
+   so7_5.1.1      Sp(1)[4] - Sp(1) <= Sp(2)[2] => Sp(1)[4] - U(2) => U(1)                        fails at t^8 [1, 21, 230, 1743, 10378, 51454]
+   so7_5.1.1      U(1) - Sp(1) <= Sp(2)[2] => Sp(1) <= Sp(2)[4] - Sp(1)[6]                       fails  ['odd powers of t']
+   so7_5.1.1      Sp(1)[2] {- U(1) , <= Sp(1) - Sp(1) => Sp(1)[4] , => Sp(1)[2] {- U(1) , - U(1)}} fails  ['odd powers of t']
+   so7_5.1.1      U(1) {- Sp(1)[2] - Sp(1)[2] - U(1) , <= Sp(1)[2] , => U(1)[1] - Sp(1) => Sp(1)[4]} fails  ['']
+   so7_5.1.1      U(1) {- Sp(1)[4] , <= Sp(1) - Sp(1)[2] - U(1) , => U(1)[1] - Sp(1) => Sp(1)[4]} fails  ['']
+   so7_5.1.1      U(1) - Sp(1)[2] - Sp(1) = Sp(1)[6] <= Sp(1) - Sp(1) <= Sp(2)[6]                fails at t^8 [1, 21, 230, 1743, 10224, 49518]
+   so7_5.1.1      Sp(1)[2] {- Sp(1)[2] - Sp(1) => Sp(1)[4] , - U(1) , => Sp(1)[2] {- U(1) , - U(1)}} fails  ['odd powers of t']
+   so7_5.1.1      Sp(1)[4] - Sp(1) <= Sp(2)[2] => Sp(1)[4] => Sp(1)[2] - Sp(1)[2] - U(1)         fails at t^8 [1, 21, 230, 1743, 10378, 51454]
+   so7_5.1.1      Sp(1) {- Sp(1)[2] <= Sp(1)[2] , - U(1)[2] - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] , => Sp(1)[4]} fails at t^8 [1, 21, 230, 1743, 10562, 53484]
+   so7_5.1.1      Sp(1)[2] {- Sp(1)[2] - Sp(1) => Sp(1)[4] , - U(1) , => Sp(1)[2] => Sp(1)[2] - U(1)} fails  ['odd powers of t']
+   so7_5.1.1      Sp(1)[2] {- Sp(1)[2] - Sp(1)[2] - U(1) , - U(1) , => Sp(1)[2] => Sp(1) => Sp(1)[4]} fails  ['']
+   so7_5.1.1      U(1) - Sp(1)[2] - Sp(1) = Sp(1)[6] - Sp(1)[2] - Sp(1) <= Sp(2)[6]              fails at t^8 [1, 21, 230, 1743, 10224, 49473]
+98 so7_7          SO(6)[6] - Sp(2) - SO(4) - Sp(1) - U(1)                                1 forms  full lattice  same-type edges 0  copies 1 of 1    EQUAL to all orders
+99 so7_7          SO(6)[6] - Sp(2) - SO(4) - Sp(1) <= U(1)                               1 forms  full lattice  same-type edges 0  copies 2 of 2 [(0, 0, 0, 0, 0), (0, 0, 0, 0, 1)]   EQUAL to all orders
+   so7_7          U(2)+adj - Sp(1) - Sp(1)[2] - Sp(1)[4] - U(1)[1] - U(1)[1] - U(2)[3]           fails at t^8 [1, 21, 230, 1750, 10590, 53906]
+   so7_7          U(1) - Sp(1)[2] - Sp(1)[2] = Sp(1) - Sp(1) - U(2)[2] => U(2)[2]                fails at t^8 [1, 21, 230, 1750, 10493, 52841]
+   so7_7          U(1)[1] - U(1)[3] - Sp(1)[2] - Sp(1) => Sp(1) - Sp(2)[4] - U(2)[2]             fails at t^8 [1, 21, 230, 1750, 10475, 52538]
+   so7_7          U(2)[2] - Sp(1) - Sp(1)[2] - Sp(1) = Sp(1) => SO(4)[2] - Sp(1)[2]              fails at t^8 [1, 21, 230, 1750, 10636, 54751]
+   so7_7          U(2)[2] - Sp(1) - Sp(1)[2] - Sp(1) = Sp(1)[4] => Sp(1) - SO(4)[4]              fails at t^8 [1, 21, 230, 1750, 10588, 53895]
+   so7_7          U(2)+adj - Sp(1) - Sp(1)[2] - Sp(1)[2] => U(1)[1] - U(1)[1] - U(2)[3]          fails at t^8 [1, 21, 230, 1750, 10606, 54172]
+   so7_7          U(2)+adj - Sp(1) - Sp(1)[2] - Sp(1)[4] - U(1) => U(1)[1] - U(2)[3]             fails at t^8 [1, 21, 230, 1750, 10596, 54074]
+   so7_7          U(2)+adj - Sp(1) - Sp(1)[2] - Sp(1)[4] - U(1)[1] <= U(1) - U(2)[3]             fails at t^8 [1, 21, 230, 1750, 10594, 54018]
+   so7_7          U(1)[1] - U(1)[2] - U(3)[3] - Sp(1) - Sp(1)[2] - Sp(1) => U(1)                 fails at t^8 [1, 21, 230, 1750, 10553, 53480]
+   so7_7          Sp(1)[4] - Sp(1)[2] = Sp(1) - Sp(1) => Sp(1) - U(2)[2] => U(2)[2]              fails at t^8 [1, 21, 230, 1750, 10501, 52930]
+   so7_7          Sp(1)[2] - Sp(2)[4] => Sp(1) - Sp(1) => Sp(1)[2] - U(2)[2] = U(1)              fails at t^8 [1, 21, 230, 1750, 10659, 54844]
+   so7_7          U(1)[2] {- Sp(1)[2] <= Sp(1) - Sp(1) - Sp(2)[8] , - Sp(1)[4] , <= U(2)+adj}    fails at t^8 [1, 21, 230, 1750, 10416, 51662]
+   so7_7          U(2)+adj - Sp(1) - Sp(1)[2] - Sp(1)[2] => U(1) => U(1)[1] - U(2)[3]            fails at t^8 [1, 21, 230, 1750, 10612, 54340]
+   so7_7          U(2)+adj - Sp(1) - Sp(1)[2] - Sp(1)[2] => U(1)[1] <= U(1) - U(2)[3]            fails at t^8 [1, 21, 230, 1750, 10642, 54720]
+   so7_7          U(2) => Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]             fails at t^8 [1, 21, 230, 1750, 10509, 52508]
+   so7_7          U(1)[1] - U(1)[2] <= U(3)[2] - Sp(1) - Sp(1)[2] - Sp(1) => U(1)                fails at t^8 [1, 21, 230, 1750, 10553, 53486]
+   so7_7          U(1) - Sp(1)[2] - Sp(1) => U(1) - Sp(1)[4] <= Sp(2)[4] - Sp(1) - U(1)          fails at t^8 [1, 21, 230, 1750, 10408, 51618]
+   so7_7          U(1)[1] <= U(1) - Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]   fails at t^8 [1, 21, 230, 1750, 10509, 52508]
+   so7_7          U(1)[2] {- Sp(1)[4] , <= Sp(1) <= Sp(1) - Sp(1) - Sp(2)[8] , <= U(2)+adj}      fails at t^8 [1, 21, 230, 1750, 10416, 51686]
+   so7_7          U(1)[2] {- Sp(1)[2] <= Sp(1) - Sp(1) - Sp(2)[8] , <= Sp(1)[2] , <= U(2)+adj}   fails at t^8 [1, 21, 230, 1750, 10422, 51786]
+   so7_7          U(1) - Sp(1) - Sp(2)[4] => Sp(1)[2] => U(1) <= Sp(1) - Sp(1)[2] - U(1)         fails at t^8 [1, 21, 230, 1750, 10448, 52262]
+   so7_7          Sp(1)[2] => Sp(1)[2] <= Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] fails at t^8 [1, 21, 230, 1750, 10509, 52508]
+   so7_7          Sp(1)[2] {- Sp(1)[2] - Sp(1) <= Sp(2)[2] - Sp(2)[6] , = Sp(1)[2] , = Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10557, 53431]
+   so7_7          Sp(1)[2] {- Sp(1)[2] - Sp(1) <= Sp(2)[2] - Sp(2)[6] , - U(1)[2] , = Sp(1)[2]}  fails at t^8 [1, 21, 230, 1750, 10557, 53431]
+   so7_7          Sp(1)[2] {- Sp(1)[2] - Sp(1) <= Sp(2)[2] - Sp(2)[6] , - U(1)[2] , - U(1)[2]}   fails at t^8 [1, 21, 230, 1750, 10557, 53431]
+   so7_7          Sp(1)[4] - Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[4] - U(1)[1] - U(1)[1] - U(2)[3] fails at t^8 [1, 21, 230, 1750, 10590, 53906]
+   so7_7          U(1) - Sp(1)[2] - Sp(1) => U(1) - Sp(1)[4] - Sp(2)[6] - Sp(1) - U(1)           fails at t^8 [1, 21, 230, 1750, 10408, 51611]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1) <= Sp(2)[2] - Sp(2)[6] , = Sp(1)[2] , => U(1)[2]}    fails at t^8 [1, 21, 230, 1750, 10579, 53769]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1) <= Sp(2)[2] - Sp(2)[6] , - U(1)[2] , => U(1)[2]}     fails at t^8 [1, 21, 230, 1750, 10579, 53769]
+   so7_7          Sp(2)[10] - Sp(1) - Sp(1)[2] - Sp(1)[2] - U(1) <= U(2)+adj => U(1)             fails at t^8 [1, 21, 230, 1750, 10361, 50787]
+   so7_7          Sp(1) {- Sp(1) = Sp(2)[6] , - Sp(1) => Sp(1)[2] - Sp(1)[4] <= Sp(1)[2] , - U(1)} fails at t^8 [1, 21, 230, 1750, 10443, 52052]
+   so7_7          Sp(1) {- Sp(1)[2] - U(1) - Sp(2)[6] - Sp(1)[2] , - Sp(1)[4] , <= Sp(1) => Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52660]
+   so7_7          Sp(1) {- Sp(1)[2] - U(1)[2] - Sp(1) - Sp(2)[8] , - Sp(1)[4] , <= Sp(1) => Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10476, 52364]
+   so7_7          Sp(1)[4] - Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[2] => U(1)[1] - U(1)[1] - U(2)[3] fails at t^8 [1, 21, 230, 1750, 10606, 54172]
+   so7_7          U(1) - Sp(1) - Sp(2)[6] - Sp(1)[2] => U(1) <= Sp(1) - Sp(1)[2] - U(1)          fails at t^8 [1, 21, 230, 1750, 10448, 52255]
+   so7_7          Sp(1)[4] - Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[4] - U(1) => U(1)[1] - U(2)[3] fails at t^8 [1, 21, 230, 1750, 10596, 54074]
+   so7_7          Sp(1)[4] - Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[4] - U(1)[1] <= U(1) - U(2)[3] fails  ['']
+   so7_7          Sp(1) {- Sp(1) => U(1) - Sp(2)[6] - Sp(1)[2] , - Sp(1)[4] , <= Sp(1) => Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52744]
+   so7_7          Sp(1) {- Sp(1) => U(1)[2] - Sp(1) - Sp(2)[8] , - Sp(1)[4] , <= Sp(1) => Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10476, 52448]
+   so7_7          Sp(1) {- Sp(1)[4] , = Sp(1)[2] , => Sp(1)[4] <= Sp(1) - Sp(1) <= Sp(2)[4] - Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10694, 55354]
+   so7_7          Sp(1) {- Sp(1)[4] , - U(1)[2] , => Sp(1)[4] <= Sp(1) - Sp(1) <= Sp(2)[4] - Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10694, 55354]
+   so7_7          Sp(1) {- Sp(1)[2] - U(1) <= Sp(2)[4] - Sp(1)[2] , - Sp(1)[4] , <= Sp(1) => Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52858]
+   so7_7          Sp(1)[4] - Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[2] => U(1) => U(1)[1] - U(2)[3] fails at t^8 [1, 21, 230, 1750, 10612, 54340]
+   so7_7          Sp(1)[4] - Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[2] => U(1)[1] <= U(1) - U(2)[3] fails at t^8 [1, 21, 230, 1750, 10642, 54720]
+   so7_7          Sp(1)[4] - Sp(1)[2] - Sp(1) - U(2)[1] - U(1)[2] - Sp(1)[2] - Sp(1)[4] - Sp(1)[4] fails at t^8 [1, 21, 230, 1750, 10575, 53783]
+   so7_7          Sp(2)[4] {- Sp(1) - U(1) , - Sp(1) => Sp(1)[6] - Sp(1)[2] - U(1) , - Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10473, 52513]
+   so7_7          Sp(2)[4] {- Sp(1) - U(1) , - Sp(1)[2] , - Sp(1)[2] <= Sp(1)[4] - Sp(1)[2] - U(1)} fails at t^8 [1, 21, 230, 1750, 10473, 52753]
+   so7_7          Sp(1)[4] - Sp(1)[2] - Sp(1) - U(2) => U(1)[2] - Sp(1)[2] - Sp(1)[4] - Sp(1)[4] fails at t^8 [1, 21, 230, 1750, 10575, 53843]
+   so7_7          Sp(1)[4] - Sp(1)[2] - Sp(1) - U(2)[1] - U(1)[2] <= Sp(1) - Sp(1)[4] - Sp(1)[4] fails at t^8 [1, 21, 230, 1750, 10575, 53849]
+   so7_7          Sp(1) {- Sp(1) => U(1) - Sp(2)[6] <= Sp(1) , - Sp(1)[2] - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52744]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1)[4] , - Sp(1)[4] , <= Sp(1) => U(1) - Sp(2)[6] - Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10492, 52660]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1)[4] , - Sp(1)[4] , <= Sp(1) => U(1)[2] - Sp(1) - Sp(2)[8]} fails at t^8 [1, 21, 230, 1750, 10476, 52364]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1)[4] , - Sp(1)[2] - U(1) <= Sp(2)[4] <= Sp(1) , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52858]
+   so7_7          Sp(1)[4] - Sp(1)[2] - Sp(1) - U(2) => U(1)[2] <= Sp(1) - Sp(1)[4] - Sp(1)[4]   fails at t^8 [1, 21, 230, 1750, 10595, 54157]
+   so7_7          Sp(1) {- Sp(1) => U(1) <= Sp(2)[4] <= Sp(1) , - Sp(1)[2] - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10534, 53396]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1)[4] , - Sp(1)[4] , <= Sp(1) => U(1) <= Sp(2)[4] - Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10492, 52858]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1)[4] , - Sp(1)[2] - U(1) - Sp(2)[6] - Sp(1)[2] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52660]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1)[4] , - Sp(1)[2] - U(1)[2] - Sp(1) - Sp(2)[8] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10476, 52364]
+   so7_7          Sp(2)[4] {- Sp(1) - U(1) , - Sp(1)[2] , - Sp(1)[2] - Sp(1)[6] - Sp(1)[2] - U(1)} fails at t^8 [1, 21, 230, 1750, 10473, 52513]
+   so7_7          Sp(1) {- Sp(1) => U(1) - Sp(2)[6] - Sp(1)[2] , - Sp(1)[2] - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52744]
+   so7_7          Sp(1) {- Sp(1) => U(1)[2] - Sp(1) - Sp(2)[8] , - Sp(1)[2] - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10476, 52448]
+   so7_7          Sp(1) {- Sp(1)[2] - Sp(1)[4] , - Sp(1)[2] - U(1) <= Sp(2)[4] - Sp(1)[2] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10492, 52858]
+   so7_7          Sp(1) {- Sp(1) => U(1) <= Sp(2)[4] - Sp(1)[2] , - Sp(1)[2] - Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10534, 53396]
+   so7_7          U(1)[1] {- Sp(1) - Sp(2)[8] , - U(1)[1] <= Sp(1) <= Sp(1) - U(1) , => U(1)[1]} fails  ['']
+   so7_7          U(1)[1] - U(1)[3] <= Sp(1) - Sp(1) => Sp(1) - Sp(2)[4] - U(2)[2]               fails at t^8 [1, 21, 230, 1750, 10475, 52580]
+   so7_7          U(1) => U(1)[3] - Sp(1)[2] - Sp(1) => Sp(1) - Sp(2)[4] - U(2)[2]               fails at t^8 [1, 21, 230, 1750, 10475, 52598]
+   so7_7          U(1) => U(1)[2] - U(3)[3] - Sp(1) - Sp(1)[2] - Sp(1) => U(1)                   fails at t^8 [1, 21, 230, 1750, 10553, 53486]
+   so7_7          U(1) => U(1)[3] <= Sp(1) - Sp(1) => Sp(1) - Sp(2)[4] - U(2)[2]                 fails at t^8 [1, 21, 230, 1750, 10489, 52758]
+   so7_7          U(1) => U(1)[2] <= U(3)[2] - Sp(1) - Sp(1)[2] - Sp(1) => U(1)                  fails at t^8 [1, 21, 230, 1750, 10555, 53584]
+   so7_7          Sp(1) {- Sp(1)[4] - Sp(1)[4] <= Sp(1)[2] , <= Sp(1) - SO(4)[4] , <= Sp(1) - U(1)} fails at t^8 [1, 21, 230, 1750, 10480, 52623]
+   so7_7          Sp(2)[4] {- Sp(1) - U(1) , - Sp(1) => Sp(1)[6] <= Sp(1) - U(1) , - Sp(1)[2]}   fails at t^8 [1, 21, 230, 1750, 10473, 52552]
+   so7_7          Sp(2)[4] {- Sp(1) - U(1) , - Sp(1)[2] , - Sp(1)[2] <= Sp(1)[4] <= Sp(1) - U(1)} fails at t^8 [1, 21, 230, 1750, 10473, 52756]
+   so7_7          Sp(1) {- Sp(1) - SO(4)[4] , - Sp(1) => Sp(1)[4] , - Sp(1)[6] <= Sp(1) <= U(1)} fails at t^8 [1, 21, 230, 1750, 10582, 53654]
+   so7_7          Sp(2)[4] {- Sp(1) - U(1) , - Sp(1)[2] , - Sp(1)[2] - Sp(1)[6] <= Sp(1) - U(1)} fails at t^8 [1, 21, 230, 1750, 10473, 52516]
+   so7_7          Sp(1) {- Sp(1) - SO(4)[4] , - Sp(1) => Sp(1)[4] , - Sp(1)[6] - Sp(1)[2] <= U(1)} fails at t^8 [1, 21, 230, 1750, 10582, 53587]
+   so7_7          Sp(1) {- Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[4] , <= U(2)+adj , = Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10778, 56878]
+   so7_7          Sp(1) {- Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[4] , - U(1)[2] , <= U(2)+adj} fails at t^8 [1, 21, 230, 1750, 10778, 56878]
+   so7_7          Sp(1)[2] {- Sp(1)[4] , - U(1)[1] <= U(1) , <= Sp(1)[2] - Sp(1)[2] - Sp(1)[2] <= Sp(1) - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10689, 55578]
+   so7_7          Sp(1)[2] {- Sp(1)[4] , - Sp(1)[4] - Sp(1)[2] - Sp(1)[2] <= Sp(1) - Sp(1)[4] , - U(1)[1] <= U(1)} fails at t^8 [1, 21, 230, 1750, 10662, 55005]
+   so7_7          U(1) {- Sp(1) <= SO(4)[2] , - Sp(1) => Sp(1) => Sp(1)[4] , - Sp(2)[8]}         fails  ['']
+   so7_7          U(1) {- Sp(1) <= SO(4)[2] , - Sp(1) => Sp(1) => Sp(1)[4] , - Sp(2)[8]}         fails  ['']
+   so7_7          U(1) {- Sp(1) <= SO(4)[2] , - Sp(1)[2] <= Sp(1) <= Sp(1)[2] , - Sp(2)[8]}      fails  ['odd powers of t']
+   so7_7          U(1)[2] {- Sp(1) - Sp(2)[8] , - U(1) - U(1)[2] - U(1) <= U(1) , - U(1)[1]}     fails  ['odd powers of t']
+   so7_7          U(1)[2] {- Sp(1) - Sp(2)[8] , - U(1) - U(1)[2] - U(1) <= U(1) , - U(1)[1]}     fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] , - U(1)[1] - Sp(1)[2] <= Sp(1) - U(1) , => Sp(1) - Sp(2)[8]}  fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] , - U(1)[1] {- U(1) <= U(1) , - U(1)[1]} , => Sp(1) - Sp(2)[8]} fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] , - U(1)[1] {- U(1) <= U(1) , - U(1)[1]} , => Sp(1) - Sp(2)[8]} fails  ['odd powers of t']
+   so7_7          U(1)[1] {- Sp(1) - Sp(2)[8] , - U(1)[1] - Sp(1)[2] <= Sp(1) - U(1) , => U(1)[1]} fails  ['odd powers of t']
+   so7_7          U(1)[2] {- Sp(1) - Sp(2)[8] , - U(1) - U(1)[2] - U(1) <= U(1) , <= U(1)}       fails  ['odd powers of t']
+   so7_7          U(1)[2] {- Sp(1) - Sp(2)[8] , - U(1) - U(1)[2] - U(1) <= U(1) , <= U(1)}       fails  ['odd powers of t']
+   so7_7          U(1)[2] {- Sp(1) - Sp(2)[8] , - U(1) - U(1)[2] - U(1) <= U(1) , <= U(1)}       fails  ['odd powers of t']
+   so7_7          U(1)[2] {- Sp(1) - Sp(2)[8] , - U(1) - U(1)[2] - U(1) <= U(1) , <= U(1)}       fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] - Sp(1) - SO(4)[2] - U(1) => U(1)[1] <= U(2)[2]           fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] - Sp(1) - SO(4)[2] - U(1) => U(1)[1] <= U(2)[2]           fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] - Sp(1)[2] <= Sp(1) - U(1) , <= U(1) , => Sp(1) - Sp(2)[8]}    fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] - Sp(1)[2] <= Sp(1) - U(1) , <= U(1) , => Sp(1) - Sp(2)[8]}    fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] {- U(1) <= U(1) , - U(1)[1]} , <= U(1) , => Sp(1) - Sp(2)[8]}  fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] {- U(1) <= U(1) , - U(1)[1]} , <= U(1) , => Sp(1) - Sp(2)[8]}  fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] {- U(1) <= U(1) , - U(1)[1]} , <= U(1) , => Sp(1) - Sp(2)[8]}  fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] {- U(1) <= U(1) , - U(1)[1]} , <= U(1) , => Sp(1) - Sp(2)[8]}  fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] , <= U(1) - Sp(1)[2] <= Sp(1) - U(1) , => Sp(1) - Sp(2)[8]}    fails  ['']
+   so7_7          U(1) {- U(1)[1] , <= U(1) {- U(1) <= U(1) , - U(1)[1]} , => Sp(1) - Sp(2)[8]}  fails  ['']
+   so7_7          U(1) {- U(1)[1] , <= U(1) {- U(1) <= U(1) , - U(1)[1]} , => Sp(1) - Sp(2)[8]}  fails  ['']
+   so7_7          U(1) {- Sp(1) - Sp(2)[8] , => U(1)[1] , => U(1)[1] - Sp(1)[2] <= Sp(1) - U(1)} fails  ['odd powers of t']
+   so7_7          U(1)[1] {- Sp(1) - Sp(2)[8] , <= U(1) - Sp(1)[2] <= Sp(1) - U(1) , => U(1)[1]} fails  ['']
+   so7_7          U(1)[1] {- Sp(1) - Sp(2)[8] , <= U(1) - Sp(1)[2] <= Sp(1) - U(1) , => U(1)[1]} fails  ['']
+   so7_7          U(1)[1] {- Sp(1) - Sp(2)[8] , <= U(1) {- U(1) <= U(1) , - U(1)[1]} , => U(1)[1]} fails  ['']
+   so7_7          U(1) {- SO(4)[4] , - U(1)[1] , - U(1)[1] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)} fails  ['odd powers of t']
+   so7_7          U(1) {- SO(4)[4] , - U(1)[1] , <= U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)} fails  ['odd powers of t']
+   so7_7          U(1) {- SO(4)[4] , - U(1)[1] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1) , <= U(1)} fails  ['odd powers of t']
+   so7_7          U(1) {- SO(4)[4] , - U(1)[1] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1) , <= U(1)} fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] , - U(1)[1] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1) , <= SO(4)[2]} fails  ['odd powers of t']
+   so7_7          U(2) => Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]             fails  ['odd powers of t']
+   so7_7          U(2) => Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]             fails  ['odd powers of t']
+   so7_7          U(1) {- Sp(1) {- Sp(1) => Sp(1)[4] , - Sp(1)[4]} , - Sp(2)[8] , <= U(2)+adj}   fails  ['odd powers of t']
+   so7_7          Sp(1)[2] {- SO(4)[2] - Sp(1) - Sp(1)[2] - Sp(1) => Sp(1)[4] , <= Sp(1)[2] , = Sp(1)[2]} fails  ['odd powers of t']
+   so7_7          U(1)[1] <= U(1) - Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]   fails  ['odd powers of t']
+   so7_7          U(1)[1] <= U(1) - Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]   fails  ['odd powers of t']
+   so7_7          U(1)[1] <= U(1) - Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]   fails  ['odd powers of t']
+   so7_7          U(1)[1] <= U(1) - Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2]   fails  ['odd powers of t']
+   so7_7          U(1) {- SO(4)[4] , <= U(1) , <= U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)}  fails  ['odd powers of t']
+   so7_7          U(1) {- SO(4)[4] , <= U(1) , <= U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)}  fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] , <= SO(4)[2] , <= U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)} fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1) , <= SO(4)[2] , <= U(1)} fails  ['odd powers of t']
+   so7_7          U(1) {- U(1)[1] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1) , <= SO(4)[2] , <= U(1)} fails  ['odd powers of t']
+   so7_7          Sp(2)[6] => Sp(1) - Sp(1)[2] - Sp(1) => U(1) <= U(2)+adj - Sp(1)[4]            fails at t^8 [1, 21, 230, 1750, 10633, 54474]
+   so7_7          Sp(1)[4] - Sp(1) <= Sp(2)[2] => Sp(1) => Sp(2)[6] - Sp(1) - U(1)               fails at t^8 [1, 21, 230, 1750, 10532, 53326]
+   so7_7          Sp(2)[6] => Sp(1) - Sp(1)[2] - Sp(1)[2] - U(1)[2] => Sp(1) <= Sp(2)[6]         fails at t^8 [1, 21, 230, 1750, 10623, 54535]
+   so7_7          U(1) {- Sp(1) {- Sp(1) => Sp(1)[4] , - Sp(1)[4]} , <= Sp(2)[6] , <= U(2)+adj}  fails  ['odd powers of t']
+   so7_7          Sp(1) {- SO(4)[4] => Sp(1)[2] , - Sp(1)[2] <= Sp(1) - U(1) , <= Sp(1) - Sp(1)[4]} fails  ['odd powers of t']
+   so7_7          Sp(1)[4] {<= Sp(1) <= Sp(1) - Sp(1)[2] - Sp(1) - SO(4)[4] , <= Sp(1)[2] , = Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10605, 54177]
+   so7_7          Sp(1)[4] {- U(1)[2] , <= Sp(1) <= Sp(1) - Sp(1)[2] - Sp(1) - SO(4)[4] , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10605, 54177]
+   so7_7          U(1) => U(1) - U(1)[1] - Sp(1)[2] - Sp(1) <= Sp(2)[6] => Sp(1) - Sp(1)[4]      fails  ['odd powers of t']
+   so7_7          Sp(1) {- Sp(2)[6] - Sp(1) - U(1) , - U(1) , => Sp(1)[2] => Sp(1) => Sp(1)[4]}  fails  ['']
+   so7_7          U(1)[1] {- Sp(1)[2] <= Sp(1) - Sp(1) - Sp(2)[8] , - Sp(1)[4] , <= Sp(1)[2] , <= U(1)} fails at t^8 [1, 21, 230, 1750, 10512, 52870]
+   so7_7          Sp(1)[2] {<= SO(4) - Sp(1) - Sp(1)[2] - Sp(1) => Sp(1)[4] , <= Sp(1)[2] , = Sp(1)[2]} fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] <= Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] <= Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] <= Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] <= Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] <= Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] <= Sp(1) - SO(4)[6] - Sp(1) - Sp(1)[2] - Sp(1)[2] <= Sp(1)[2] fails  ['odd powers of t']
+   so7_7          U(1) {<= SO(4)[2] , <= U(1) , <= U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)} fails  ['odd powers of t']
+   so7_7          U(1) {<= SO(4)[2] , <= U(1) , <= U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - U(1)} fails  ['odd powers of t']
+   so7_7          Sp(1) {- Sp(1) - Sp(2)[4] => Sp(1) - Sp(1)[4] , - U(2)[4] , = Sp(1)[2]}        fails at t^8 [1, 21, 230, 1750, 10677, 55158]
+   so7_7          Sp(1)[2] {- SO(4)[2] - Sp(1) - Sp(1)[2] - Sp(1) => Sp(1)[4] , - Sp(1)[4] , = Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10662, 55013]
+   so7_7          Sp(2)[10] - Sp(1) - Sp(1)[2] - Sp(1)[2] - U(1) <= U(2)+adj => U(1)             fails  ['odd powers of t']
+   so7_7          Sp(1)[4] {- Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1) - SO(4)[4] , <= Sp(1)[2] , = Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10600, 54097]
+   so7_7          Sp(1)[4] {- Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1) - SO(4)[4] , - U(1)[2] , <= Sp(1)[2]} fails at t^8 [1, 21, 230, 1750, 10600, 54097]
+   so7_7          Sp(1)[2] {- Sp(1)[4] , <= SO(4) - Sp(1) - Sp(1)[2] - Sp(1) => Sp(1)[4] , = Sp(1)[2]} fails  ['odd powers of t']
+   so7_7          Sp(2)[6] => Sp(1) - Sp(1)[2] - Sp(1) => U(1) <= Sp(1) - Sp(2)[8]               fails at t^8 [1, 21, 230, 1750, 10538, 52927]
+   so7_7          U(1) <= Sp(1) => Sp(1) - Sp(2)[10] - Sp(1) - Sp(1) <= Sp(2)[6]                 fails  ['odd powers of t']
+   so7_7          U(1) <= Sp(1) => Sp(1) - Sp(2)[10] - Sp(1) - Sp(1) <= Sp(2)[6]                 fails at t^8 [1, 21, 230, 1750, 10318, 50222]
+   so7_7          Sp(1)[2] {- Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1) - SO(4)[4] , <= Sp(1)[2] , => U(1)[2]} fails at t^8 [1, 21, 230, 1750, 10600, 54141]
+   so7_7          Sp(1)[2] {- Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1) - SO(4)[4] , <= Sp(1)[2] , => Sp(1)[6]} fails  ['odd powers of t']
+   so7_7          Sp(1)[4] {- Sp(1)[2] <= Sp(1) - Sp(1)[2] - Sp(1) - SO(4)[4] , <= Sp(1)[2] , <= U(1)} fails at t^8 [1, 21, 230, 1750, 10608, 54269]
+   so7_7          Sp(1) {- Sp(1)[2] - U(1) , <= Sp(1)[2] => Sp(1) - Sp(2)[6] - Sp(1)[2] , => U(1)} fails  ['odd powers of t']
+   so7_7          U(1) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] => Sp(1)[2] <= Sp(1)[2] <= Sp(2)[6] fails at t^8 [1, 21, 230, 1750, 10553, 53711]
+   so7_7          Sp(1)[2] {- Sp(1) - SO(4)[6] , - Sp(1)[2] => Sp(1)[2] <= Sp(1) <= Sp(1)[2] , - Sp(1)[4]} fails  ['odd powers of t']
+   so7_7          Sp(1)[2] {- Sp(1) - SO(4)[6] , - Sp(1)[2] => Sp(1)[2] <= Sp(1) <= Sp(1)[2] , - Sp(1)[4]} fails  ['odd powers of t']
+   so7_7          Sp(1)[2] {- Sp(1) - SO(4)[6] , - Sp(1)[2] => Sp(1)[2] <= Sp(1) <= Sp(1)[2] , - Sp(1)[4]} fails  ['odd powers of t']
+   so7_7          Sp(1) {- Sp(1) => Sp(1)[4] , - Sp(1)[4] - Sp(1) <= Sp(2)[4] => U(1) , - U(1)}  fails  ['odd powers of t']
+   so7_7          U(1) <= Sp(1) - Sp(1)[2] <= Sp(1)[2] - U(1) => Sp(1)[2] - Sp(1) - Sp(2)[8]     fails  ['odd powers of t']
+   so7_7          U(1) - Sp(1)[2] - Sp(1) - Sp(2)[10] - Sp(1) - Sp(1) <= Sp(2)[6]                fails at t^8 [1, 21, 230, 1750, 10318, 50222]
+   so7_7          U(1) => Sp(1)[2] - Sp(1) - Sp(2)[10] - Sp(1) - Sp(1) <= Sp(2)[6]               fails at t^8 [1, 21, 230, 1750, 10318, 50222]
+   so7_7          Sp(1) {- Sp(1) => U(1) <= Sp(2)[4] - Sp(1)[2] , - Sp(1)[2] <= Sp(1)[4] , - Sp(1)[4]} fails at t^8 [1, 21, 230, 1750, 10534, 53396]
+   so7_7          Sp(1)[2] => Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[4] => Sp(1)[4] - Sp(1) <= Sp(2)[6] fails at t^8 [1, 21, 230, 1750, 10537, 53068]
+   so7_7          Sp(1)[2] => Sp(1)[2] - Sp(1)[2] - Sp(1) => Sp(1)[6] - Sp(1)[4] - Sp(1) <= Sp(2)[6] fails at t^8 [1, 21, 230, 1750, 10529, 52866]
+   so7_7          Sp(1)[2] => Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[6] <= Sp(1)[2] - Sp(1) <= Sp(2)[6] fails at t^8 [1, 21, 230, 1750, 10529, 52865]
+   so7_7          Sp(1) {- Sp(1) - Sp(2)[8] - Sp(1) - Sp(1)[2] <= U(1)[2] , - Sp(1)[4] , - U(1)} fails  ['odd powers of t']
+   so7_7          Sp(1)[2] => Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[6] - Sp(1)[4] - Sp(1) <= Sp(2)[6] fails at t^8 [1, 21, 230, 1750, 10529, 52860]
+451 groups, 99 equal to the orbit

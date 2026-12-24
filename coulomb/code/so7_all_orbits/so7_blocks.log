@@ -1,0 +1,7 @@
+7         special     ranks of X_2..X_6 [1, 1, 2, 2, 3]  types S x S x S   quiver SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[6]                   agrees
+511       special     ranks of X_2..X_6 [1, 1, 2, 2, 2]  types S x S x o   quiver SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5)[4]                agrees
+511       special     ranks of X_2..X_6 [1, 1, 2, 2, 2]  types S x S x o   quiver SO(2) - Sp(1) - SO(4) - Sp(2)[2] - SO(4)[2]                agrees
+331       special     ranks of X_2..X_6 [1, 1, 2, 2, 1]  types S x S o x   quiver SO(2) - Sp(1) - SO(4) - Sp(2)[3] - SO(3)                   agrees
+322       special     ranks of X_2..X_6 [1, 1, 2, 1, 1]  types S x S x S   quiver SO(2) - Sp(1) - SO(4)[2] - Sp(1) - SO(2)                   agrees
+31111     special     ranks of X_2..X_6 [1, 1, 1, 1, 1]  types S x x x o   quiver SO(2) - Sp(1)[1] - SO(3) - Sp(1) - SO(3)[2]                agrees
+31111     special     ranks of X_2..X_6 [1, 1, 1, 1, 1]  types S x x x o   quiver SO(2) - Sp(1)[1] - SO(3) - Sp(1)[1] - SO(2)                agrees

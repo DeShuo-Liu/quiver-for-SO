@@ -1,0 +1,8 @@
+so7 (1^6)        SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[6]                                    H(0.3)=7.187368728  rel.dev. SO,O at t=.2: -2e-16 -2e-16  at t=.3: 3e-15 2e-15 OK
+so7 (2,1^4)      SO(2) - Sp(1) - SO(4) - Sp(2)[1] - SO(5)[4]                                 H(0.3)=2.86487706  rel.dev. SO,O at t=.2: 0e+00 -1e-16  at t=.3: 2e-15 2e-15 OK
+so7 (2^2,1^2)    SO(2) - Sp(1) - SO(4) - Sp(2)[2] - SO(4)[2]                                 H(0.3)=1.65355469  rel.dev. SO,O at t=.2: 2e-16 -2e-16  at t=.3: 1e-15 9e-16 OK
+so7 (2^3)        SO(2) - Sp(1) - SO(4) - Sp(2)[3] - SO(3)                                    H(0.3)=1.381998736  rel.dev. SO,O at t=.2: -4e-16 -4e-16  at t=.3: 9e-16 7e-16 OK
+so7 (4,1^2)      SO(2) - Sp(1)[1] - SO(3) - Sp(1) - SO(3)[2]                                 H(0.3)=1.333487141  rel.dev. SO,O at t=.2: -6e-16 -4e-16  at t=.3: 2e-16 2e-16 OK
+so7 (3^2)        SO(2) - Sp(1) - SO(4)[2] - Sp(1) - SO(2)                                    H(0.3)=1.329833428  rel.dev. SO,O at t=.2: 0e+00 -2e-16  at t=.3: 9e-16 7e-16 OK
+so7 (4,2)        SO(2) - Sp(1)[1] - SO(3) - Sp(1)[1] - SO(2)                                 H(0.3)=1.017139932  rel.dev. SO,O at t=.2: -2e-16 -2e-16  at t=.3: 4e-16 4e-16 OK
+so7 (6)          SO(1) - . - SO(1) - . - SO(1)                                               H(0.3)=1  rel.dev. SO,O at t=.2: 0e+00 0e+00  at t=.3: 0e+00 0e+00 OK
