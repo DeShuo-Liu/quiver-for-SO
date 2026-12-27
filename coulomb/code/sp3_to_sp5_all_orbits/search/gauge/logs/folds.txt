@@ -542,6 +542,12 @@ F23_422410 case sl23_42_24_10_-3.6 trees 624263200 with a loop in a branch 0 on 
 F23_422410 finished trees 624263200 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 7261036 good 7261036 t2 7261036 t4 26165 candidates 14312, 323.3s
 F23_422810 case sl23_42_28_10_-7.0 trees 1969653092 with a loop in a branch 0 on the cycle 0
 F23_422810 finished trees 1969653092 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 11661070 good 11661070 t2 11661070 t4 30074 candidates 15357, 1032.3s
+F24_432911 case sl24_43_29_11_-6.0 trees 238237810598 with a loop in a branch 0 on the cycle 0
+F24_432911 finished trees 238237810598 with a loop in a branch 0 two loops 0 on the cycle 0 t2 1405000412 t4 4313758 candidates 1892806
+F24_443610 case sl24_44_36_10_-8.0 trees 72611921246 with a loop in a branch 0 on the cycle 0
+F24_443610 finished trees 72611921246 with a loop in a branch 0 two loops 0 on the cycle 0 t2 118676162 t4 262749 candidates 127402
+F25_454500 case sl25_45_45_00_-10.0 trees 377160398742 with a loop in a branch 0 on the cycle 0
+F25_454500 finished trees 377160398742 with a loop in a branch 0 two loops 0 on the cycle 0 t2 961261106 t4 1897322 candidates 686657
 F20 case sp20_25_25_00_11.0 trees 10512949098 with a loop in a branch 0 on the cycle 0
 F20 finished trees 10512949098 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 1023450 good 1023450 t2 1023450 t4 451 candidates 251, 1515.0s
 F21 case sp21_25_25_00_11.0 trees 13111989588 with a loop in a branch 0 on the cycle 0

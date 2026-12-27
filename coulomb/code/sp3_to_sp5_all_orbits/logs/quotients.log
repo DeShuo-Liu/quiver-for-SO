@@ -1,0 +1,58 @@
+sp3_2.2.1.1~0          c1[2] c1[2] d1 c1[2] c1[2]                    0-1 1<2 0-3 3<4   double cover: True, 173 symmetries
+     no quotient gives the closure
+sp3_2.2.1.1~0          d2 c1 d1 c1[2]                                0>1 1-2 0-3   double cover: True, 64 symmetries
+     closure through t^8: reflection of 0, signs of 3
+sp3_2.2.1.1~0          u1 u1 u1[1] u1 u1[1]                          0-1 1-2 0-3 3-4   double cover: True, 40 symmetries
+     closure through t^8: exchange of 1,3 and 2,4
+sp3_2.2.1.1~0          u2 u1 u1 c1[2]                                0-1 0-2 0-3   double cover: True, 24 symmetries
+     closure through t^8: signs of 2 and 3
+sp3_2.2.1.1~0          u2[1] c1 d1 u1                                0-1 1-2 0-3   double cover: True, 32 symmetries
+     no quotient gives the closure
+sp3_2.2.1.1~0          u2[1] u2 u1                                   0<1 0-2   double cover: True, 32 symmetries
+     closure through t^8: phase of the second copy
+sp3_4.2~0              d2 c1 c1 d1 c1 c1 d1                          0-1 1=2 2-3 2=4 4-0 0-5 5-6   double cover: True, 566 symmetries
+     closure through t^8: exchange of 1,4
+sp4_2.2.1.1.1.1~0      c1[2] c1[2] c1[2] d1 c1[2] c1[2] c1[2]        0-1 1-2 2<3 0-4 4-5 5<6   double cover: True, 710 symmetries
+     no quotient gives the closure
+sp4_2.2.1.1.1.1~0      d1 c1 d1 d1 c1 d1 d1                          0-1 1-2 1-3 0-4 4-5 4-6   double cover: True, 43954 symmetries
+     closure through t^8: reflection of 0 and 3 and 6
+     closure through t^8: exchange of 1,4 and 2,5 and 3,6
+sp4_2.2.1.1.1.1~0      d2 c1 d1 c1 d1 c1[2]                          0-1 1-2 0-3 3-4 0-5   double cover: True, 576 symmetries
+     closure through t^8: signs of 4 and 5
+     closure through t^8: reflection of 4, signs of 5
+     closure through t^8: exchange of 1,3 and 2,4, reflection of 0, signs of 5
+sp4_2.2.1.1.1.1~0      u2 u2 c1[2] u1 u1                             0-1 1-2 0-3 0-4   double cover: True, 48 symmetries
+     closure through t^8: signs of 2 and 4
+sp4_2.2.1.1.1.1~0      u2 u2[1] u1 c1 d1                             0-1 1-2 0-3 3-4   double cover: True, 64 symmetries
+     no quotient gives the closure
+sp4_2.2.1.1.1.1~0      u2 u2[1] u1 u2                                0-1 1-2 0<3   double cover: True, 64 symmetries
+     closure through t^8: phase of the second copy
+sp4_2.2.2.2~0          d2 d2 c1 d1 c1 d1 c1 c1                       0-2 2-3 1-4 4-5 0-6 6-1 0-7 7-1   double cover: True, 2184 symmetries
+     closure through t^8: exchange of 6,7
+sp4_2.2.2.2~0          d3 c2[2] c1[2] c2[2] c1[2] c1                 0-1 1-2 0-3 3-4 0-5   double cover: True, 80 symmetries
+     no quotient gives the closure
+sp4_4.2.1.1~0          d2 d2 c1 d1 c1 d1 c1 c1 c1 c1                 0-2 2-3 1-4 4-5 0-6 6=7 7-1 0-8 8=9 9-1   double cover: True, 2184 symmetries
+     closure through t^8: exchange of 6,8 and 7,9
+sp4_4.2.1.1~0          d3 c2 d2[2] c2 d2[2] c1                       0-1 1-2 0-3 3-4 0-5   double cover: True, 80 symmetries
+     no quotient gives the closure
+sp5_2.2.1.1.1.1.1.1~0  c1 d1 c1 d1 d1 d2 c1 d1                       0-1 1-2 2-3 2-4 0-5 5>6 6-7   double cover: True, 19296 symmetries
+     closure through t^8: reflection of 1 and 4 and 5
+sp5_2.2.1.1.1.1.1.1~0  c1[2] c1[2] c1[2] c1[2] d1 c1[2] c1[2] c1[2] c1[2] 0-1 1-2 2-3 3<4 0-5 5-6 6-7 7<8   double cover: True, 2885 symmetries
+     no quotient gives the closure
+sp5_2.2.1.1.1.1.1.1~0  u2 u2 c1 d1 u2[1] u1                          0-1 1-2 2-3 0-4 4-5   double cover: True, 128 symmetries
+     no quotient gives the closure
+sp5_2.2.1.1.1.1.1.1~0  u2 u2 u1 u1 u2 c1[2]                          0-1 1-2 1-3 0-4 4-5   double cover: True, 96 symmetries
+     closure through t^8: signs of 3 and 5
+sp5_2.2.1.1.1.1.1.1~0  u2 u2 u2 u2[1] u1                             0-1 1<2 0-3 3-4   double cover: True, 128 symmetries
+     closure through t^8: phase of the second copy
+sp5_2.2.1.1.1.1.1.1~0  u3 u2 u1 u2[1] c1                             0-1 1-2 0-3 0-4   double cover: True, 16 symmetries
+     no quotient gives the closure
+sp5_2.2.2.2.1.1~0      d2 d3 c1 c2 c1 d1 d2 c2                       1-2 0-3 3-1 0-4 4-5 4-6 6-7 7-1   double cover: True, 658 symmetries
+     no quotient gives the closure
+sp5_2.2.2.2.1.1~0      u4 u3 u2[1] u4 u1                             0-1 1-2 0<3 0-4   double cover: True, 128 symmetries
+     closure through t^8: signs of 4, phase of the second copy
+sp5_2.2.2.2.1.1~0      u4[1] u3 u2 u1 u4                             0-1 1-2 2-3 0<4   double cover: True, 128 symmetries
+     closure through t^8: phase of the second copy
+sp5_4.2.1.1.1.1~0      d2 c2 c2 d3 c1 c1 c1 d1 c1 d2                 0-2 2-3 3-4 3-1 0-5 5=6 6-7 6=8 8-9 9-1   double cover: True, 658 symmetries
+     no quotient gives the closure
+11 quivers without such a quotient: sp3_2.2.1.1~0 sp4_2.2.1.1.1.1~0 sp4_2.2.2.2~0 sp4_4.2.1.1~0 sp5_2.2.1.1.1.1.1.1~0 sp5_2.2.2.2.1.1~0 sp5_4.2.1.1.1.1~0

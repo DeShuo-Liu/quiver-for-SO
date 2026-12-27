@@ -241,7 +241,7 @@ python3 so8_all_orbits/so8_all.py       # the quivers of so(8), to all orders (u
 python3 so8_all_orbits/so8_fine.py 5    # the quiver of so(8) with a triple edge (seconds)
 python3 so7_all_orbits/so7_all.py       # the quivers of so(7), to all orders (seconds)
 bash so5_to_so11_all_orbits/run_checks.sh  # so(5) to so(11): series, charges, and the list against the search (three minutes)
-bash sp3_to_sp5_all_orbits/run_checks.sh   # the same for sp(3), sp(4) and sp(5) (about a minute)
+bash sp3_to_sp5_all_orbits/run_checks.sh   # the same for sp(3), sp(4) and sp(5) (about three minutes)
 bash ../../higgs/code/hasse/run_all.sh  # every check of the Higgs branch diagrams of so(9) and so(8) (under a minute)
 bash ../../higgs/code/hasse_so7/run_all.sh  # the same for so(7) (seconds)
 ```

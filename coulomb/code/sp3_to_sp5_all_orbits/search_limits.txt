@@ -167,7 +167,7 @@ flavour algebra of the larger quiver, all its foldings of this kind were tested,
   C  data of the orbits (lambda,1^2m) of sp(n+m) and of their covers, for both kinds of rho and all m for which the long part has positive rank
 The other simple algebras with an involution that fixes sp(n) are f4 (n=3) and e6 (n=4).  There the long part would have negative rank for every orbit (check_foldings.py).
 The table gives the numbers of cases and of foldings tested.  A folding counts once for every choice of the long parts that get half-odd fluxes in the second copy.  All foldings that are trees;
-"loop": also those with one closed loop.  "open": number of cases that are not finished.  For the cases of kind A with D >= 20 the quivers of U(r) nodes only were tested up to r = 10, and none has these data.
+"loop": also those with one closed loop.  For the cases of kind A with D >= 20 the quivers of U(r) nodes only were tested up to r = 10, and none has these data.
 
 orbit                  A   foldings                 B   foldings                 C   foldings               result
 (6)                    1        130                --                            1         42               no match
@@ -190,8 +190,8 @@ orbit                  A   foldings                 B   foldings                
 (2,2,2,1,1)            2        254                22      10638                 2          4               no. 1, 2, 3
 (2,2,1,1,1,1)          2         62 loop           12        339 loop            3         20               no. 1, 2
 (2,1,1,1,1,1,1)        1          8                 1          8                 3         12               no. 1
-(10)                   1          0 open 1         --                            2  126659642               no match
-(8,2)                  2          0 open 2          3 11271612578                 2   58520880               no match
+(10)                   1 377160398742                --                            2  126659642               no match
+(8,2)                  2 310849731844                 3 11271612578                 2   58520880               no match
 (8,1,1)                1 1969653092                 7 19706811832                 3       7790               no match
 (6,4)                  2 9025574206                 7 19706811832                 2  310777704               no match
 (6,2,2)                3 2245928070                11 30036548970                 6    9885490               no match
@@ -231,16 +231,18 @@ SO and Sp nodes, with bounds a/b/c/d: over-balance per node / in total / number 
   trees                                                     D = 13-25: 4/12/6/5
 
 
-5. Other runs, all without a new match
---------------------------------------
+5. Other runs, without a new quiver for the list
+-----------------------------------------------
   one node SU(N), N = 3,...,8 (no double edges)             all data of table 1 with a factor u(1), trees and one closed loop.  Without such a factor a node SU(N) is possible only in a tree of
                                                             U nodes without boxes, which was not tested
   fluxes finer than half-odd                                all quivers of ranks D = 3,...,8 within the bounds of table 2 for small over-balance
   three different lengths                                   D <= 9
-  Z2 quotients by the exchange of two equal paths           (4,2,1,1): the quotient of the list; (4,2,1,1,1,1): none
+  Z2 quotients (quotients.py)                               all quivers found for a double cover (cover_matches.txt), divided by an exchange of equal parts, by reflections of SO(2r) nodes (O(2r), also
+                                                            one reflection for several nodes) or by signs.  (4,2,1,1): the quotient of the list.  (4,2,1,1,1,1): none.  (4,2), (2,2,1,1), (2,2,2,2),
+                                                            (2,2,1,1,1,1) and (2,2,1,1,1,1,1,1), which have a quiver in the list, also have such quotients
 
 
 Not covered
 -----------
   quivers with double edges beyond table 2 that are not foldings of table 3, and quivers with triple edges beyond table 2; two or more loops beyond section 4; SU(r) nodes with r >= 3 in quivers with
-  double edges; two different edges between the same two nodes; quadruple edges beyond table 2; fluxes finer than half-odd for D > 8; quotients of other quivers.
+  double edges; two different edges between the same two nodes; quadruple edges beyond table 2; fluxes finer than half-odd for D > 8; quotients of other quivers or by larger groups.

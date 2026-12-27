@@ -5,12 +5,18 @@
 // usage: foldings D cases targets out [options, see fold.sh]
 //   D: rank of the foldings;  cases: output of parents.py, one line for each larger quiver: its rank, the dimension h of its Higgs branch, the flavour algebra and the largest number of nodes U(r) or SO(2).
 //   All cases with this D are done in one run.
+//   gr=1: groups of foldings are tested together, trees only.  It gives the same candidates and is much faster for the largest cases, but it does not count the foldings:
+//   list=1 prints the exact number of foldings of every part of the search (one line for each root type and data of its branches), from generating functions and without a test;
+//   only=0-99,120: only these parts;  ns=48 sl=0-9,12: only these slices, 48 ranges of the largest branches;  pr=4: one process for every slice, four at a time, that share the tables,
+//   with log and output of slice j in out_sj.log and out_sj.  The largest cases were run in such slices, see fold_parts.sh
 // lattice: integer fluxes, or integer fluxes and one more copy that is half-odd on one or more of the long parts, every choice
 // method: as in exact12.cpp, but the classes of attachments are tables of bits, one bit for every pair (w,h) of matter and budget, so that a branch is added to all of them with a few shifts.  Node types have a colour c: 0 short, 1 long with integer fluxes, 2 long with half-odd fluxes in the second copy.  A part of a quiver is dropped as soon as no case allows its data.
 // Fluxes are stored doubled, exponents are 2 Delta.  A quiver is kept if its monopole formula agrees with a target through t^4.
 #include <bits/stdc++.h>
 #include <malloc.h>
 #include <omp.h>
+#include <sys/wait.h>
+#include <unistd.h>
 using namespace std;typedef int16_t i16;typedef int32_t i32;typedef int64_t i64;
 static char bs(char T){return strchr("uaABCDsv",T)?'u':strchr("ceEFGH",T)?'c':'d';}
 static int lp(char T){for(const char*s:{"uaABCD","ceEFGH","dhIJKM"}){const char*q=strchr(s,T);if(q)return q-s;}return 0;}
@@ -262,7 +268,7 @@ static const vector<int>& grpO(int t,int i){if(OX[t][i]>=0)return OIS[OX[t][i]].
 static i64 NEV=0;
 static double memGB(){long a=0,b=0;FILE*f=fopen("/proc/self/statm","r");if(f){if(fscanf(f,"%ld %ld",&a,&b)!=2)b=0;fclose(f);}return b*4096/1e9;}
 // throws all groups away; they are worked out again on demand.  Only between two calls of streamG
-static void forget(){OGS.clear();AGS.clear();GPS.clear();OSRC.clear();GN.clear();ASRC.clear();PK.clear();AM.assign(net,{});OIS.clear();SM=Memo();GNUM=0;
+static void forget2();static void forget(){forget2();OGS.clear();AGS.clear();GPS.clear();OSRC.clear();GN.clear();ASRC.clear();PK.clear();AM.assign(net,{});OIS.clear();SM=Memo();GNUM=0;
   for(int t=0;t<net;t++){fill(OX[t].begin(),OX[t].end(),-1);const int a=PW[t].len,b=PN[t].len;PW[t]=Intern();PN[t]=Intern();PW[t].len=a;PN[t].len=b;CT&C=CL[t];C.id.clear();C.b.clear();C.suc.clear();C.done.clear();}malloc_trim(0);}
 static double LIMG=0;static int ONLY=-1,NFG=0;
 // sums over the flux of the root for the groups of the last pick
@@ -304,9 +310,102 @@ static void flush(){vector<Quiver> Q;Q.swap(BQ);i64 a=0,b=0,c=0,d=0;
     #pragma omp critical(o)
     for(auto&s:loc)OUT.push_back(s);}
   ST.ev+=a;ST.good+=b;ST.p2+=c;ST.p4+=d;}
+// ---- gr=1: branches of the root with the same exponents and coefficients at the fluxes that can change the t^2 coefficient of the whole quiver form a coarse group.  Branches that cannot occur in a quiver with the right t^2 coefficient are left out ----
+struct CG{i64 n;int w;signed char po;int off,k;};static Chunk<CG> CGS;static Chunk<int> CGM;struct CI{vector<int> L;vector<i32> mn,mn1;vector<i16> c2,B,C;vector<char> po;};static deque<CI> CIS;static vector<vector<int>> CX;static i32 MINB=0;static size_t NCG=0;
+static const CI& grpC(int t,int i){if(CX[t].empty())CX[t].assign(OPT[t].size(),-1);if(CX[t][i]>=0)return CIS[CX[t][i]];const vector<int>&L=grpO(t,i);CX[t][i]=CIS.size();CIS.push_back({});CI&ci=CIS.back();const int n0=pt(t,0).n,n1=pt(t,1).n,nn=n0+n1;
+  static vector<vector<i32>> CAPB;if(CAPB.empty())CAPB.resize(net);auto&cap=CAPB[t];if(cap.empty()){cap.assign(nn,0);for(int x=0;x<nn;x++)cap[x]=max(1,4-node0(t,x>=n0,x>=n0?x-n0:x,0).B+1);}
+  unordered_map<string,int> ix;string key;struct Tm{CG g;vector<int> m;};vector<Tm> Q;ci.mn.assign(n0,INF);
+  for(int og:L){const OG&G=OGS[og];if(!G.h)continue;const P8*w=PW[t].at(G.w);if(w[0].B!=0||w[0].c0!=1||w[0].c1!=0||w[0].c2>AMAX)continue;key.assign((const char*)&w[0].c2,2);key.push_back((char)G.po);
+    for(int x=1;x<nn;x++){MINB=min(MINB,(i32)w[x].B);const i16 b=w[x].B>=cap[x]?(i16)cap[x]:w[x].B,c=w[x].B>=cap[x]?(i16)0:w[x].c0;key.append((const char*)&b,2);key.append((const char*)&c,2);}
+    for(int x=0;x<n0;x++)ci.mn[x]=min(ci.mn[x],(i32)w[x].B);auto q=ix.emplace(key,(int)Q.size());if(q.second){Tm z;z.g={0,G.w,G.po,0,0};Q.push_back(z);}Tm&z=Q[q.first->second];z.g.n+=G.n;z.m.push_back(og);}
+  stable_sort(Q.begin(),Q.end(),[&](const Tm&a,const Tm&b){return PW[t].at(a.g.w)[0].c2<PW[t].at(b.g.w)[0].c2;});for(auto&z:Q){z.g.off=CGM.size();z.g.k=z.m.size();for(int og:z.m)CGM.push_back(og);ci.L.push_back(CGS.size());CGS.push_back(z.g);}NCG+=Q.size();const size_t m=ci.L.size();ci.c2.resize(m);ci.po.resize(m);ci.B.resize(m*nn);ci.C.resize(m*nn);ci.mn1.assign(n1,INF);for(size_t c=0;c<m;c++){const CG&g=CGS[ci.L[c]];const P8*w=PW[t].at(g.w);ci.c2[c]=w[0].c2;ci.po[c]=g.po;for(int x=0;x<nn;x++){ci.B[x*m+c]=w[x].B;ci.C[x*m+c]=w[x].c0;if(x>=n0)ci.mn1[x-n0]=min(ci.mn1[x-n0],(i32)w[x].B);}}
+  return ci;}
+static void cmem(int cg,i64 k,int&og,i64&kk){const CG&g=CGS[cg];for(int j=0;;j++){og=CGM[g.off+j];const i64 n=OGS[og].n;if(k<n){kk=k;return;}k-=n;}}
+// ---- values of the branches through t^4 as functions of the flux of the root; exponents doubled ----
+struct P5{i16 B;unsigned short c[5];};struct W5{i32 B;i64 c[5];};static const i16 FAR5=30000;
+static inline void add5(W5&a,const W5&b){if(b.B>=FAR5)return;if(a.B>=FAR5){a=b;return;}const int d=b.B-a.B;if(d&1){a.B=-20001;return;}if(d>=0){for(int j=d/2;j<5;j++)a.c[j]+=b.c[j-d/2];}else{W5 r=b;for(int j=-d/2;j<5;j++)r.c[j]+=a.c[j+d/2];a=r;}}
+static inline W5 mul5(const W5&a,const W5&b){W5 r;if(a.B>=FAR5||b.B>=FAR5){r.B=FAR5;for(i64&x:r.c)x=0;return r;}r.B=a.B+b.B;for(int j=0;j<5;j++){i64 s=0;for(int i=0;i<=j;i++)s+=a.c[i]*b.c[j-i];r.c[j]=min<i64>(s,1000000);}return r;}
+static const Pts& pt4(int t,int c){return pts(1,ty[t].ev,ty[t].c?0:1,ty[t].c==2?c:0);}
+static W5 root5(int t,int c,int x,int f){const Pts&A=pt4(t,c);const Val&v=A.P[x];return{2*v.B+f*A.F[x],{v.c0,v.c1,v.c2,v.c3,v.c4}};}
+static void branch5(const QB&Q,int xb,P5*out){const Quiver&q=Q.q;const int n=q.n;static vector<vector<W5>> cur;if((int)cur.size()<n)cur.resize(n);static int par_[40],pe[40];for(int i=0;i<q.ne;i++){par_[q.e[i].b]=q.e[i].a;pe[q.e[i].b]=i;}
+  for(int c=0;c<2;c++){const Pts*P[28];char sh[28];for(int v=0;v<n;v++){sh[v]=c?q.lab[v]:0;P[v]=&pts(1,q.t[v],q.col[v],sh[v]);cur[v].resize(P[v]->n);for(int x=0;x<P[v]->n;x++){const Val&z=P[v]->P[x];if(v)cur[v][x]={2*z.B+q.f[v]*P[v]->F[x],{z.c0,z.c1,z.c2,z.c3,z.c4}};else cur[v][x]={(q.f[0]-xb)*P[0]->F[x],{1,0,0,0,0}};}}
+    for(int v=n-1;v>0;v--){const int p=par_[v],k=q.e[pe[v]].k,s=KD[k]==2?sh[v]:sh[p],nv=P[v]->n;const i16*M=edgeM(1,k,q.col[p],s,q.t[p],q.t[v]).data();for(int y=0;y<P[p]->n;y++){W5 r;r.B=FAR5;for(i64&z:r.c)z=0;for(int x=0;x<nv;x++){W5 z=cur[v][x];z.B+=2*M[(size_t)y*nv+x];add5(r,z);}cur[p][y]=mul5(cur[p][y],r);}}
+    for(int y=0;y<P[0]->n;y++,out++){const W5&z=cur[0][y];out->B=(i16)max(-30000,min(z.B,(i32)FAR5));for(int j=0;j<5;j++)out->c[j]=(unsigned short)min<i64>(z.c[j],65535);}}}
+struct Blk{int n=0,len=0;vector<P5> v;vector<char> half;vector<i16> mn;};static unordered_map<int,unique_ptr<Blk>> BL5;static size_t B5=0,B5MAX=1000000000;static i64 NW5=0;
+static const Blk& blk(int t,int cg){auto it=BL5.find(cg);if(it!=BL5.end())return *it->second;auto b=make_unique<Blk>();const CG&g=CGS[cg];const int len=pt4(t,0).n+pt4(t,1).n;b->n=(int)g.n;b->len=len;b->v.resize((size_t)g.n*len);b->half.resize(g.n);b->mn.assign(len,FAR5);size_t j=0;
+  for(int z=0;z<g.k;z++){const int og=CGM[g.off+z];for(i64 k=0;k<OGS[og].n;k++,j++){QB Q;const int r=Q.node(t,0);Q.opt(r,og,k);if(!Q.ok){puts("branch with too many nodes");exit(1);}P5*o=&b->v[j*len];branch5(Q,ty[t].xb,o);NW5++;char hf=0;for(int v=1;v<Q.q.n;v++)hf|=Q.q.lab[v];b->half[j]=hf;for(int x=0;x<len;x++)b->mn[x]=min(b->mn[x],o[x].B);}}
+  B5+=(size_t)g.n*(len*sizeof(P5)+1);return *(BL5[cg]=move(b));}
+// all quivers of a pick of coarse groups: t^3 and t^4 from the values of the branches; those that agree with a target are built and tested again by test()
+static i64 NX=0,NP4=0;
+static void push(const QB&Q);
+static void expand(int t,int f,const vector<pair<int,int>>&pk_,const vector<int>&last){if(B5>B5MAX){BL5.clear();B5=0;}const int p0=pt4(t,0).n,p1=pt4(t,1).n,len=p0+p1;static vector<pair<int,int>> sl;sl.clear();
+  for(auto&p:pk_)for(int j=0;j<p.second;j++)sl.push_back({p.first,j});const int nr=sl.size();static vector<const Blk*> bk,bl;bk.clear();bl.clear();for(int i=0;i<nr;i++)bk.push_back(&blk(t,sl[i].first));for(int g:last)bl.push_back(&blk(t,g));
+  // sl: the branches that are chosen first; then one more branch out of the groups in last, if there are any
+  const bool two=!last.empty();const int ns=nr;static vector<vector<i32>> mr;if((int)mr.size()<ns+1)mr.resize(ns+1);mr[ns].assign(len,0);if(two){for(i32&x:mr[ns])x=FAR5;for(auto*b:bl)for(int x=0;x<len;x++)mr[ns][x]=min(mr[ns][x],(i32)b->mn[x]);}for(int i=ns-1;i>=0;i--){mr[i].assign(len,0);for(int x=0;x<len;x++)mr[i][x]=mr[i+1][x]+bk[i]->mn[x];}
+  struct Pt{int x;W5 v;};static vector<vector<Pt>> A;if((int)A.size()<ns+1)A.resize(ns+1);A[0].clear();for(int x=0;x<len;x++){const W5 v=root5(t,x>=p0,x>=p0?x-p0:x,f+ty[t].xb);if(v.B+mr[0][x]<=8)A[0].push_back({x,v});}static vector<int> id;id.assign(ns+1,0);const bool rh=ty[t].c==2;
+  auto check=[&](const i64 (*T)[5],bool half)->bool{if(T[0][0]!=1||T[0][1])return false;if(half&&(T[1][0]||T[1][1]))return false;for(auto&q:TT)if(half?T[0][2]+T[1][2]==q.t2&&T[0][3]+T[1][3]==q.t3&&T[0][4]+T[1][4]==q.t4:T[0][2]==q.t2&&T[0][3]==q.t3&&T[0][4]==q.t4)return true;return false;};
+  auto found=[&](int lg,int k){NP4++;QB Q;const int r=Q.node(t,f);int og;i64 kk;for(int s=0;s<ns;s++){cmem(sl[s].first,id[s],og,kk);Q.opt(r,og,kk);}if(lg>=0){cmem(lg,k,og,kk);Q.opt(r,og,kk);}push(Q);};
+  function<void(int,bool)> rec=[&](int i,bool hf){
+    if(i==ns){if(!two){NX++;i64 T[2][5]={{0}};for(auto&a:A[i]){if(a.v.B>8)continue;if(a.v.B<0||(a.v.B&1)){if(a.x<p0)return;T[1][0]++;continue;}for(int e=a.v.B/2;e<5;e++)T[a.x>=p0][e]+=a.v.c[e-a.v.B/2];}if(check(T,rh||hf))found(-1,0);return;}
+      const auto&AA=A[i];for(size_t g=0;g<bl.size();g++){const Blk&b=*bl[g];NX+=b.n;const P5*w=b.v.data();for(int k=0;k<b.n;k++,w+=len){i64 T[2][5]={{0}};bool bad=false;for(auto&a:AA){const P5&u=w[a.x];const int B2=a.v.B+u.B;if(B2>8)continue;if(B2<0||(B2&1)){if(a.x>=p0){T[1][0]++;continue;}bad=true;break;}i64*o=T[a.x>=p0];const int h=B2/2;for(int e=h;e<5;e++){i64 s=0;for(int j=0;j<=e-h;j++)s+=a.v.c[j]*u.c[e-h-j];o[e]+=s;}}
+          if(!bad&&check(T,rh||hf||b.half[k]))found(last[g],k);}}
+      return;}
+    const Blk&b=*bk[i];const int top=sl[i].second?id[i-1]+1:b.n;for(int k=0;k<top;k++){id[i]=k;const P5*w=&b.v[(size_t)k*len];auto&N=A[i+1];N.clear();for(auto&a:A[i]){const P5&u=w[a.x];if(a.v.B+u.B+mr[i+1][a.x]>8)continue;W5 z;z.B=u.B;for(int j=0;j<5;j++)z.c[j]=u.c[j];N.push_back({a.x,mul5(a.v,z)});}rec(i+1,hf||b.half[k]);}};
+  rec(0,false);over();}
+// all quivers with root t and attachment k that have the right t^2 coefficient: the largest branch is chosen last, all its coarse groups are tested together
+static int SLN=1,SLJ=0,SLI=1,NPR=0;static vector<int> SLL;struct Part{i64 id;B a;i64 np=0,ne=0;double s=0;};
+static void streamG2(int t,vector<Part>&K){const int n0=pt(t,0).n,n1=pt(t,1).n,nn=n0+n1;vector<pair<int,int>> pick;vector<vector<V>> S(1,vector<V>(nn,V{0,1,0}));vector<V> A1(n1);const CI*F=nullptr;int FI=0,fpos=-1;static vector<i32> E4,F4;static vector<i32> bad,bad1;vector<int> good;
+  function<void(int,int,int,int,int)> rec=[&](int rc,int d,int mi,int mc,int po){if(late||over())return;const B r=CL[t].b[rc];
+    if(r.R==0){const u64 q=pk(r);for(auto&bx:BOXES[t])if(pk(bx.second)==q){const int f=bx.first+ty[t].xb,c2=S[d][0].c2+node0(t,0,0,f).c2,m=F->L.size(),c0=max(fpos,0),c1=c2>AMAX?0:upper_bound(F->c2.begin(),F->c2.end(),(i16)(AMAX-c2))-F->c2.begin();const int M=c1-c0;if(M<=0||!n1)continue;NEV+=M;
+        if((int)E4.size()<M){E4.resize(M);F4.resize(M);bad.resize(M);bad1.resize(M);}i32*e4=E4.data(),*f4=F4.data(),*b0=bad.data(),*b1=bad1.data();const i16*q2=&F->c2[c0];for(int c=0;c<M;c++){e4[c]=c2+q2[c];f4[c]=0;b0[c]=0;b1[c]=0;}
+        if(ty[t].c==2)for(int c=0;c<M;c++)b0[c]=(po+F->po[c0+c]+f)&1;
+        for(int x=1;x<n0;x++){const V z=mul2(node0(t,0,x,f),S[d][x]);const i32 zB=z.B,zc=z.c0;if(zB+F->mn[x]>4)continue;const i16*B_=&F->B[(size_t)x*m+c0],*C_=&F->C[(size_t)x*m+c0];for(int c=0;c<M;c++){const i32 b=zB+B_[c];b0[c]|=b<4;e4[c]+=b==4?zc*C_[c]:0;}}
+        i32 z0=99;for(int x=0;x<n1;x++){const V z=mul2(node0(t,1,x,f),S[d][n0+x]);const i32 zB=z.B,zc=z.c0;if(!x)z0=zB;if(zB+F->mn1[x]>4)continue;const i16*B_=&F->B[(size_t)(n0+x)*m+c0],*C_=&F->C[(size_t)(n0+x)*m+c0];for(int c=0;c<M;c++){const i32 b=zB+B_[c];b1[c]|=b<4;f4[c]+=b==4?zc*C_[c]:0;}}
+        good.clear();const i16*Bz=&F->B[(size_t)n0*m+c0];for(int c=0;c<M;c++){if(b0[c]||e4[c]>AMAX||e4[c]<0)continue;if(z0+Bz[c]==0){if(T2F[e4[c]])good.push_back(c0+c);}else if(!b1[c]&&f4[c]>=0&&e4[c]+f4[c]<=AMAX&&T2F[e4[c]+f4[c]])good.push_back(c0+c);}
+        if(good.empty())continue;i64 M0=1;for(auto&p:pick)M0*=MS(CGS[p.first].n,p.second);i64 M1=0;size_t j=0;
+        if(good[0]==fpos){j=1;i64 Mx=1;pick[0].second++;for(auto&p:pick)Mx*=MS(CGS[p.first].n,p.second);NP2+=Mx;static const vector<int> none;expand(t,bx.first,pick,none);pick[0].second--;if(late)return;}
+        for(size_t g=j;g<good.size();g++){good[g]=F->L[good[g]];M1+=CGS[good[g]].n;}good.erase(good.begin(),good.begin()+j);NP2+=M0*M1;if(!good.empty())expand(t,bx.first,pick,good);if(late)return;}
+      return;}
+    if((int)S.size()<=d+1)S.push_back(vector<V>(nn));const vector<pair<int,int>>&SU=succ(t,rc);
+    for(auto se=lower_bound(SU.begin(),SU.end(),mi,[](const pair<int,int>&a,int v){return a.first>v;});se!=SU.end();++se){const int i=se->first,yc=se->second;const CI&ci=grpC(t,i);const vector<int>&L=ci.L;if(late)return;const int top=i==mi?min(mc,(int)L.size()-1):(int)L.size()-1;
+      for(int c=0;c<=top;c++){const int cg=L[c];if(S[d][0].c2+ci.c2[c]>AMAX)break;const P8*w=PW[t].at(CGS[cg].w);for(int x=0;x<nn;x++)S[d+1][x]=mul2(S[d][x],up(w[x]));const bool same=d&&pick.back().first==cg;if(same)pick.back().second++;else pick.push_back({cg,1});if(!d)fpos=i==FI?c:-1;
+        rec(yc,d+1,i,c,po+CGS[cg].po);if(same)pick.back().second--;else pick.pop_back();if(!d)fpos=-1;if(late)return;}}};
+  // all parts K of the search with this root together: one largest branch after the other, for each of them all parts.  Slice SLJ of SLN: SLI contiguous ranges of the largest branches
+  struct Tr{int i,p;B r;};vector<Tr> W;for(int p=0;p<(int)K.size();p++)for(auto&x:succ(t,cls(t,K[p].a)))W.push_back({x.first,p,CL[t].b[x.second]});   // r: what is left for the other branches; forget() drops the numbers of the classes
+  stable_sort(W.begin(),W.end(),[](const Tr&a,const Tr&b){return a.i>b.i;});
+  for(size_t a=0,b;a<W.size();a=b){for(b=a;b<W.size()&&W[b].i==W[a].i;b++);if((i64)((__int128)a*SLN*SLI/W.size())%SLN!=SLJ)continue;if(LIMG&&memGB()>LIMG){forget();NFG++;}FI=W[a].i;F=&grpC(t,FI);if(F->L.empty())continue;
+    for(size_t c=a;c<b;c++){Part&p=K[W[c].p];const i64 n0_=NP2,e0=NEV;const double t0=omp_get_wtime();fpos=-1;rec(cls(t,W[c].r),0,FI,(int)F->L.size()-1,0);p.np+=NP2-n0_;p.ne+=NEV-e0;p.s+=omp_get_wtime()-t0;if(late)return;}}}
+static void forget2(){CGS.clear();CGM.clear();CIS.clear();for(auto&x:CX)x.clear();BL5.clear();B5=0;NCG=0;}
 static i64 NBIG=0;static void push(const QB&Q){NG++;if(!Q.ok){NBIG++;return;}bool pure=true;for(int i=0;i<Q.q.n;i++)if(ty[Q.t[i]].K!='u'||Q.q.f[i])pure=false;if(pure)return;if(SEEN.empty())SEEN.assign(1ull<<24,0);u64 hv=canon(Q.q);if(!hv)hv=1;u64&hs=SEEN[(hv*0x9E3779B97F4A7C15ull)>>40];if(hs==hv)return;hs=hv;NU++;BQ.push_back(Q.q);if(BQ.size()>=20000){flush();if(omp_get_wtime()-TP>30){TP=omp_get_wtime();printf("  %lld quivers built, %lld tested, %lld good, %lld agree through t^4, %.0fs\n",(long long)NG,(long long)NU,(long long)ST.good,(long long)ST.p4,TP-T0);fflush(stdout);}}}
+
+// exact number of trees of every class by generating functions (no enumeration)
+struct Num{vector<int> base;vector<double> v;};
+static inline double* slot(const Grp&G,Num&N,int w,int h){if(!G.has(w,h))return nullptr;const size_t j=(size_t)h*WW+(w>>6);return &N.v[N.base[j]+__builtin_popcountll(G.m[j]&((1ull<<(w&63))-1))];}
+static vector<vector<vector<Num>>> NM_;static vector<vector<double>> NB;
+static void countDP(int half){NM_.assign(net,{});NB.assign(net,{});for(int t=0;t<net;t++){NM_[t].resize(D);NB[t].assign(OPT[t].size(),0);for(int R=0;R<D;R++){NM_[t][R].resize(AT[t].g[R].size());for(size_t i=0;i<AT[t].g[R].size();i++){const Grp&G=AT[t].g[R][i];Num&N=NM_[t][R][i];N.base.resize(G.m.size());int c=0;for(size_t j=0;j<G.m.size();j++){N.base[j]=c;c+=__builtin_popcountll(G.m[j]);}N.v.assign(c,0);}}
+    for(auto&x:BOXES[t]){const Grp*G=AT[t].find(x.second);if(!G)continue;Num&N=NM_[t][0][G-&AT[t].g[0][0]];if(double*p=slot(*G,N,x.second.w,x.second.h))*p+=1;}}
+  vector<size_t> pos(net,0);
+  for(int rho=1;rho<=half;rho++){
+    #pragma omp parallel for schedule(dynamic,1)
+    for(int t=0;t<net;t++){ATab&T=AT[t];size_t first=pos[t],last=first;while(last<OPT[t].size()&&OPT[t][last].R==rho)last++;pos[t]=last;if(first==last)continue;
+      unordered_map<u64,int,HH> ix;for(size_t i=first;i<last;i++)ix[pk(OPT[t][i])]=i;
+      for(int s=0;s<net;s++){int Ra=rho-ty[s].r;if(Ra<0)continue;for(int m=1;m<=MM;m++){if(!eok(t,s,m))continue;const Fl f=fle(t,s,m);if(!f.ok)continue;const int g=giv(t,s,m),gb=giv(s,t,m);for(const B&a:AT[s].v[Ra]){int W=g+a.w,e=W-ty[s].need;if(e<0||!par(s,W)||a.h+e*ty[s].hd>H4)continue;
+            B b=a;b.h+=e*ty[s].hd;nodeB(b,s);af(b,f);b.w=gb;if(!okb(b,isab(t))||b.w>ty[t].need+(H4-b.h)/ty[t].hd)continue;auto it=ix.find(pk(b));if(it==ix.end())continue;const Grp*G=AT[s].find(a);if(!G)continue;if(double*p=slot(*G,NM_[s][Ra][G-&AT[s].g[Ra][0]],a.w,a.h))NB[t][it->second]+=*p;}}}
+      for(size_t i0=first,i1;i0<last;i0=i1){const u64 kk=ATab::key(OPT[t][i0]);for(i1=i0;i1<last&&ATab::key(OPT[t][i1])==kk;i1++);B o=OPT[t][i0];o.w=o.h=0;
+        bool any=false;for(size_t i=i0;i<i1;i++)any|=NB[t][i]>0;if(!any)continue;
+        // targets of k copies of these options, the same for all of them
+        struct Tg{int R,gi,k,to;};vector<Tg> TGS;for(int R=D-ty[t].r-rho;R>=0;R--)for(size_t gi=0;gi<T.g[R].size();gi++){if(T.g[R][gi].h1<0)continue;B y=T.g[R][gi].k;for(int k=1;R+k*rho+ty[t].r<=D;k++){y=y+o;if(y.bg==63||y.a1>A1||y.a1<0||y.ab>NAB||y.L>DL||y.R-y.L>SR)break;const Grp*G=T.find(y);if(!G||G->h1<0)continue;TGS.push_back({R,(int)gi,k,(int)(G-&T.g[y.R][0])});}}
+        for(size_t i=i0;i<i1;i++){const double nb=NB[t][i];if(nb<=0)continue;const int ow=OPT[t][i].w,oh=OPT[t][i].h;double cf[32];cf[0]=1;for(int k=1;k<32;k++)cf[k]=cf[k-1]*(nb+k-1)/k;
+          for(const Tg&g:TGS){const Grp&S=T.g[g.R][g.gi],&G=T.g[g.R+g.k*rho][g.to];const Num&NS=NM_[t][g.R][g.gi];Num&NT=NM_[t][g.R+g.k*rho][g.to];const int kh=g.k*oh,kw=g.k*ow;const double c=cf[g.k];
+            for(int h=max(S.h0,G.h0-kh),he=min(S.h1,G.h1-kh);h<=he;h++)for(int j=0;j<WW;j++){const size_t q=(size_t)h*WW+j;u64 z=S.m[q];if(!z)continue;const double*v=&NS.v[NS.base[q]];
+              const int b0=64*j+kw;for(;z;z&=z-1,v++){if(*v==0)continue;const int w=b0+__builtin_ctzll(z);if(w>=64*WW)break;const size_t j2=(size_t)(h+kh)*WW+(w>>6);const u64 mm=G.m[j2],bit=1ull<<(w&63);if(mm&bit)NT.v[NT.base[j2]+__builtin_popcountll(mm&(bit-1))]+=c**v;}}}}}}
+  }
+}
+
+static set<i64> ONLYT;static int GR=0,LIST=0;   // options only=, gr=, list=
 int main(int argc,char**argv){D=atoi(argv[1]);T0=omp_get_wtime();string kinds="dcbu";
-  for(int i=5;i<argc;i++){string o=argv[i];auto v=[&](const char*k,int&x){string s=k;if(o.compare(0,s.size(),s)==0)x=atoi(o.c_str()+s.size());};v("rm=",RMX);v("ab=",NAB);v("um=",UMX);v("t1=",T1);v("a1=",A1);v("bg=",BG);v("dl=",DL);v("mode=",MODE);v("cnt=",CNT);int gm=0;v("gm=",gm);if(gm)GMAX=(size_t)gm*1000000;v("mm=",MM);v("cap=",CAPM);v("cy=",CY);v("part=",PART);v("np=",NPT);int tl=0;v("tl=",tl);if(tl)TL=tl;if(o.substr(0,2)=="t=")kinds=o.substr(2);}
+  for(int i=5;i<argc;i++){string o=argv[i];auto v=[&](const char*k,int&x){string s=k;if(o.compare(0,s.size(),s)==0)x=atoi(o.c_str()+s.size());};v("rm=",RMX);v("ab=",NAB);v("um=",UMX);v("t1=",T1);v("a1=",A1);v("bg=",BG);v("dl=",DL);v("mode=",MODE);v("cnt=",CNT);int gm=0;v("gm=",gm);if(gm)GMAX=(size_t)gm*1000000;v("mm=",MM);v("cap=",CAPM);v("cy=",CY);v("part=",PART);v("np=",NPT);int tl=0;v("tl=",tl);if(tl)TL=tl;v("gr=",GR);v("ns=",SLN);v("sl=",SLJ);v("il=",SLI);v("pr=",NPR);if(o.compare(0,3,"sl=")==0){istringstream q(o.substr(3));string x;while(getline(q,x,',')){const size_t p=x.find('-');const int a=atoi(x.c_str()),b=p==string::npos?a:atoi(x.c_str()+p+1);for(int k=a;k<=b;k++)SLL.push_back(k);}}v("list=",LIST);if(o.compare(0,5,"only=")==0){istringstream q(o.substr(5));string x;while(getline(q,x,',')){const size_t p=x.find('-');const i64 a=atoll(x.c_str()),b=p==string::npos?a:atoll(x.c_str()+p+1);for(i64 k=a;k<=b;k++)ONLYT.insert(k);}}if(o.substr(0,2)=="t=")kinds=o.substr(2);}
+  if(NPR)omp_set_num_threads(1);   // a forked process cannot use the threads of its parent
   MODE=3;vector<vector<int>> sets;NAB=0;{ifstream f(argv[2]);string line;while(getline(f,line)){istringstream q(line);string nm;int df,d,h,t,a,x,y,ab;if(!(q>>nm>>df>>d>>h>>t>>a>>x>>y>>ab)||df!=D)continue;vector<int> v;if(x)v.push_back(x);if(y)v.push_back(y);sort(v.begin(),v.end());sets.push_back(v);Case c;c.name=nm;c.DL=2*D-d;c.h=4*h;c.t1=t;c.a1=a;c.ab=ab;CS.push_back(c);}}
   FS.push_back({});for(auto&v:sets){for(int x:v)if(fid({x})==63)FS.push_back({x});if(fid(v)==63)FS.push_back(v);}if(FS.size()>60||CS.empty()){puts("no cases or too many flavour factors");return 1;}
   for(int a=0;a<64;a++)for(int b=0;b<64;b++){ADDT[a][b]=DIFT[a][b]=63;if(a>=(int)FS.size()||b>=(int)FS.size())continue;vector<int> v=FS[a];v.insert(v.end(),FS[b].begin(),FS[b].end());ADDT[a][b]=fid(v);v=FS[a];bool ok=true;for(int x:FS[b]){auto it=find(v.begin(),v.end(),x);if(it==v.end()){ok=false;break;}v.erase(it);}if(ok)DIFT[a][b]=fid(v);}
@@ -338,10 +437,17 @@ int main(int argc,char**argv){D=atoi(argv[1]);T0=omp_get_wtime();string kinds="d
   auto fin=[&](const B&b)->int{if(b.R!=D||b.bg==63||b.t1<0||b.a1<0||b.h<0||b.cy>CY)return -1;auto it=CIX.find(cix(b.L,b.h,b.t1,b.a1,b.bg));return it==CIX.end()||b.ab>CS[it->second].ab?-1:it->second;};
   auto stat=[&](){{long a=0,b=0;FILE*f=fopen("/proc/self/statm","r");if(f){if(fscanf(f,"%ld %ld",&a,&b)!=2)b=0;fclose(f);}printf("  memory %.2f GB\n",b*4096/1e9);}size_t mw=0,mn=0;for(int t=0;t<net;t++){mw+=PW[t].n;mn+=PN[t].n;}printf("  groups: %zu of branches, %zu of attachments, %zu paths, %zu sources; %zu and %zu different values; %lld evaluated\n",OGS.size(),AGS.size(),GPS.size(),GNUM,mw,mn,(long long)NEV);};
   i64 cnt[4]={0,0,0,0};const double M0=memGB();int NF=0;if(CAPM)LIMG=CAPM==1?0.001:max(CAPM/10.0,M0+0.5);
-  i64 task=0;for(int t=0;t<net&&!late;t++){int R=D-ty[t].r;if(R<0||R>=D)continue;vector<B> RL;AT[t].list(R,RL);for(const B&a:RL){int e=a.w-ty[t].need;if(e<0||!par(t,a.w))continue;B b=a;nodeB(b,t);b.h+=e*ty[t].hd;const int cs=fin(b);if(cs<0)continue;if(task++%NPT!=PART)continue;i64 c=0;if(CAPM&&(CAPM==1||memGB()>max(CAPM/10.0,M0+0.5))){forget();NF++;}
-      streamG(t,a,c,[&](int bf,const vector<pair<int,int>>&ch){i64 M=1;for(auto&p:ch)M*=MS(OGS[p.first].n,p.second);NP2+=M;for(i64 k=0;k<M&&!late;k++){QB Q;int r=Q.node(t,bf);Q.picks(r,ch.data(),ch.size(),k);push(Q);if((k&255)==0)over();}});
-      cnt[(int)a.cy]+=c;CS[cs].n[(int)a.cy]+=c;if(omp_get_wtime()-TP>30){TP=omp_get_wtime();printf("  %lld trees, %lld with a loop in a branch, %lld with the right t^2, %.0fs\n",(long long)cnt[0],(long long)cnt[1],(long long)NP2,TP-T0);stat();fflush(stdout);}if(over())break;}}
-  if(NF+NFG)printf("groups thrown away %d times\n",NF+NFG);printf("%srooted at a node: %lld + %lld + %lld, different %lld, %.1fs\n",late?"NOT FINISHED ":"",(long long)cnt[0],(long long)cnt[1],(long long)cnt[2],(long long)NU,omp_get_wtime()-T0);stat();fflush(stdout);
+  if(LIST)countDP(half);
+  string outf=argv[4];
+  if(NPR){   // pr=NP: at most NP processes at a time, one for every slice, share the tables made so far; log and output of slice j in out_sj.log and out_sj
+    if(SLL.empty())for(int j=0;j<SLN;j++)SLL.push_back(j);int run=0,bad=0,st=0;fflush(stdout);bool child=false;
+    for(int j:SLL){if(run>=NPR){if(wait(&st)>0){run--;bad+=st!=0;}}const pid_t q=fork();if(q<0){puts("fork failed");return 1;}if(!q){SLJ=j;outf+="_s"+to_string(j);if(!freopen((outf+".log").c_str(),"w",stdout))return 1;T0=TP=omp_get_wtime();child=true;break;}run++;}
+    if(!child){while(run-->0)if(wait(&st)>0)bad+=st!=0;printf("%zu slices, %d without a result, %.1fs\n",SLL.size(),bad,omp_get_wtime()-T0);return bad!=0;}}
+  i64 task=0;for(int t=0;t<net&&!late;t++){int R=D-ty[t].r;if(R<0||R>=D)continue;vector<B> RL;vector<Part> KP;AT[t].list(R,RL);for(const B&a:RL){int e=a.w-ty[t].need;if(e<0||!par(t,a.w))continue;B b=a;nodeB(b,t);b.h+=e*ty[t].hd;const int cs=fin(b);if(cs<0)continue;const i64 me=task++;if(LIST){const Grp*G=AT[t].find(a);const double*p=G?slot(*G,NM_[t][a.R][G-&AT[t].g[a.R][0]],a.w,a.h):nullptr;const double nn=p?*p:0;cnt[0]+=(i64)nn;CS[cs].n[0]+=(i64)nn;printf("  task %lld root %s w %d h %d: %.0f trees\n",(long long)me,TY[ty[t].ev].name.c_str(),(int)a.w,(int)a.h,nn);continue;}if(!ONLYT.empty()&&!ONLYT.count(me))continue;if(GR){Part p;p.id=me;p.a=a;KP.push_back(p);continue;}const double tk0=omp_get_wtime();const i64 np0=NP2,ne0=NEV;i64 c=0;if(CAPM&&(CAPM==1||memGB()>max(CAPM/10.0,M0+0.5))){forget();NF++;}
+{streamG(t,a,c,[&](int bf,const vector<pair<int,int>>&ch){i64 M=1;for(auto&p:ch)M*=MS(OGS[p.first].n,p.second);NP2+=M;for(i64 k=0;k<M&&!late;k++){QB Q;int r=Q.node(t,bf);Q.picks(r,ch.data(),ch.size(),k);push(Q);if((k&255)==0)over();}});}
+      cnt[(int)a.cy]+=c;CS[cs].n[(int)a.cy]+=c;printf("  task %lld%s root %s w %d h %d: %lld trees, %lld with the right t^2, %lld evaluated, %.0fs\n",(long long)me,late?" NOT FINISHED":"",TY[ty[t].ev].name.c_str(),(int)a.w,(int)a.h,(long long)c,(long long)(NP2-np0),(long long)(NEV-ne0),omp_get_wtime()-tk0);fflush(stdout);if(omp_get_wtime()-TP>30){TP=omp_get_wtime();printf("  %lld trees, %lld with a loop in a branch, %lld with the right t^2, %.0fs\n",(long long)cnt[0],(long long)cnt[1],(long long)NP2,TP-T0);stat();fflush(stdout);}if(over())break;}
+    if(KP.size()){if(CX.empty())CX.resize(net);streamG2(t,KP);for(auto&p:KP)printf("  task %lld%s root %s w %d h %d: 0 trees, %lld with the right t^2, %lld evaluated, %.0fs\n",(long long)p.id,late?" NOT FINISHED":"",TY[ty[t].ev].name.c_str(),(int)p.a.w,(int)p.a.h,(long long)p.np,(long long)p.ne,p.s);fflush(stdout);}}
+  if(NF+NFG)printf("groups thrown away %d times\n",NF+NFG);if(GR)printf("  right t^2 %lld, expanded %lld, right t^4 %lld, values of branches %lld, coarse groups %zu, smallest exponent %d\n",(long long)NP2,(long long)NX,(long long)NP4,(long long)NW5,NCG,MINB);printf("%srooted at a node: %lld + %lld + %lld, different %lld, %.1fs\n",late?"NOT FINISHED ":"",(long long)cnt[0],(long long)cnt[1],(long long)cnt[2],(long long)NU,omp_get_wtime()-T0);stat();fflush(stdout);
   // rooted at a cycle: X of the smallest type on the cycle, both arcs from X to Y have at most half of the remaining rank
   struct PG{vector<P8> M[2];bool h,direct;int pX,pY;i64 n=0;vector<int> src;};
   double TA=0,TB=0,TW=0;if(CY)for(int tX=0;tX<net&&!late;tX++){if(ty[tX].r>D-2)continue;const double ta0=omp_get_wtime();Arcs Z;arcs(tX,(D-ty[tX].r)/2,true,CY-1,Z);if(late)break;TA+=omp_get_wtime()-ta0;vector<vector<int>> LY(net);for(size_t i=0;i<Z.F.size();i++)LY[Z.F[i].s].push_back(i);
@@ -382,6 +488,6 @@ int main(int argc,char**argv){D=atoi(argv[1]);T0=omp_get_wtime();string kinds="d
                     for(i64 kp=0;kp<np&&!late;kp++){i64 k1,k2_;if(eq){i64 lo=0,hi=u.n-1;while(lo<hi){i64 md=(lo+hi+1)/2;if(md*(md+1)/2<=kp)lo=md;else hi=md-1;}k1=lo;k2_=kp-lo*(lo+1)/2;}else{k1=kp%u.n;k2_=kp/u.n;}int g1,g2;i64 i1,i2;mem(u,k1,g1,i1);mem(v,k2_,g2,i2);
                       for(i64 ka=0;ka<na;ka++)for(i64 kc=0;kc<nc;kc++){QB Q;int X=Q.node(tX,0),Y=Q.node(tY,0);Q.att(X,a,ka);Q.att(Y,c,kc);Q.path(X,Y,GPS[g1],i1);Q.path(X,Y,GPS[g2],i2);push(Q);}over();}}}}TB+=omp_get_wtime()-tb;}}u1=v1;u2=v2;if(over())break;}
       if(omp_get_wtime()-TP>30){TP=omp_get_wtime();printf("  on the cycle: %lld, %lld with the right t^2, %.0fs\n",(long long)cnt[3],(long long)NP2,TP-T0);stat();fflush(stdout);}}}
-  printf("  on the cycle: %.1fs arcs, %.1fs paths, %.1fs pairs\n",TA,TW,TB);flush();stat();if(NBIG)printf("%lld quivers with more than 27 nodes left out\n",(long long)NBIG);sort(OUT.begin(),OUT.end());OUT.erase(unique(OUT.begin(),OUT.end()),OUT.end());ofstream f(argv[4]);for(auto&s:OUT)f<<s<<"\n";
+  printf("  on the cycle: %.1fs arcs, %.1fs paths, %.1fs pairs\n",TA,TW,TB);flush();stat();if(NBIG)printf("%lld quivers with more than 27 nodes left out\n",(long long)NBIG);sort(OUT.begin(),OUT.end());OUT.erase(unique(OUT.begin(),OUT.end()),OUT.end());ofstream f(outf);for(auto&s:OUT)f<<s<<"\n";
   for(auto&c:CS)if(c.DL>0)printf("case %s trees %lld with a loop in a branch %lld on the cycle %lld\n",c.name.c_str(),(long long)c.n[0],(long long)c.n[1],(long long)c.n[3]);
   printf("%s trees %lld with a loop in a branch %lld two loops %lld on the cycle %lld different quivers %lld good %lld t2 %lld t4 %lld candidates %zu, %.1fs\n",late?"NOT FINISHED":"finished",(long long)cnt[0],(long long)cnt[1],(long long)cnt[2],(long long)cnt[3],(long long)NU,(long long)ST.good,(long long)ST.p2,(long long)ST.p4,OUT.size(),omp_get_wtime()-T0);}

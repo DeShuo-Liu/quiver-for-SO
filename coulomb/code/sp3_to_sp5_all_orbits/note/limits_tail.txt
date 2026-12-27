@@ -16,16 +16,18 @@ SO and Sp nodes, with bounds a/b/c/d: over-balance per node / in total / number 
   trees                                                     D = 13-25: 4/12/6/5
 
 
-5. Other runs, all without a new match
---------------------------------------
+5. Other runs, without a new quiver for the list
+-----------------------------------------------
   one node SU(N), N = 3,...,8 (no double edges)             all data of table 1 with a factor u(1), trees and one closed loop.  Without such a factor a node SU(N) is possible only in a tree of
                                                             U nodes without boxes, which was not tested
   fluxes finer than half-odd                                all quivers of ranks D = 3,...,8 within the bounds of table 2 for small over-balance
   three different lengths                                   D <= 9
-  Z2 quotients by the exchange of two equal paths           (4,2,1,1): the quotient of the list; (4,2,1,1,1,1): none
+  Z2 quotients (quotients.py)                               all quivers found for a double cover (cover_matches.txt), divided by an exchange of equal parts, by reflections of SO(2r) nodes (O(2r), also
+                                                            one reflection for several nodes) or by signs.  (4,2,1,1): the quotient of the list.  (4,2,1,1,1,1): none.  (4,2), (2,2,1,1), (2,2,2,2),
+                                                            (2,2,1,1,1,1) and (2,2,1,1,1,1,1,1), which have a quiver in the list, also have such quotients
 
 
 Not covered
 -----------
   quivers with double edges beyond table 2 that are not foldings of table 3, and quivers with triple edges beyond table 2; two or more loops beyond section 4; SU(r) nodes with r >= 3 in quivers with
-  double edges; two different edges between the same two nodes; quadruple edges beyond table 2; fluxes finer than half-odd for D > 8; quotients of other quivers.
+  double edges; two different edges between the same two nodes; quadruple edges beyond table 2; fluxes finer than half-odd for D > 8; quotients of other quivers or by larger groups.

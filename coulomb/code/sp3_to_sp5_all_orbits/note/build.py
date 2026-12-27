@@ -45,12 +45,15 @@ def FOLDS(S):
     """text on the search among the foldings: totals and what is not finished, for the orbits without a quiver"""
     f={r['lam']:S['fold'][str(r['lam'])] for r in R if not r['quivers']}; N=S['foldn']; op=lambda l,ks:any(f[l][k][1]<f[l][k][0] for k in ks if k in f[l]); no=[l for l in f if op(l,('sp','up'))]; sl=[l for l in f if op(l,('sl',))]
     t='I tested all foldings of these quivers that are trees, with the same nodes and without a bound on the over-balance, in total about %s for the 23 orbits. None of them fits.'%big(N)
+    if S.get('near'):
+        lam=lambda k:lam_tex(tuple(int(x) for x in k.split('_')[1].split('~')[0].split('.'))); w=dict(WORD); w[1]='one'
+        t+=' The closest ones, %s, agree through $t^8$ and differ at $t^{10}$.'%und(['%s for %s%s'%(w[n],'a cover of ' if '~' in k else '',lam(k)) for k,n in sorted(S['near'].items())])
     if sl: t+=' For the orbits marked $\\circ$ in the table, the search with the data of one or two $\\mathfrak{sl}_{10}$ orbits is not finished. No quiver of $\\U(r)$ nodes only has these data.'
     if no: t+=' The search with the data of the $\\spa$ orbits is not finished for '+und([lam_tex(l) for l in no])+'.'
     return t+' All 14 quivers of section~3 with double edges for orbits other than $(2,1^{2n-2})$ are such foldings, and the same search finds them again.'
 def STRONG(S):
     f={r['lam']:S['fold'][str(r['lam'])] for r in R if not r['quivers']}; L=[lam_tex(l) for l in f if any(x[1]<x[0] for x in f[l].values())]
-    return 'Of the quivers with double edges I tested %s, and others up to a bound (section~5).'%('all foldings of larger quivers with such data' if not L else 'the foldings of larger quivers with such data, all of them except for '+und(L))
+    return 'Of the quivers with double edges I tested %s, and others up to a bound (section~5).'%('all trees that are foldings of larger quivers with such data' if not L else 'the trees that are foldings of larger quivers with such data, all of them except for '+und(L))
 if __name__=='__main__':
     t=open(os.path.join(H,'note.tex.in')).read().replace('%%MACROS%%',MACROS)
     c=[count(n) for n in (3,4,5)]; assert sum(c)==32

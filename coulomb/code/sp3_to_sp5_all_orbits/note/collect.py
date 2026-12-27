@@ -19,6 +19,11 @@ def run(k):
 K=runs(); RUN={k:run(k) for k in sorted(K)}; OP=[k for k in RUN if any(str(l) in OPEN for l,w in K[k])]        # OP: runs for the orbits without a quiver
 T4=sum(RUN[k][2] for k in OP); T0=sum(RUN[k][1] for k in OP if RUN[k][0])
 T8=sum(int(x) for x in re.findall(r', (\d+) agree through t\^8',open(os.path.join(LOGS,'hits_open.log')).read()))      # output of hit12.py for the candidates of OP
+NEAR={}                                                           # foldings that agree with an orbit without a quiver, or with a cover of it, through t^8 but not at t^10
+L=open(os.path.join(LOGS,'hits_folds.log')).read().splitlines()
+for a,b in zip(L,L[1:]):
+    m=re.search(r"through t\^8: \[\('(sp\d_([\d.]+)(?:~\w+)*)'",a)
+    if m and b.strip()=='differs at t^10' and str(tuple(int(x) for x in m[2].split('.'))) in OPEN: NEAR[m[1]]=NEAR.get(m[1],0)+1
 CV={(2,2,1,1):'2 quivers for the double cover',(4,2):'1 quiver for the double cover',(2,2,1,1,1,1):'3 quivers for the double cover',(2,2,2,2):'2 quivers for the double cover',
     (4,2,1,1):'2 quivers for the double cover (in the note)',(2,)*2+(1,)*6:'3 quivers for the double cover',(2,2,2,2,1,1):'1 quiver for the double cover',(4,2,1,1,1,1):'the ring of the note'}      # from the all-orders tests
 sys.path.insert(1,os.path.join(H,'..','search','gauge'))
@@ -27,7 +32,7 @@ F={}                                                              # orbit -> for
 FN=0                                                              # foldings tested for the orbits without a quiver
 for k,v in parents.cases(parents.ALL).items():
     t,c=FOLDS.get(k[0],[None,None]); FN+=(t or 0)+(c or 0) if any(str(a) in OPEN for a,b in v) else 0
-    for l in {str(a) for a,b in v}: x=F.setdefault(l,{}).setdefault(k[0][:2],[0]*4); x[0]+=1; x[1]+=t is not None; x[2]+=c is not None; x[3]+=(t or 0)+(c or 0)
+    for l in sorted({str(a) for a,b in v}): x=F.setdefault(l,{}).setdefault(k[0][:2],[0]*4); x[0]+=1; x[1]+=t is not None; x[2]+=c is not None; x[3]+=(t or 0)+(c or 0)
 from check_foldings import covered
 FH={}                                                             # quivers of the list that are foldings of one of the cases
 for l,k,cp,D,h,fl,c in covered():
@@ -36,7 +41,7 @@ DB={'(6,)':['40/5','24/3'],'(4, 2, 2)':['8/2','--'],'(6, 1, 1)':['8/2','--'],'(4
  '(4, 1, 1, 1, 1, 1, 1)':['8/3','--'],'(4, 2, 1, 1, 1, 1)':['6/1','--'],'(3, 3, 2, 1, 1)':['6/1','--'],'(4, 2, 2, 1, 1)':['4/1','--'],'(3, 3, 2, 2)':['4/1','--'],'(6, 1, 1, 1, 1)':['4/1','--'],
  '(4, 2, 2, 2)':['2/1','--'],'(4, 4, 1, 1)':['2/1','--'],'(4, 3, 3)':['2/1','--'],'(6, 2, 1, 1)':['4/1','--'],'(4, 4, 2)':['2/1','--'],'(6, 2, 2)':['2/1','--'],'(5, 5)':['2/1','--'],'(8, 1, 1)':['4/1','--'],
  '(6, 4)':['2/1','--'],'(8, 2)':['--','--'],'(10,)':['2/1','--']}
-json.dump({'runs':{runname(k):v[:2] for k,v in RUN.items()},'left':[[runname(k),[[str(l),w] for l,w in K[k]]] for k in OP if not RUN[k][0]],'t0':T0,'t4':T4,'t8':T8,'cover':{str(k):v for k,v in CV.items()},'fold':F,'foldn':FN,'foldhit':FH,'double':DB,
+json.dump({'runs':{runname(k):v[:2] for k,v in RUN.items()},'left':[[runname(k),[[str(l),w] for l,w in K[k]]] for k in OP if not RUN[k][0]],'t0':T0,'t4':T4,'t8':T8,'cover':{str(k):v for k,v in CV.items()},'fold':F,'foldn':FN,'near':NEAR,'foldhit':FH,'double':DB,
   'Z2':{'(4, 2, 1, 1, 1, 1)':True,'(4, 4, 1, 1)':True,'(6, 2, 1, 1)':True}},open(os.path.join(H,'searches.json'),'w'),indent=0)
 for k in RUN: print(runname(k),RUN[k],K[k])
 for k,v in F.items(): print(k,v)
