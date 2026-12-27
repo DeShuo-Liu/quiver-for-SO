@@ -39,3 +39,18 @@ __pycache__/
 /coulomb/code/so5_to_so11_all_orbits/search/loop
 /coulomb/code/so5_to_so11_all_orbits/search/scan
 /coulomb/code/so5_to_so11_all_orbits/search/out/
+
+# Written by the programs for sp(3) to sp(5)
+/coulomb/code/sp3_to_sp5_all_orbits/evaluate
+/coulomb/code/sp3_to_sp5_all_orbits/search/exact/gq
+/coulomb/code/sp3_to_sp5_all_orbits/search/gauge/exact12
+/coulomb/code/sp3_to_sp5_all_orbits/search/gauge/exact8
+/coulomb/code/sp3_to_sp5_all_orbits/search/gauge/trunc12
+/coulomb/code/sp3_to_sp5_all_orbits/search/gauge/foldings
+/coulomb/code/sp3_to_sp5_all_orbits/search/gauge/x/
+/coulomb/code/sp3_to_sp5_all_orbits/search/double/treeu
+/coulomb/code/sp3_to_sp5_all_orbits/search/double/loopu
+/coulomb/code/sp3_to_sp5_all_orbits/search/double/loopv
+/coulomb/code/sp3_to_sp5_all_orbits/search/double/treet
+/coulomb/code/sp3_to_sp5_all_orbits/search/double/loopt
+/coulomb/code/sp3_to_sp5_all_orbits/search/double/serx

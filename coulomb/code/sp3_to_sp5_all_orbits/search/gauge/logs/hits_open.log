@@ -1,0 +1,59 @@
+R9_6_00_5 0 candidates, 0 agree through t^8
+R9_9_00_7 0 candidates, 0 agree through t^8
+   through t^8: [('sp3_6', [0])] |  c2 d2 c1 u1 d3[6] | 0-1 1-2 2-3 0-4
+R9_9_00_103 1 candidates, 1 agree through t^8
+R13_2_01_0 0 candidates, 0 agree through t^8
+R13_3_10_0 0 candidates, 0 agree through t^8
+R13_4_01_0 0 candidates, 0 agree through t^8
+R13_5_02_0 0 candidates, 0 agree through t^8
+R13_5_11_0 6 candidates, 0 agree through t^8
+R14_6_00_5 0 candidates, 0 agree through t^8
+R14_6_02_0 23 candidates, 0 agree through t^8
+R14_6_11_0 21 candidates, 0 agree through t^8
+R14_8_00_5 1 candidates, 0 agree through t^8
+R15_7_02_0 51 candidates, 0 agree through t^8
+R15_9_00_6 2 candidates, 0 agree through t^8
+R15_9_10_5 43 candidates, 0 agree through t^8
+R15_10_01_5 32 candidates, 0 agree through t^8
+   through t^8: [('sp5_4.2.1.1.1.1~0', [0, 1])] |  d2 c2 c2 d3 c1 c1 c1 u1 c1 d2 | 0-2 2-3 3-4 3-1 0-5 5=6 6-7 6=8 8-9 9-1
+R16_4_02_0 1 candidates, 1 agree through t^8
+R16_12_00_103 0 candidates, 0 agree through t^8
+R16_16_00_9 25 candidates, 0 agree through t^8
+   through t^8: [('sp4_8', [0])] |  d3 c3 d4[8] c2 d2 c1 u1 | 0-1 1-2 0-3 3-4 4-5 5-6
+R16_16_00_104 4 candidates, 1 agree through t^8
+R18_3_10_0 0 candidates, 0 agree through t^8
+R18_4_01_0 0 candidates, 0 agree through t^8
+R18_4_10_0 2 candidates, 0 agree through t^8
+   through t^8: [('sp5_3.3.2.2', [0])] |  d3 c3[2] c3[4] c2[2] c1[2] c2 d2 c1 u1 | 0-1 1-2 2-3 3-4 0-5 5-6 6-7 7-8
+R18_5_01_0 2 candidates, 1 agree through t^8
+R19_4_10_0 0 candidates, 0 agree through t^8
+R19_5_01_0 1 candidates, 0 agree through t^8
+R19_5_11_0 11 candidates, 0 agree through t^8
+R19_6_00_5 0 candidates, 0 agree through t^8
+R19_6_02_0 2 candidates, 0 agree through t^8
+R20_5_01_0 1 candidates, 0 agree through t^8
+R20_6_11_0 48 candidates, 0 agree through t^8
+R21_6_01_0 1 candidates, 0 agree through t^8
+R21_7_11_0 345 candidates, 0 agree through t^8
+R21_8_11_0 1166 candidates, 0 agree through t^8
+R21_9_00_6 24 candidates, 0 agree through t^8
+R22_7_11_0 165 candidates, 0 agree through t^8
+R22_8_02_0 512 candidates, 0 agree through t^8
+R22_9_00_5 0 candidates, 0 agree through t^8
+   through t^8: [('sp5_5.5', [0]), ('sp5_6.2.2', [0]), ('sp5_6.2.2~01', [0])] |  c3 d4 c4[6] c2[2] d3 c2 d2 c1 u1 | 0-1 1-2 2-3 0-4 4-5 5-6 6-7 7-8
+R22_10_00_5 203 candidates, 1 agree through t^8
+R22_10_01_5 232 candidates, 0 agree through t^8
+R22_10_10_5 548 candidates, 0 agree through t^8
+R23_10_00_5 2 candidates, 0 agree through t^8
+R23_11_03_0 51493 candidates, 0 agree through t^8
+R23_12_00_103 0 candidates, 0 agree through t^8
+   through t^8: [('sp5_6.4', [0]), ('sp5_6.4~c02', [0]), ('sp5_8.1.1', [0])] |  c3 d4 c4[4] c3[6] d3 c2 d2 c1 u1 | 0-1 1-2 2-3 0-4 4-5 5-6 6-7 7-8
+R23_13_01_5 32321 candidates, 1 agree through t^8
+R24_13_01_5 19321 candidates, 0 agree through t^8
+R24_16_00_8 2394 candidates, 0 agree through t^8
+R24_16_10_103 13171 candidates, 0 agree through t^8
+J_R24_17_01_7 124708 candidates, 0 agree through t^8
+R25_20_00_104 541 candidates, 0 agree through t^8
+J_R25_25_00_11 30308 candidates, 0 agree through t^8
+   through t^8: [('sp5_10', [0]), ('sp5_10~c0', [0])] |  d4 c3 d3 c2 d2 c1 u1 c4 d5[10] | 0-1 1-2 2-3 3-4 4-5 5-6 0-7 7-8
+R25_25_00_105 9756 candidates, 1 agree through t^8

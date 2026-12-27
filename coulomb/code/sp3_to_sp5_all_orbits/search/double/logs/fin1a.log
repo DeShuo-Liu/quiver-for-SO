@@ -1,0 +1,82 @@
+z_sp3_2.1.1.1.1_40_40_3 s=none: centre: products 2, trees of classes tested at t^4 6, quivers that agree through t^4 3  0.9s | 3 of 3 agree through t^8
+# s_z_sp3_2.1.1.1.1_40_40_3.txt: 3 candidates, 3 with the right types, 3 agree through x^4, 3 equal to all orders, 0s
+sp3_2.1.1.1.1 | c1 d1 d1 | 0-1 0>2 | 000 | 1 of 2
+sp3_2.1.1.1.1 | u1 u1 u1[1] | 0<1 0-2 | 000 | 1 of 2
+sp3_2.1.1.1.1 | u1 u1 u1[2] | 0<1 0<2 | 000 001 | 2 of 4
+z_sp4_2.1.1.1.1.1.1_24_24_4 s=none: centre: products 8, trees of classes tested at t^4 20, quivers that agree through t^4 11  0.6s | 11 of 11 agree through t^8
+# s_z_sp4_2.1.1.1.1.1.1_24_24_4.txt: 11 candidates, 11 with the right types, 11 agree through x^4, 11 equal to all orders, 0s
+sp4_2.1.1.1.1.1.1 | c1 d1 c1[2] d1 | 0-1 0>2 2<3 | 0000 0001 | 2 of 4
+sp4_2.1.1.1.1.1.1 | c1 d1 c1[2] d1 | 0-1 0>2 2-3 | 0000 | 1 of 2
+sp4_2.1.1.1.1.1.1 | c1 d1 d1 d1 | 0-1 0-2 0-3 | 0000 | 1 of 2
+sp4_2.1.1.1.1.1.1 | c1 d1 d1 d1 | 0<1 0<2 0<3 | 0000 0100 0010 0110 0001 0101 0011 0111 | 8 of 8
+sp4_2.1.1.1.1.1.1 | c1 d1 d1 d1 | 0<1 0-2 0<3 | 0000 0100 0001 0101 | 4 of 4
+sp4_2.1.1.1.1.1.1 | c1 d1 d1 d1 | 0<1 0-2 0-3 | 0000 0100 | 2 of 2
+sp4_2.1.1.1.1.1.1 | u1 d1 u1 u1 | 0-1 0>2 2<3 | 0000 1100 | 2 of 4
+sp4_2.1.1.1.1.1.1 | u1 u1 u1 u1[1] | 0<1 0-2 2-3 | 0000 | 1 of 2
+sp4_2.1.1.1.1.1.1 | u1 u1[1] u1 u1 | 0>1 0>2 2<3 | 0000 1000 | 2 of 4
+sp4_2.1.1.1.1.1.1 | u1 u1[2] u1 u1 | 0<1 0-2 2<3 | 0000 0100 | 2 of 4
+sp4_2.1.1.1.1.1.1 | u1[1] u1 u1 u1 | 0<1 0<2 0<3 | 0000 0110 0101 0011 | 4 of 8
+z_sp5_2.1.1.1.1.1.1.1.1_16_16_5 s=none: centre: products 12, trees of classes tested at t^4 31, quivers that agree through t^4 16  0.9s | 16 of 16 agree through t^8
+# s_z_sp5_2.1.1.1.1.1.1.1.1_16_16_5.txt: 16 candidates, 16 with the right types, 16 agree through x^4, 16 equal to all orders, 0s
+sp5_2.1.1.1.1.1.1.1.1 | u2 u1 c1 d1 | 0>1 0-2 2-3 | 0000 | 1 of 2
+sp5_2.1.1.1.1.1.1.1.1 | c1[2] c1 d1 c1 d1 | 0<1 1-2 0<3 3>4 | 00000 00010 | 2 of 4
+sp5_2.1.1.1.1.1.1.1.1 | c1[2] c1 d1 c1[2] d1 | 0<1 1-2 0-3 3<4 | 00000 00001 | 2 of 4
+sp5_2.1.1.1.1.1.1.1.1 | c1[2] c1 d1 c1[2] d1 | 0<1 1-2 0-3 3-4 | 00000 | 1 of 2
+sp5_2.1.1.1.1.1.1.1.1 | u1 c1 d1 u1 u1 | 0-1 1>2 0>3 3<4 | 00000 11000 | 2 of 4
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 d1 u1 u1 | 0<1 1-2 0-3 3<4 | 00000 01100 | 2 of 4
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1 c1 d1 | 0<1 0<2 0<3 3-4 | 00000 01100 01011 00111 | 4 of 8
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1 u1 u1[1] | 0-1 1<2 0-3 3-4 | 00000 | 1 of 2
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1 u1 u1[1] | 0<1 0<2 0<3 0-4 | 00000 01100 01010 00110 | 4 of 8
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1 u1[2] u1 | 0<1 0<2 0<3 0<4 | 00000 01100 00010 01110 01001 00101 01011 00111 | 8 of 16
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1[1] u1 u1 | 0>1 1-2 0>3 3<4 | 00000 10000 | 2 of 4
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1[1] u1 u1 | 0<1 1>2 0-3 3<4 | 00000 01000 | 2 of 4
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1[2] u1 u1 | 0>1 1<2 0>3 3<4 | 00000 10000 00100 10100 | 4 of 8
+sp5_2.1.1.1.1.1.1.1.1 | u1 u1 u1[2] u1 u1 | 0-1 1<2 0-3 3<4 | 00000 00100 | 2 of 4
+sp5_2.1.1.1.1.1.1.1.1 | u1[1] u1 u1 u1 u1 | 0<1 0<2 0-3 3<4 | 00000 01100 01001 00101 | 4 of 8
+sp5_2.1.1.1.1.1.1.1.1 | u1[2] u1 u1 u1 u1 | 0>1 1<2 0>3 3<4 | 00000 10100 10001 00101 | 4 of 8
+z_sp3_2.2.1.1_16_16_5 s=none: centre: products 14, trees of classes tested at t^4 20, quivers that agree through t^4 4  0.8s | 4 of 4 agree through t^8
+# s_z_sp3_2.2.1.1_16_16_5.txt: 4 candidates, 4 with the right types, 6 agree through x^4, 6 equal to all orders, 0s
+sp3_2.2.1.1 | u2[1] u1 u2 | 0<1 0<2 | 000 010 | 2 of 4
+sp3_2.2.1.1 | u2[1] u1 u2 | 0<1 0<2 | 000 011 | 2 of 4
+sp3_2.2.1.1 | u2[1] u1 u2 | 0-1 0<2 | 000 | 1 of 2
+sp3_2.2.1.1 | u2 c1 u1 u1 | 0<1 0<2 0<3 | 0000 0010 0101 0111 | 4 of 8
+sp3_2.2.1.1 | u2 c1 u1 u1 | 0<1 0<2 0<3 | 0000 0110 0001 0111 | 4 of 8
+sp3_2.2.1.1 | u2 c1 u1 u1 | 0<1 0<2 0-3 | 0000 0110 | 2 of 4
+z_sp3_2.2.2_14_14_5 s=A1: centre: products 62, trees of classes tested at t^4 1719, quivers that agree through t^4 6  1.0s | 4 of 6 agree through t^8
+# s_z_sp3_2.2.2_14_14_5.txt: 4 candidates, 4 with the right types, 4 agree through x^4, 4 equal to all orders, 0s
+sp3_2.2.2 | u3 u1 u2[1] | 0=1 0>2 | 000 110 | 2 of 2
+sp3_2.2.2 | u3[2] u2 u1 | 0>1 1<2 | 000 001 | 2 of 4
+sp3_2.2.2 | u3[2] u2 u1 | 0>1 1-2 | 000 | 1 of 2
+sp3_2.2.2 | d2 c1 d1 c1 d1 | 0-1 1-2 0=3 3-4 | 00000 11111 | 2 of 2
+z_sp3_4.1.1_12_12_5 s=A1: centre: products 245, trees of classes tested at t^4 12580, quivers that agree through t^4 69  1.6s | 1 of 69 agree through t^8
+# s_z_sp3_4.1.1_12_12_5.txt: 1 candidates, 1 with the right types, 1 agree through x^4, 1 equal to all orders, 0s
+sp3_4.1.1 | d2 c1 d1 c1 c1 d1 | 0-1 1-2 0>3 3L4 4-5 | 000000 111011 | 2 of 4
+z_sp3_3.3_12_12_5 s=A1: centre: products 245, trees of classes tested at t^4 12580, quivers that agree through t^4 69  1.6s | 0 of 69 agree through t^8
+z_sp4_2.2.1.1.1.1_12_12_5 s=none: centre: products 48, trees of classes tested at t^4 493, quivers that agree through t^4 7  1.0s | 6 of 7 agree through t^8
+# s_z_sp4_2.2.1.1.1.1_12_12_5.txt: 6 candidates, 6 with the right types, 9 agree through x^4, 9 equal to all orders, 0s
+sp4_2.2.1.1.1.1 | u2 u2 u2[1] u1 | 0<1 0-2 2<3 | 0000 0001 | 2 of 4
+sp4_2.2.1.1.1.1 | u2 u2 u2[1] u1 | 0<1 0-2 2<3 | 0000 0101 | 2 of 4
+sp4_2.2.1.1.1.1 | u2 u2 u2[1] u1 | 0<1 0-2 2-3 | 0000 | 1 of 2
+sp4_2.2.1.1.1.1 | u2 u1 u1 u2 c1 | 0<1 0<2 0-3 3<4 | 00000 01000 00101 01101 | 4 of 8
+sp4_2.2.1.1.1.1 | u2 u1 u1 u2 c1 | 0<1 0<2 0-3 3<4 | 00000 00100 01001 01101 | 4 of 8
+sp4_2.2.1.1.1.1 | u2 u1 u1 u2 c1 | 0<1 0-2 0-3 3<4 | 00000 01001 | 2 of 4
+sp4_2.2.1.1.1.1 | d2 c1 c1 d1 c1 d1 | 0<1 0-2 2<3 0-4 4<5 | 000000 000100 010001 010101 | 4 of 8
+sp4_2.2.1.1.1.1 | d2 c1 c1 d1 c1 d1 | 0<1 0-2 2<3 0-4 4<5 | 000000 010100 000001 010101 | 4 of 8
+sp4_2.2.1.1.1.1 | d2 c1 c1 d1 c1 d1 | 0<1 0-2 2<3 0-4 4-5 | 000000 010100 | 2 of 4
+z_sp3_4.2_10_10_4 s=A1,A1: centre: products 1355, trees of classes tested at t^4 307744, quivers that agree through t^4 1454  12.0s | 1 of 1454 agree through t^8
+# s_z_sp3_4.2_10_10_4.txt: 1 candidates, 1 with the right types, 1 agree through x^4, 1 equal to all orders, 0s
+sp3_4.2 | d2 c1 d1 e2 c1 d1 | 0-1 1-2 0-3 3=4 4-5 | 000000 111111 | 2 of 2
+lz_sp3_2.1.1.1.1_40_40_3 s=none: #TOTAL D=3 EMAX=40 ETOT=40 DMAX=3 full adj ru=6 : loops 7, good 2, pass t2 0, pass t4 0, 0s
+lz_sp4_2.1.1.1.1.1.1_20_20_3 s=none: #TOTAL D=4 EMAX=20 ETOT=20 DMAX=3 full adj ru=6 : loops 82, good 53, pass t2 0, pass t4 0, 0s
+lz_sp5_2.1.1.1.1.1.1.1.1_14_14_4 s=none: #TOTAL D=5 EMAX=14 ETOT=14 DMAX=4 full adj ru=6 : loops 905, good 729, pass t2 0, pass t4 0, 0s
+lz_sp3_2.2.1.1_14_14_4 s=none: #TOTAL D=5 EMAX=14 ETOT=14 DMAX=4 full adj ru=6 : loops 905, good 711, pass t2 0, pass t4 0, 0s
+lz_sp3_2.2.2_10_10_3 s=A1: #TOTAL D=6 EMAX=10 ETOT=10 DMAX=3 full adj ru=6 : loops 47016, good 40042, pass t2 319, pass t4 0, 1s
+lz_sp3_4.1.1_8_8_2 s=A1: #TOTAL D=7 EMAX=8 ETOT=8 DMAX=2 full adj ru=6 : loops 110970, good 84950, pass t2 1790, pass t4 37, 3s
+# c_lz_sp3_4.1.1_8_8_2.txt: 35 candidates, 35 with the right types, 0 agree through x^4, 0 equal to all orders, 0s
+lz_sp3_3.3_8_8_2 s=A1: #TOTAL D=7 EMAX=8 ETOT=8 DMAX=2 full adj ru=6 : loops 110970, good 84950, pass t2 1790, pass t4 37, 3s
+# c_lz_sp3_3.3_8_8_2.txt: 35 candidates, 35 with the right types, 1 agree through x^4, 1 equal to all orders, 0s
+sp3_3.3 | d2 c1 d1 c1 d1 c1 | 0-1 1-2 3-4 0-3 3=5 5-0 | 000000 111111 | 2 of 2
+lz_sp4_2.2.1.1.1.1_8_8_2 s=none: #TOTAL D=7 EMAX=8 ETOT=8 DMAX=2 full adj ru=6 : loops 12170, good 9950, pass t2 37, pass t4 0, 0s
+lz_sp3_4.2_8_8_1 s=A1,A1: #TOTAL D=8 EMAX=8 ETOT=8 DMAX=1 full adj ru=6 : loops 819470, good 574080, pass t2 17039, pass t4 166, 26s
+# c_lz_sp3_4.2_8_8_1.txt: 139 candidates, 139 with the right types, 0 agree through x^4, 0 equal to all orders, 0s
+fin1 done

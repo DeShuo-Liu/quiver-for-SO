@@ -1,0 +1,13 @@
+lz_sp4_4.2.1.1_4_6_0 s=A1: #TOTAL D=12 EMAX=4 ETOT=6 DMAX=0 full adj ru=6 : loops 3511135, good 1670061, pass t2 47358, pass t4 201, 141s
+# c_lz_sp4_4.2.1.1_4_6_0.txt: 201 candidates, 201 with the right types, 0 agree through x^4, 0 equal to all orders, 2s
+lz_sp4_4.2.1.1~0_4_6_0 s=A1,A1: #TOTAL D=12 EMAX=4 ETOT=6 DMAX=0 full adj ru=6 : loops 13086870, good 4900553, pass t2 177236, pass t4 827, 435s
+# c_lz_sp4_4.2.1.1~0_4_6_0.txt: 827 candidates, 827 with the right types, 0 agree through x^4, 0 equal to all orders, 10s
+lz_sp4_4.2.2~01_4_6_0 s=none: #TOTAL D=13 EMAX=4 ETOT=6 DMAX=0 full adj ru=6 : loops 867707, good 450334, pass t2 13922, pass t4 60, 3s
+# c_lz_sp4_4.2.2~01_4_6_0.txt: 60 candidates, 60 with the right types, 0 agree through x^4, 0 equal to all orders, 1s
+./lrz.sh: line 4: 14760 Aborted                 timeout ${TMO:-900} ./loopz $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+lz_sp4_4.2.2_4_6_0 s=A1,A1 NOT FINISHED:   what():  std::bad_alloc
+lz_sp4_4.4_4_6_0 s=A3: #TOTAL D=14 EMAX=4 ETOT=6 DMAX=0 full adj ru=6 : loops 11614907, good 3904357, pass t2 133651, pass t4 652, 139s
+# c_lz_sp4_4.4_4_6_0.txt: 552 candidates, 343 with the right types, 0 agree through x^4, 0 equal to all orders, 7s
+./lrz.sh: line 4: 14784 Aborted                 timeout ${TMO:-900} ./loopz $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+lz_sp4_4.4~0_4_6_0 s=A1 NOT FINISHED:   what():  std::bad_alloc
+queue7 done

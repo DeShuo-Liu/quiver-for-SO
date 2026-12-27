@@ -1,0 +1,10 @@
+ext0_sp4_6.2_4_4_1 s=A3: centre: products 2633, trees of classes tested at t^4 290678, quivers that agree through t^4 658  5.8s
+# c_ext0_sp4_6.2_4_4_1.txt: 658 candidates, 0 equal to all orders, 11s
+odd0_sp4_6.2_3_3_1 s=A1: centre: products 1318, trees of classes tested at t^4 72047, quivers that agree through t^4 157  7.2s
+# c_odd0_sp4_6.2_3_3_1.txt: 157 candidates, 0 equal to all orders, 2s
+odd0_sp4_6.2_3_3_1 s=A1,A1: centre: products 2038, trees of classes tested at t^4 177562, quivers that agree through t^4 348  14.1s
+# c_odd0_sp4_6.2_3_3_1.txt: 348 candidates, 0 equal to all orders, 6s
+ext1_sp4_4.4_6_6_1 s=A1: centre: products 17450, trees of classes tested at t^4 3422169, quivers that agree through t^4 9658  132.9s
+# c_ext1_sp4_4.4_6_6_1.txt: 9658 candidates, 0 equal to all orders, 182s
+odd0_sp4_6.1.1_5_5_2_A3 s=A3: centre: products 3932, trees of classes tested at t^4 602224, quivers that agree through t^4 1457  14.0s
+# c_odd0_sp4_6.1.1_5_5_2_A3.txt: 1457 candidates, 0 equal to all orders, 28s

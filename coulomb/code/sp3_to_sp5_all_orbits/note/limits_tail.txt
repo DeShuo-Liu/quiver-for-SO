@@ -1,0 +1,31 @@
+
+
+4. More than one closed loop, all without a new match
+-----------------------------------------------------
+Complete for the data of table 1 of the double cover (or of the closure where it has no double cover), no double edges:
+  two and three independent loops, U(1), SO and Sp nodes    (6), (4,2,2), (4,4), (6,2), (3,3,2,2), (4,2,2,2), (4,4,1,1), (6,2,1,1) (two loops), (8) (two loops); (4,2,1,1,1,1): only the ring of the note
+  one to three loops, U(r) with r <= 4                      (4,4), (6,2), (3,3,2,2), (4,2,2,2); (4,2,1,1,1,1): only the ring of the note
+  two loops, for the data of the partitions rho of sp(n)    (4,1,1,1,1,1,1), (6,1,1), (4,2,2,1,1), (6,1,1,1,1), (4,3,3)
+SO and Sp nodes, with bounds a/b/c/d: over-balance per node / in total / number of nodes that are not balanced / number of edges counted twice
+  one closed loop, no box                                   D = 13-16: 6/16/7/6     D = 17-20: 6/14/6/6     D = 21-25: 4/12/5/5
+  one closed loop, one box up to 6                          D = 13-20: 4/10/5/5
+  one closed loop, up to eight boxes of 2                   D = 13-18: 4/10/5/4
+  one closed loop with double edges                         D = 13: 6/14/6/4, up to 4 double edges          D = 14, 16-20, 23: 4/8/4/3, up to 3
+  two loops                                                 D = 13-25: 4/12/6/5;  with up to 4 double edges D = 13, 14, 17-20: 4/10/5/3
+  three loops                                               D = 13-22: 4/12/6/5
+  trees                                                     D = 13-25: 4/12/6/5
+
+
+5. Other runs, all without a new match
+--------------------------------------
+  one node SU(N), N = 3,...,8 (no double edges)             all data of table 1 with a factor u(1), trees and one closed loop.  Without such a factor a node SU(N) is possible only in a tree of
+                                                            U nodes without boxes, which was not tested
+  fluxes finer than half-odd                                all quivers of ranks D = 3,...,8 within the bounds of table 2 for small over-balance
+  three different lengths                                   D <= 9
+  Z2 quotients by the exchange of two equal paths           (4,2,1,1): the quotient of the list; (4,2,1,1,1,1): none
+
+
+Not covered
+-----------
+  quivers with double edges beyond table 2 that are not foldings of table 3, and quivers with triple edges beyond table 2; two or more loops beyond section 4; SU(r) nodes with r >= 3 in quivers with
+  double edges; two different edges between the same two nodes; quadruple edges beyond table 2; fluxes finer than half-odd for D > 8; quotients of other quivers.

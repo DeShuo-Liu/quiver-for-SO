@@ -1,0 +1,18 @@
+lodd_sp3_6_9_9_3_A3 s=A3: #TOTAL D=9 EMAX=9 ETOT=9 DMAX=3 full adj ru=6 : loops 1927769, good 1165209, pass t2 43568, pass t4 502, 107s
+# c_lodd_sp3_6_9_9_3_A3.txt: 370 candidates, 0 equal to all orders, 1s
+lodd_sp3_6_14_14_2_A3 s=A3: #TOTAL D=9 EMAX=14 ETOT=14 DMAX=2 full adj ru=6 : loops 9179771, good 7907060, pass t2 121935, pass t4 2411, 181s
+# c_lodd_sp3_6_14_14_2_A3.txt: 1642 candidates, 0 equal to all orders, 1s
+lodd_sp4_4.2.1.1_4_4_0_none s=none: #TOTAL D=12 EMAX=4 ETOT=4 DMAX=0 full adj ru=6 : loops 126301, good 40551, pass t2 1912, pass t4 3, 1s
+# c_lodd_sp4_4.2.1.1_4_4_0_none.txt: 3 candidates, 0 equal to all orders, 0s
+lodd_sp4_4.2.2_4_4_0_A1 s=A1 NOT FINISHED: decorated nodes 1240134
+lodd_sp4_6.1.1_3_3_0_A3 s=A3: #TOTAL D=14 EMAX=3 ETOT=3 DMAX=0 full adj ru=6 : loops 550795, good 28237, pass t2 1700, pass t4 2, 29s
+# c_lodd_sp4_6.1.1_3_3_0_A3.txt: 2 candidates, 0 equal to all orders, 0s
+lext_sp4_6.2_3_3_0_A3 s=A3: #TOTAL D=15 EMAX=3 ETOT=3 DMAX=0 full adj ru=6 : loops 1075824, good 2675, pass t2 497, pass t4 0, 45s
+# c_lext_sp4_6.2_3_3_0_A3.txt: no candidates
+lodd_sp4_6.2_3_3_0_A1 s=A1 NOT FINISHED: decorated nodes 1253747
+lodd_sp4_8_3_3_0_A5 s=A5: #TOTAL D=16 EMAX=3 ETOT=3 DMAX=0 full adj ru=6 : loops 929595, good 23193, pass t2 2003, pass t4 1, 36s
+# c_lodd_sp4_8_3_3_0_A5.txt: 1 candidates, 0 equal to all orders, 0s
+lodd_sp3_4.2_6_6_1_A1 s=A1: #TOTAL D=8 EMAX=6 ETOT=6 DMAX=1 full adj ru=6 : loops 120174, good 70712, pass t2 3071, pass t4 23, 10s
+# c_lodd_sp3_4.2_6_6_1_A1.txt: 18 candidates, 0 equal to all orders, 0s
+lodd_sp3_4.2_6_6_1_none s=none: #TOTAL D=8 EMAX=6 ETOT=6 DMAX=1 full adj ru=6 : loops 14435, good 9882, pass t2 325, pass t4 1, 0s
+# c_lodd_sp3_4.2_6_6_1_none.txt: 1 candidates, 0 equal to all orders, 0s

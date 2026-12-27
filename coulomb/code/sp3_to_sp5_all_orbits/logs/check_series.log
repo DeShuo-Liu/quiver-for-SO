@@ -1,0 +1,36 @@
+sp(3) (4,2)            no. 1  equal
+sp(3) (4,1,1)          no. 1  equal
+sp(3) (3,3)            no. 1  equal
+sp(3) (2,2,2)          no. 1  equal
+sp(3) (2,2,2)          no. 2  equal
+sp(3) (2,2,1,1)        no. 1  equal
+sp(3) (2,1,1,1,1)      no. 1  equal
+sp(3) (2,1,1,1,1)      no. 2  equal
+sp(4) (3,3,2)          no. 1  equal
+sp(4) (3,3,1,1)        no. 1  equal
+sp(4) (3,3,1,1)        no. 2  equal
+sp(4) (4,1,1,1,1)      no. 1  equal
+sp(4) (2,2,2,2)        no. 1  equal
+sp(4) (2,2,2,2)        no. 2  equal
+sp(4) (2,2,2,1,1)      no. 1  equal
+sp(4) (2,2,2,1,1)      no. 2  equal
+sp(4) (2,2,2,1,1)      no. 3  equal
+sp(4) (2,2,1,1,1,1)    no. 1  equal
+sp(4) (2,2,1,1,1,1)    no. 2  equal
+sp(4) (2,1,1,1,1,1,1)  no. 1  equal
+sp(4) (2,1,1,1,1,1,1)  no. 2  equal
+sp(4) (2,1,1,1,1,1,1)  no. 3  equal
+sp(4) (2,1,1,1,1,1,1)  no. 4  equal
+sp(5) (3,3,1,1,1,1)    no. 1  equal
+sp(5) (2,2,2,2,2)      no. 1  equal
+sp(5) (2,2,2,2,1,1)    no. 1  equal
+sp(5) (2,2,2,1,1,1,1)  no. 1  equal
+sp(5) (2,2,1,1,1,1,1,1) no. 1  equal
+sp(5) (2,1,1,1,1,1,1,1,1) no. 1  equal
+sp(5) (2,1,1,1,1,1,1,1,1) no. 2  equal
+sp(5) (2,1,1,1,1,1,1,1,1) no. 3  equal
+sp(5) (2,1,1,1,1,1,1,1,1) no. 4  equal
+32 quivers, 0 different from the orbit
+(4,2,1,1): quiver = double cover: True   half the sum of the two formulas = orbit: True
+double cover sp5_4.2.1.1.1.1~0 : True
+double cover sp4_4.2.1.1~0 : True

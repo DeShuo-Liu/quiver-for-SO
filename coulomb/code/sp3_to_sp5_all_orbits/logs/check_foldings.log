@@ -1,0 +1,25 @@
+f4 and e6: the long part would have rank {'sp(3)': [-4, -3, -2, -1], 'sp(4)': [-6, -4, -3, -2, -1]}
+4,1,1 no.1 larger quiver: short part x2, D=8 h=4 u1^0 su2^2  | sp7_8_4_02_0.0
+2,2,2 no.1 larger quiver: short part x2, D=9 h=3 u1^0 su2^1  | sl6_9_3_01_0.0
+2,2,1,1 no.1 larger quiver: short part x2, D=8 h=2 u1^1 su2^0  | sl5_8_2_10_0.0
+2,1,1,1,1 no.1 larger quiver: short part x2, D=5 h=1 u1^1 su2^0  | sl3_5_1_10_0.0 sp3_5_1_10_0.0
+2,1,1,1,1 no.2 larger quiver: short part x2, D=4 h=0 u1^0 su2^0  | up3_4_0_00_0.0
+4,1,1,1,1 no.1 larger quiver: short part x2, D=12 h=4 u1^0 su2^2  | sp10_12_4_02_0.0
+2,2,2,2 no.1 larger quiver: short part x2, D=16 h=4 u1^0 su2^1  | sl10_16_4_01_0.0
+2,2,2,1,1 no.1 larger quiver: short part x2, D=15 h=3 u1^1 su2^0  | sl9_15_3_10_0.0
+2,2,2,1,1 no.2 larger quiver: short part x2, D=15 h=3 u1^1 su2^0  | sl9_15_3_10_0.0
+2,2,2,1,1 no.3 larger quiver: short part x2, D=10 h=2 u1^0 su2^0  | sp9_10_2_00_0.0
+2,2,1,1,1,1 no.1 larger quiver: short part x2, D=12 h=2 u1^1 su2^0  | sl7_12_2_10_0.0
+2,2,1,1,1,1 no.2 larger quiver: short part x2, D=12 h=2 u1^1 su2^0  | sl7_12_2_10_0.0
+2,1,1,1,1,1,1 no.1 larger quiver: short part x2, D=7 h=1 u1^1 su2^0  | sl4_7_1_10_0.0 sp4_7_1_10_0.0
+2,1,1,1,1,1,1 no.3 larger quiver: short part x2, D=6 h=2 u1^2 su2^0  | not covered
+2,1,1,1,1,1,1 no.4 larger quiver: short part x3, D=8 h=0 u1^0 su2^0  | not covered
+2,2,2,2,2 no.1 larger quiver: short part x2, D=25 h=5 u1^0 su2^1  | sl15_25_5_01_0.0
+2,2,2,2,1,1 no.1 larger quiver: short part x2, D=24 h=4 u1^1 su2^0  | sl14_24_4_10_0.0
+2,2,2,1,1,1,1 no.1 larger quiver: short part x2, D=21 h=3 u1^1 su2^0  | sl12_21_3_10_0.0
+2,2,1,1,1,1,1,1 no.1 larger quiver: short part x2, D=16 h=2 u1^1 su2^0  | sl9_16_2_10_0.0
+2,1,1,1,1,1,1,1,1 no.1 larger quiver: short part x2, D=9 h=1 u1^1 su2^0  | sl5_9_1_10_0.0 sp5_9_1_10_0.0
+2,1,1,1,1,1,1,1,1 no.2 larger quiver: short part x2, D=6 h=0 u1^0 su2^0  | up5_6_0_00_0.0
+2,1,1,1,1,1,1,1,1 no.3 larger quiver: short part x2, D=8 h=4 u1^4 su2^0  | not covered
+2,1,1,1,1,1,1,1,1 no.4 larger quiver: short part x2, D=7 h=1 u1^1 su2^0  | not covered
+covered: 14 of the 14 quivers with double edges of orbits that are not minimal, 5 of 9 of the minimal orbits

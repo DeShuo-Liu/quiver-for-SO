@@ -1,0 +1,43 @@
+sp(3) (4,1,1) no. 1: 2 of 4 copies
+    + (0 0 0 0 1/2 1/2): 4 copies, 1 + 21 t^2 + 20 t^3 + 230 t^4  double cover of sp3_4.1.1
+sp(3) (2,2,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0): 2 copies, 1 + 35 t^2 + 405 t^4  double cover of sp3_2.2.1.1
+sp(3) (2,1,1,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0): 2 copies, 1 + 6 t^1 + 21 t^2 + 56 t^3 + 126 t^4  double cover of sp3_2.1.1.1.1, C^6
+sp(3) (2,1,1,1,1) no. 2: 1 of 2 copies
+    + (1/2 1/2 0): 2 copies, 1 + 6 t^1 + 21 t^2 + 56 t^3 + 126 t^4  double cover of sp3_2.1.1.1.1, C^6
+sp(4) (4,1,1,1,1) no. 1: 2 of 4 copies
+    + (0 0 0 0 0 1/2 1/2 1/2): 4 copies, 1 + 36 t^2 + 56 t^3 + 665 t^4  double cover of sp4_4.1.1.1.1
+sp(4) (2,2,2,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0 0): 2 copies, 1 + 36 t^2 + 48 t^3 + 638 t^4  double cover of sp4_2.2.2.1.1
+sp(4) (2,2,2,1,1) no. 2: 2 of 4 copies
+    + (1/4 1/2 1/2 1/2 1/2): 4 copies, 1 + 8 t^1 + 36 t^2 + 176 t^3 + 638 t^4  not in the list of known spaces
+sp(4) (2,2,2,1,1) no. 3: 2 of 4 copies
+    + (0 0 0 0 1/2 1/2 1/2): 4 copies, 1 + 36 t^2 + 48 t^3 + 638 t^4  double cover of sp4_2.2.2.1.1
+sp(4) (2,2,1,1,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0 0): 2 copies, 1 + 63 t^2 + 1232 t^4  double cover of sp4_2.2.1.1.1.1
+sp(4) (2,2,1,1,1,1) no. 2: 2 of 4 copies
+    + (0 0 0 0 0 1/2): 4 copies, 1 + 63 t^2 + 1232 t^4  double cover of sp4_2.2.1.1.1.1
+sp(4) (2,1,1,1,1,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0 0): 2 copies, 1 + 8 t^1 + 36 t^2 + 120 t^3 + 330 t^4  double cover of sp4_2.1.1.1.1.1.1, C^8
+sp(4) (2,1,1,1,1,1,1) no. 2: 1 of 2 copies
+    + (1/2 1/2 1/2 1/2): 2 copies, 1 + 8 t^1 + 36 t^2 + 120 t^3 + 330 t^4  double cover of sp4_2.1.1.1.1.1.1, C^8
+sp(4) (2,1,1,1,1,1,1) no. 3: 1 of 2 copies
+    + (1/2 1/2 0 0): 2 copies, 1 + 8 t^1 + 36 t^2 + 120 t^3 + 330 t^4  double cover of sp4_2.1.1.1.1.1.1, C^8
+sp(4) (2,1,1,1,1,1,1) no. 4: 1 of 2 copies
+    + (1/2 1/2 1/2): 2 copies, other powers of t  double cover of sp4_2.1.1.1.1.1.1, C^8
+sp(5) (2,2,2,2,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0 0 0): 2 copies, 1 + 55 t^2 + 1660 t^4  double cover of sp5_2.2.2.2.1.1
+sp(5) (2,2,2,1,1,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0 0 0): 2 copies, 1 + 55 t^2 + 110 t^3 + 1495 t^4  double cover of sp5_2.2.2.1.1.1.1
+sp(5) (2,2,1,1,1,1,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0 0 0): 2 copies, 1 + 99 t^2 + 2925 t^4  double cover of sp5_2.2.1.1.1.1.1.1
+sp(5) (2,1,1,1,1,1,1,1,1) no. 1: 1 of 2 copies
+    + (1/2 0 0 0 0): 2 copies, 1 + 10 t^1 + 55 t^2 + 220 t^3 + 715 t^4  double cover of sp5_2.1.1.1.1.1.1.1.1, C^10
+sp(5) (2,1,1,1,1,1,1,1,1) no. 2: 1 of 2 copies
+    + (1/2 1/2 1/2 0): 2 copies, 1 + 10 t^1 + 55 t^2 + 220 t^3 + 715 t^4  double cover of sp5_2.1.1.1.1.1.1.1.1, C^10
+sp(5) (2,1,1,1,1,1,1,1,1) no. 3: 1 of 2 copies
+    + (1/2 1/2 0 0 0): 2 copies, 1 + 10 t^1 + 55 t^2 + 220 t^3 + 715 t^4  double cover of sp5_2.1.1.1.1.1.1.1.1, C^10
+sp(5) (2,1,1,1,1,1,1,1,1) no. 4: 2 of 4 copies
+    + (0 0 0 0 1/2): 4 copies, 1 + 10 t^1 + 55 t^2 + 220 t^3 + 715 t^4  double cover of sp5_2.1.1.1.1.1.1.1.1, C^10
+21 quivers sum only a part of the allowed copies

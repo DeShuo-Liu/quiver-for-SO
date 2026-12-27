@@ -1,0 +1,15 @@
+y_sp4_6.2_4_4_2 s=A1,A3: centre: products 12880, trees of classes tested at t^4 3132695, quivers that agree through t^4 4460  47.9s | 0 of 4460 agree through t^8
+y_sp4_8_4_4_2 s=D5: centre: products 3284, trees of classes tested at t^4 309911, quivers that agree through t^4 276  6.9s | 0 of 276 agree through t^8
+y_sp5_3.3.1.1.1.1_4_4_1 s=A1: centre: products 6411, trees of classes tested at t^4 683869, quivers that agree through t^4 631  9.9s | 0 of 631 agree through t^8
+y_sp5_3.3.2.1.1_4_4_2 s=none: centre: products 8183, trees of classes tested at t^4 1445408, quivers that agree through t^4 1390  16.1s | 0 of 1390 agree through t^8
+y_sp5_4.2.1.1.1.1_4_4_1 s=A1: centre: products 11746, trees of classes tested at t^4 2042250, quivers that agree through t^4 2161  28.8s | 0 of 2161 agree through t^8
+y_sp5_4.2.2.1.1_2_2_1 s=A1: centre: products 2703, trees of classes tested at t^4 176891, quivers that agree through t^4 103  8.6s | 0 of 103 agree through t^8
+y_sp5_3.3.2.2_2_2_1 s=A1: centre: products 2703, trees of classes tested at t^4 176891, quivers that agree through t^4 103  8.0s | 3 of 103 agree through t^8
+# s_y_sp5_3.3.2.2_2_2_1.txt: 3 candidates, 3 with the right types, 3 agree through x^4, 0 equal to all orders, 0s
+y_sp5_6.1.1.1.1_2_2_1 s=A3: centre: products 1776, trees of classes tested at t^4 95110, quivers that agree through t^4 78  3.3s | 0 of 78 agree through t^8
+y_sp4_4.2.1.1_10_10_3 s=A1: centre: products 23580, trees of classes tested at t^4 9611037, quivers that agree through t^4 21664  187.3s | 0 of 21664 agree through t^8
+y_sp5_4.1.1.1.1.1.1_8_8_3 s=A1: centre: products 28164, trees of classes tested at t^4 10865288, quivers that agree through t^4 8627  246.4s | 0 of 8627 agree through t^8
+y_sp4_4.2.2_8_8_2 s=A1,A1: centre: products 69332, trees of classes tested at t^4 30781662, quivers that agree through t^4 118347  365.9s | 0 of 118347 agree through t^8
+y_sp4_4.4_8_8_2 s=A3: centre: products 19531, trees of classes tested at t^4 6054364, quivers that agree through t^4 20305  68.0s | 0 of 20305 agree through t^8
+y_sp4_6.1.1_8_8_2 s=A3: centre: products 19531, trees of classes tested at t^4 6054364, quivers that agree through t^4 20305  65.0s | 0 of 20305 agree through t^8
+queue2 done

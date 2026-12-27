@@ -1,0 +1,23 @@
+z_sp5_2.2.2.2.2_2_2_1 s=A1: centre: products 989, trees of classes tested at t^4 41105, quivers that agree through t^4 22  1.5s | 1 of 22 agree through t^8
+# s_z_sp5_2.2.2.2.2_2_2_1.txt: 1 candidates, 1 with the right types, 1 agree through x^4, 1 equal to all orders, 0s
+sp5_2.2.2.2.2 | u4 u5[2] u3 u2 u1 | 0<1 0-2 2-3 3-4 | 00000 | 1 of 2
+z_sp5_3.3.1.1.1.1_6_6_1 s=A1: centre: products 18572, trees of classes tested at t^4 3008030, quivers that agree through t^4 2229  33.8s | 0 of 2229 agree through t^8
+z_sp5_4.2.1.1.1.1_6_6_1 s=A1: centre: products 38836, trees of classes tested at t^4 11165550, quivers that agree through t^4 13626  111.3s | 0 of 13626 agree through t^8
+z_sp5_3.3.2.1.1_6_6_1 s=none: centre: products 10772, trees of classes tested at t^4 1851345, quivers that agree through t^4 3395  13.8s | 0 of 3395 agree through t^8
+z_sp5_4.2.2.1.1_4_4_1 s=A1: centre: products 29105, trees of classes tested at t^4 10121924, quivers that agree through t^4 7829  89.8s | 0 of 7829 agree through t^8
+z_sp5_3.3.2.2_4_4_1 s=A1: centre: products 29105, trees of classes tested at t^4 10121924, quivers that agree through t^4 7829  87.7s | 3 of 7829 agree through t^8
+# s_z_sp5_3.3.2.2_4_4_1.txt: 3 candidates, 3 with the right types, 3 agree through x^4, 0 equal to all orders, 0s
+z_sp5_6.1.1.1.1_4_4_1 s=A3: centre: products 19038, trees of classes tested at t^4 6422682, quivers that agree through t^4 6363  35.8s | 0 of 6363 agree through t^8
+./rz.sh: line 4: 14557 Aborted                 timeout ${TMO:-900} ./treez $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+z_sp5_4.2.2.2_4_4_1 s=A1,A1 NOT FINISHED:   what():  std::bad_alloc
+./rz.sh: line 4: 14588 Aborted                 timeout ${TMO:-900} ./treez $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+z_sp5_4.4.1.1_4_4_1 s=A1 NOT FINISHED:   what():  std::bad_alloc
+./rz.sh: line 4: 14593 Aborted                 timeout ${TMO:-900} ./treez $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+z_sp5_4.3.3_4_4_1 s=A1 NOT FINISHED:   what():  std::bad_alloc
+z_sp5_6.2.1.1_4_4_1 s=A3: centre: products 42525, trees of classes tested at t^4 22720477, quivers that agree through t^4 14238  130.3s | 0 of 14238 agree through t^8
+./rz.sh: line 4: 14652 Aborted                 timeout ${TMO:-900} ./treez $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+z_sp5_5.5_4_4_1 s=A3 NOT FINISHED:   what():  std::bad_alloc
+z_sp5_8.1.1_4_4_1 s=A5: centre: products 33782, trees of classes tested at t^4 10551689, quivers that agree through t^4 4217  112.2s | 0 of 4217 agree through t^8
+./rz.sh: line 4: 14711 Aborted                 timeout ${TMO:-900} ./treez $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+z_sp5_10_4_4_1 s=D6 NOT FINISHED:   what():  std::bad_alloc
+queue6 done

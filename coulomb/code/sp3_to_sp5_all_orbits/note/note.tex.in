@@ -1,0 +1,125 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.4cm,footskip=0.7cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array,longtable,needspace}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\SU}{\mathrm{SU}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spa}{\mathfrak{sp}}\newcommand{\su}{\mathfrak{su}}\newcommand{\sla}{\mathfrak{sl}}
+%%MACROS%%
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}\setlength{\LTleft}{0pt}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-9pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\newenvironment{pts}{\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{1pt}}{\end{itemize}}
+\begin{document}
+\begin{center}{\Large Coulomb quivers for the nilpotent orbit closures of $\spa_3$, $\spa_4$ and $\spa_5$}\\[3pt]27 December 2026\end{center}
+
+\section*{1. Result}
+This note lists, for every nilpotent orbit closure of $\spa_n=\mathfrak{usp}(2n)$ with $n=3,4,5$, all quivers that my searches found with the right Coulomb branch. The Hilbert series equals that of the closure to all orders in $t$, and the $\spa_n$ charges agree (section~6). The edges are ordinary or non-simply laced. A quiver need not have a Lagrangian.
+\begin{center}\small\setlength{\tabcolsep}{9pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+$n$ & 3 & 4 & 5 & total\\\midrule
+partitions, without $(1^{2n})$ & 7 & 13 & 23 & 43\\
+\quad with a quiver & 6 & 7 & 6 & 19\\
+\quad with a quiver divided by a $\Z_2$ & & 1 & & 1\\
+\quad without & 1 & 5 & 17 & 23\\
+different quivers & %%COUNTS%%\\\bottomrule
+\end{tabular}\end{center}
+\begin{pts}
+\item \hd{For 23 orbits I found no quiver}, among them the regular orbits. This is different from $\so_N$, where a chain of $\SO$ and $\Sp$ nodes gives every orbit. For $\spa_n$ the $\Sp$ nodes of that chain are bad and its monopole formula diverges (section~5).
+\item \hd{How strong this is.} For all of the 23 orbits except $(3^2,2,1^2)$, S-duality predicts the dimension and the flavour symmetry of the Higgs branch that a gauge theory with such a Coulomb branch must have. I tested all gauge theories with these data and with the nodes of section~5 that are trees or have one closed loop, without a bound on the over-balance, and none has the right Coulomb branch%%EXCEPT%%. %%STRONG%%
+\item \hd{Same series, wrong symmetry.} The nilpotent cones of $\spa_n$ and $\so_{2n+1}$ have equal Hilbert series. So the chain $\SO(2)-\Sp(1)-\SO(4)-\dots-\SO(2n)$ with a box $2n$ on the last node agrees with $(2n)$ to all orders. It is not a quiver for this orbit, because its symmetry is $\so_{2n+1}$: the $\SO(2)$ node gives a charge $1$ to $2n-1$ of the currents, but in $\spa_n$ a $\U(1)$ with only the charges $0,\pm1$ gives it to $n(n+1)/2$ of them.
+\item \hd{Double covers.} The double cover of $(4,2,1^4)$ of $\spa_5$ has a quiver, although I found none for the orbit itself (section~5).
+\item \hd{Closures that are not normal} (marked $\dagger$). A Coulomb branch is normal, so for $(3^2,1^2)$ of $\spa_4$ and $(3^2,1^4)$ of $\spa_5$ the quivers give the normalisation of the closure.
+\end{pts}
+
+\section*{2. Monopole formula and notation}
+\[H(t)=\sum_{\rm fluxes}t^{2\Delta}P(t;m),\qquad 2\Delta=\sum_{\rm nodes}V+\sum_{\rm boxes}f\sum_i|m_i|+\sum_{\rm edges}E ,\qquad |x\pm y|:=|x+y|+|x-y| .\]
+\begin{center}\small\renewcommand{\arraystretch}{1.22}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}ll@{}}\toprule
+$\SO(2r)$ and $\SO(2r+1)$ & $V=-2\sum_{i<j}|m_i\pm m_j|$, \ and $-2\sum_i|m_i|$ more for $\SO(2r+1)$\\
+$\Sp(r)$ and $\U(r)$ & $V=-2\sum_{i<j}|m_i\pm m_j|-4\sum_i|m_i|$, \ and $V=-2\sum_{i<j}|m_i-m_j|$\\
+$\Sp(2)$ with a loop & $V=-4\sum_i|m_i|$ (a hypermultiplet in the antisymmetric representation)\\
+box with the number $f$ & $f$ half-hypermultiplets, or $f$ flavours on a $\U(r)$ node\\
+ordinary edge, fluxes $m$ and $q$ & $E=\hf\sum_{w,w'}|w+w'|$ with $w\in\{\pm m_i\}$, $w'\in\{\pm q_j\}$, and also $0$ for $\SO(2r+1)$\\
+ordinary edge between two $\U$ nodes & $E=\sum_{i,j}|m_i-q_j|$\\
+edge marked $\times2$ & twice the value of the ordinary edge\\
+double or triple edge & the same as an ordinary edge, with $2m$ or $3m$ instead of $m$ on the long node\\\bottomrule
+\end{tabular}\end{center}
+$P$ is the usual product over the Casimir invariants of the unbroken group, and the sum runs over the fluxes modulo the Weyl group. The arrow on a double or triple edge points from the long to the short node. $D$ is half the complex dimension of the orbit and equals the rank of the quiver.
+
+\hd{Lattice.} All fluxes are integers unless a node has a prime. The nodes with a prime can also have half-odd fluxes, all of them at the same time, so such a quiver sums two copies of the lattice. This is the full lattice on which every root and every matter field has an integer charge, except where the column ``copies'' has an entry like ``1 of 2'': the number of copies that are summed and the number that are allowed (section~4).
+
+\hd{What counts as one quiver.} Some quivers have the same monopole formula after a change of variables, and I list only one form of each. $\SO(2r+1)$ with box $f$ equals $\Sp(r)$ with box $f+2$, if the box of each neighbour is raised by one. A long $\Sp(1)$, $\U(1)$ or $\SO(2)$ with half-odd fluxes and only double edges equals a node with ordinary edges. The overall $\U(1)$ of a unitary quiver can be removed at different nodes, and the fluxes of $\U(1)$ nodes can be changed linearly.
+
+\section*{3. The quivers}
+Orbits that are not special are marked $\ast$. A number in the last column means that I found the quiver in that paper. The same list as plain text is in \file{all\_quivers.txt}.
+%%TABLES%%
+\hd{The $\Z_2$ quotient for $(4,2,1^2)$} is a wreathed quiver \ct{8}. The quiver in the table has two equal legs $\Sp(1)'\overset{\times2}{-}\Sp(1)'$ between the two $\SO(4)'$ nodes. Its Coulomb branch is a double cover of the orbit closure, and the closure is the quotient by the exchange of the legs: $H=\hf(H_++H_-)$. $H_+$ is the ordinary monopole formula. In $H_-$ both legs have the same fluxes $m_a$, which are summed once, and for each pair of exchanged nodes the factor $1/(1-t^{2d})^2$ of a Casimir invariant becomes $1/(1-t^{4d})$. The exponent $2\Delta$ is unchanged.
+
+\section*{4. Quivers that sum only part of the allowed lattice}
+%%PARTIAL%% of the 32 quivers do. The copies that are left out would enlarge the space:
+\begin{center}\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lll@{}}\toprule
+quivers & what is left out & with all copies\\\midrule
+$(2^k,1^{2n-2k})$ with $k<n$, no.~1 & half-odd fluxes on the long $\U(k)$ & double cover\\
+$(2,1^4)$ no.~2, $(2,1^6)$ no.~3, $(2,1^8)$ no.~3 & half-odd on $\SO(2)$ and $\Sp(1)$ before the $\Rightarrow$ & $\C^{2n}$\\
+$(2,1^6)$ no.~2 and no.~4 & half-odd fluxes on all nodes & $\C^8$\\
+$(2,1^8)$ no.~2 and no.~4 & half-odd on $\SO(2),\Sp(1),\U(2)$; on the last $\U(1)$ & $\C^{10}$\\
+$(2^2,1^4)$ no.~2 & half-odd on only one of the two long end nodes & minimal orbit of $\sla_8$\\
+$(4,1^2)$, $(4,1^4)$, $(2^3,1^2)$ no.~3 & half-odd on the long nodes of one side only & double cover\\
+$(2^3,1^2)$ no.~2 & $\Z\pm\frac14$ on $\U(3)$ with half-odd on the other nodes & not the series of a cone\\\bottomrule
+\end{tabular}\end{center}
+The double cover of $(2,1^{2n-2})$ is $\C^{2n}$, and that of $(2^2,1^{2n-4})$ is the minimal orbit of $\sla_{2n}$. For the unitary quivers with a double edge the literature sums integer fluxes only \ct{1}, \ct{2}, so there this choice is the standard one.
+
+\section*{5. The orbits without a quiver}
+\hd{Why the chain fails.} The theory $T_\rho[\SO(2n+1)]$ \ct{3}, \ct{4}, with $\rho$ the dual partition, should have the closure of $\lambda$ as its Coulomb branch. It is a chain of $\Sp$ and $\SO$ nodes in which every $\Sp(k)$ sees $4k$ half-hypermultiplets instead of the $4k+2$ that it needs. A flux $(q,0,\dots,0)$ on such a node has $\Delta=0$ for every $q$, so the sum diverges. At its most singular points the node flows to a different theory \ct{5}. By my own derivation, which is not a proof, this is a gauge theory with the group $\U(1)$ for $k=1$ and $\U(1)\times\Sp(1)$ for $k=2$, and that leads to several quivers of section~3. For $k=3$ it contains the $E_7$ theory of Minahan and Nemeschansky, whose Coulomb branch has rank one and an invariant of degree 4, which no gauge group of rank one has. Of the 23 orbits without a quiver, 21 need a node with $k\ge3$. A different kind of quiver could still exist, as it does for $(3^2,2)$ and $(2^5)$, and that is what the searches test.
+
+\hd{What a quiver without double or triple edges must satisfy.} I expect the following from S-duality \ct{3}, but I have no proof. The orbit $\lambda$ is dual to a partition $\rho$ of $\so_{2n+1}$, or of $\spa_n$ if the theta angle is $\pi$ (the metaplectic dual \ct{7}). The Higgs branch has quaternionic dimension $h=n^2-\hf\dim_\C O_\rho$, and its flavour algebra is the centraliser of $\rho$. For $\so_{2n+1}$ the special $\rho$ gives the closure of $\lambda$ if Lusztig's quotient group is trivial, and a double cover if it is $\Z_2$. The closure itself then belongs to a $\rho$ that is not special, if there is one \ct{6}. At most $n$ nodes are $\U(r)$ or $\SO(2)$, because each of them gives a $\U(1)$ symmetry. For a quiver $h=\frac14\sum_i d_i(e_i+f_i)$, where $d_i$ is the dimension of the vector representation ($2r$ for $\U(r)$), $f_i$ the box and $e_i$ the over-balance, that is the number of half-hypermultiplets (flavours for $\U(r)$) above $4r+2$ for $\Sp(r)$, $4r$ for $\SO(2r+1)$, $4r-2$ for $\SO(2r)$ and $2r$ for $\U(r)$. So only finitely many quivers remain for each $\rho$. All 16 quivers I know without double or triple edges obey these conditions.
+
+\hd{Search without double edges.} For every $\lambda$ and $\rho$ I tested every quiver with these data that is a tree or has one closed loop, against the closure and all its covers. The nodes are $\SO$ and $\Sp$ of rank at most 8 and $\U(r)$ with $r\le6$, also with one or two hypermultiplets in the adjoint or antisymmetric representation, and one node $\SU(r)$ with $3\le r\le8$ if the data have a $\mathfrak u_1$ factor. The edges can have any multiplicity, but between two $\SO$ or two $\Sp$ nodes only an even one is a hypermultiplet. %%TOTALS%% The same search for the 20 orbits of section~3 finds exactly the quivers listed there without double edges.
+
+\hd{Searches with double and triple edges.} If the double edges separate a long part of a quiver from a short part, the quiver is the folding of a larger quiver without double edges that has the short part twice, and its Coulomb branch is the fixed locus of the exchange of the two copies \ct{8}, \ct{9}. If the Coulomb branch of the larger quiver is also an orbit closure of a simple Lie algebra, or for $\spa$ a cover of one, that quiver has the data of
+\begin{pts}
+\item an orbit $\mu$ of $\sla_{2n}$ that meets $\spa_n$ in the closure of $\lambda$: $h=\hf(\sum_i\mu_i^2-2n)$, and the flavour algebra is the one of $\mathrm S(\prod_i\U(\mu_i-\mu_{i+1}))$,
+\item an orbit of $\spa_n$ larger than $\lambda$ or one of its covers, with both kinds of $\rho$,
+\item the orbit $(\lambda,1^{2m})$ of $\spa_{n+m}$ or one of its covers, with both kinds of $\rho$.
+\end{pts}
+The other simple algebras with an involution that fixes $\spa_n$, $\mathfrak f_4$ for $n=3$ and $\mathfrak e_6$ for $n=4$, are not possible, because the long part would have negative rank. %%FOLDS%% A second search does not use a larger quiver and has bounds instead: $a/b$ in the table means a total over-balance of at most $a$ and at most $b$ double edges.
+
+\hd{Double covers.} The double cover of $(4,2,1^4)$ is the Coulomb branch of a closed ring. The double cover of $(4,2,1^2)$ also has a quiver of the shape of the $E_6$ diagram, besides the one in section~3:
+\begin{center}%%COVERS%%\end{center}
+Both agree with the double cover to all orders in $t$. The ring sums both copies, the $E_6$ quiver integer fluxes only. The $\Z_2$ that would lead from the ring to the orbit itself is not visible: no combination of its reflection, of reflections of the $\SO$ nodes and of topological signs acts trivially on the $\spa_5$ currents.
+
+\hd{A formula with cubic vertices} exists for $(4,1^6)$ and $(4,2,1^4)$. It has half-hypermultiplets in the $(2,2,2)$ of three $\Sp(1)$ nodes and agrees with the orbits through $t^{14}$. Such a vertex is not an edge, so I do not count it as a quiver. The formula is in \file{cubic\_vertex.py}.
+
+\hd{The searches for each orbit.} A dash means that there is no such $\rho$ or that this search was not finished. The numbers of quivers tested for $\rho$ are rounded.
+%%EXHAUSTIVE%%
+
+\section*{6. Checks and limits}
+\begin{pts}
+\item \hd{Series.} For every quiver I computed $H$ without a cutoff on the fluxes and compared it, as a rational function, with the series of the orbit at two points of the field with $2^{61}-1$ elements. The orbit series come from the resolution of the closure, not from a quiver, and are in \file{orbit\_series.txt}.
+\item \hd{Charges.} For every quiver the charges under the topological symmetry of the $\U(r)$ and $\SO(2)$ nodes are those of the orbit closure, through $t^8$ for $n=3,4$ and through $t^6$ for $n=5$.
+\item \hd{Not proved.} Equal series and charges do not prove that two spaces are equal.
+\item \hd{Not covered.} Two or more closed loops, except for the cases listed in \file{search\_limits.txt}; $\SU(r)$ nodes with $r\ge3$ in quivers with double edges; two different edges between the same nodes; quadruple edges; quivers with double or triple edges beyond the bounds of section~5; quotients for orbits other than $(4,2,1^2)$ and $(4,2,1^4)$. The bounds for the 20 orbits with a quiver are in the same file. The lists of section~3 are complete up to these limits.
+\item \hd{Literature.} I found these quivers in the literature: the unitary quivers no.~1 of $(2^k,1^{2n-2k})$ \ct{1}, and no.~2 of $(2,1^6)$ \ct{10}. The latter is drawn there as $\SO(2)\Rightarrow\Sp(1)$ with two more $\SO(2)$ on the $\Sp(1)$, and only the long $\SO(2)$ can have half-odd fluxes $m$. With $2m$ as the new flux it is the quiver of section~3. For $(2^2,1^{2n-4})$ there are also known $\Z_2$ quotients, which I did not search for: a row of $2n-1$ nodes $\U(1)$ with a box $1$ at each end, divided by its reflection \ct{8}, \ct{11}, and for $n=4$ a quiver of $\SO(2)$ and $\Sp(1)$ nodes \ct{10}. That a quiver has no entry does not show that it is new.
+\end{pts}
+
+\section*{References}
+{\footnotesize\sloppy\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\rf{1}{A. Hanany, R. Kalveks, \emph{Quiver theories for moduli spaces of classical group nilpotent orbits}}{1601.04020}
+\rf{2}{S. Cremonesi, G. Ferlito, A. Hanany, N. Mekareeya, \emph{Coulomb branch and the moduli space of instantons}}{1408.6835}
+\rf{3}{D. Gaiotto, E. Witten, \emph{S-duality of boundary conditions in $\mathcal N=4$ super Yang--Mills theory}}{0807.3720}
+\rf{4}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \emph{$T^\sigma_\rho(G)$ theories and their Hilbert series}}{1410.1548}
+\rf{5}{B. Assel, S. Cremonesi, \emph{The infrared fixed points of 3d $\mathcal N=4$ $USp(2N)$ SQCD theories}}{1802.04285}
+\rf{6}{O. Chacaltana, J. Distler, Y. Tachikawa, \emph{Nilpotent orbits and codimension-two defects of 6d $\mathcal N=(2,0)$ theories}}{1203.2930}
+\rf{7}{D. Barbasch, J.-J. Ma, B. Sun, C.-B. Zhu, \emph{On the notion of metaplectic Barbasch--Vogan duality}}{2010.16089}
+\rf{8}{A. Bourget, A. Hanany, D. Miketa, \emph{Quiver origami: discrete gauging and folding}}{2005.05273}
+\rf{9}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Folding orthosymplectic quivers}}{2107.00754}
+\rf{10}{M. Akhond, S. Bennett, A. Hanany, \emph{$\mathrm{Spin}(N)$ magnetic quivers}, Tables 6 and 7}{2608.11482}
+\rf{11}{S. Bennett, A. Hanany, R. Kalveks, \emph{Quiver maps, nilpotent orbits and special pieces of nilcones}, Table 9}{2603.22433}
+\end{itemize}}
+\end{document}

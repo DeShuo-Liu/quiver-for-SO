@@ -1,0 +1,41 @@
+Terminated
+sp3_4.2_20_20_4 s=A1 NOT FINISHED: centre: small products 577475  11.5s
+sp4_2.2.2.2_4_4_2 s=A1: centre: products 1968, trees of classes tested at t^4 302478, quivers that agree through t^4 596  2.4s | 3 of 596 agree through t^8
+# s_sp4_2.2.2.2_4_4_2.txt: 3 candidates, 3 with the right types, 3 agree through x^4, 3 equal to all orders, 0s
+sp4_2.2.2.2 | u3 u2 u1 u4[2] | 0-1 1<2 0<3 | 0000 0010 | 2 of 4
+sp4_2.2.2.2 | u3 u2 u1 u4[2] | 0-1 1-2 0<3 | 0000 | 1 of 2
+sp4_2.2.2.2 | e2 d2 c1 d1 d2 c1 d1 | 0-1 1-2 2-3 0-4 4-5 5-6 | 0000000 1111111 | 2 of 2
+sp4_4.1.1.1.1_4_4_2 s=A1: centre: products 1968, trees of classes tested at t^4 302478, quivers that agree through t^4 652  2.4s | 1 of 652 agree through t^8
+# s_sp4_4.1.1.1.1_4_4_2.txt: 1 candidates, 1 with the right types, 1 agree through x^4, 1 equal to all orders, 0s
+sp4_4.1.1.1.1 | c1 d2 c1 d1 c1 d2 c1 d1 | 0<1 1-2 2-3 0=4 4<5 5-6 6-7 | 00000000 01110111 | 2 of 4
+sp4_4.1.1.1.1_8_8_3 s=A1: centre: products 16664, trees of classes tested at t^4 14912100, quivers that agree through t^4 28657  91.0s | 1 of 28657 agree through t^8
+# s_sp4_4.1.1.1.1_8_8_3.txt: 1 candidates, 1 with the right types, 1 agree through x^4, 1 equal to all orders, 0s
+sp4_4.1.1.1.1 | c1 d2 c1 d1 c1 d2 c1 d1 | 0<1 1-2 2-3 0=4 4<5 5-6 6-7 | 00000000 01110111 | 2 of 4
+sp4_2.2.2.2_8_8_3 s=A1: centre: products 16664, trees of classes tested at t^4 14912649, quivers that agree through t^4 28347  110.7s | 4 of 28347 agree through t^8
+# s_sp4_2.2.2.2_8_8_3.txt: 4 candidates, 4 with the right types, 4 agree through x^4, 4 equal to all orders, 0s
+sp4_2.2.2.2 | u3 u2 u1 u4[2] | 0-1 1<2 0<3 | 0000 0010 | 2 of 4
+sp4_2.2.2.2 | u3 u2 u1 u4[2] | 0-1 1-2 0<3 | 0000 | 1 of 2
+sp4_2.2.2.2 | u4 u1 u3 u2[1] | 0=1 0>2 2-3 | 0000 1100 | 2 of 2
+sp4_2.2.2.2 | e2 d2 c1 d1 d2 c1 d1 | 0-1 1-2 2-3 0-4 4-5 5-6 | 0000000 1111111 | 2 of 2
+sp4_3.3.1.1_4_4_2 s=A1: centre: products 3612, trees of classes tested at t^4 835757, quivers that agree through t^4 1664  5.5s | 2 of 1664 agree through t^8
+# s_sp4_3.3.1.1_4_4_2.txt: 2 candidates, 2 with the right types, 2 agree through x^4, 2 equal to all orders, 0s
+sp4_3.3.1.1 | d3 c1 c2[2] c1 c2 d2[2] | 0-1 0-2 2<3 0-4 4-5 | 000000 000100 | 2 of 2
+sp4_3.3.1.1 | d3 c1 c2[2] c1[2] c2 d2[2] | 0-1 0-2 2-3 0-4 4-5 | 000000 | 1 of 2
+sp4_3.3.1.1_6_6_3 s=A1: centre: products 16282, trees of classes tested at t^4 13161442, quivers that agree through t^4 29143  50.9s | 2 of 29143 agree through t^8
+# s_sp4_3.3.1.1_6_6_3.txt: 2 candidates, 2 with the right types, 2 agree through x^4, 2 equal to all orders, 0s
+sp4_3.3.1.1 | d3 c1 c2[2] c1 c2 d2[2] | 0-1 0-2 2<3 0-4 4-5 | 000000 000100 | 2 of 2
+sp4_3.3.1.1 | d3 c1 c2[2] c1[2] c2 d2[2] | 0-1 0-2 2-3 0-4 4-5 | 000000 | 1 of 2
+sp4_4.2.1.1_4_4_2 s=A1: centre: products 6680, trees of classes tested at t^4 3295329, quivers that agree through t^4 4761  11.1s | 0 of 4761 agree through t^8
+sp4_3.3.2_4_4_2 s=A1: centre: products 6680, trees of classes tested at t^4 3295329, quivers that agree through t^4 4761  11.2s | 1 of 4761 agree through t^8
+# s_sp4_3.3.2_4_4_2.txt: 1 candidates, 1 with the right types, 1 agree through x^4, 1 equal to all orders, 0s
+sp4_3.3.2 | c2 d2 c1 d1 c2 d2 c1 d1 | 0-1 1-2 2-3 0=4 4-5 5-6 6-7 | 00000000 11111111 | 2 of 2
+sp5_2.2.2.2.1.1_4_4_2 s=none: centre: products 3400, trees of classes tested at t^4 477029, quivers that agree through t^4 490  4.9s | 2 of 490 agree through t^8
+# s_sp5_2.2.2.2.1.1_4_4_2.txt: 2 candidates, 2 with the right types, 2 agree through x^4, 2 equal to all orders, 1s
+sp5_2.2.2.2.1.1 | u4[1] u4 u3 u2 u1 | 0<1 0-2 2-3 3<4 | 00000 00001 | 2 of 4
+sp5_2.2.2.2.1.1 | u4[1] u4 u3 u2 u1 | 0<1 0-2 2-3 3-4 | 00000 | 1 of 2
+sp5_2.2.2.2.1.1_8_8_2 s=none: centre: products 21763, trees of classes tested at t^4 8054941, quivers that agree through t^4 10209  83.5s | 3 of 10209 agree through t^8
+# s_sp5_2.2.2.2.1.1_8_8_2.txt: 3 candidates, 3 with the right types, 3 agree through x^4, 3 equal to all orders, 1s
+sp5_2.2.2.2.1.1 | u4 u1 u4 u3 u2[1] | 0<1 0<2 0-3 3-4 | 00000 01100 | 2 of 4
+sp5_2.2.2.2.1.1 | u4[1] u4 u3 u2 u1 | 0<1 0-2 2-3 3<4 | 00000 00001 | 2 of 4
+sp5_2.2.2.2.1.1 | u4[1] u4 u3 u2 u1 | 0<1 0-2 2-3 3-4 | 00000 | 1 of 2
+sp5_4.1.1.1.1.1.1_4_4_2 s=A1: centre: products 12032, trees of classes tested at t^4 6373707, quivers that agree through t^4 6890  24.8s | 0 of 6890 agree through t^8

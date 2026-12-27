@@ -1,0 +1,19 @@
+ltri_sp3_6_8_8_1 s=D4: #TOTAL D=9 EMAX=8 ETOT=8 DMAX=1 full adj ru=6 : loops 144666, good 95795, pass t2 2563, pass t4 13, 10s
+# c_ltri_sp3_6_8_8_1.txt: 6 with triple edges, 0 equal to all orders, 0s
+ltri_sp4_2.2.2.1.1_6_6_1 s=none: #TOTAL D=9 EMAX=6 ETOT=6 DMAX=1 full adj ru=6 : loops 50983, good 35545, pass t2 389, pass t4 0, 3s
+# c_ltri_sp4_2.2.2.1.1_6_6_1.txt: 0 with triple edges, 0 equal to all orders, 0s
+ltri_sp5_2.2.1.1.1.1.1.1_6_6_1 s=none: #TOTAL D=9 EMAX=6 ETOT=6 DMAX=1 full adj ru=6 : loops 51634, good 38554, pass t2 118, pass t4 0, 2s
+# c_ltri_sp5_2.2.1.1.1.1.1.1_6_6_1.txt: 0 with triple edges, 0 equal to all orders, 0s
+./lt.sh: line 4: 16113 Aborted                 timeout ${TMO:-400} ./loopt $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=1 tri > l_$n.txt 2>&1
+ltri_sp4_2.2.2.2_4_4_1 s=A1 NOT FINISHED: terminate called recursively
+./lt.sh: line 4: 17228 Aborted                 timeout ${TMO:-400} ./loopt $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=1 tri > l_$n.txt 2>&1
+ltri_sp4_4.1.1.1.1_4_4_1 s=A1 NOT FINISHED:   what():  std::bad_alloc
+./lt.sh: line 4: 17573 Aborted                 timeout ${TMO:-400} ./loopt $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=1 tri > l_$n.txt 2>&1
+ltri_sp4_3.3.1.1_4_4_1 s=A1 NOT FINISHED:   what():  std::bad_alloc
+ltri_sp5_2.2.2.1.1.1.1_4_4_1 s=none: #TOTAL D=12 EMAX=4 ETOT=4 DMAX=1 full adj ru=6 : loops 650056, good 195650, pass t2 5281, pass t4 2, 38s
+# c_ltri_sp5_2.2.2.1.1.1.1_4_4_1.txt: 2 with triple edges, 0 equal to all orders, 0s
+./lt.sh: line 4: 17618 Aborted                 timeout ${TMO:-400} ./loopt $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=1 tri > l_$n.txt 2>&1
+ltri_sp4_4.2.1.1_2_2_1 s=A1 NOT FINISHED:   what():  std::bad_alloc
+./lt.sh: line 4: 17625 Aborted                 timeout ${TMO:-400} ./loopt $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=1 tri > l_$n.txt 2>&1
+ltri_sp4_4.2.2_2_2_1 s=A1,A1 NOT FINISHED:   what():  std::bad_alloc
+lq done

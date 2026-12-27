@@ -1,0 +1,4 @@
+./ry.sh: line 4: 11231 Killed                  timeout ${TMO:-900} ./treey $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+y_sp5_4.2.2.1.1_4_4_2 s=A1 NOT FINISHED: pass 1 rank  9: open   1444610 (from     2103760)  closed   8158256  26.5s
+./ry.sh: line 4: 11251 Killed                  timeout ${TMO:-900} ./treey $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+y_sp5_3.3.2.2_4_4_2 s=A1 NOT FINISHED: pass 1 rank  9: open   1444640 (from     2103760)  closed   8158368  27.6s

@@ -1,0 +1,16 @@
+./ry.sh: line 4: 12316 Aborted                 timeout ${TMO:-900} ./treey $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+y_sp5_3.3.1.1.1.1_8_8_2 s=A1 NOT FINISHED: terminate called without an active exception
+y_sp5_4.4.1.1_2_2_1 s=A1: centre: products 4310, trees of classes tested at t^4 315033, quivers that agree through t^4 147  18.0s | 0 of 147 agree through t^8
+y_sp5_4.3.3_2_2_1 s=A1: centre: products 4310, trees of classes tested at t^4 315033, quivers that agree through t^4 147  18.4s | 0 of 147 agree through t^8
+y_sp5_4.2.2.2_2_2_1 s=A1,A1: centre: products 6234, trees of classes tested at t^4 673637, quivers that agree through t^4 354  22.6s | 0 of 354 agree through t^8
+y_sp5_6.2.1.1_2_2_1 s=A3: centre: products 2811, trees of classes tested at t^4 167182, quivers that agree through t^4 109  6.8s | 0 of 109 agree through t^8
+y_sp5_4.4.2_2_2_1 s=A1,A1: centre: products 9976, trees of classes tested at t^4 1102839, quivers that agree through t^4 508  66.5s | 0 of 508 agree through t^8
+y_sp5_5.5_2_2_1 s=A3: centre: products 3362, trees of classes tested at t^4 259610, quivers that agree through t^4 144  13.2s | 2 of 144 agree through t^8
+# s_y_sp5_5.5_2_2_1.txt: 2 candidates, 2 with the right types, 2 agree through x^4, 0 equal to all orders, 1s
+y_sp5_6.2.2_2_2_1 s=A1,A3: centre: products 11203, trees of classes tested at t^4 1606426, quivers that agree through t^4 674  82.7s | 0 of 674 agree through t^8
+y_sp5_8.1.1_2_2_1 s=A5: centre: products 2000, trees of classes tested at t^4 62251, quivers that agree through t^4 41  6.5s | 0 of 41 agree through t^8
+y_sp5_6.4_2_2_1 s=A1,A3: centre: products 13183, trees of classes tested at t^4 1598582, quivers that agree through t^4 795  125.7s | 2 of 795 agree through t^8
+# s_y_sp5_6.4_2_2_1.txt: 2 candidates, 2 with the right types, 2 agree through x^4, 0 equal to all orders, 1s
+./ry.sh: line 4: 12751 Aborted                 timeout ${TMO:-900} ./treey $2 $3 $4 $5 targets/$1.t c_$n.txt full adj ext ru=${RU:-6} s=$6 am=${7:-1} > l_$n.txt 2>&1
+y_sp5_8.2_2_2_1 s=A1,D4 NOT FINISHED: terminate called recursively
+y_sp5_10_2_2_1 s=D6: centre: products 1848, trees of classes tested at t^4 56044, quivers that agree through t^4 25  11.4s | 0 of 25 agree through t^8

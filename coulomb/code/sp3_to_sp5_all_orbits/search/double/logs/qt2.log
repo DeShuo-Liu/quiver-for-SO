@@ -1,0 +1,18 @@
+t_sp4_3.3.1.1_6_6_2 s=A1: centre: products 1543, trees of classes tested at t^4 52327, quivers that agree through t^4 88  7.6s
+# c_t_sp4_3.3.1.1_6_6_2.txt: 81 with triple edges, 0 equal to all orders, 0s
+t_sp4_3.3.2_6_6_2 s=A1: centre: products 3342, trees of classes tested at t^4 241803, quivers that agree through t^4 598  23.7s
+# c_t_sp4_3.3.2_6_6_2.txt: 515 with triple edges, 0 equal to all orders, 7s
+t_sp5_2.2.2.1.1.1.1_6_6_2 s=none: centre: products 456, trees of classes tested at t^4 13438, quivers that agree through t^4 9  4.0s
+# c_t_sp5_2.2.2.1.1.1.1_6_6_2.txt: 9 with triple edges, 0 equal to all orders, 0s
+t_sp5_2.2.2.2.1.1_4_4_2 s=none: centre: products 898, trees of classes tested at t^4 35581, quivers that agree through t^4 38  4.7s
+# c_t_sp5_2.2.2.2.1.1_4_4_2.txt: 32 with triple edges, 0 equal to all orders, 2s
+t_sp5_3.3.1.1.1.1_4_4_1 s=A1 NOT FINISHED: centre: products 4509, trees of classes tested at t^4 422511, quivers that agree through t^4 287  31.9s
+tri_sp5_2.2.2.2.2_4_4_1 s=A1: centre: products 4509, trees of classes tested at t^4 422227, quivers that agree through t^4 422  33.2s
+# c_tri_sp5_2.2.2.2.2_4_4_1.txt: 317 with triple edges, 0 equal to all orders, 40s
+tri_sp5_4.2.1.1.1.1_4_4_1 s=A1: centre: products 8100, trees of classes tested at t^4 1262592, quivers that agree through t^4 1097  80.1s
+# c_tri_sp5_4.2.1.1.1.1_4_4_1.txt: 772 with triple edges, 0 equal to all orders, 195s
+tri_sp5_3.3.2.1.1_4_4_1 s=none: centre: products 2968, trees of classes tested at t^4 253517, quivers that agree through t^4 293  14.5s
+# c_tri_sp5_3.3.2.1.1_4_4_1.txt: 220 with triple edges, 0 equal to all orders, 67s
+tri_sp5_D18_4_4_1 s=A1: centre: products 19632, trees of classes tested at t^4 6186575, quivers that agree through t^4 4311  104.6s
+# c_tri_sp5_D18_4_4_1.txt: 3019 with triple edges, 0 equal to all orders, 1133s
+tri_sp5_6.1.1.1.1_4_4_1 s=A3: centre: products 13766, trees of classes tested at t^4 4975410, quivers that agree through t^4 4533  47.9s

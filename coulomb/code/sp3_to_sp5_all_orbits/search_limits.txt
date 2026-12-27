@@ -1,0 +1,246 @@
+Limits of the searches behind sp3_to_sp5_all_orbits_quivers.pdf
+================================================================
+
+nodes          SO(2r), SO(2r+1), Sp(r), U(r), each with a box; in some runs also with one or two hypermultiplets in the adjoint, or for Sp(r) in the second antisymmetric representation ("loops on a node")
+edges          ordinary, double, triple; an edge can be counted twice, except in table 1, where every multiplicity is allowed
+over-balance   number of half-hypermultiplets (flavours for U(r)) above 4r+2 for Sp(r), 4r for SO(2r+1), 4r-2 for SO(2r), 2r for U(r).  Nodes below balance were not used
+filter         agreement with the orbit through t^4, then through t^8, then to all orders, for every group of allowed lattice copies
+
+
+1. Quivers without double or triple edges, special orbits
+---------------------------------------------------------
+Trees and quivers with one closed loop.  Data: dimension h and flavour algebra of the Higgs branch, from the dual partition rho of so(2n+1).  At most five nodes U(r) or SO(2).  Rank of U(r) at most 6, of
+the other nodes at most 8.  No bound on the over-balance apart from h.  "tested" is half of the number of quivers built, because every quiver is built about twice.
+
+orbit                D                    h  flavour          tested           result
+(6)                  9   closure          9  so7              104              no match
+(4,2)                8   double cover     4  2su2             470              1 quiver for the double cover
+                     8   closure          5  2su2             1064             the quiver of the list
+(3,3)                7   closure          3  su2              84               the quiver of the list
+(2,2,2)              6   closure          2  u1               61               the quiver of the list
+(2,2,1,1)            5   double cover     1  u1               12               2 quivers for the double cover
+(8)                 16   closure         16  so9              437870           no match
+(6,2)               15   double cover     9  so6              29401            no match
+                    15   closure         10  so5 + su2        261646           no match
+(4,4)               14   double cover     6  su2 + u1         268992           no match
+                    14   closure          8  so5              11811            no match
+(4,2,2)             13   closure          5  su2 + u1         37174            no match
+(4,2,1,1)           12   double cover     4  2su2             1061             2 quivers for the double cover (in the note)
+(3,3,2)             12   closure          4  su2              1559             the quiver of the list
+(3,3,1,1)           11   closure          3  su2              233              the 2 quivers of the list
+(2,2,2,2)           10   double cover     2  none             61               2 quivers for the double cover
+                    10   closure          3  su2              193              the quiver of the list
+(2,2,1,1,1,1)        7   double cover     1  u1               16               3 quivers for the double cover
+(10)                25   closure         25  so11             7852736900       no match
+(8,2)               24   double cover    16  so8              46632500         no match
+                    24   closure         17  so7 + su2        3711779226       no match
+(6,4)               23   double cover    11  3su2             865194831        no match
+                    23   closure         13  so5 + su2        493820315        no match
+(6,2,2)             22   closure         10  so5 + u1         15960819         no match
+(5,5)               22   closure         10  so5              2558528          no match
+(6,2,1,1)           21   double cover     9  so6              318944           no match
+(4,4,2)             21   double cover     7  su2 + u1         8902341          no match
+                    21   closure          8  su2 + u1         38572464         no match
+(4,4,1,1)           20   double cover     6  su2 + u1         1588988          no match
+(4,2,2,2)           19   double cover     5  su2              28656            no match
+                    19   closure          6  2su2             88490            no match
+(3,3,2,2)           18   double cover     4  u1               21655            no match
+                    18   closure          5  su2              22183            no match
+(4,2,1,1,1,1)       16   double cover     4  2su2             1668             the ring of the note
+(3,3,1,1,1,1)       15   closure          3  su2              393              the quiver of the list
+(2,2,2,2,2)         15   closure          3  u1               1712             no match
+(2,2,2,2,1,1)       14   double cover     2  none             109              1 quiver for the double cover
+(2,2,1,1,1,1,1,1)    9   double cover     1  u1               16               3 quivers for the double cover
+
+
+The same with the second set of data: dimension h and flavour algebra from a partition rho of sp(n) whose metaplectic dual is the orbit (dual_partitions.py).  Every quiver is compared with the closure
+and all its covers, also with covers that have functions of odd degree.
+
+orbit                    D   rho of sp(n)                 h  flavour        tested           result
+(6)                      9   (2,1,1,1,1)                  6  sp2            42               no match
+                         9   (1,1,1,1,1,1)                9  sp3            13               only the chain with so(7) symmetry (section 5 of the note)
+(4,2)                    8   (2,2,2)                      3  su2            133              no match
+                         8   (2,2,1,1)                    4  su2 + u1       2434             no match
+(4,1,1)                  7   (4,1,1)                      2  su2            22               no match
+(2,2,2)                  6   (4,2)                        1  none           2                no match
+                         6   (3,3)                        2  su2            40               no match
+(2,1,1,1,1)              3   (6)                          0  none           0                no match
+(8)                     16   (2,1,1,1,1,1,1)             12  sp3            9797             no match
+                        16   (1,1,1,1,1,1,1,1)           16  sp4            37632            only the chain with so(9) symmetry (section 5 of the note)
+(6,2)                   15   (2,2,2,1,1)                  7  2su2           169420           no match
+                        15   (2,2,1,1,1,1)                9  sp2 + u1       283591           no match
+(6,1,1)                 14   (4,1,1,1,1)                  6  sp2            553              no match
+(4,4)                   14   (2,2,2,2)                    6  2su2           37816            no match
+(4,2,2)                 13   (4,2,2)                      3  u1             1170             no match
+                        13   (4,2,1,1)                    4  su2            1106             no match
+                        13   (3,3,2)                      4  su2            as above         
+                        13   (3,3,1,1)                    5  2su2           4405             no match
+(4,1,1,1,1)             10   (6,1,1)                      2  su2            46               no match
+(2,2,2,2)               10   (4,4)                        2  u1             175              no match
+(2,2,2,1,1)              9   (6,2)                        1  none           12               no match
+(2,1,1,1,1,1,1)          4   (8)                          0  none           2                quiver 2 of the list, C^8 with all copies
+(10)                    25   (2,1,1,1,1,1,1,1,1)         20  sp4            135482074        no match
+                        25   (1,1,1,1,1,1,1,1,1,1)       25  sp5            951816410        only the chain with so(11) symmetry (section 5 of the note)
+(8,2)                   24   (2,2,2,1,1,1,1)             13  sp2 + su2      755534152        no match
+                        24   (2,2,1,1,1,1,1,1)           16  sp3 + u1       431158424        no match
+(8,1,1)                 23   (4,1,1,1,1,1,1)             12  sp3            51005            no match
+(6,4)                   23   (2,2,2,2,2)                 10  sp2            1675743          no match
+                        23   (2,2,2,2,1,1)               11  3su2           865194831        no match
+(6,2,2)                 22   (4,2,2,1,1)                  7  su2 + u1       12983576         no match
+                        22   (3,3,2,1,1)                  8  2su2           9137292          no match
+                        22   (4,2,1,1,1,1)                9  sp2            264538           no match
+                        22   (3,3,1,1,1,1)               10  sp2 + su2      3557547          no match
+(4,4,2)                 21   (4,2,2,2)                    6  su2            214923           no match
+                        21   (3,3,2,2)                    7  su2 + u1       8902341          no match
+(4,3,3)                 20   (4,3,3)                      5  su2            34280            no match
+(6,1,1,1,1)             19   (6,1,1,1,1)                  6  sp2            229              no match
+(4,2,2,2)               19   (4,4,2)                      4  u1             15802            no match
+                        19   (4,4,1,1)                    5  su2 + u1       163904           no match
+(4,2,2,1,1)             18   (6,2,2)                      3  u1             2240             no match
+                        18   (6,2,1,1)                    4  su2            4408             no match
+(2,2,2,2,2)             15   (6,4)                        2  none           22               no match
+                        15   (5,5)                        3  su2            393              only the ring of (3,3,1,1,1,1)
+(4,1,1,1,1,1,1)         13   (8,1,1)                      2  su2            24               no match
+(2,2,2,1,1,1,1)         12   (8,2)                        1  none           1                no match
+(2,1,1,1,1,1,1,1,1)      5   (10)                         0  none           0                no match
+
+
+2. Quivers with double and triple edges, all orbits
+---------------------------------------------------
+a/b/c: over-balance at most a on each node and at most b in total, at most c double edges (triple, quadruple edges: at most c edges that are not ordinary, at least one of them triple or quadruple).
+These runs also contain the quivers with a single ordinary edge between two SO or two Sp nodes.  Boxes and double-counted edges that give a two-dimensional singularity which the closure does not have
+were left out.  -- not run or not finished.
+
+orbit                    D   trees      one loop   trees      one loop   trees
+                             double     double     triple     triple     quadruple
+(6)                      9   40/40/5    24/24/3    20/20/4    8/8/1      --
+(4,2)                    8   10/10/4    8/8/1      8/8/4      6/6/2      8/8/4
+(4,1,1)                  7   12/12/5    8/8/2      12/12/5    8/8/2      12/12/5
+(3,3)                    7   12/12/5    8/8/2      12/12/5    8/8/2      12/12/5
+(2,2,2)                  6   14/14/5    10/10/3    14/14/5    10/10/3    14/14/5
+(2,2,1,1)                5   16/16/5    14/14/4    16/16/5    14/14/4    16/16/5
+(2,1,1,1,1)              3   40/40/3    40/40/3    40/40/3    40/40/3    40/40/3
+(8)                     16   8/8/1      --         6/6/1      --         --
+(6,2)                   15   4/4/2      --         4/4/1      --         --
+(6,1,1)                 14   8/8/2      --         4/4/2      --         --
+(4,4)                   14   8/8/2      4/6/0      4/4/2      --         --
+(4,2,2)                 13   8/8/2      --         4/4/2      --         --
+(4,2,1,1)               12   10/10/3    4/6/0      6/6/2      --         --
+(3,3,2)                 12   6/6/2      4/4/0      6/6/2      --         --
+(3,3,1,1)               11   8/8/2      4/6/0      6/6/2      --         --
+(4,1,1,1,1)             10   8/8/3      6/6/0      8/8/3      --         --
+(2,2,2,2)               10   8/8/3      6/6/0      8/8/3      --         --
+(2,2,2,1,1)              9   10/10/5    6/6/1      10/10/4    6/6/1      --
+(2,2,1,1,1,1)            7   12/12/5    8/8/2      12/12/5    8/8/2      12/12/5
+(2,1,1,1,1,1,1)          4   24/24/4    20/20/3    24/24/4    20/20/3    24/24/4
+(10)                    25   2/2/1      --         --         --         --
+(8,2)                   24   --         --         --         --         --
+(8,1,1)                 23   4/4/1      --         --         --         --
+(6,4)                   23   2/2/1      --         --         --         --
+(6,2,2)                 22   2/2/1      --         --         --         --
+(5,5)                   22   2/2/1      --         --         --         --
+(6,2,1,1)               21   4/4/1      --         --         --         --
+(4,4,2)                 21   2/2/1      --         --         --         --
+(4,4,1,1)               20   2/2/1      --         --         --         --
+(4,3,3)                 20   2/2/1      --         --         --         --
+(6,1,1,1,1)             19   4/4/1      --         4/4/1      --         --
+(4,2,2,2)               19   2/2/1      --         --         --         --
+(4,2,2,1,1)             18   4/4/1      --         4/4/1      --         --
+(3,3,2,2)               18   4/4/1      --         4/4/1      --         --
+(3,3,2,1,1)             17   6/6/1      --         4/4/1      --         --
+(4,2,1,1,1,1)           16   6/6/1      --         4/4/1      --         --
+(3,3,1,1,1,1)           15   6/6/1      --         4/4/1      --         --
+(2,2,2,2,2)             15   6/6/1      --         4/4/1      --         --
+(2,2,2,2,1,1)           14   6/6/2      4/4/0      4/4/2      --         --
+(4,1,1,1,1,1,1)         13   8/8/3      --         6/6/2      --         --
+(2,2,2,1,1,1,1)         12   8/8/3      4/4/1      6/6/2      4/4/1      --
+(2,2,1,1,1,1,1,1)        9   10/10/5    6/6/1      10/10/4    6/6/1      --
+(2,1,1,1,1,1,1,1,1)      5   16/16/5    14/14/4    16/16/5    14/14/4    16/16/5
+
+
+3. Foldings: double edges between a long and a short part
+---------------------------------------------------------
+A quiver whose double edges separate a long part from a short part is the folding of a larger quiver without double edges that has the short part twice.  For every case, that is for every rank, h and
+flavour algebra of the larger quiver, all its foldings of this kind were tested, without a bound on the over-balance.  Three kinds of larger quivers (search/gauge/parents.py):
+  A  data of the sl(2n) orbits that meet sp(n) in the closure of the orbit
+  B  data of the larger orbits of sp(n) and of their covers, for both kinds of rho
+  C  data of the orbits (lambda,1^2m) of sp(n+m) and of their covers, for both kinds of rho and all m for which the long part has positive rank
+The other simple algebras with an involution that fixes sp(n) are f4 (n=3) and e6 (n=4).  There the long part would have negative rank for every orbit (check_foldings.py).
+The table gives the numbers of cases and of foldings tested.  A folding counts once for every choice of the long parts that get half-odd fluxes in the second copy.  All foldings that are trees;
+"loop": also those with one closed loop.  "open": number of cases that are not finished.  For the cases of kind A with D >= 20 the quivers of U(r) nodes only were tested up to r = 10, and none has these data.
+
+orbit                  A   foldings                 B   foldings                 C   foldings               result
+(6)                    1        130                --                            1         42               no match
+(4,2)                  2       5352 loop            3        496 loop            1        106               no match
+(4,1,1)                1          2 loop            7       3046 loop            2         10               no. 1
+(3,3)                  1          2 loop            7       3046 loop            1         24               no match
+(2,2,2)                2         60 loop            9       1188 loop            1         10               no. 1
+(2,2,1,1)              2         40                12        186                 2         12               no. 1
+(2,1,1,1,1)            1          2                 1          2                 2         11               no. 1, 2
+(8)                    1    2595792                --                            2       4076               no match
+(6,2)                  2    1934678                 3     508922                 2      19672               no match
+(6,1,1)                1      25338                 7    1848178                 2        134               no match
+(4,4)                  2      77962                 7    1848178                 2      89420               no match
+(4,2,2)                3     161560                11     842037                 4       1036               no match
+(4,2,1,1)              2      20158                15     653135                 2        810               no match
+(3,3,2)                1       5360                15     653135                --                          no match
+(3,3,1,1)              1        156                17     158234                 2        130               no match
+(4,1,1,1,1)            1          4                16      76842                 3         24               no. 1
+(2,2,2,2)              2        924                18      78690                 2        143               no. 1
+(2,2,2,1,1)            2        254                22      10638                 2          4               no. 1, 2, 3
+(2,2,1,1,1,1)          2         62 loop           12        339 loop            3         20               no. 1, 2
+(2,1,1,1,1,1,1)        1          8                 1          8                 3         12               no. 1
+(10)                   1          0 open 1         --                            2  126659642               no match
+(8,2)                  2          0 open 2          3 11271612578                 2   58520880               no match
+(8,1,1)                1 1969653092                 7 19706811832                 3       7790               no match
+(6,4)                  2 9025574206                 7 19706811832                 2  310777704               no match
+(6,2,2)                3 2245928070                11 30036548970                 6    9885490               no match
+(5,5)                  1   16085270                10 30036478016                 2    1287448               no match
+(6,2,1,1)              2  161732082                16 15619959290                 3     287612               no match
+(4,4,2)                3 1842736720                17 15622143098                 2     104720               no match
+(4,4,1,1)              2  251613826                21 12416046548                 3    1280766               no match
+(4,3,3)                1    1206692                20 12415605446                 2      18346               no match
+(6,1,1,1,1)            1     110668                17 3973569145                 3        180               no match
+(4,2,2,2)              3    3213162                23 3999696873                 3      14064               no match
+(4,2,2,1,1)            3    1457332                28 2213090956                 6       6400               no match
+(3,3,2,2)              2     338826                27 2213090706                 2      19152               no match
+(3,3,2,1,1)            1     179166                32  464735584                --                          no match
+(4,2,1,1,1,1)          2      55818                30  158340265                 3       1874               no match
+(3,3,1,1,1,1)          1        386                33   13069386                 3        228               no match
+(2,2,2,2,2)            2       1992                32   13067928                 2         28               no. 1
+(2,2,2,2,1,1)          2       4546                36    3139548                 3        202               no. 1
+(4,1,1,1,1,1,1)        1          2                31     225016                 4         14               no match
+(2,2,2,1,1,1,1)        2        764                31      54244                 3          8               no. 1
+(2,2,1,1,1,1,1,1)      2         84                 7        339                 4         32               no. 1
+(2,1,1,1,1,1,1,1,1)    1          6                 1          6                 4         13               no. 1, 2
+
+
+4. More than one closed loop, all without a new match
+-----------------------------------------------------
+Complete for the data of table 1 of the double cover (or of the closure where it has no double cover), no double edges:
+  two and three independent loops, U(1), SO and Sp nodes    (6), (4,2,2), (4,4), (6,2), (3,3,2,2), (4,2,2,2), (4,4,1,1), (6,2,1,1) (two loops), (8) (two loops); (4,2,1,1,1,1): only the ring of the note
+  one to three loops, U(r) with r <= 4                      (4,4), (6,2), (3,3,2,2), (4,2,2,2); (4,2,1,1,1,1): only the ring of the note
+  two loops, for the data of the partitions rho of sp(n)    (4,1,1,1,1,1,1), (6,1,1), (4,2,2,1,1), (6,1,1,1,1), (4,3,3)
+SO and Sp nodes, with bounds a/b/c/d: over-balance per node / in total / number of nodes that are not balanced / number of edges counted twice
+  one closed loop, no box                                   D = 13-16: 6/16/7/6     D = 17-20: 6/14/6/6     D = 21-25: 4/12/5/5
+  one closed loop, one box up to 6                          D = 13-20: 4/10/5/5
+  one closed loop, up to eight boxes of 2                   D = 13-18: 4/10/5/4
+  one closed loop with double edges                         D = 13: 6/14/6/4, up to 4 double edges          D = 14, 16-20, 23: 4/8/4/3, up to 3
+  two loops                                                 D = 13-25: 4/12/6/5;  with up to 4 double edges D = 13, 14, 17-20: 4/10/5/3
+  three loops                                               D = 13-22: 4/12/6/5
+  trees                                                     D = 13-25: 4/12/6/5
+
+
+5. Other runs, all without a new match
+--------------------------------------
+  one node SU(N), N = 3,...,8 (no double edges)             all data of table 1 with a factor u(1), trees and one closed loop.  Without such a factor a node SU(N) is possible only in a tree of
+                                                            U nodes without boxes, which was not tested
+  fluxes finer than half-odd                                all quivers of ranks D = 3,...,8 within the bounds of table 2 for small over-balance
+  three different lengths                                   D <= 9
+  Z2 quotients by the exchange of two equal paths           (4,2,1,1): the quotient of the list; (4,2,1,1,1,1): none
+
+
+Not covered
+-----------
+  quivers with double edges beyond table 2 that are not foldings of table 3, and quivers with triple edges beyond table 2; two or more loops beyond section 4; SU(r) nodes with r >= 3 in quivers with
+  double edges; two different edges between the same two nodes; quadruple edges beyond table 2; fluxes finer than half-odd for D > 8; quotients of other quivers.
