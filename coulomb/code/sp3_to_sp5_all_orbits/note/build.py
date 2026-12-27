@@ -39,7 +39,7 @@ def EXC(S): L=left(S); return '' if not L else r'. The search is not finished fo
 WORD={2:'two',3:'three',4:'four',5:'five',6:'six',7:'seven',8:'eight',9:'nine'}
 def TOT(S):
     n=S['t0']; L=left(S)
-    return r'These are about %s quivers. %s of them agree with the closure or one of its covers through $t^4$ and %s through $t^8$, but to all orders only two kinds agree: the ring for the double cover of $(4,2,1^4)$ shown below, and the chain for $(2n)$ with the wrong symmetry (section~1).%s'%('%.1f billion'%(n/1e9) if n>=1e9 else '%d million'%round(n/1e6),'{:,}'.format(S['t4']).replace(',',r'\,'),WORD[S['t8']],'' if not L else ' The search is not finished for '+und(L)+'.')
+    return r'These are about %s quivers. At most %s of them agree with the closure or one of its covers through $t^4$ and %s through $t^8$, but to all orders only two kinds agree: the ring for the double cover of $(4,2,1^4)$ shown below, and the chain for $(2n)$ with the wrong symmetry (section~1).%s'%('%.1f billion'%(n/1e9) if n>=1e9 else '%d million'%round(n/1e6),'{:,}'.format(S['t4']).replace(',',r'\,'),WORD[S['t8']],'' if not L else ' The search is not finished for '+und(L)+'.')
 def big(n): return '%.1f billion'%(n/1e9) if n>=1e9 else '%d million'%round(n/1e6) if n>=1e7 else '%.1f million'%(n/1e6) if n>=1e6 else '%d'%int(float('%.2g'%n))
 def FOLDS(S):
     """text on the search among the foldings: totals and what is not finished, for the orbits without a quiver"""

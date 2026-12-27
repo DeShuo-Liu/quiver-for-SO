@@ -30,7 +30,9 @@ search/                 build.sh compiles the programs
                         exact12.cpp (run.sh): quivers without double edges, for one of the 80 data of dual_partitions.py runs
                         foldings.cpp (fold.sh, parents.py): quivers with double edges that are foldings of a larger quiver with given data
                         hit12.py tests the candidates through t^8 and, with the word all, to all orders (hits.py).  exact8.cpp: older and slower program that counts the different quivers
-                        logs/: last line of every run (runs.txt; su.txt with one node SU(N)), numbers of the foldings (folds.txt), candidates that agree through t^8 (hits_*.log)
+                        logs/: last line of every run (runs.txt; su.txt with one node SU(N)), numbers of the foldings (folds.txt), candidates that agree through t^8 (hits_*.log).
+                        The table that removes repeated quivers has a fixed size, so "different quivers" and "candidates" can count a quiver twice (about a tenth of the
+                        candidates in the larger runs), and another compiler can give slightly different numbers.  No quiver is left out for this reason
   double/               quivers with double, triple and quadruple edges within bounds: treeu.cpp, loopu.cpp, treet.cpp, loopt.cpp (run.sh)
   exact/                evaluation and local structure used by both; covers/: series of the double covers
   matches.txt           all exact matches of these searches
