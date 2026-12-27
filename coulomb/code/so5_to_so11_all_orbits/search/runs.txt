@@ -1,0 +1,134 @@
+All runs behind section 6 of coulomb/so5_to_so11_all_orbits_quivers.pdf, 25 and 26 December 2026, on four cores.  run.sh repeats them.
+"nd" is the largest number of double (in the first search also triple) edges.  "Over-balance" counts half-hypermultiplets, or flavours of U nodes, beyond balance.
+
+1. First search (so8_all_orbits/search/scan.cpp): every tree with these bounds, compared through t^6; then all orders (collect.py)
+   D   over-balance  total  nd   triple        trees         good        t^2       t^4       t^6     sec
+   2             40     40   1      yes         2690         2688          4         2         2       0
+   3             30     30   2      yes        95297        95185        176        24        23       0
+   4             20     20   3      yes      1044636      1039306      25546       688        46       1
+   5             14     14   4      yes      5035363      4934812     197712      1368        59       3
+   6             10     10   5      yes     11283146     10466693    1844013     35880       576      32
+   7              8      8   5      yes     28273022     23233065    5924044     42143       252      98
+   8              8      8   5      yes    213201989    158006334   63957695    432081      2244    1622
+   9              6      6   3       no     66944566     40290783   12283882     58787       310     129
+  10              4      4   2       no     24313931      7990791    1773943      5093        14      24
+  11              4      4   2       no    103603132     19008093    3876144     13517        26      45
+  12              4      4   2       no    437308753     86329773   21088670     42896        63     411
+  13              4      4   1       no    476167432     63287410    6423352     30623        45      94
+
+2. Fast search (tree.cpp): classes of branches, compared through t^4; then ser.cpp through t^8 and testout.py to all orders.  It leaves out trees in which a part
+   joined by ordinary edges is short at one double edge and long at another; the first search has these for D <= 12.  U(r) nodes up to r = 6.
+   Over-balance "8 at 2 nodes": at most two over-balanced nodes, each by at most 8.  "not finished": stopped by the 15 GB of memory of the machine, no result.
+   D   over-balance  total  nd trees at t^4       t^4    t^8  all orders
+   2             20     20   1            6         3      3           3
+   2             60     60   2            6         3      3           3
+   3             20     20   2           42        25     25          26
+   3             40     40   3           42        25     25          26
+   4             12     12   3         1241        42     37          40
+   4             24     24   4         2345        42     37          40
+   5             10     10   4         3724        77     61          62
+   5             16     16   5         6717        78     61          62
+   6              8      8   4        45406       824     97          97
+   6             14     14   5       151018      3444    118         109
+   7              6      6   4        74590       564    144         145
+   7             10     10   5       330758      2829    159         160
+   7  10 at 2 nodes          3       125934      1589    102         103
+   8              4      4   2       111949       451     85          87
+   8              6      6   3       757485      3576    153         155
+   8              8      8   5      3004197     16180    242         244
+   9              8      8   5     15792222     78693    270         270
+   9             12     12   5  not finished
+   9   6 at 2 nodes          2      2810673     24926     70          70
+  10              6      6   4     14879909     41538     10          10
+  10             10     10   4  not finished
+  10    6 at 1 node          1       220570       942      8           8
+  10   8 at 2 nodes          2     18184321    100057     10          10
+  11              6      6   3     32097518    123946      7           7
+  11    8 at 1 node          1       608842      8018      6           6
+  11   8 at 2 nodes          2     63275098    795486     37           7
+  12              4      4   2     12667422     19318     17          18
+  12              6      6   2  not finished
+  12    8 at 1 node          1      3415385     21156     12          12
+  12   8 at 2 nodes          1    167605452   1827136     42          14
+  12   8 at 2 nodes          2  not finished
+  13              2      2   1       257568       516      7           7
+  13              4      4   2     16509790     44663      8           8
+  13              4      4   3     25150795     60623      8           8
+  13    8 at 1 node          1      3920816     29758      7           7
+  13   8 at 2 nodes          1    259468558   2305062     14           7
+  14              2      2   0       169847       342      4           4
+  14              2      2   1      1067302      1388      8           8
+  14              4      4   0      4101415     10051      4           4
+  14              4      4   1     35790767     62561      8           8
+  14              4      4   2     82839012    134115      9           9
+  14    8 at 1 node          1     17518190     79010      8           8
+  14   8 at 2 nodes          1  not finished
+  15              2      2   0       385450       515      5           5
+  15              2      2   1      2536868      2012     12          12
+  15              4      4   0     11414973     20076      6           6
+  15              4      4   1    103807955    125390     13          13
+  15              4      4   2    248752014    271037     16          16
+  15    8 at 1 node          1     48491766    181491     13          13
+  15   8 at 2 nodes          1  not finished
+  16              2      2   0       667451       626      3           3
+  16              2      2   1      4204465      2396      6           6
+  16              2      2   2      6844535      3085      6           6
+  16              2      2   3      7457698      3174      6           6
+  16              4      4   0     28075121     38086      3           3
+  16              4      4   1    253993024    237336      6           6
+  16    8 at 1 node          1  not finished
+  17              2      2   0       805167       909      1           1
+  17              2      2   1      5290531      3318      2           2
+  17              2      2   2      8850131      4152      2           2
+  17              2      2   3      9650944      4254      2           2
+  17              4      4   0     41604218     69112      1           1
+  17              4      4   1  not finished
+  17    8 at 1 node          1    154584755    713412      2           2
+  18              2      2   0      1777518      1293      4           3
+  18              2      2   1     11184399      4610      9           7
+  18              2      2   2     17995085      5629      9           7
+  18              4      4   0    122983309    137604      4           3
+  18    8 at 1 node          0     44965834    242976     10           3
+  19              2      2   0      2472798      1819      2           2
+  19              2      2   1     15245732      6035      4           4
+  19              2      2   2     24551433      7170      4           4
+  19              4      4   0    229337917    254869      2           2
+  19    8 at 1 node          0     81037658    567186     30           2
+  20              2      2   0      4687324      2611      3           3
+  20              2      2   1     27074284      7716      6           6
+  20              2      2   2     41870712      8969      6           6
+  20              4      4   0    592490077    445258      4           3
+  20    8 at 1 node          0    169097155   1260622      4           3
+  21              2      2   0      4450665      3526      4           2
+  21              4      4   0  not finished
+  22              2      2   0      7669096      5030      3           2
+
+3. One closed loop (loop.cpp), compared through t^4, then to all orders.  U(r) nodes up to r = 5.  "x2, adj": also edges counted twice and adjoints
+   D   over-balance  total  nd  x2, adj        loops         good       t^2    t^4  all orders
+   3             40     40   3      yes        77715        77572         0      0           0
+   4             14     14   2      yes        61134        59479       104      0           0
+   4             20     20   3      yes       330874       327404       200      0           0
+   5             10     10   2      yes       174452       160088       601     17           4
+   5             14     14   4      yes      1247610      1205049      1402     42           4
+   6              8      8   2      yes       439171       357636      8487    183           0
+   6             10     10   3      yes      1776558      1565830     20000    605           0
+   7              4      4   0       no         8470         6419       361      3           0
+   7              6      6   2      yes       664523       424102     15531    187           0
+   8              4      4   0       no        34457        24299      2792     15           0
+   8              6      6   1      yes      2292420      1377231    101100    749           0
+   9              4      4   0       no       135426        84636      8390     32           0
+   9              4      4   0      adj       149200        93299      9398     33           0
+   9              4      4   1       no       723771       387555     34265     96           0
+   9              6      6   0       no       766748       618723     31020    279           0
+  10              4      4   0      yes  not finished
+  10              4      4   0       no       523218       245160     25950    132           4
+  10              4      4   0      adj       582817       271968     29398    143           4
+  10              4      4   1       no      3031710      1156717    114167    446           4
+  11              4      4   0       no      1889303       535766     60865    224           0
+  12              4      4   0       no      7424415      2425301    312197   1114           0
+  13              2      2   1       no     14141918        56983      7715     14           0
+  13              4      4   0       no  not finished
+Of the four matches with D = 5 one is no. 3 of (3,3) of so(6).  The other three are no. 2 with the overall U(1) removed at another node, which closes a loop.  The same holds
+for D = 10 with nos. 3 and 2 of (2,2,2,2,1,1) of so(10).
+
+4. Fluxes finer than half-odd (../../fine_fluxes/scan_fine.cpp): D = 2 and 3 here, output in fine_logs/; D = 4 to 13 in ../../fine_fluxes/logs.

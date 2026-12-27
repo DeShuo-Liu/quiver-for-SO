@@ -30,3 +30,12 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# Written by the programs for so(5) to so(11)
+/coulomb/code/so5_to_so11_all_orbits/allord
+/coulomb/code/so5_to_so11_all_orbits/serz
+/coulomb/code/so5_to_so11_all_orbits/search/tree
+/coulomb/code/so5_to_so11_all_orbits/search/ser
+/coulomb/code/so5_to_so11_all_orbits/search/loop
+/coulomb/code/so5_to_so11_all_orbits/search/scan
+/coulomb/code/so5_to_so11_all_orbits/search/out/
