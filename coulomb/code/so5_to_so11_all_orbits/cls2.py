@@ -80,9 +80,14 @@ def tkeys(N,E,sh,box):
         for s in {1:('-','<','<<'),2:('=','>'),3:('>>',)}.get(f,()):
             if half and s!='>': continue
             M=[U(x) for x in N]+[('u',1)]; out.append(lattice(M,list(E)+[(i,n,s)],base(())+shifts({})))
-    if all(isu(x) for i,x in enumerate(N) if i not in cc) and len(cc)==1 and N[cc[0]][1]==1 and not gen and (not ub or (ub==cc and N[cc[0]][2]==4)):
-        c=cc[0]; M=[U(x) for x in N]; M[c]=('a' if N[c][2] else 'u',2); g=base((c,))+[{(c,0):F(1),(c,1):F(-1)}]
-        out.append(lattice(M,E,g+shifts({c:{(c,0):F(1,2),(c,1):F(-1,2)}})))
+    if all(isu(x) for i,x in enumerate(N) if i not in cc) and len(cc)==1 and N[cc[0]][1]==1 and not gen and (not ub or ub==cc):
+        c=cc[0]; f=N[c][2]; hf={(c,0):F(1,2),(c,1):F(-1,2)}; forms=[]
+        if f in (0,4): forms.append((f,E,[]))
+        if f in (2,4) and not any(s[c] for s in sh) and all(s=='-' for s,j in nb[c]):      # rewriting (b) of cls.py, undone: Sp(1)[2] - X is a long Sp(1) => X with a half-odd copy
+            forms.append((2*f-4,[(i,j,'>' if i==c else '<' if j==c else s) for i,j,s in E],[hf]))
+        for b,e,more in forms:
+            M=[U(x) for x in N]; M[c]=('a' if b else 'u',2); g=base((c,))+[{(c,0):F(1),(c,1):F(-1)}]+more
+            out.append(lattice(M,e,g+shifts({c:hf})))
     if len(gen)==1 and all(isu(x) for x in N) and not ub and len(nb[gen[0]])==1:
         i=gen[0]; s,j=nb[i][0]; M=[U(x) for x in N]+[('u',1)]; g=base((i,))+[{(i,0):F(1),(n,0):F(-1)}]
         out.append(lattice(M,list(E)+[(n,j,s)],g+shifts({i:{(i,0):F(1,2),(n,0):F(-1,2)}})))
@@ -132,4 +137,5 @@ if __name__=='__main__':
     A=K([u(2,1),u(3),u(2),u(1)],[(0,1,'<'),(1,2,'-'),(2,3,'-')],z(4),None); B=K([u(2,1),u(3),u(2),u(1)],[(0,1,'-'),(1,2,'>'),(2,3,'<')],z(4),None); print('so9 (2^4,1): the two integer U quivers are one theory:',bool(A&B))
     A=K([u(1),u(2,1),u(1)],ch('-','>'),z(3),None); B=K([d(1),u(2),u(1)],ch('-','>'),[(0,0,0),(1,1,0)],None); print('so7 (2^2,1^3):',bool(A&B))
     A=K([a(2,1),u(1)],ch('-'),z(2),None); B=K([a(2),d(1)],ch('-'),[(0,0),(1,1)],None); C=K([d(1),c(1,4),d(1)],ch('-','-'),[(0,0,0),(1,1,1)],'box'); print('so5 (3,1^2):',bool(A&B),bool(A&C),bool(B&C))
+    A=K([d(1),c(1,2),d(1)],ch('-','-'),z(3),None); B=K([u(2,2),u(1)],ch('>'),[(0,0),(1,0)],'box'); print('so6 (2^2,1^2):',bool(A&B))
     print(abelian([d(1),d(1)],ch('-'),z(2))==abelian([u(1),u(1,1)],ch('>'),z(2)),abelian([u(1,1),u(1),u(1,1)],ch('-','-'),z(3))==abelian([d(1),d(1),d(1)],ch('-','-'),[(0,0,0),(1,1,1)]))

@@ -99,12 +99,16 @@ def words(n,defects):
     if defects>=1:
         for (r1,d1,e1),(r2,d2,e2) in itertools.combinations_with_replacement(EN,2):
             if r1+r2==D and d1+d2+1==defects: q=Q(); i=urun(q,*e1,0); j=urun(q,*e2,0); q.edge(i,j,'='); new('U%d%s=U%d%s'%(e1+e2),q)
-    # general words: S run with a left and a right end; ends of an S run: s, *, linked U run, or a U_1=U_c.. piece (Sp(1)' = linked run), or Sp(1)'=Sp(1)' => S run - s
+    # general words: S run with a left and a right end; ends of an S run: s, *, linked U run, or a U_1=U_c.. piece (Sp(1)' = linked run), or Sp(1)'=Sp(1)' => second S run,
+    # whose outer end is s or a linked U run
     def send():
         o=[('s',1,0,None),('*',0,1,None)]
         for r,d,e in EN: o.append(('U',r,d,e))
         for r,d,e in EN: o.append(('U=U',1+r,d+1,e))
-        for b in range(1,12): o.append(('U=US',2+b+1,1,b))
+        for b in range(1,12):
+            o.append(('U=US',2+b+1,1,(b,None)))
+            for r,d,e in EN:
+                if d==0 and e!=(1,'V'): o.append(('U=US',2+b+r,1,(b,e)))
         return o
     SE=send()
     def attach(q,node,s,g):
@@ -113,15 +117,17 @@ def words(n,defects):
         if k=='*': T,x,f=q.N[node]; q.N[node]=(T,x,f+2)
         if k=='U': q.edge(urun(q,*e,g),node,'>')
         if k=='U=U': c=q.add(('c',1,0),g); q.edge(c,node,'>'); q.edge(c,urun(q,*e,g),'=')
-        if k=='U=US': c=q.add(('c',1,0),g); q.edge(c,node,'>'); c2=q.add(('c',1,0),g); q.edge(c,c2,'='); f,z=srun(q,e,'s'); q.edge(c2,f,'>')
+        if k=='U=US':
+            c=q.add(('c',1,0),g); q.edge(c,node,'>'); c2=q.add(('c',1,0),g); q.edge(c,c2,'='); f,z=srun(q,e[0],None if e[1] else 's'); q.edge(c2,f,'>')
+            if e[1]: q.edge(urun(q,*e[1],g+2),z,'>')
     for i,l in enumerate(SE):
         for r in SE[i:]:
             if l[0] in 's*' and r[0] in 's*': continue
             b=D-l[1]-r[1]
             if b<1 or l[2]+r[2]!=defects: continue
-            # a linked U run of one node with end V is the same as one more S node: leave it out;  S_b <= U_1=U_1 => S_c is counted from both sides once
+            # a linked U run of one node with end V is the same as one more S node: leave it out;  X S_b <= U_1=U_1 => S_c Y is counted from one side only
             if any(x[0]=='U' and x[3]==(1,'V') for x in (l,r)): continue
-            if r[0]=='U=US' and l[0]=='s' and b>r[3]: continue
+            if r[0]=='U=US' and (l[3] or (),b)>(r[3][1] or (),r[3][0]): continue
             q=Q(); f,z=srun(q,b,None); attach(q,f,l,0); attach(q,z,r,1); new('%s%s S%d %s%s'%(l[0],l[3] or '',b,r[0],r[3] or ''),q)
     return W
 ZW={'-':1,'=':2,'>':1,'<':2,'>>':1,'<<':3}      # zero weight of an SO(2r+1) node seen by the neighbour; the symbol is read from the SO(2r+1) node

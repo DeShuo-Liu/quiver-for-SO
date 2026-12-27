@@ -1,2 +1,2 @@
-0 done, 374 to do
-374 quivers: {('chain', 'ok'): 62, ('loop', 'ok'): 2, ('reflection', 'ok'): 7, ('tree', 'ok'): 257, ('tree', 'wrong symmetry'): 46}
+0 done, 373 to do
+373 quivers: {('chain', 'ok'): 62, ('loop', 'ok'): 2, ('reflection', 'ok'): 7, ('tree', 'ok'): 256, ('tree', 'wrong symmetry'): 46}

@@ -1,4 +1,4 @@
-so(6) (2, 2, 1)      words   2, different   1, equal to the orbit   1 | search 5, not a word: ['U(1)[1] - U(1) - U(1)[1]', "U(2)'a[2] => U(1)", 'SO(2) - Sp(1)[2] <= Sp(1)[2]', "SO(2)'a[2] - Sp(1)'a => SO(2)"] | words not found: [] []
+so(6) (2, 2, 1)      words   2, different   1, equal to the orbit   1 | search 4, not a word: ['U(1)[1] - U(1) - U(1)[1]', 'SO(2) - Sp(1)[2] <= Sp(1)[2]', "SO(2)'a[2] - Sp(1)'a => SO(2)"] | words not found: [] []
 so(7) (2, 2, 1)      words   2, different   2, equal to the orbit   2 | search 3, not a word: ["SO(4)'a[2] => Sp(1) - SO(2)"] | words not found: [] []
 so(8) (2, 2, 1)      words   4, different   4, equal to the orbit   4 | search 5, not a word: ["SO(2)'a - SO(4)'a => Sp(1) - SO(2)"] | words not found: [] []
 so(9) (2, 2, 1)      words   5, different   5, equal to the orbit   5 | search 6, not a word: ["SO(2)'a - Sp(1)'a - SO(4)'a[2] - Sp(1)'a - SO(2)'a"] | words not found: [] []
@@ -11,4 +11,4 @@ so(8) (3, 1, 1)      words  17, different  17, equal to the orbit  17 | search 1
 so(9) (3, 1, 1)      words  25, different  25, equal to the orbit  25 | search 25, not a word: [] | words not found: [] []
 so(10) (3, 1, 1)      words  39, different  39, equal to the orbit  39 | search 39, not a word: [] | words not found: [] []
 so(11) (3, 1, 1)      words  54, different  54, equal to the orbit  54 | search 54, not a word: [] | words not found: [] []
-so(12) (3, 1, 1)      words  78, different  78, equal to the orbit  78 []
+so(12) (3, 1, 1)      words  79, different  79, equal to the orbit  79 []

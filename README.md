@@ -10,14 +10,14 @@ quivers for the nilpotent cones of so(9), so(8) and so(7).
 
 - **Every orbit of so(5) to so(11):**
   [`coulomb/so5_to_so11_all_orbits_quivers.pdf`](coulomb/so5_to_so11_all_orbits_quivers.pdf) lists all quivers that a
-  computer search found for each nilpotent orbit closure, 270 different ones. Their edges are ordinary, double or triple. An
+  computer search found for each nilpotent orbit closure, 269 different ones. Their edges are ordinary, double or triple. An
   edge marked x2 counts as two ordinary ones, and some U nodes have an adjoint loop. The note gives the lattice of each
   quiver and says whether it was found in the literature. The same list as text:
   [`all_quivers.txt`](coulomb/code/so5_to_so11_all_orbits/all_quivers.txt).
   - Every orbit has a chain of SO and Sp nodes. Eight of the 13 non-special orbits have a quiver with a double or triple edge.
     For the other five, (4^2,1) of so(9), (5,2^2,1) of so(10) and (4^2,3), (4^2,1^3), (3^2,2^2,1) of so(11), only a chain with
     one ordinary edge between two nodes of the same type was found.
-  - One rule gives all quivers found for the two smallest orbits, (2^2,1^(N-4)) and (3,1^(N-3)) with N at least 6, except 12.
+  - One rule gives all quivers found for the two smallest orbits, (2^2,1^(N-4)) and (3,1^(N-3)) with N at least 6, except 11.
   - For the five closures that are not normal the quiver gives the normalisation.
   - The search has bounds, stated in section 6 of the note, so the list is not a classification.
   - All quivers of the notes on so(7), so(8) and so(9) are in the list. The notes on so(7) and so(8) count one quiver more for
@@ -31,6 +31,13 @@ quivers for the nilpotent cones of so(9), so(8) and so(7).
     there and what was searched. It is not proved that there is none.
   - 21 of the 32 quivers sum only a part of the allowed fluxes. Section 4 says which part.
   - The closures of (3^2,1^2) of sp(4) and (3^2,1^4) of sp(5) are not normal, and there the quivers give the normalisation.
+- **Corrections after a consistency check.** No flux lattice and no series of a quiver has changed:
+  - so(5) to so(11): two of the quivers for (2^2,1^2) of so(6) were the same, so there are 269 and not 270. The rule for the
+    two smallest orbits gives 79 quivers for (3,1^9) of so(12), not 78. The chains for special orbits are T_rho[SO(N)]
+    theories for even N only, and T_rho[Sp(n)] for N = 2n+1. Section 4 now says why the sign of
+    [arXiv:2505.03875](https://arxiv.org/abs/2505.03875) cancels in the seven chains with a common reflection.
+  - sp(3) to sp(5): with all allowed fluxes, no. 2 for (2^3,1^2) of sp(4) gives the double cover of the orbit closure.
+  - so(7): one more quiver of Table 2 is known. It is another form of a quiver that the table already marks as known.
 
 ## New on 24 December
 

@@ -24,9 +24,8 @@
   {"nodes": "a2 c1 d1", "edges": "0-1 1>2", "copies": "000 110", "allowed": 2},
   {"nodes": "c1 d1 c1 d1", "edges": "0>1 0=2 2>3", "copies": "0000 1010", "allowed": 2}]},
 {"n": 6, "partition": [2, 2, 1, 1], "D": 3, "special": true, "normal": true, "target": "so6_2.2.1.1", "quivers": [
-  {"nodes": "d1 c1[2] d1", "edges": "0-1 1-2", "copies": "000", "allowed": 1, "literature": "4"},
+  {"nodes": "d1 c1[2] d1", "edges": "0-1 1-2", "copies": "000", "allowed": 1, "literature": "4,8"},
   {"nodes": "u1 u1[1] u1[1]", "edges": "0-1 0-2", "copies": "000", "allowed": 1, "literature": "1,3"},
-  {"nodes": "u2[2] u1", "edges": "0>1", "copies": "00 10", "allowed": 2, "literature": "8", "box": true},
   {"nodes": "c1[2] d1 c1[2]", "edges": "0-1 0<2", "copies": "000", "allowed": 1},
   {"nodes": "c1 d1[2] d1", "edges": "0-1 0>2", "copies": "000 110", "allowed": 2, "box": true}]},
 {"n": 7, "partition": [7], "D": 9, "special": true, "normal": true, "target": "so7_7", "quivers": [

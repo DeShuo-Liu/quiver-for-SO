@@ -57,7 +57,6 @@
 {"target": "so6_2.2.1.1", "nodes": "c1[2] d1 d1", "edges": "0-1 0-2", "copies": "000", "box": false, "allowed": 1},
 {"target": "so6_2.2.1.1", "nodes": "u1 u1[1] u1[1]", "edges": "0-1 0-2", "copies": "000", "box": false, "allowed": 1},
 {"target": "so6_2.2.1.1", "nodes": "c1[2] c1[2] d1", "edges": "0<1 0-2", "copies": "000", "box": false, "allowed": 1},
-{"target": "so6_2.2.1.1", "nodes": "u2[2] u1", "edges": "0>1", "copies": "00 10", "box": true, "allowed": 2},
 {"target": "so6_2.2.1.1", "nodes": "c1 d1[2] d1", "edges": "0-1 0>2", "copies": "000 110", "box": true, "allowed": 2},
 {"target": "so7_7", "nodes": "c2 d3[6] d2 c1 d1", "edges": "0-1 0-2 2-3 3-4", "copies": "00000", "box": false, "allowed": 1},
 {"target": "so7_7", "nodes": "u1 a2 a2 c1 c1 d2[6]", "edges": "0<1 0<2 0-3 3=4 4-5", "copies": "000000 001000 010000 011000", "box": false, "allowed": 4},

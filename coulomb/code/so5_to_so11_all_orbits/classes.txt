@@ -59,11 +59,10 @@ so6_3.1.1.1: 10
    SO(2) <= Sp(1)'a[2] - U(1)'a = U(1)'a                                                                    2 of 2 copies, box   (1 forms found)
    SO(2)'a - Sp(1)'a[2] => U(1) = U(1)                                                                      2 of 2 copies, box   (1 forms found)
    SO(2)'a - Sp(1)'a = Sp(1)'a[2] => SO(2)                                                                  2 of 2 copies, box, same-type edge   (1 forms found)
-so6_2.2.1.1: 5
-   SO(2) - Sp(1)[2] - SO(2)                                                                                 1 of 1 copies   (8 forms found)
+so6_2.2.1.1: 4
+   SO(2) - Sp(1)[2] - SO(2)                                                                                 1 of 1 copies   (9 forms found)
    U(1)[1] - U(1) - U(1)[1]                                                                                 1 of 1 copies   (6 forms found)
    Sp(1)[2] => Sp(1)[2] - SO(2)                                                                             1 of 1 copies   (4 forms found)
-   U(2)'a[2] => U(1)                                                                                        2 of 2 copies, box   (1 forms found)
    SO(2)'a[2] - Sp(1)'a => SO(2)                                                                            2 of 2 copies, box   (1 forms found)
 so7_7: 2
    SO(6)[6] - Sp(2) - SO(4) - Sp(1) - SO(2)                                                                 1 of 1 copies   (4 forms found)

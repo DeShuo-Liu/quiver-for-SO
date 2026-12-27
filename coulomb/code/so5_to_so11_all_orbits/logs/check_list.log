@@ -1,7 +1,7 @@
-303 classes found by the search, 46 with the wrong charges
+302 classes found by the search, 46 with the wrong charges
 two classes that are one quiver: []
 found, but not in the list: []
 in the list, but not found (chains beyond the ranks of the search): [[(11, (11,), 1)], [(11, (9, 1, 1), 1)], [(11, (7, 3, 1), 1)]]
 in the list for two orbits: 18 of [(7, (3, 2, 2)), (8, (3, 1, 1, 1, 1, 1))]
 not trees of this search: [(6, (3, 3), 3, 'loop'), (8, (3, 2, 2, 1), 1, 'refl'), (8, (2, 2, 1, 1, 1, 1), 5, 'third'), (9, (3, 2, 2, 1, 1), 1, 'refl'), (10, (5, 2, 2, 1), 1, 'refl'), (10, (3, 2, 2, 1, 1, 1), 1, 'refl'), (10, (2, 2, 2, 2, 1, 1), 3, 'loop'), (11, (5, 2, 2, 1, 1), 1, 'refl'), (11, (3, 3, 2, 2, 1), 1, 'refl'), (11, (3, 2, 2, 1, 1, 1, 1), 1, 'refl')]
-different quivers: 270
+different quivers: 269

@@ -49,9 +49,14 @@ static bool prep(const vector<Node>&N,const vector<Edge>&E,int Q,const vector<in
   for(i64 k=0;k<p.NS;k++){i64 v=0;for(int i=0;i<n;i++)v+=ne[i][z[i]];for(size_t e=0;e<E.size();e++)v+=ee[e][(size_t)z[E[e].i]*p.sz[E[e].j]+z[E[e].j]];
     p.en[k]=v;if(k&&v<=0){p.err="bad";return false;}for(int i=n-1;i>=0;i--){if(++z[i]<p.sz[i])break;z[i]=0;}}
   return true;}
+// which fluxes of node i can have the absolute value of level l: bit 1 positive ones, bit 2 negative ones.  For a U(r) node with fluxes finer than half-odd, such as Z+1/4, the two differ
+static vector<vector<char>> steps(const vector<Node>&N,const Prep&p){vector<vector<char>> h(p.per,vector<char>(p.n));
+  for(int l=0;l<p.per;l++)for(int i=0;i<p.n;i++){bool a=((l-p.off[i])%p.per_[i]+p.per_[i])%p.per_[i]==0,b=(l+p.off[i])%p.per_[i]==0;h[l][i]=N[i].T=='u'?a+2*b:3*a;}
+  return h;}
+static bool fits(const Lw&w,char h){return !(w.a&&!(h&1))&&!(w.b&&!(h&2));}
 static bool evalq(const vector<Node>&N,const Prep&p,array<u64,2>&out,Pow&W){
   int n=p.n;i64 per=p.per,NS=p.NS;int R=0;for(auto&x:N)R=max(R,x.r);
-  vector<vector<char>> hop(per,vector<char>(n));for(int l=0;l<per;l++)for(int i=0;i<n;i++)hop[l][i]=((l-p.off[i])%p.per_[i]+p.per_[i])%p.per_[i]==0;
+  auto hop=steps(N,p);
   vector<vector<vector<Lw>>> low(n);
   for(int i=0;i<n;i++){low[i].resize(p.sz[i]);for(int z=0;z<p.sz[i];z++){auto a=p.St[i][z];if(N[i].T!='u'){for(int j=1;j<=a[0];j++)low[i][z].push_back({j,j,0});}
       else for(int y=0;y<=a[0];y++)for(int w=0;w<=a[1];w++)if(y||w){int pp=a[0]-y,q=a[1]-w,t=pp+q;int idx=t*(t+1)/2+pp;low[i][z].push_back({z-idx,y,w});}}}
@@ -60,7 +65,7 @@ static bool evalq(const vector<Node>&N,const Prep&p,array<u64,2>&out,Pow&W){
     vector<vector<u64>> ws(per,vector<u64>(NS));vector<vector<vector<u64>>> T(per,vector<vector<u64>>(n+1,vector<u64>(NS)));
     vector<int> z(n,0);vector<vector<u64>> pr(per,vector<u64>(n+1));unordered_map<i64,u64> geo;
     for(i64 k=0;k<NS;k++){
-      for(int l=0;l<per;l++){u64 tot=0;for(int i=0;i<n;i++){if(hop[l][i]){const u64*Ti=T[l][i].data();u128 acc=0;for(auto&w:low[i][z[i]]){const auto&fac=Fac[i];u64 f=w.b?mul(fac[w.a],fac[w.b]):fac[w.a];acc+=(u128)f*Ti[k-w.d*p.stride[i+1]];if(acc>>125)acc=(acc&P)+(acc>>61);}
+      for(int l=0;l<per;l++){u64 tot=0;for(int i=0;i<n;i++){if(hop[l][i]){const u64*Ti=T[l][i].data();u128 acc=0;for(auto&w:low[i][z[i]]){if(!fits(w,hop[l][i]))continue;const auto&fac=Fac[i];u64 f=w.b?mul(fac[w.a],fac[w.b]):fac[w.a];acc+=(u128)f*Ti[k-w.d*p.stride[i+1]];if(acc>>125)acc=(acc&P)+(acc>>61);}
             u64 r=(u64)(acc&P)+(u64)((acc>>61)&P)+(u64)(acc>>122);while(r>=P)r-=P;tot=add(tot,r);}pr[l][i]=tot;}}
       i64 e=p.en[k];
       if(k==0)for(int l=0;l<per;l++)ws[l][0]=1;
@@ -80,11 +85,11 @@ static bool serq(const vector<Node>&N,const Prep&p,int K,int U,vector<double>&ou
   int n=p.n;i64 per=p.per,NS=p.NS;int R=0;for(auto&x:N)R=max(R,x.r);int M=K*U;i64 un=MM/U;for(auto e:p.en)if(e%un)return false;
   typedef vector<double> S;auto geo=[&](int g){S r(M+1,0);for(int i=0;i<=M;i+=g)r[i]=1;return r;};auto ml=[&](const S&a,const S&b){S r(M+1,0);for(int i=0;i<=M;i++)if(a[i])for(int j=0;i+j<=M;j++)r[i+j]+=a[i]*b[j];return r;};
   S one(M+1,0);one[0]=1;vector<S> fac(R+1,one),evn(R+1,one),geom(R+1,one);for(int q=1;q<=R;q++){geom[q]=geo(U*q);fac[q]=ml(fac[q-1],geom[q]);evn[q]=ml(evn[q-1],geo(2*U*q));}
-  vector<vector<char>> hop(per,vector<char>(n));for(int l=0;l<per;l++)for(int i=0;i<n;i++)hop[l][i]=((l-p.off[i])%p.per_[i]+p.per_[i])%p.per_[i]==0;
+  auto hop=steps(N,p);
   vector<vector<vector<Lw>>> low(n);for(int i=0;i<n;i++){low[i].resize(p.sz[i]);for(int z=0;z<p.sz[i];z++){auto a=p.St[i][z];if(N[i].T!='u'){for(int j=1;j<=a[0];j++)low[i][z].push_back({j,j,0});}else for(int y=0;y<=a[0];y++)for(int w=0;w<=a[1];w++)if(y||w){int pp=a[0]-y,q=a[1]-w,t=pp+q;low[i][z].push_back({z-(t*(t+1)/2+pp),y,w});}}}
   S zero(M+1,0);vector<vector<S>> ws(per,vector<S>(NS,zero));vector<vector<vector<S>>> T(per,vector<vector<S>>(n+1,vector<S>(NS,zero)));vector<int> z(n,0);vector<vector<S>> pr(per,vector<S>(n+1,zero));
   auto ad=[&](S&a,const S&b){for(int i=0;i<=M;i++)a[i]+=b[i];};
-  for(i64 k=0;k<NS;k++){for(int l=0;l<per;l++){S tot=zero;for(int i=0;i<n;i++){if(hop[l][i])for(auto&w:low[i][z[i]]){const S&t=T[l][i][k-w.d*p.stride[i+1]];bool nz=false;for(double y:t)if(y){nz=true;break;}if(!nz)continue;ad(tot,ml(w.b?ml(fac[w.a],fac[w.b]):fac[w.a],t));}pr[l][i]=tot;}}
+  for(i64 k=0;k<NS;k++){for(int l=0;l<per;l++){S tot=zero;for(int i=0;i<n;i++){if(hop[l][i])for(auto&w:low[i][z[i]]){if(!fits(w,hop[l][i]))continue;const S&t=T[l][i][k-w.d*p.stride[i+1]];bool nz=false;for(double y:t)if(y){nz=true;break;}if(!nz)continue;ad(tot,ml(w.b?ml(fac[w.a],fac[w.b]):fac[w.a],t));}pr[l][i]=tot;}}
     i64 e=p.en[k]/un;if(k==0)for(int l=0;l<per;l++)ws[l][0]=one;else for(int l=0;l<per;l++){S w=zero;for(int j=0;j<per;j++){i64 h=e*(j+1);for(int i=0;i+h<=M;i++)w[i+h]+=pr[(l+j)%per][n-1][i];}for(i64 i=e*per;i<=M;i++)w[i]+=w[i-e*per];ws[l][k]=w;}
     for(int l=0;l<per;l++){T[l][0][k]=ws[(l+1)%per][k];for(int i=0;i<n;i++){T[l][i+1][k]=ws[(l+1)%per][k];ad(T[l][i+1][k],pr[l][i]);}}
     for(int i=n-1;i>=0;i--){if(++z[i]<p.sz[i])break;z[i]=0;}}

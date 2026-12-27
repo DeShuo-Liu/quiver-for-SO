@@ -55,7 +55,7 @@ more={'A':[(A[0],dict(left=(1,2)),'the first three nodes',[[0,1,2]],r'known \ct{
   (B[2],dict(left=(1,2)),r'all except the last $\SO(2)$',[[0,1,2,3]],nf),
   (B[3],dict(left=(1,2)),'the first three nodes',[[0,1,2]],nf),
   (B[4],{},r'$\U(2)$ and the first $\Sp(1)$',[[1,2]],nf),
-  (B[7],dict(left=(1,2),end=(3,2)),'all nodes',[[0,1,2,3]],nf),
+  (B[7],dict(left=(1,2),end=(3,2)),'all nodes',[[0,1,2,3]],r'known \ct{7}, \ct{8}'),
   (B[5],{},r'the two $\Sp(1)$ without box',[[2,3]],nf),
   (B[8],dict(end=(0,2),flip=True),r'$\SO(4)$ and the $\Sp(1)$ on its right',[[0,1]],nf),
   (B[6],{},r'left $\Sp(1)$ $|$ right $\Sp(1)$, $\SO(2)$',[[1],[3,4],[1,3,4]],nf)],

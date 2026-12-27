@@ -40,7 +40,7 @@ lit.      number of the reference in the note, or 'rule'
                 c+=1; l=q['lit']; print('  %3d  %s%s%s'%(k+1,show(n,q),'   [%s]'%copies(q) if copies(q) else '','   lit. '+l if l else ''),file=f)
             if first: print('       the other 17 are those of (3,1,1,1,1,1) of so(8)',file=f)
         print('\n%d different quivers'%(c-1),file=f)
-    assert c==271
+    assert c==270
     with open(os.path.join(out,'orbit_series.txt'),'w') as f:
         print("""Hilbert series of the closures of the nilpotent orbits of so(5) to so(11) (for a closure that is not normal, marked +: of its normalisation).
 H(t) = N(x)/(1-x)^(2D) with x = t^2.  N(x) is given by its coefficients, constant term first.  Then the first coefficients of H at t^0, t^2, t^4, ...

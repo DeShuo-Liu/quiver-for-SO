@@ -27,21 +27,21 @@
 \begin{center}{\Large Coulomb quivers for all nilpotent orbit closures of $\so_5$ to $\so_{11}$}\\[3pt]27 December 2026\end{center}
 
 \section*{1. Result}
-This note lists, for every nilpotent orbit closure of $\so_N$ with $5\le N\le 11$, all quivers that my search found with the right Coulomb branch. The Hilbert series equals that of the closure to all orders in $t$, and the $\so_N$ charges agree (section~6). The edges are ordinary or non-simply laced. A quiver need not have a Lagrangian. There are 270 different quivers:
+This note lists, for every nilpotent orbit closure of $\so_N$ with $5\le N\le 11$, all quivers that my search found with the right Coulomb branch. The Hilbert series equals that of the closure to all orders in $t$, and the $\so_N$ charges agree (section~6). The edges are ordinary or non-simply laced. A quiver need not have a Lagrangian. There are 269 different quivers:
 \begin{center}\small\setlength{\tabcolsep}{7pt}
 \begin{tabular}{@{}lrrrrrrr@{}}\toprule
 $N$ & 5 & 6 & 7 & 8 & 9 & 10 & 11\\\midrule
 partitions, without $(1^N)$ & 3 & 4 & 6 & 9 & 12 & 15 & 20\\
-different quivers & 6 & 17 & 35 & 31 & 44 & 69 & 86\\
+different quivers & 6 & 16 & 35 & 31 & 44 & 69 & 86\\
 \quad for $(3,1^{N-3})$ & 3 & 7 & 10 & 18 & 25 & 39 & 54\\
-\quad for $(2^2,1^{N-4})$ & 2 & 5 & 3 & 6 & 6 & 11 & 11\\
+\quad for $(2^2,1^{N-4})$ & 2 & 4 & 3 & 6 & 6 & 11 & 11\\
 \quad for all other orbits & 1 & 5 & 22 & 7 & 13 & 19 & 21\\\bottomrule
 \end{tabular}\end{center}
 The closure of $(3,2^2)$ of $\so_7$ shares its 18 quivers with $(3,1^5)$ and $(2^4)$ of $\so_8$, so they are counted twice in this table.
 \begin{pts}
-\item \hd{Every orbit has at least one quiver.} The first one in the tables of section~3 is always a chain of $\SO$ and $\Sp$ nodes. For special orbits it is a Lagrangian theory of type $T_\rho[\SO(N)]$.
+\item \hd{Every orbit has at least one quiver.} The first one in the tables of section~3 is always a chain of $\SO$ and $\Sp$ nodes. For special orbits it is a Lagrangian theory, of type $T_\rho[\SO(N)]$ for even $N$ and $T_\rho[\Sp(n)]$ for $N=2n+1$.
 \item \hd{Non-special orbits} (marked $\ast$). Eight of the 13 have a quiver with a double or triple edge. For the other five, $(4^2,1)$ of $\so_9$, $(5,2^2,1)$ of $\so_{10}$ and $(4^2,3)$, $(4^2,1^3)$, $(3^2,2^2,1)$ of $\so_{11}$, I found only the chain. It has one ordinary edge between two $\SO$ or two $\Sp$ nodes, which is not a hypermultiplet (section~4).
-\item \hd{The two smallest orbits} have the long lists. One rule gives all their quivers for $N\ge6$ except 12, and it gives correct quivers for $\so_{12}$ as well (section~5).
+\item \hd{The two smallest orbits} have the long lists. One rule gives all their quivers for $N\ge6$ except 11, and it gives correct quivers for $\so_{12}$ as well (section~5).
 \item \hd{Closures that are not normal} (marked $\dagger$). A Coulomb branch is normal, so for these five orbits the quiver gives the normalisation of the closure.
 \end{pts}
 
@@ -68,7 +68,7 @@ A box on a node with a prime is drawn at the end of a double edge. Its contribut
 \begin{pts}
 \item $\SO(2r+1)$ with box $f$ equals $\Sp(r)$ with box $f+2$, if the box of each neighbour is raised by one (by two at a $\times2$ edge or on the long side of a double edge). $\Ort(2r)$ with box $f$ equals $\Sp(r)$ with box $f+4$.
 \item A long $\Sp(1)$ with half-odd fluxes and only double edges equals an $\Sp(1)$ with box 2 and ordinary edges. For example $\SO(2)-\Sp(1)[2]\Leftarrow\Sp(1)'\Rightarrow\SO(2)$ equals $\SO(2)-\Sp(1)[2]-\Sp(1)[2]-\SO(2)$. Here $[f]$ is a box. A long $\U(1)$ or $\SO(2)$ with half-odd fluxes at the end of a leg equals an ordinary one.
-\item The overall $\U(1)$ of a unitary quiver can be removed at different nodes.
+\item The overall $\U(1)$ of a unitary quiver can be removed at different nodes. Together with the second point, this makes the quiver $\U(2)'\Rightarrow\U(1)$ of \ct{8} for $(2^2,1^2)$ of $\so_6$, with a box 1 at the end of another double edge on $\U(2)'$, equal to $\SO(2)-\Sp(1)[2]-\SO(2)$.
 \end{pts}
 
 \section*{3. The quivers}
@@ -89,7 +89,7 @@ $(2^2,1)\,\ast$ & 2 & 1 & \q{-0.43}{0.17}{\draw (0,0)--(1,0);\lb{0}{0}{\SO(2)}\l
  &  & 2 & \q{-0.43}{0.17}{\draw (0,0.071)--(1,0.071) (0,0)--(1,0) (0,-0.071)--(1,-0.071);\draw (0.44,0.13)--(0.56,0)--(0.44,-0.13);\lb{0}{0}{\Sp(1)}\lb{1}{0}{\SO(2)}\nd{0}{0}\nd{1}{0}} & 1 of 2 & \\
 \end{longtable}
 \begin{longtable}{@{}p{2.25cm}@{\ }r@{\quad}r@{\quad}p{9.35cm}@{\ }p{1.25cm}@{\ }p{1.75cm}@{}}
-\multicolumn{6}{@{}l}{\normalsize\hd{$\so_{6}$: 4 orbits, 17 quivers}}\\*[2pt]\toprule
+\multicolumn{6}{@{}l}{\normalsize\hd{$\so_{6}$: 4 orbits, 16 quivers}}\\*[2pt]\toprule
 $\lambda$ & $D$ & no. & quiver & copies & literature\\\midrule\endfirsthead
 \toprule $\lambda$ & $D$ & no. & quiver & copies & literature\\\midrule\endhead
 \bottomrule\endfoot\bottomrule\endlastfoot
@@ -105,10 +105,9 @@ $(3,1^3)$ & 4 & 1 & \q{-0.43}{0.62}{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw 
  &  & 2 & \q{-0.43}{0.62}{\draw (1,0)--(0,0);\draw (1,0)--(2,0);\lb{1}{0}{\U(2)}\draw (1,0)--(1,0.45);\bo{1}{0.45}{2}\lb{0}{0}{\U(1)}\lb{2}{0}{\U(1)}\nd{1}{0}\nd{0}{0}\nd{2}{0}} &  & \ct{1}, \ct{3}\\
  & & & \multicolumn{3}{l}{nos.\ 3 to 7 are in the appendix}\\
 \addlinespace[2pt]
-$(2^2,1^2)$ & 3 & 1 & \q{-0.43}{0.62}{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\lb{0}{0}{\SO(2)}\lb{1}{0}{\Sp(1)}\draw (1,0)--(1,0.45);\bo{1}{0.45}{2}\lb{2}{0}{\SO(2)}\nd{0}{0}\nd{1}{0}\nd{2}{0}} &  & \ct{4}\\
+$(2^2,1^2)$ & 3 & 1 & \q{-0.43}{0.62}{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\lb{0}{0}{\SO(2)}\lb{1}{0}{\Sp(1)}\draw (1,0)--(1,0.45);\bo{1}{0.45}{2}\lb{2}{0}{\SO(2)}\nd{0}{0}\nd{1}{0}\nd{2}{0}} &  & \ct{4}, \ct{8}\\
  &  & 2 & \q{-0.43}{0.62}{\draw (1,0)--(0,0);\draw (1,0)--(2,0);\lb{1}{0}{\U(1)}\lb{0}{0}{\U(1)}\draw (0,0)--(0,0.45);\bo{0}{0.45}{1}\lb{2}{0}{\U(1)}\draw (2,0)--(2,0.45);\bo{2}{0.45}{1}\nd{1}{0}\nd{0}{0}\nd{2}{0}} &  & \ct{1}, \ct{3}\\
- &  & 3 & \q{-0.43}{0.724}{\draw (1,-0.047)--(0,-0.047) (1,0.047)--(0,0.047);\draw (0.56,-0.13)--(0.44,0)--(0.56,0.13);\lb{1}{0}{\U(2)'}\draw (0.953,0)--(0.953,0.554) (1.047,0)--(1.047,0.554);\draw (0.89,0.227)--(1,0.327)--(1.11,0.227);\bo{1}{0.554}{1}\lb{0}{0}{\U(1)}\nd{1}{0}\nd{0}{0}} &  & \ct{8}\\
- & & & \multicolumn{3}{l}{nos.\ 4 and 5 are in the appendix}\\
+ & & & \multicolumn{3}{l}{nos.\ 3 and 4 are in the appendix}\\
 \end{longtable}
 \begin{longtable}{@{}p{2.25cm}@{\ }r@{\quad}r@{\quad}p{9.35cm}@{\ }p{1.25cm}@{\ }p{1.75cm}@{}}
 \multicolumn{6}{@{}l}{\normalsize\hd{$\so_{7}$: 6 orbits, 35 quivers}}\\*[2pt]\toprule
@@ -327,7 +326,7 @@ $(3,2^2,1^3)$ of $\so_{10}$, no.~3 & 2 of 4 & half-odd on the long $\SO(2)$ alon
 \end{tabular}\end{center}
 For no.~2 of $(3,2^2,1)$ the four copies with integer $\Sp(1)$ flux already give $(2^4,1)$ of $\so_9$. For non-simply laced unitary quivers, such as no.~2 of $(2^4,1)$, the literature sums integer fluxes only \ct{3}, so there this choice is the standard one. The closure of $(3,2^2,1^{N-7})$ of $\so_N$ is a $\Z_2$ quotient of the closure of $(2^4,1^{N-7})$ of $\so_{N+1}$, which is what leaving out half of the copies does here.
 
-\hd{Seven chains have a common reflection.} One reflection acts at the same time on the two $\SO$ nodes joined by the bracket, so their group is $\mathrm S(\Ort(2a)\times\Ort(2b))$. Then $H=\hf(H_++H_-)$. $H_+$ is the formula with $\SO(2a)$ and $\SO(2b)$. In $H_-$ both nodes have $m_r=0$, and the factor $1/(1-t^{2j})$ for the Pfaffian of their zero block of size $j$ becomes $1/(1+t^{2j})$. This is the formula that \ct{4} uses for $(3,2^2,1^2)$ and $(3,2^2,1^4)$; \ct{15} argues for a different one. All other quivers of the list have connected groups.
+\hd{Seven chains have a common reflection.} One reflection acts at the same time on the two $\SO$ nodes joined by the bracket, so their group is $\mathrm S(\Ort(2a)\times\Ort(2b))$. Then $H=\hf(H_++H_-)$. $H_+$ is the formula with $\SO(2a)$ and $\SO(2b)$. In $H_-$ both nodes have $m_r=0$, and the factor $1/(1-t^{2j})$ for the Pfaffian of their zero block of size $j$ becomes $1/(1+t^{2j})$. This is the formula that \ct{4} uses for $(3,2^2,1^2)$ and $(3,2^2,1^4)$. The formula of \ct{15} has an extra sign $(-1)^{\sum_a|m_a|}$ for each $\Sp$ node next to a reflected node. In these chains such a node lies between the two reflected nodes, or it has a box and the reflection also changes the sign of one of its half-hypermultiplets. So the signs cancel. All other quivers of the list have connected groups.
 
 \hd{Ordinary edges between nodes of the same type.} An ordinary edge between two $\SO(n)$ nodes with $n\ge3$, or between two $\Sp$ nodes, contributes half as much as a bifundamental hypermultiplet. No half-hypermultiplet exists in this representation, so such a quiver is a monopole formula without a known Lagrangian of its own. This occurs once in the chain of nine non-special orbits, and between $\Sp(1)$ nodes in the appendix.
 A quiver is an ordinary $\mathcal N=4$ gauge theory if it has no such edge and no double or triple edge.
@@ -359,11 +358,11 @@ I have no proof of the rule. All its quivers up to $N=12$ have the Hilbert serie
 \begin{tabular}{@{}lrrrrrrr@{}}\toprule
 $N$ & 6 & 7 & 8 & 9 & 10 & 11 & 12\\\midrule
 $(2^2,1^{N-4})$: \ from the rule & 1 & 2 & 4 & 5 & 9 & 11 & 18\\
-\phantom{$(2^2,1^{N-4})$: \ }found by the search & 5 & 3 & 6 & 6 & 11 & 11 & --\\
-$(3,1^{N-3})$: \ from the rule & 6 & 10 & 17 & 25 & 39 & 54 & 78\\
+\phantom{$(2^2,1^{N-4})$: \ }found by the search & 4 & 3 & 6 & 6 & 11 & 11 & --\\
+$(3,1^{N-3})$: \ from the rule & 6 & 10 & 17 & 25 & 39 & 54 & 79\\
 \phantom{$(3,1^{N-3})$: \ }found by the search & 7 & 10 & 18 & 25 & 39 & 54 & --\\\bottomrule
 \end{tabular}\end{center}
-The 12 quivers that the rule does not give are nos. 2, 3, 4, 5 for $(2^2,1^2)$ and no. 3 for $(3,1^3)$ of $\so_{6}$; no. 3 for $(2^2,1^3)$ of $\so_{7}$; nos. 3, 5 for $(2^2,1^4)$ and no. 2 for $(3,1^5)$ of $\so_{8}$; no. 6 for $(2^2,1^5)$ of $\so_{9}$; nos. 3, 5 for $(2^2,1^6)$ of $\so_{10}$.
+The 11 quivers that the rule does not give are nos. 2, 3, 4 for $(2^2,1^2)$ and no. 3 for $(3,1^3)$ of $\so_{6}$; no. 3 for $(2^2,1^3)$ of $\so_{7}$; nos. 3, 5 for $(2^2,1^4)$ and no. 2 for $(3,1^5)$ of $\so_{8}$; no. 6 for $(2^2,1^5)$ of $\so_{9}$; nos. 3, 5 for $(2^2,1^6)$ of $\so_{10}$.
 
 \section*{6. Checks and limits}
 \begin{pts}
@@ -415,8 +414,8 @@ The numbers continue those of section~3. I found none of these quivers in the li
 \qi{6}{\q{-0.43}{0.57}{\draw (1.9,0)--(0.95,0);\draw (0.95,-0.047)--(0,-0.047) (0.95,0.047)--(0,0.047);\draw (0.535,-0.13)--(0.415,0)--(0.535,0.13);\lb{1.9}{0}{\U(2)'}\draw (1.9,0) .. controls (1.63,0.62) and (2.17,0.62) .. (1.9,0);\lb{0.95}{0}{\Sp(1)'}\lb{0}{0}{\SO(2)}\nd{1.9}{0}\nd{0.95}{0}\nd{0}{0}}}
 \qi{7}{\q{-0.43}{0.17}{\draw (0.95,-0.047)--(0,-0.047) (0.95,0.047)--(0,0.047);\draw (0.535,-0.13)--(0.415,0)--(0.535,0.13);\draw (0.95,0)--(1.9,0);\tm{1.425}{0.13}\draw (1.9,0.047)--(2.85,0.047) (1.9,-0.047)--(2.85,-0.047);\draw (2.315,0.13)--(2.435,0)--(2.315,-0.13);\lb{0.95}{0}{\Sp(1)'}\lb{0}{0}{\SO(2)}\lb{1.9}{0}{\Sp(1)'}\lb{2.85}{0}{\SO(2)}\nd{0.95}{0}\nd{0}{0}\nd{1.9}{0}\nd{2.85}{0}}}
 \needspace{1.9cm}\hd{$\so_{6}$, $(2^2,1^2)$} \ ($D=3$)\nopagebreak\par
-\qi{4}{\q{-0.43}{0.62}{\draw (0.95,0)--(0,0);\draw (1.9,-0.047)--(0.95,-0.047) (1.9,0.047)--(0.95,0.047);\draw (1.485,-0.13)--(1.365,0)--(1.485,0.13);\lb{0.95}{0}{\Sp(1)}\draw (0.95,0)--(0.95,0.45);\bo{0.95}{0.45}{2}\lb{0}{0}{\SO(2)}\lb{1.9}{0}{\Sp(1)}\draw (1.9,0)--(1.9,0.45);\bo{1.9}{0.45}{2}\nd{0.95}{0}\nd{0}{0}\nd{1.9}{0}}}
-\qi{5}{\q{-0.43}{0.724}{\draw (0.95,0)--(1.9,0);\draw (0.95,-0.047)--(0,-0.047) (0.95,0.047)--(0,0.047);\draw (0.535,-0.13)--(0.415,0)--(0.535,0.13);\lb{0.95}{0}{\Sp(1)'}\lb{1.9}{0}{\SO(2)'}\draw (1.853,0)--(1.853,0.554) (1.947,0)--(1.947,0.554);\draw (1.79,0.227)--(1.9,0.327)--(2.01,0.227);\bo{1.9}{0.554}{1}\lb{0}{0}{\SO(2)}\nd{0.95}{0}\nd{1.9}{0}\nd{0}{0}}}
+\qi{3}{\q{-0.43}{0.62}{\draw (0.95,0)--(0,0);\draw (1.9,-0.047)--(0.95,-0.047) (1.9,0.047)--(0.95,0.047);\draw (1.485,-0.13)--(1.365,0)--(1.485,0.13);\lb{0.95}{0}{\Sp(1)}\draw (0.95,0)--(0.95,0.45);\bo{0.95}{0.45}{2}\lb{0}{0}{\SO(2)}\lb{1.9}{0}{\Sp(1)}\draw (1.9,0)--(1.9,0.45);\bo{1.9}{0.45}{2}\nd{0.95}{0}\nd{0}{0}\nd{1.9}{0}}}
+\qi{4}{\q{-0.43}{0.724}{\draw (0.95,0)--(1.9,0);\draw (0.95,-0.047)--(0,-0.047) (0.95,0.047)--(0,0.047);\draw (0.535,-0.13)--(0.415,0)--(0.535,0.13);\lb{0.95}{0}{\Sp(1)'}\lb{1.9}{0}{\SO(2)'}\draw (1.853,0)--(1.853,0.554) (1.947,0)--(1.947,0.554);\draw (1.79,0.227)--(1.9,0.327)--(2.01,0.227);\bo{1.9}{0.554}{1}\lb{0}{0}{\SO(2)}\nd{0.95}{0}\nd{1.9}{0}\nd{0}{0}}}
 \needspace{1.9cm}\hd{$\so_{7}$, $(3,1^4)$} \ ($D=5$)\nopagebreak\par
 \qi{4}{\q{-0.85}{0.85}{\draw (0.741,0)--(0,0.42);\draw (0.741,0)--(0,-0.42);\draw (0.741,0.047)--(1.691,0.047) (0.741,-0.047)--(1.691,-0.047);\draw (1.156,0.13)--(1.276,0)--(1.156,-0.13);\draw (1.691,0)--(2.641,0);\lb{0.851}{0}{\Sp(1)'}\la{0}{0.42}{\SO(2)'}\lb{0}{-0.42}{\SO(2)'}\lb{1.691}{0}{\Sp(1)}\draw (1.691,0)--(1.691,0.45);\bo{1.691}{0.45}{1}\lb{2.641}{0}{\SO(3)}\draw (2.641,0)--(2.641,0.45);\bo{2.641}{0.45}{2}\nd{0.741}{0}\nd{0}{0.42}\nd{0}{-0.42}\nd{1.691}{0}\nd{2.641}{0}}}
 \qi{5}{\q{-0.43}{0.62}{\draw (1.9,0)--(2.85,0);\draw (1.9,-0.047)--(0.95,-0.047) (1.9,0.047)--(0.95,0.047);\draw (1.485,-0.13)--(1.365,0)--(1.485,0.13);\draw (0.95,0)--(0,0);\lb{1.9}{0}{\Sp(1)'}\lb{2.85}{0}{\U(2)'}\draw (2.85,0) .. controls (2.58,0.62) and (3.12,0.62) .. (2.85,0);\lb{0.95}{0}{\Sp(1)}\draw (0.95,0)--(0.95,0.45);\bo{0.95}{0.45}{2}\lb{0}{0}{\SO(2)}\nd{1.9}{0}\nd{2.85}{0}\nd{0.95}{0}\nd{0}{0}}}

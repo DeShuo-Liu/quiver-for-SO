@@ -56,7 +56,7 @@ $\lambda$ & $D$ & no. & quiver & copies & literature\\\midrule\endfirsthead
 \bottomrule\endfoot\bottomrule\endlastfoot
 %s
 \end{longtable}'''%(n,WORDN[n],count(n),rows(n))
-NOTWORD={(6,(2,2,1,1)):['U(1)[1] - U(1) - U(1)[1]','SO(2) - Sp(1)[2] <= Sp(1)[2]',"U(2)'a[2] => U(1)","SO(2)'a[2] - Sp(1)'a => SO(2)"],(6,(3,1,1,1)):['SO(2) - Sp(1) <= SO(4)[2]'],
+NOTWORD={(6,(2,2,1,1)):['U(1)[1] - U(1) - U(1)[1]','SO(2) - Sp(1)[2] <= Sp(1)[2]',"SO(2)'a[2] - Sp(1)'a => SO(2)"],(6,(3,1,1,1)):['SO(2) - Sp(1) <= SO(4)[2]'],
  (7,(2,2,1,1,1)):["SO(4)'a[2] => Sp(1) - SO(2)"],(8,(2,2,1,1,1,1)):["SO(2)'a - SO(4)'a => Sp(1) - SO(2)",'U(3) =3> U(2)[1]'],(8,(3,1,1,1,1,1)):['SO(2) - Sp(1) - SO(4)[2] - Sp(1) - SO(2)'],
  (9,(2,2,1,1,1,1,1)):["SO(2)'a - Sp(1)'a - SO(4)'a[2] - Sp(1)'a - SO(2)'a"],(10,(2,2,1,1,1,1,1,1)):["SO(2)'a - Sp(1)'a - SO(4)'a {- SO(2)'a} - Sp(1)'a - SO(2)'a","SO(2) - Sp(1) - SO(4) <= Sp(2)'a - SO(2)'a"]}   # see ../words.py
 NUM={}                                                                       # (n,lam): list of quivers in the order of the note
@@ -65,7 +65,7 @@ def extra():
     by={}
     for (n,lam),L in NOTWORD.items():
         t=[text(q['N'],q['E'],q['sh']) for q in NUM[n,lam]]; no=sorted(t.index(x)+1 for x in L); by.setdefault(n,[]).append('%s %s for %s'%('nos.' if len(no)>1 else 'no.',', '.join(map(str,no)),lam_tex(lam)))
-    assert sum(len(L) for L in NOTWORD.values())==12
+    assert sum(len(L) for L in NOTWORD.values())==11
     return '; '.join(' and '.join(v)+r' of $\so_{%d}$'%n for n,v in sorted(by.items()))
 def appendix():
     o=[]
@@ -80,5 +80,5 @@ if __name__=='__main__':
 
     c={n:count(n) for n in range(5,12)}; f=lambda n,l:len(T[n,l]['quivers']); a=[f(n,(3,)+(1,)*(n-3)) for n in c]; b=[f(n,(2,2)+(1,)*(n-4)) for n in c]
     t=t.replace('%%C1%%',' & '.join(str(c[n]) for n in c)).replace('%%C2%%',' & '.join(map(str,a))).replace('%%C3%%',' & '.join(map(str,b))).replace('%%C4%%',' & '.join(str(c[n]-x-y) for n,x,y in zip(c,a,b)))
-    assert sum(c.values())-len(T[7,(3,2,2)]['quivers'])==270 and '%%' not in t.replace('%%%','')
+    assert sum(c.values())-len(T[7,(3,2,2)]['quivers'])==269 and '%%' not in t.replace('%%%','')
     open(os.path.join(H,'..','..','..','so5_to_so11_all_orbits_quivers.tex'),'w').write(t); print('written',c,sum(c.values()))
