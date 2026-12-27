@@ -1,0 +1,145 @@
+$ python3 so5_so7.py
+so(5): closure against normalisation through t^16
+   (5,) [1, 10, 54, 210, 659, 1772, 4236, 9228, 18645] normal
+   (3, 1, 1) [1, 10, 49, 165, 440, 1001, 2030, 3774, 6555] normal
+   (2, 2, 1) [1, 10, 35, 84, 165, 286, 455, 680, 969] normal
+   SO(2)-Sp(1)[2]-SO(2) [1, 15, 84, 300, 825, 1911, 3920, 7344, 12825] = minimal orbit of so(6): True
+   SO(2)-Sp(1)[2]-O(2)  [1, 10, 49, 165, 440, 1001, 2030, 3774, 6555] = closure of (3,1^2): True
+(3,2^2) of so(7), through t^44
+   usual formula [1, 28, 335, 2492, 13524, 58464, 212652, 675180] = normalisation: True
+   rule (1)      [1, 21, 230, 1722, 9702, 43764, 165528, 543510] = closure: True | with n'+m1: True
+   numerators over (1-t^2)^12: usual [1, 16, 65, 100, 65, 16, 1, 0] rule (1) [1, 9, 44, 128, 93, -5, -6, 0] | all higher ones vanish: True
+   L = minimal orbit of so(8): True | L with O(2) = (3,1^4): True | Q - L + L_O = closure: True
+O(2) or O(4) in Q, usual formula, through t^12 (closure [1, 21, 230, 1722, 9702, 43764, 165528] )
+   O(2) at one end                   [1, 21, 220, 1518, 7855, 32878, 116875]
+   both ends, one common reflection  [1, 16, 181, 1286, 6898, 29548, 107106]
+   O(4)                              [1, 28, 309, 2098, 10490, 42340, 145594]
+   O(4) and one O(2), common         [1, 21, 208, 1406, 7259, 30542, 109383]
+   all three, common                 [1, 16, 175, 1264, 6804, 29312, 106476]
+
+$ python3 general_rule.py 3,2,2 22
+so(7) (3, 2, 2): SO(2) - Sp(1) - SO(4)[2] - Sp(1) - SO(2) | cut node 3, reflected nodes [5]
+   P     [1, 28, 335, 2492, 13524, 58464, 212652, 675180, 1920633, 4989556, 12010999, 27095432, 57795920, 117412608, 228513456, 428166216, 775526553, 1362608940, 2329284727, 3883810084, 6330490100, 10106439200, 15829807500] = normalisation: True
+   P~    [1, 21, 230, 1722, 9702, 43764, 165528, 543510, 1590303, 4229797, 10384374, 23816156, 51515100, 105902928, 208218720, 393572916, 718305165, 1270461885, 2184425782, 3660986406, 5994442850, 9608681940, 15104583000] = closure through t^44: True
+   (2) gives the same: True | L_O = closure of (3, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 5,2,2 8
+so(9) (5, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4)[2] | cut node 5, reflected nodes [7]
+   P     [1, 36, 674, 8715, 87110, 714390, 4986682, 30381714, 164590544] = normalisation: True
+   P~    [1, 36, 665, 8400, 81575, 649185, 4406056, 26203995, 139240199] = closure through t^16: True
+   (2) gives the same: True | L_O = closure of (5, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 3,3,2,2 8
+so(10) (3, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4) - Sp(1)[2] | cut node 5, reflected nodes [7]
+   P     [1, 45, 1079, 17840, 224410, 2267562, 19090750, 137605688, 867409380] = normalisation: True
+   P~    [1, 45, 1034, 16125, 191520, 1844447, 14978885, 105360848, 654545465] = closure through t^16: True
+   (2) gives the same: True | L_O = closure of (3, 3, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 3,2,2,2,2 8
+so(11) (3, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4) - Sp(1) - SO(2) | cut node 5, reflected nodes [7, 9]
+   P     [1, 66, 2133, 44583, 678117, 8037711, 77721709, 633723519, 4467711909] = normalisation: True
+   P~    [1, 55, 1539, 29150, 418451, 4829220, 46460765, 382193240, 2741050137] = closure through t^16: True
+   (2) gives the same: True | L_O = closure of (3, 2, 2, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 7,2,2 8
+so(11) (7, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6)[4] | cut node 7, reflected nodes [9]
+   P     [1, 55, 1539, 29216, 423323, 4993384, 49941452, 435529699, 3379912922] = normalisation: True
+   P~    [1, 55, 1539, 29205, 422729, 4977060, 49637456, 431218755, 3330301976] = closure through t^16: True
+   (2) gives the same: True | L_O = closure of (7, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 5,3,2,2 5
+so(12) (5, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6) - Sp(2)[4] | cut node 7, reflected nodes [9]
+   P     [1, 66, 2210, 50116, 866501, 12188210] = normalisation: True
+   P~    [1, 66, 2210, 50050, 862289, 12052700] = closure through t^10: True
+   (2) gives the same: True | L_O = closure of (5, 3, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 9,2,2 4
+so(13) (9, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)[2] - Sp(4) - SO(8)[6] | cut node 9, reflected nodes [11]
+   P     [1, 78, 3080, 82082, 1660671] = normalisation: True
+   P~    [1, 78, 3080, 82082, 1660658] = closure through t^8: True
+   (2) gives the same: True | L_O = closure of (9, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 5,4,4 4
+so(13) (5, 4, 4): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)[4] - Sp(3) - SO(4) | cut node 9, reflected nodes [11]
+   P     [1, 78, 3093, 83083, 1699684] = normalisation: True
+   P~    [1, 78, 3080, 82082, 1660658] = closure through t^8: True
+   (2) gives the same: True | L_O = closure of (5, 3, 3, 1, 1): True
+
+$ python3 general_rule.py 5,2,2,2,2 4
+so(13) (5, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6) - Sp(2) - SO(4)[2] | cut node 7, reflected nodes [9, 11]
+   P     [1, 78, 3093, 83369, 1719691] = normalisation: True
+   P~    [1, 78, 3080, 82082, 1660658] = closure through t^8: True
+   (2) gives the same: True | L_O = closure of (5, 2, 2, 1, 1, 1, 1): True
+
+$ python3 general_rule.py 3,3,3,2,2 4
+so(13) (3, 3, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6) - Sp(2)[1] - SO(3) | cut node 7, reflected nodes [9]
+   P     [1, 78, 3080, 82290, 1674660] = normalisation: True
+   P~    [1, 78, 3080, 82004, 1654653] = closure through t^8: True
+   (2) gives the same: True | L_O = closure of (3, 3, 3, 1, 1, 1, 1): True
+
+$ python3 criterion.py quiver
+so(7) (3, 2, 2) cut node [3] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4)[2] - Sp(1) - SO(2)
+so(9) (5, 2, 2) cut node [5] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4)[2]
+so(10) (3, 3, 2, 2) cut node [5] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4) - Sp(1)[2]
+so(11) (7, 2, 2) cut node [7] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6)[4]
+so(11) (3, 2, 2, 2, 2) cut node [5] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6)[2] - Sp(2) - SO(4) - Sp(1) - SO(2)
+so(12) (5, 3, 2, 2) cut node [7] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6) - Sp(2)[4]
+so(13) (9, 2, 2) cut node [9] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)[2] - Sp(4) - SO(8)[6]
+so(13) (5, 4, 4) cut node [9] even parts in a row [(4, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10)[4] - Sp(3) - SO(4)
+so(13) (5, 2, 2, 2, 2) cut node [7] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6) - Sp(2) - SO(4)[2]
+so(13) (4, 4, 2, 2, 1) is not normal and not special
+so(13) (3, 3, 3, 2, 2) cut node [7] even parts in a row [(2, 0)] | SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8)[2] - Sp(3) - SO(6) - Sp(2)[1] - SO(3)
+special orbits, not very even: 99 | mismatches: 0
+
+$ python3 criterion.py N K, for N = 5 to 10
+so(5): 3 orbits compared through t^16
+so(6): 4 orbits compared through t^12
+so(7) (3, 2, 2) is not normal
+so(7): 6 orbits compared through t^10
+so(8): 7 orbits compared through t^8
+so(9) (5, 2, 2) is not normal
+so(9): 12 orbits compared through t^8
+so(10) (3, 3, 2, 2) is not normal
+so(10): 15 orbits compared through t^6
+
+$ python3 ring_check.py
+V_n: v+ v- x^4 = (U^2-x^2)(a1^2-x^2)(a2^2-x^2): True
+last terms  1  1, SO(4) sign  1: M^2 = 0 True, M^M self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms  1  1, SO(4) sign -1: M^2 = 0 True, M^M self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms  1 -1, SO(4) sign  1: M^2 = 0 True, M^M anti-self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms  1 -1, SO(4) sign -1: M^2 = 0 True, M^M anti-self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms -1  1, SO(4) sign  1: M^2 = 0 True, M^M anti-self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms -1  1, SO(4) sign -1: M^2 = 0 True, M^M anti-self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms -1 -1, SO(4) sign  1: M^2 = 0 True, M^M self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms -1 -1, SO(4) sign -1: M^2 = 0 True, M^M self-dual, ranks of M 4 and of A, A^2, A^3 (4, 1, 0)
+last terms  0  1, SO(4) sign  1: the brackets do not close
+last terms  0  1, SO(4) sign -1: the brackets do not close
+last terms  0 -1, SO(4) sign  1: the brackets do not close
+last terms  0 -1, SO(4) sign -1: the brackets do not close
+
+$ python3 rank_check.py 3
+ranks of A, A^2, A^3: 4 1 0 -> type (3,2,2)
+degree 1 : in A 21 , in M 28
+degree 2 : in A 230 , in M 335
+degree 3 : in A 1722 , in M 2492
+
+$ python3 signs.py
+Q: rotation by pi, (-1)^v: [1, 4, 15, 36, 84]
+Q: reflect nodes [1]  usual formula [1, 14, 105, 544, 2186]  with signs of nodes [2] [1, 4, 15, 36, 84]
+Q: reflect nodes [3]  usual formula [1, 28, 283, 1704, 7456]  with signs of nodes [2, 4] [1, 4, 15, 36, 84]
+Q: reflect nodes [5]  usual formula [1, 14, 105, 544, 2186]  with signs of nodes [4] [1, 4, 15, 36, 84]
+Q: reflect nodes [1, 3]  usual formula [1, 14, 81, 320, 994]  with signs of nodes [4] [1, -4, 15, -36, 84]
+Q: reflect nodes [1, 5]  usual formula [1, 4, 27, 80, 272]  with signs of nodes [2, 4] [1, -4, 15, -36, 84]
+Q: reflect nodes [3, 5]  usual formula [1, 14, 81, 320, 994]  with signs of nodes [2] [1, -4, 15, -36, 84]
+Q: reflect nodes [1, 3, 5]  usual formula [1, 4, 15, 36, 84]  with signs of nodes [] [1, 4, 15, 36, 84]
+L: series                          [1, 28, 300, 1925, 8918]
+L: (-1)^(n+m1)                     [1, 14, 90, 385, 1274]
+L: reflect node 5, usual formula   [1, 14, 90, 385, 1274]
+
+$ python3 charges.py
+(3,2,2), both charges through t^12: rule (1) True | usual formula False
+(3, 2, 2) charge of the first SO(2) through t^10: formula (3) True
+(5, 2, 2) charge of the first SO(2) through t^10: formula (3) True
+(3, 3, 2, 2) charge of the first SO(2) through t^10: formula (3) True
+(3, 2, 2, 2, 2) charge of the first SO(2) through t^10: formula (3) True
+(7, 2, 2) charge of the first SO(2) through t^8: formula (3) True

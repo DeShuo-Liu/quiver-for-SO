@@ -1,0 +1,199 @@
+$ python3 run_orbits.py 6 B2 B3 B4 B5 D3 D4 D5 D6 C2 C3 C4 C5 C6
+so(5) through t^12: 3 of 3 normal closures agree with the normalisation, 0 of 0 non-normal ones with the formula, 0s
+  so(7) (3, 2, 2) -> (3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 7 at t^2
+so(7) through t^12: 5 of 5 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 0s
+  so(9) (5, 2, 2) -> (5, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 9 at t^4
+so(9) through t^12: 11 of 11 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 0s
+  so(11) (7, 2, 2) -> (7, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 11 at t^6
+  so(11) (3, 2, 2, 2, 2) -> (3, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 11 at t^2
+so(11) through t^12: 18 of 18 normal closures agree with the normalisation, 2 of 2 non-normal ones with the formula, 1s
+so(6) through t^12: 4 of 4 normal closures agree with the normalisation, 0 of 0 non-normal ones with the formula, 0s
+so(8) through t^12: 7 of 7 normal closures agree with the normalisation, 0 of 0 non-normal ones with the formula, 0s
+  so(10) (3, 3, 2, 2) -> (3, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 45 at t^4
+so(10) through t^12: 14 of 14 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 1s
+  so(12) (5, 3, 2, 2) -> (5, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 66 at t^6
+so(12) through t^12: 23 of 23 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 3s
+sp(2) through t^12: 3 of 3 normal closures agree with the normalisation, 0 of 0 non-normal ones with the formula, 0s
+sp(3) through t^12: 7 of 7 normal closures agree with the normalisation, 0 of 0 non-normal ones with the formula, 0s
+  sp(4) (3, 3, 1, 1) -> (2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: 42 at t^4
+sp(4) through t^12: 12 of 12 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 0s
+  sp(5) (3, 3, 1, 1, 1, 1) -> (2, 2, 2, 2, 1, 1): closure = normalisation - odd functions: True, first missing: 165 at t^4
+sp(5) through t^12: 22 of 22 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 1s
+  sp(6) (5, 5, 1, 1) -> (4, 4, 2, 2): closure = normalisation - odd functions: True, first missing: 429 at t^8
+  sp(6) (4, 3, 3, 1, 1) (non-special) -> (4, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: 429 at t^8
+  sp(6) (3, 3, 1, 1, 1, 1, 1, 1) -> (2, 2, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 429 at t^4
+sp(6) through t^12: 36 of 36 normal closures agree with the normalisation, 3 of 3 non-normal ones with the formula, 6s
+
+$ python3 run_orbits.py 5 B6 B7 D7 C7
+  so(13) (9, 2, 2) -> (9, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 13 at t^8
+  so(13) (5, 4, 4) -> (5, 3, 3, 1, 1): closure = normalisation - odd functions: True, first missing: 13 at t^4
+  so(13) (5, 2, 2, 2, 2) -> (5, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 13 at t^4
+  so(13) (4, 4, 2, 2, 1) (non-special) -> (3, 3, 3, 3, 1): closure = normalisation - odd functions: True, first missing: 715 at t^8
+  so(13) (3, 3, 3, 2, 2) -> (3, 3, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 286 at t^6
+so(13) through t^10: 29 of 29 normal closures agree with the normalisation, 5 of 5 non-normal ones with the formula, 3s
+  so(15) (11, 2, 2) -> (11, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 15 at t^10
+  so(15) (7, 4, 4) -> (7, 3, 3, 1, 1): closure = normalisation - odd functions: True, first missing: 15 at t^6
+  so(15) (7, 2, 2, 2, 2) -> (7, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 15 at t^6
+  so(15) (5, 3, 3, 2, 2) -> (5, 3, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 455 at t^8
+  so(15) (4, 4, 3, 2, 2) (non-special) -> (4, 4, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 455 at t^8
+  so(15) (4, 4, 2, 2, 1, 1, 1) (non-special) -> (3, 3, 3, 3, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 1365 at t^8
+  so(15) (3, 2, 2, 2, 2, 2, 2) -> (3, 2, 2, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 15 at t^2
+so(15) through t^10: 47 of 47 normal closures agree with the normalisation, 7 of 7 non-normal ones with the formula, 19s
+  so(14) (7, 3, 2, 2) -> (7, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 91 at t^8
+  so(14) (5, 5, 2, 2) -> (5, 5, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 91 at t^8
+  so(14) (4, 4, 2, 2, 1, 1) -> (3, 3, 3, 3, 1, 1): closure = normalisation - odd functions: True, first missing: 1001 at t^8
+  so(14) (3, 3, 2, 2, 2, 2) -> (3, 3, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 91 at t^4
+so(14) through t^10: 38 of 38 normal closures agree with the normalisation, 4 of 4 non-normal ones with the formula, 8s
+  sp(7) (6, 3, 3, 1, 1) (non-special) -> (6, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: above t^10
+  sp(7) (5, 5, 1, 1, 1, 1) -> (4, 4, 2, 2, 1, 1): closure = normalisation - odd functions: True, first missing: 2912 at t^8
+  sp(7) (4, 3, 3, 1, 1, 1, 1) (non-special) -> (4, 2, 2, 2, 2, 1, 1): closure = normalisation - odd functions: True, first missing: 2002 at t^8
+  sp(7) (3, 3, 3, 3, 1, 1) -> (3, 3, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: 2002 at t^8
+  sp(7) (3, 3, 1, 1, 1, 1, 1, 1, 1, 1) -> (2, 2, 2, 2, 1, 1, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 910 at t^4
+sp(7) through t^10: 58 of 58 normal closures agree with the normalisation, 5 of 5 non-normal ones with the formula, 12s
+
+$ python3 run_orbits.py 5 C8 D8
+  sp(8) (8, 3, 3, 1, 1) (non-special) -> (8, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: above t^10
+  sp(8) (7, 7, 1, 1) -> (6, 6, 2, 2): closure = normalisation - odd functions: True, first missing: above t^10
+  sp(8) (6, 3, 3, 1, 1, 1, 1) (non-special) -> (6, 2, 2, 2, 2, 1, 1): closure = normalisation - odd functions: True, first missing: above t^10
+  sp(8) (5, 5, 3, 3) -> (4, 4, 4, 4): closure = normalisation - odd functions: True, first missing: above t^10
+  sp(8) (5, 5, 1, 1, 1, 1, 1, 1) -> (4, 4, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 12750 at t^8
+  sp(8) (4, 4, 3, 3, 1, 1) -> (4, 4, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: above t^10
+  sp(8) (4, 3, 3, 1, 1, 1, 1, 1, 1) (non-special) -> (4, 2, 2, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 6188 at t^8
+  sp(8) (3, 3, 3, 3, 1, 1, 1, 1) -> (3, 3, 2, 2, 2, 2, 1, 1): closure = normalisation - odd functions: True, first missing: 11050 at t^8
+  sp(8) (3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) -> (2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 1700 at t^4
+sp(8) through t^10: 90 of 90 normal closures agree with the normalisation, 9 of 9 non-normal ones with the formula, 72s
+  so(16) (9, 3, 2, 2) -> (9, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 120 at t^10
+  so(16) (7, 5, 2, 2) -> (7, 5, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 120 at t^10
+  so(16) (5, 3, 2, 2, 2, 2) -> (5, 3, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 120 at t^6
+  so(16) (4, 4, 2, 2, 1, 1, 1, 1) -> (3, 3, 3, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 1820 at t^8
+  so(16) (3, 3, 3, 3, 2, 2) -> (3, 3, 3, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 1820 at t^8
+so(16) through t^10: 59 of 59 normal closures agree with the normalisation, 5 of 5 non-normal ones with the formula, 31s
+
+$ python3 run_orbits.py 5 B8
+  so(17) (13, 2, 2) -> (13, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: above t^10
+  so(17) (9, 4, 4) -> (9, 3, 3, 1, 1): closure = normalisation - odd functions: True, first missing: 17 at t^8
+  so(17) (9, 2, 2, 2, 2) -> (9, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 17 at t^8
+  so(17) (7, 3, 3, 2, 2) -> (7, 3, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 680 at t^10
+  so(17) (6, 6, 2, 2, 1) (non-special) -> (5, 5, 3, 3, 1): closure = normalisation - odd functions: True, first missing: above t^10
+  so(17) (5, 5, 3, 2, 2) -> (5, 5, 3, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 680 at t^10
+  so(17) (5, 2, 2, 2, 2, 2, 2) -> (5, 2, 2, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 17 at t^4
+  so(17) (4, 4, 2, 2, 2, 2, 1) (non-special) -> (3, 3, 3, 3, 2, 2, 1): closure = normalisation - odd functions: True, first missing: 2380 at t^8
+  so(17) (4, 4, 2, 2, 1, 1, 1, 1, 1) (non-special) -> (3, 3, 3, 3, 1, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 2380 at t^8
+  so(17) (3, 3, 3, 2, 2, 2, 2) -> (3, 3, 3, 2, 2, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 680 at t^6
+so(17) through t^10: 74 of 74 normal closures agree with the normalisation, 10 of 10 non-normal ones with the formula, two steps: [(5, 4, 4, 2, 2)], 77s
+
+$ python3 run_orbits.py 6 B8:13,2,2 B8:6,6,2,2,1 C7:6,3,3,1,1 C8:7,7,1,1 C8:6,3,3,1,1,1,1 C8:5,5,3,3 C8:4,4,3,3,1,1
+  so(17) (13, 2, 2) -> (13, 1, 1, 1, 1): closure = normalisation - odd functions: True, first missing: 17 at t^12
+so(17) through t^12: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 14s
+  so(17) (6, 6, 2, 2, 1) (non-special) -> (5, 5, 3, 3, 1): closure = normalisation - odd functions: True, first missing: 2380 at t^12
+so(17) through t^12: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 7s
+  sp(7) (6, 3, 3, 1, 1) (non-special) -> (6, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: 2002 at t^12
+sp(7) through t^12: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 1s
+  sp(8) (7, 7, 1, 1) -> (6, 6, 2, 2): closure = normalisation - odd functions: True, first missing: 1700 at t^12
+sp(8) through t^12: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 5s
+  sp(8) (6, 3, 3, 1, 1, 1, 1) (non-special) -> (6, 2, 2, 2, 2, 1, 1): closure = normalisation - odd functions: True, first missing: 11050 at t^12
+sp(8) through t^12: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 2s
+  sp(8) (5, 5, 3, 3) -> (4, 4, 4, 4): closure = normalisation - odd functions: True, first missing: 1700 at t^12
+sp(8) through t^12: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 4s
+  sp(8) (4, 4, 3, 3, 1, 1) -> (4, 4, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: 4862 at t^12
+sp(8) through t^12: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 1s
+
+$ python3 run_orbits.py 8 C8:8,3,3,1,1
+  sp(8) (8, 3, 3, 1, 1) (non-special) -> (8, 2, 2, 2, 2): closure = normalisation - odd functions: True, first missing: 6188 at t^16
+sp(8) through t^16: 0 of 0 normal closures agree with the normalisation, 1 of 1 non-normal ones with the formula, 46s
+
+$ python3 run_so.py criterion 17
+chain criterion = Kraft-Procesi criterion for 370 of 370 orbits of so(5) to so(17); chain of mu = L and box = x-y for 39 of 39 steps
+
+$ python3 run_so.py formula 8 7 9 10 11
+so(7) (3, 2, 2): SO(2) - Sp(1) - *SO(4)[2]* - Sp(1) - SO(2) | cut at node 4, reflected [6] | first missing 7 at t^2 | equal to the closure through t^16: True  [1, 21, 230, 1722, 9702, 43764, 165528, 543510, 1590303]  0s
+so(9) (5, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - *SO(6)[2]* - Sp(2) - SO(4)[2] | cut at node 6, reflected [8] | first missing 9 at t^4 | equal to the closure through t^16: True  [1, 36, 665, 8400, 81575, 649185, 4406056, 26203995, 139240199]  0s
+so(10) (3, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - *SO(6)[2]* - Sp(2) - SO(4) - Sp(1)[2] | cut at node 6, reflected [8] | first missing 45 at t^4 | equal to the closure through t^16: True  [1, 45, 1034, 16125, 191520, 1844447, 14978885, 105360848, 654545465]  0s
+so(11) (7, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - *SO(8)[2]* - Sp(3) - SO(6)[4] | cut at node 8, reflected [10] | first missing 11 at t^6 | equal to the closure through t^16: True  [1, 55, 1539, 29205, 422729, 4977060, 49637456, 431218755, 3330301976]  1s
+so(11) (3, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - *SO(6)[2]* - Sp(2) - SO(4) - Sp(1) - SO(2) | cut at node 6, reflected [8, 10] | first missing 11 at t^2 | equal to the closure through t^16: True  [1, 55, 1539, 29150, 418451, 4829220, 46460765, 382193240, 2741050137]  0s
+5 of 5 closures reproduced beyond the first missing function
+
+$ python3 run_so.py formula 6 12 13 14 15
+so(12) (5, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - *SO(8)[2]* - Sp(3) - SO(6) - O(4) | cut at node 8, reflected [10] | first missing 66 at t^6 | equal to the closure through t^12: True  [1, 66, 2210, 50050, 862289, 12052700, 142343290]  0s
+so(13) (9, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8)[6] | cut at node 10, reflected [12] | first missing 13 at t^8 | equal to the closure through t^12: True  [1, 78, 3080, 82082, 1660658, 27203098, 375780314]  1s
+so(13) (5, 4, 4): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[4]* - Sp(3) - SO(4) | cut at node 10, reflected [12] | first missing 13 at t^4 | equal to the closure through t^12: True  [1, 78, 3080, 82082, 1660658, 27203020, 375774309]  1s
+so(13) (5, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - *SO(8)[2]* - Sp(3) - SO(6) - Sp(2) - SO(4)[2] | cut at node 8, reflected [10, 12] | first missing 13 at t^4 | equal to the closure through t^12: True  [1, 78, 3080, 82082, 1660658, 27202734, 375750025]  0s
+so(13) (4, 4, 2, 2, 1) (non-special): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - SO(8) - Sp(3) - *SO(6)[2]* - Sp(1) | cut at node 11, reflected [9] | first missing 715 at t^8 | equal to the closure through t^12: True  [1, 78, 3080, 82082, 1660568, 27195882, 375488126]  0s
+so(13) (3, 3, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - *SO(8)[2]* - Sp(3) - SO(6) - Sp(2)[2] - Sp(1)[2] | cut at node 8, reflected [10] | first missing 286 at t^6 | equal to the closure through t^12: True  [1, 78, 3080, 82004, 1654653, 26968733, 369604079]  0s
+so(14) (7, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - O(6)[2] | cut at node 10, reflected [12] | first missing 91 at t^8 | equal to the closure through t^12: True  [1, 91, 4185, 129675, 3045314, 57810662, 923994526]  2s
+so(14) (5, 5, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8)[2] - Sp(2)[2] | cut at node 10, reflected [12] | first missing 91 at t^8 | equal to the closure through t^12: True  [1, 91, 4185, 129675, 3045314, 57810571, 923986337]  1s
+so(14) (4, 4, 2, 2, 1, 1): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - SO(8) - Sp(3) - *SO(6)[2]* - Sp(1) | cut at node 12, reflected [10] | first missing 1001 at t^8 | equal to the closure through t^12: True  [1, 91, 4185, 129675, 3045210, 57800301, 923481755]  1s
+so(14) (3, 3, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - *SO(8)[2]* - Sp(3) - SO(6) - Sp(2) - SO(4) - Sp(1)[2] | cut at node 8, reflected [10, 12] | first missing 91 at t^4 | equal to the closure through t^12: True  [1, 91, 4185, 129584, 3037125, 57437197, 912461823]  0s
+so(15) (11, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[2]* - Sp(5) - SO(10)[8] | cut at node 12, reflected [14] | first missing 15 at t^10 | equal to the closure through t^12: True  [1, 105, 5564, 198380, 5353529, 116629681, 2136486975]  4s
+so(15) (7, 4, 4): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[4]* - Sp(4) - SO(6)[2] | cut at node 12, reflected [14] | first missing 15 at t^6 | equal to the closure through t^12: True  [1, 105, 5564, 198380, 5353529, 116629681, 2136486975]  3s
+so(15) (7, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - Sp(3) - SO(6)[4] | cut at node 10, reflected [12, 14] | first missing 15 at t^6 | equal to the closure through t^12: True  [1, 105, 5564, 198380, 5353529, 116629681, 2136486520]  1s
+so(15) (5, 3, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - Sp(3)[2] - O(4) | cut at node 10, reflected [12] | first missing 455 at t^8 | equal to the closure through t^12: True  [1, 105, 5564, 198380, 5353529, 116629576, 2136474236]  2s
+so(15) (4, 4, 3, 2, 2) (non-special): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - SO(6) - Sp(1) | cut at node 10, reflected [12] | first missing 455 at t^8 | equal to the closure through t^12: True  [1, 105, 5564, 198380, 5353410, 116617305, 2135835535]  1s
+so(15) (4, 4, 2, 2, 1, 1, 1) (non-special): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - SO(8) - Sp(3) - *SO(6)[2]* - Sp(1) | cut at node 13, reflected [11] | first missing 1365 at t^8 | equal to the closure through t^12: True  [1, 105, 5564, 198380, 5353410, 116614302, 2135540695]  1s
+so(15) (3, 2, 2, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - *SO(8)[2]* - Sp(3) - SO(6) - Sp(2) - SO(4) - Sp(1) - SO(2) | cut at node 8, reflected [10, 12, 14] | first missing 15 at t^2 | equal to the closure through t^12: True  [1, 105, 5564, 198275, 5338530, 115641643, 2095196084]  0s
+17 of 17 closures reproduced beyond the first missing function
+
+$ python3 run_so.py formula 5 16
+so(16) (9, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[2]* - Sp(5) - SO(10) - O(8)[4] | cut at node 12, reflected [14] | first missing 120 at t^10 | equal to the closure through t^10: True  [1, 120, 7259, 295120, 9071369, 224854664]  4s
+so(16) (7, 5, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[2]* - Sp(5) - SO(10)[2] - O(6) | cut at node 12, reflected [14] | first missing 120 at t^10 | equal to the closure through t^10: True  [1, 120, 7259, 295120, 9071369, 224854664]  3s
+so(16) (5, 3, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - Sp(3) - SO(6) - O(4) | cut at node 10, reflected [12, 14] | first missing 120 at t^6 | equal to the closure through t^10: True  [1, 120, 7259, 295120, 9071369, 224854544]  1s
+so(16) (4, 4, 2, 2, 1, 1, 1, 1): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - SO(8) - Sp(3) - *SO(6)[2]* - Sp(1) | cut at node 14, reflected [12] | first missing 1820 at t^8 | equal to the closure through t^10: True  [1, 120, 7259, 295120, 9071234, 224830591]  0s
+so(16) (3, 3, 3, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - Sp(3)[2] - Sp(2)[2] - Sp(1)[2] | cut at node 10, reflected [12] | first missing 1820 at t^8 | equal to the closure through t^10: True  [1, 120, 7259, 295000, 9057090, 223998103]  0s
+5 of 5 closures reproduced beyond the first missing function
+
+$ python3 run_so.py formula 5 17
+so(17) (13, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - *SO(14)[2]* - Sp(6) - SO(12)[10] | cut at node 14, reflected [16] | first missing above t^10 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882309, 416536856]  5s
+so(17) (9, 4, 4): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - *SO(14)[4]* - Sp(5) - SO(8)[4] | cut at node 14, reflected [16] | first missing 17 at t^8 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882309, 416536856]  3s
+so(17) (9, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[2]* - Sp(5) - SO(10) - Sp(4) - SO(8)[6] | cut at node 12, reflected [14, 16] | first missing 17 at t^8 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882309, 416536856]  2s
+so(17) (7, 3, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[2]* - Sp(5) - SO(10) - Sp(4)[2] - O(6)[2] | cut at node 12, reflected [14] | first missing 680 at t^10 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882309, 416536856]  2s
+so(17) (6, 6, 2, 2, 1) (non-special): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - SO(12) - Sp(5) - *SO(10)[4]* - Sp(2) | cut at node 15, reflected [13] | first missing above t^10 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882309, 416536856]  3s
+so(17) (5, 5, 3, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[2]* - Sp(5) - SO(10) - O(8) - Sp(2)[2] | cut at node 12, reflected [14] | first missing 680 at t^10 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882309, 416536720]  2s
+so(17) (5, 2, 2, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - Sp(3) - SO(6) - Sp(2) - SO(4)[2] | cut at node 10, reflected [12, 14, 16] | first missing 17 at t^4 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882309, 416536720]  1s
+so(17) (4, 4, 2, 2, 2, 2, 1) (non-special): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - SO(10) - Sp(4) - SO(8) - Sp(3) - *SO(6)[2]* - Sp(1) | cut at node 15, reflected [11, 13] | first missing 2380 at t^8 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882157, 416516336]  1s
+so(17) (4, 4, 2, 2, 1, 1, 1, 1, 1) (non-special): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - Sp(4)[2] - SO(8) - Sp(3) - *SO(6)[2]* - Sp(1) | cut at node 15, reflected [13] | first missing 2380 at t^8 | equal to the closure through t^10: True  [1, 136, 9315, 428400, 14882157, 416496888]  1s
+so(17) (3, 3, 3, 2, 2, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - Sp(3) - SO(6) - Sp(2)[2] - Sp(1)[2] | cut at node 10, reflected [12, 14] | first missing 680 at t^6 | equal to the closure through t^10: True  [1, 136, 9315, 428264, 14863950, 415288647]  1s
+8 of 10 closures reproduced beyond the first missing function
+
+$ python3 run_so.py formula 6 17:13,2,2 17:6,6,2,2,1
+so(17) (13, 2, 2): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - Sp(6) - *SO(14)[2]* - Sp(6) - SO(12)[10] | cut at node 14, reflected [16] | first missing 17 at t^12 | equal to the closure through t^12: True  [1, 136, 9315, 428400, 14882309, 416536856, 9783788966]  24s
+so(17) (6, 6, 2, 2, 1) (non-special): SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - SO(12) - SO(12) - Sp(5) - *SO(10)[4]* - Sp(2) | cut at node 15, reflected [13] | first missing 2380 at t^12 | equal to the closure through t^12: True  [1, 136, 9315, 428400, 14882309, 416536856, 9783788814]  11s
+2 of 2 closures reproduced beyond the first missing function
+
+$ python3 run_two.py 6
+so(17) (5, 4, 4, 2, 2) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - SO(10) - Sp(5) - *SO(12)[2]* - Sp(5) - *SO(10)[2]* - Sp(3) - SO(4) 
+  reflected: cut 14 [16], cut 12 [14, 16], both cuts [16]
+  equal to the closure through t^12: True [1, 136, 9315, 428400, 14882309, 416536720, 9783770607]
+so(16) (4, 4, 2, 2, 2, 2) SO(2) - Sp(1) - SO(4) - Sp(2) - SO(6) - Sp(3) - SO(8) - Sp(4) - *SO(10)[2]* - Sp(4) - SO(8) - Sp(3) - *SO(6)[2]* - Sp(1) 
+  reflected: cut 14 None, cut 10 None, both cuts [12]
+  chain = normalisation for one orbit: True | odd part = odd functions on (3, 3, 3, 3, 1, 1, 1, 1) : True [0, 0, 0, 0, 1820, 201432, 11201368]
+  closure of one orbit: [1, 120, 7259, 295120, 9071234, 224838599, 4680565771]
+  fourth antisymmetric power (1820) at t^8: 2 on the normalisation, 1 on the union, so one closure is not normal | union = gluing of the two normalisations: True
+very even orbits up to so(32): {(least number of cuts that sets a string free, form (a^2k) or (a^2k,b^2)): number of orbits} = {(0, True): 36, (2, False): 30}
+  so(20) (4, 4, 2, 2, 2, 2, 2, 2): a representation with a higher multiplicity on the normalisation than on the union of the two closures, through t^8: 2 and 1 at t^8
+  so(8) (2, 2, 2, 2): a representation with a higher multiplicity on the normalisation than on the union of the two closures, through t^8: none
+  so(12) (4, 4, 2, 2): a representation with a higher multiplicity on the normalisation than on the union of the two closures, through t^8: none
+  so(16) (4, 4, 4, 4): a representation with a higher multiplicity on the normalisation than on the union of the two closures, through t^8: none
+  so(16) (6, 6, 2, 2): a representation with a higher multiplicity on the normalisation than on the union of the two closures, through t^8: none
+
+$ python3 run_lists.py
+sp(4) (3,3,1,1)
+  closure from Kraft-Procesi: numerator over (1-t^2)^22 [1, 14, 104, 510, 1765, 3711, 4206, 2317, 420, -85, -28, 1]
+  no. 2: Q = normalisation True, L = double cover of (2^4) True, Q - L/2 + exchange/2 = closure: True
+  no. 1: L = double cover True, Q - L + (quiver of (2^4)) = closure: True, L - (quiver of (2^4)) = its half-odd copy: True
+sp(5) (3,3,1,1,1,1)
+  closure from Kraft-Procesi: numerator over (1-t^2)^30 [1, 25, 324, 2845, 18665, 79012, 209989, 352923, 373790, 241680, 85557, 9194, -3931, -1425, -140, 1]
+  Q = normalisation True, L = double cover of (2^4,1^2) True, Q - L + (quiver of (2^4,1^2)) = closure: True, L - (quiver of (2^4,1^2)) = its half-odd copy: True
+the other quivers of the lists for the so(N) closures: a node U(r)[2] is cut to U(r-1) with one more flavour on each neighbour, a pair Sp(1)=Sp(1) to equal fluxes
+  so(7) (3,2,2) no. 2: L = double cover of (3,1^4) True, sigma = exchange of the new U(1) with another U(1): True
+  so(7) (3,2,2) no. 4, pair: L = double cover of (3,1^4) True, Q - L + (closure of mu) = closure: True
+  so(7) (3,2,2) no. 11, pair: L = double cover of (3,1^4) True, Q - L + (closure of mu) = closure: True
+  so(7) (3,2,2) no. 16, pair: L = double cover of (3,1^4) True, Q - L + (closure of mu) = closure: True
+  so(7) (3,2,2) no. 17, pair: L = double cover of (3,1^4) True, Q - L + (closure of mu) = closure: True
+  so(7) (3,2,2) no. 18, pair: L = double cover of (3,1^4) True, Q - L + (closure of mu) = closure: True
+  so(11) (3,2,2,2,2) no. 2: L = double cover of (3,2^2,1^4) True, sigma = exchange of the two U(2) legs: True
+  so(10) (3,3,2,2) no. 2: L = double cover of (3^2,1^4) True, Q - L + (closure of mu) = closure: True, but the exchange of the two U(2) legs is not sigma: True
+
+$ python3 one_sum.py 4
+so(7) (3,2,2) through t^8: with the factor [1, 21, 230, 1722, 9702] = closure: True, without it [1, 28, 335, 2492, 13524] = normalisation: True
+sp(4) (3,3,1,1) through t^8: with the factor [1, 36, 665, 8364, 80283] = closure: True, without it [1, 36, 707, 9519, 96312] = normalisation: True
+

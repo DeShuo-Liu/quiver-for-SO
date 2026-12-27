@@ -1,0 +1,101 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.4cm,footskip=0.7cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
+\newcommand{\cl}[1]{\overline{\mathcal O}_{#1}}
+\newcommand{\q}[3]{\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,#1) (0,#2);#3\end{tikzpicture}}
+\newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.3pt] at (#1,#2) {};}
+\newcommand{\mk}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,#2) {$#3$};}
+\newcommand{\nb}[2]{\nd{#1}{#2}\mk{{#1-0.17}}{{#2+0.17}}{c}}
+\newcommand{\ngr}[2]{\nd{#1}{#2}\mk{{#1-0.17}}{{#2+0.17}}{\sigma}}
+\newcommand{\lb}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.265}) {$#3$};}
+\newcommand{\lf}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.56}) {$#3$};}
+\newcommand{\bo}[3]{\node[rectangle,draw=black,fill=white,font=\tiny,inner sep=1.1pt,minimum size=6.3pt] at (#1,#2) {#3};}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3.5pt}\clubpenalty=10000\widowpenalty=10000
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-9pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\newenvironment{pts}{\vspace{-5pt}\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}{\end{itemize}\vspace{-5pt}}
+\newcommand{\cen}[1]{\par\vspace{3pt}{\centering #1\par}\vspace{3pt}}
+\AtBeginDocument{\abovedisplayskip=5pt plus 1pt\belowdisplayskip=5pt plus 1pt\abovedisplayshortskip=3pt\belowdisplayshortskip=4pt}
+\begin{document}
+\begin{center}{\Large Non-normal orbit closures from orthosymplectic Coulomb branches}\\[3pt]27 December 2026\end{center}
+
+\section*{1. Result}
+\hd{For $\so_5$ there is nothing to modify.} All its orbit closures are normal, so the usual Coulomb branches give the closures themselves. The first closure that is not normal is $(3,2^2)$ of $\so_7$, and I made the test there.
+
+\hd{For $(3,2^2)$ it is enough to change the dressing factor.} The usual quiver gives only the normalisation:
+\cen{\q{-0.66}{0.6}{\draw (0,0)--(6,0);\lb{0}{0}{\SO(2)}\lb{1.5}{0}{\Sp(1)}\lb{3}{0}{\SO(4)}\draw (3,0)--(3,0.45);\bo{3}{0.45}{2}\lb{4.5}{0}{\Sp(1)}\lb{6}{0}{\SO(2)}\lf{0}{0}{u}\lf{1.5}{0}{n}\lf{3}{0}{m_1,m_2}\lf{4.5}{0}{n'}\lf{6}{0}{v}\nd{0}{0}\nd{1.5}{0}\nd{3}{0}\nd{4.5}{0}\nd{6}{0}}}
+\vspace{-7pt}\[2\Delta=|u\pm n|+|n\pm m_1|+|n\pm m_2|+|n'\pm m_1|+|n'\pm m_2|+|n'\pm v|+2|m_1|+2|m_2|-4n-4n'-2|m_1\pm m_2| .\]
+A box with $f$ stands for $f$ half-hypermultiplets, and $|x\pm y|:=|x+y|+|x-y|$. All fluxes are integers here, as a box allows no others. Keep the quiver, the fluxes and $\Delta$. Let $z$ be the number of zeros among $m_1,m_2$, and replace the usual dressing factor $P$ by
+\[\tilde P=t^{2z}P\ \text{ if $n+m_1$ is odd},\qquad \tilde P=P\ \text{ if $n+m_1$ is even}.\tag{1}\]
+\cen{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{@{}lll@{}}\toprule
+with $P$ & $1+28t^2+335t^4+2492t^6+13524t^8+\dots$ & normalisation, the closure of $(2^4)$ of $\so_8$\\
+with $\tilde P$ & $1+21t^2+230t^4+1722t^6+9702t^8+\dots$ & closure of $(3,2^2)$ of $\so_7$\\\bottomrule
+\end{tabular}}
+The second series is $(1+9t^2+44t^4+128t^6+93t^8-5t^{10}-6t^{12})/(1-t^2)^{12}$. Using $n'+m_1$ in (1) gives the same.
+
+\hd{The same idea works for the other closures.} The general formulas (2) and (3) in section~4 give all ten non-normal closures of special orbits up to $\so_{13}$, to the orders that I computed.
+
+\hd{The result is a smaller ring, not a new gauge theory.} A Coulomb branch is always normal (\ct{1}, and \ct{2} for half-hypermultiplets), so no other gauge group, matter or flux lattice can give a non-normal closure. Rule (1) selects a subring of the Coulomb branch ring of the same quiver.
+
+\section*{2. Why it works}
+\hd{The ring.} The 28 currents of the quiver form an antisymmetric $8\times8$ matrix $M$ with $M^2=0$. The seven currents with $n+m_1$ odd are one column $w$ of it, and the other 21 form the block $A$:
+\[M=\begin{pmatrix}A&w\\-w^{T}&0\end{pmatrix},\qquad M^2=0\ \Rightarrow\ A^2=ww^{T},\quad Aw=0,\quad w^{T}w=0 .\]
+So $A$ runs over the closure of $(3,2^2)$, and the functions on this closure are the polynomials in $A$. The products $w_iw_j=(A^2)_{ij}$ are among them, but the $w_i$ are not. This is why the closure is not normal.
+
+\hd{Which functions to keep.} The equation $M^2=0$ has two components, the closures of the two orbits $(2^4)$ of $\so_8$, and the Coulomb branch is one of them. The reflection $w\to-w$ exchanges the two. So it is not a symmetry of the Coulomb branch, but it is a symmetry of the intersection, which is the closure of the minimal orbit of $\so_8$ and has codimension 2. A function on the Coulomb branch and its mirror image on the other component fit together to an even function on $M^2=0$, that is to a polynomial in $A$, exactly if they agree on the intersection. (The ideals of the two components add up to the ideal of the intersection.) So the functions on the closure of $(3,2^2)$ are the functions on the Coulomb branch whose restriction to the intersection is even.
+
+\hd{The same in the quiver.} The two components differ in the sign of the last term of the monopole operator $V_n=\hf(v_++v_-)\pm\varphi_u\varphi_{m_1}\varphi_{m_2}/\varphi_n^2$ of one $\Sp(1)$, with $V_{n^\prime}$ unchanged. This term vanishes when one eigenvalue of $\SO(4)$ is switched off. The intersection is therefore the Coulomb branch of
+\cen{$L\,=$\quad \q{-0.43}{0.6}{\draw (0,0)--(5.2,0);\lb{0}{0}{\SO(2)}\lb{1.3}{0}{\Sp(1)}\draw (1.3,0)--(1.3,0.45);\bo{1.3}{0.45}{1}\lb{2.6}{0}{\SO(3)}\lb{3.9}{0}{\Sp(1)}\draw (3.9,0)--(3.9,0.45);\bo{3.9}{0.45}{1}\lb{5.2}{0}{\SO(2)}\nd{0}{0}\nd{1.3}{0}\nd{2.6}{0}\nd{3.9}{0}\nd{5.2}{0}}}
+Its monopole formula is a part of the original sum: the fluxes with $m_2=0$, the same $\Delta$, and $P_L=(1-t^{2z})P$, which is $P$ without the Pfaffian of $\SO(4)$. On $L$ the reflection $w\to-w$ is $(-1)^{n+m_1}$. Dropping the odd terms of $L$ leaves $P-(1-t^{2z})P=t^{2z}P$ for odd $n+m_1$, and this is (1).
+
+\hd{Why $\Ort(2)$ is not enough.} With $\Ort(2)$ instead of $\SO(2)$ at one end, the usual formula gives $1+21t^2+220t^4+\dots$, which is not the closure. The reflection of $\varphi_v$ changes the sign of the last term of $V_{n'}$, so it is not a symmetry of this Coulomb branch. It becomes one only with an extra sign $(-1)^{n'}$, and then just 16 currents are even.
+
+\section*{3. The same reflection in $\so_5$}
+The closest case in $\so_5$ is $(3,1^2)$, with the chain $\SO(2)-\Sp(1)-\SO(2)$ and a box 2 on $\Sp(1)$. Its Coulomb branch is the closure of the minimal orbit of $\so_6$, $1+15t^2+84t^4+\dots$. Because of the box, the last term of $V_n$ is zero everywhere, and the reflection of one $\SO(2)$ is a symmetry of the whole Coulomb branch. One can divide by it as usual: $\Ort(2)$ at one end gives $1+10t^2+49t^4+165t^6+\dots$, the closure of $(3,1^2)$, which is normal. In $\so_7$ the reflection is a symmetry only on a locus of codimension 2, and that is the whole difference.
+
+\section*{4. General rule}
+Let $\lambda$ be special, not very even, with an even smallest part $2a$. Let $\mu$ be $\lambda$ with the last two parts $(2a,2a)$ replaced by $(2a-1,2a-1,1,1)$. Let $Q$ be the usual chain of $\SO$ and $\Sp$ nodes for $\lambda$, with $\SO(2)$ on the left.
+\begin{pts}
+\item \hd{Cut node, marked $c$:} the first node with a box, an $\SO(2r)$ with box $f$. In $L$ it becomes $\SO(2r-1)$ with box $f-2$, and each of its two neighbours gets one more half-hypermultiplet.
+\item \hd{Reflected nodes, marked $\sigma$:} the $\SO(2s)$ nodes to the right of it, up to the first $\Sp$ node that has a box in $Q$. In $L_{\Ort}$ they become $\Ort(2s)$ with one common reflection. This $L_{\Ort}$ is the usual quiver of $\mu$.
+\end{pts}
+\[H[\cl\lambda]\;=\;H_Q-H_L+H_{L_{\Ort}} .\tag{2}\]
+Here $Q$ gives the normalisation, $L_{\Ort}$ gives $\cl\mu$, and $L$ gives the double cover of $\cl\mu$ inside the normalisation. As a single sum with the fluxes and $\Delta$ of $Q$, (2) is again a change of the dressing factor:
+\[\tilde P=P\cdot\hf\Bigl[\,1+t^{2z}+(1-t^{2z})\prod_{\sigma}\chi\,\Bigr],\qquad \chi=\frac{1-t^{2j}}{1+t^{2j}}\ \text{ for a node with $j>0$ zero fluxes},\quad \chi=0\ \text{ for $j=0$},\tag{3}\]
+where $z$ is the number of zero fluxes on the cut node. For $(3,2^2)$, (1) and (3) give the same series.
+\cen{\small\setlength{\tabcolsep}{6pt}\begin{tabular}{@{}llll@{}}\toprule
+$\lambda$ & $Q$ & $t^2,\,t^4,\,t^6,\,t^8$ with $P$ and with $\tilde P$ & through\\\midrule
+$\so_{7}$\enspace$(3,2^2)$ & \q{-0.41}{0.6}{\draw (0,0)--(3.72,0);\lb{0}{0}{\SO(2)}\lb{0.93}{0}{\Sp(1)}\lb{1.86}{0}{\SO(4)}\draw (1.86,0)--(1.86,0.45);\bo{1.86}{0.45}{2}\lb{2.79}{0}{\Sp(1)}\lb{3.72}{0}{\SO(2)}\nd{0}{0}\nd{0.93}{0}\nb{1.86}{0}\nd{2.79}{0}\ngr{3.72}{0}} & \shortstack[l]{28, 335, 2492, 13524\\[2pt]21, 230, 1722, 9702} & $t^{44}$\\
+$\so_{9}$\enspace$(5,2^2)$ & \q{-0.41}{0.6}{\draw (0,0)--(5.58,0);\lb{0}{0}{\SO(2)}\lb{0.93}{0}{\Sp(1)}\lb{1.86}{0}{\SO(4)}\lb{2.79}{0}{\Sp(2)}\lb{3.72}{0}{\SO(6)}\draw (3.72,0)--(3.72,0.45);\bo{3.72}{0.45}{2}\lb{4.65}{0}{\Sp(2)}\lb{5.58}{0}{\SO(4)}\draw (5.58,0)--(5.58,0.45);\bo{5.58}{0.45}{2}\nd{0}{0}\nd{0.93}{0}\nd{1.86}{0}\nd{2.79}{0}\nb{3.72}{0}\nd{4.65}{0}\ngr{5.58}{0}} & \shortstack[l]{36, 674, 8715, 87110\\[2pt]36, 665, 8400, 81575} & $t^{16}$\\
+$\so_{10}$\enspace$(3^2,2^2)$ & \q{-0.41}{0.6}{\draw (0,0)--(6.51,0);\lb{0}{0}{\SO(2)}\lb{0.93}{0}{\Sp(1)}\lb{1.86}{0}{\SO(4)}\lb{2.79}{0}{\Sp(2)}\lb{3.72}{0}{\SO(6)}\draw (3.72,0)--(3.72,0.45);\bo{3.72}{0.45}{2}\lb{4.65}{0}{\Sp(2)}\lb{5.58}{0}{\SO(4)}\lb{6.51}{0}{\Sp(1)}\draw (6.51,0)--(6.51,0.45);\bo{6.51}{0.45}{2}\nd{0}{0}\nd{0.93}{0}\nd{1.86}{0}\nd{2.79}{0}\nb{3.72}{0}\nd{4.65}{0}\ngr{5.58}{0}\nd{6.51}{0}} & \shortstack[l]{45, 1079, 17840, 224410\\[2pt]45, 1034, 16125, 191520} & $t^{16}$\\
+$\so_{11}$\enspace$(3,2^4)$ & \q{-0.41}{0.6}{\draw (0,0)--(7.44,0);\lb{0}{0}{\SO(2)}\lb{0.93}{0}{\Sp(1)}\lb{1.86}{0}{\SO(4)}\lb{2.79}{0}{\Sp(2)}\lb{3.72}{0}{\SO(6)}\draw (3.72,0)--(3.72,0.45);\bo{3.72}{0.45}{2}\lb{4.65}{0}{\Sp(2)}\lb{5.58}{0}{\SO(4)}\lb{6.51}{0}{\Sp(1)}\lb{7.44}{0}{\SO(2)}\nd{0}{0}\nd{0.93}{0}\nd{1.86}{0}\nd{2.79}{0}\nb{3.72}{0}\nd{4.65}{0}\ngr{5.58}{0}\nd{6.51}{0}\ngr{7.44}{0}} & \shortstack[l]{66, 2133, 44583, 678117\\[2pt]55, 1539, 29150, 418451} & $t^{16}$\\
+$\so_{11}$\enspace$(7,2^2)$ & \q{-0.41}{0.6}{\draw (0,0)--(7.44,0);\lb{0}{0}{\SO(2)}\lb{0.93}{0}{\Sp(1)}\lb{1.86}{0}{\SO(4)}\lb{2.79}{0}{\Sp(2)}\lb{3.72}{0}{\SO(6)}\lb{4.65}{0}{\Sp(3)}\lb{5.58}{0}{\SO(8)}\draw (5.58,0)--(5.58,0.45);\bo{5.58}{0.45}{2}\lb{6.51}{0}{\Sp(3)}\lb{7.44}{0}{\SO(6)}\draw (7.44,0)--(7.44,0.45);\bo{7.44}{0.45}{4}\nd{0}{0}\nd{0.93}{0}\nd{1.86}{0}\nd{2.79}{0}\nd{3.72}{0}\nd{4.65}{0}\nb{5.58}{0}\nd{6.51}{0}\ngr{7.44}{0}} & \shortstack[l]{55, 1539, 29216, 423323\\[2pt]55, 1539, 29205, 422729} & $t^{16}$\\\bottomrule
+\end{tabular}}
+The last column is the order through which (3) agrees with the closure. The rule also gives $(5,3,2^2)$ of $\so_{12}$ through $t^{10}$, and $(9,2^2)$, $(5,4^2)$, $(5,2^4)$, $(3^3,2^2)$ of $\so_{13}$ through $t^8$.
+
+\hd{When it is needed.} Some $\SO(2r)$ node with a box must have on each side an $\SO(2s)$ node that one reaches before any box on an $\Sp$ node. For the 99 special orbits of $\so_5$ to $\so_{13}$ that are not very even, this agrees with the criterion of Kraft and Procesi \ct{3}: two consecutive different parts of $\lambda$ are both even, where 0 counts as the last part. In $\so_5$ the chain is $\SO-\Sp-\SO$, so it never happens.
+
+\section*{5. Checks and limits}
+\vspace{3pt}\begin{pts}
+\item \hd{Checks.} The closure series come from the quotient of Kraft and Procesi \ct{3}, not from a Coulomb branch. For $(3,2^2)$ I also checked the 28 currents with the abelianised monopole operators ($M^2=0$, $A$ of type $(3,2^2)$), the number of polynomials in $A$ through degree 3 (21, 230, 1722), and (1) with both $\U(1)$ charges through $t^{12}$.
+\item \hd{Limits.} For the other closures I compared only series, so there (2) is not proven. The second note, \file{nonnormal\_closures\_all.pdf}, treats non-special orbits, two different even parts in a row, and $\mathfrak{sp}_n$.
+\item \hd{Physical meaning.} The closure of $(3,2^2)$ is the classical Higgs branch of $\Sp(2)\times\Ort(1)$ with flavour $\SO(7)$. The Higgs branch of $\Sp(2)$ alone has two cones, the closures of the two orbits $(2^4)$, and $\Ort(1)$ exchanges them. In the quantum theory the cones sit at different points of the Coulomb branch and do not meet \ct{4}. So the mirror $Q$ sees one full cone, and (1) puts the classical gluing back.
+\item \hd{Literature.} Hanany and Kalveks \ct{5}, equation (3.22), already subtract a term of the lower orbit from the normalisation, for $(3,2^2)$, $(5,2^2)$ and $(3^2,1^2)$ of $\mathfrak{sp}_4$, but without a quiver for it. Here the term is $H_L-H_{L_{\Ort}}$, a part of the monopole sum of $Q$. I did not find a Coulomb branch version in the literature.
+\end{pts}
+
+\section*{References}
+{\footnotesize\sloppy\vspace{-4pt}\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\rf{1}{A. Braverman, M. Finkelberg, H. Nakajima, \emph{Towards a mathematical definition of Coulomb branches \dots, II}, Prop.~6.12}{1601.03586}
+\rf{2}{A. Braverman, G. Dhillon, M. Finkelberg et al., \emph{Coulomb branches of noncotangent type}, Lemma 4.4.1}{2201.09475}
+\item[\hypertarget{r3}{[3]}] H. Kraft, C. Procesi, \emph{On the geometry of conjugacy classes in classical groups}, \href{https://doi.org/10.1007/bf02565876}{Comment. Math. Helv. 57 (1982) 539}.
+\rf{4}{B. Assel, S. Cremonesi, \emph{The infrared fixed points of 3d $\mathcal N=4$ $USp(2N)$ SQCD theories}, section 4.2}{1802.04285}
+\rf{5}{A. Hanany, R. Kalveks, \emph{Quiver theories and formulae for nilpotent orbits of exceptional algebras}}{1709.05818}
+\end{itemize}}
+\end{document}

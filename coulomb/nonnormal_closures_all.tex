@@ -1,0 +1,101 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.1cm,bottom=1.3cm,footskip=0.7cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spa}{\mathfrak{sp}}
+\newcommand{\cl}[1]{\overline{\mathcal O}_{#1}}\newcommand{\CB}{\mathcal C}
+\newcommand{\q}[3]{\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,#1) (0,#2);#3\end{tikzpicture}}
+\newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.3pt] at (#1,#2) {};}
+\newcommand{\mk}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,#2) {$#3$};}
+\newcommand{\nb}[2]{\nd{#1}{#2}\mk{{#1-0.17}}{{#2+0.17}}{c}}
+\newcommand{\ngr}[2]{\nd{#1}{#2}\mk{{#1-0.17}}{{#2+0.17}}{\sigma}}
+\newcommand{\lb}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.265}) {$#3$};}
+\newcommand{\lt}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2+0.265}) {$#3$};}
+\newcommand{\bo}[3]{\node[rectangle,draw=black,fill=white,font=\tiny,inner sep=1.1pt,minimum size=6.3pt] at (#1,#2) {#3};}
+\newcommand{\tm}[2]{\node[font=\tiny,inner sep=0pt] at (#1,#2) {$\times2$};}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3.5pt}\clubpenalty=10000\widowpenalty=10000
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-5pt}{1pt}{\normalfont\large\bfseries}}\makeatother
+\newenvironment{pts}{\vspace{-5pt}\begin{itemize}\setlength{\itemsep}{0.3pt}\setlength{\parskip}{0.7pt}}{\end{itemize}\vspace{-5pt}}
+\newcommand{\cen}[1]{\par\vspace{3pt}{\centering #1\par}\vspace{3pt}}
+\AtBeginDocument{\abovedisplayskip=5pt plus 1pt\belowdisplayskip=5pt plus 1pt\abovedisplayshortskip=3pt\belowdisplayshortskip=4pt}
+\begin{document}
+\begin{center}{\Large One rule for the non-normal orbit closures of $\so_5$ to $\so_{11}$ and $\spa_3$ to $\spa_5$}\\[3pt]27 December 2026\end{center}
+
+\section*{1. Result}
+\hd{One rule reproduces all seven closures from the quiver.} A Coulomb branch is always normal \ct{3}, so the quivers $Q_\lambda$ of the two lists (\file{so5\_to\_so11\_all\_orbits\_quivers.pdf} and \file{sp3\_to\_sp5\_all\_orbits\_quivers.pdf}) give only the normalisation. Let $\mu$ be the orbit just below $\lambda$ along which $\cl\lambda$ is not normal.
+\begin{pts}
+\item \hd{Cut.} Set one flux of an $\SO(2r)$ node with a box $f\ge2$ to 0. This gives a quiver $L$ with $\CB(L)\subset\CB(Q_\lambda)$: the node becomes $\SO(2r-1)$ with box $f-2$, and each neighbour gets one more half-hypermultiplet.
+\item \hd{Glue.} $L$ has a $\mathbb Z_2$ symmetry $\sigma$ that $Q_\lambda$ does not have, and $\CB(L)/\sigma=\cl\mu$. Keep only the functions on $\CB(Q_\lambda)$ whose restriction to $\CB(L)$ is even under $\sigma$. This glues each point $p$ of $\CB(L)$ to $\sigma(p)$.
+\end{pts}
+\[H[\cl\lambda]\;=\;H[Q_\lambda]-H[L]+H[Q_\mu] ,\qquad Q_\mu=L/\sigma .\tag{1}\]
+All three terms are ordinary monopole formulas. For the chains of $\so_N$, $\sigma$ is a common reflection of some $\SO(2r)$ nodes. Then (1) is also one sum over the fluxes of $Q_\lambda$ with the same $\Delta$, and only the dressing factor changes:
+\[P\;\to\;P\cdot\Bigl[\,1-\hf\,(1-t^{2z})(1-\chi)\,\Bigr],\qquad \chi=\prod_{\text{reflected nodes}}\frac{1-t^{2j}}{1+t^{2j}} .\tag{2}\]
+Here $z$ is the number of zero fluxes on the cut node, marked $c$ in the pictures, and $j$ on a reflected node, marked $\sigma$. All fluxes of a chain are integers, as a box allows no others. In the quivers with primes, all fluxes are integers or all are half-odd, and both cases are summed. For $(3,2^2)$, for example, the quiver $L$ is\enspace\q{-0.30}{0.55}{\draw (0,0)--(3.88,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\draw (0.97,0)--(0.97,0.45);\bo{0.97}{0.45}{1}\lb{1.94}{0}{\SO(3)}\lb{2.91}{0}{\Sp(1)}\draw (2.91,0)--(2.91,0.45);\bo{2.91}{0.45}{1}\lb{3.88}{0}{\SO(2)}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\ngr{3.88}{0}}
+\begin{center}\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}llll@{}}\toprule
+$\lambda$ & $\mu$ & $Q_\lambda$ & \shortstack[l]{$H$ at $t^2,t^4,t^6,t^8$:\\normalisation, then closure}\\\midrule
+$\so_{7}$\enspace$(3,2^2)$ & $(3,1^4)$ & \q{-0.43}{0.62}{\draw (0,0)--(3.88,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\draw (1.94,0)--(1.94,0.45);\bo{1.94}{0.45}{2}\lb{2.91}{0}{\Sp(1)}\lb{3.88}{0}{\SO(2)}\nd{0}{0}\nd{0.97}{0}\nb{1.94}{0}\nd{2.91}{0}\ngr{3.88}{0}} & \shortstack[l]{$28,\ 335,\ 2492,\ 13524$\\[2pt]$21,\ 230,\ 1722,\ 9702$}\\
+$\so_{9}$\enspace$(5,2^2)$ & $(5,1^4)$ & \q{-0.43}{0.62}{\draw (0,0)--(5.82,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\draw (3.88,0)--(3.88,0.45);\bo{3.88}{0.45}{2}\lb{4.85}{0}{\Sp(2)}\lb{5.82}{0}{\SO(4)}\draw (5.82,0)--(5.82,0.45);\bo{5.82}{0.45}{2}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nb{3.88}{0}\nd{4.85}{0}\ngr{5.82}{0}} & \shortstack[l]{$36,\ 674,\ 8715,\ 87110$\\[2pt]$36,\ 665,\ 8400,\ 81575$}\\
+$\so_{10}$\enspace$(3^2,2^2)$ & $(3^2,1^4)$ & \q{-0.43}{0.62}{\draw (0,0)--(6.79,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\draw (3.88,0)--(3.88,0.45);\bo{3.88}{0.45}{2}\lb{4.85}{0}{\Sp(2)}\lb{5.82}{0}{\SO(4)}\lb{6.79}{0}{\Sp(1)}\draw (6.79,0)--(6.79,0.45);\bo{6.79}{0.45}{2}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nb{3.88}{0}\nd{4.85}{0}\ngr{5.82}{0}\nd{6.79}{0}} & \shortstack[l]{$45,\ 1079,\ 17840,\ 224410$\\[2pt]$45,\ 1034,\ 16125,\ 191520$}\\
+$\so_{11}$\enspace$(7,2^2)$ & $(7,1^4)$ & \q{-0.43}{0.62}{\draw (0,0)--(7.76,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\lb{4.85}{0}{\Sp(3)}\lb{5.82}{0}{\SO(8)}\draw (5.82,0)--(5.82,0.45);\bo{5.82}{0.45}{2}\lb{6.79}{0}{\Sp(3)}\lb{7.76}{0}{\SO(6)}\draw (7.76,0)--(7.76,0.45);\bo{7.76}{0.45}{4}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nd{3.88}{0}\nd{4.85}{0}\nb{5.82}{0}\nd{6.79}{0}\ngr{7.76}{0}} & \shortstack[l]{$55,\ 1539,\ 29216,\ 423323$\\[2pt]$55,\ 1539,\ 29205,\ 422729$}\\
+$\so_{11}$\enspace$(3,2^4)$ & $(3,2^2,1^4)$ & \q{-0.43}{0.62}{\draw (0,0)--(7.76,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\draw (3.88,0)--(3.88,0.45);\bo{3.88}{0.45}{2}\lb{4.85}{0}{\Sp(2)}\lb{5.82}{0}{\SO(4)}\lb{6.79}{0}{\Sp(1)}\lb{7.76}{0}{\SO(2)}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nb{3.88}{0}\nd{4.85}{0}\ngr{5.82}{0}\nd{6.79}{0}\ngr{7.76}{0}} & \shortstack[l]{$66,\ 2133,\ 44583,\ 678117$\\[2pt]$55,\ 1539,\ 29150,\ 418451$}\\
+\addlinespace[3pt]$\spa_{4}$\enspace$(3^2,1^2)$ & $(2^4)$ & \q{-0.80}{0.80}{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(2.95,-0.42);\draw (2.95,-0.42)--(4.3,-0.42);\draw (4.3,-0.42)--(5.25,0);\draw (5.25,0)--(6.25,0);\draw (6.25,0)--(7.25,0);\draw (5.25,0)--(3.625,0.42);\draw (3.625,0.42)--(2,0);\tm{3.625}{-0.29}\lb{0}{0}{\SO(2)'}\lb{1}{0}{\Sp(1)'}\lb{1.87}{0}{\SO(4)'}\lb{2.95}{-0.42}{\Sp(1)'}\lb{4.3}{-0.42}{\Sp(1)'}\lb{5.41}{0}{\SO(4)'}\lb{6.25}{0}{\Sp(1)'}\lb{7.25}{0}{\SO(2)'}\lt{3.625}{0.42}{\Sp(1)'}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{2.95}{-0.42}\nd{4.3}{-0.42}\mk{3.0}{-0.2}{c}\mk{4.25}{-0.2}{c}\nd{5.25}{0}\nd{6.25}{0}\nd{7.25}{0}\nd{3.625}{0.42}\mk{3.625}{0.2}{\sigma}} & \shortstack[l]{$36,\ 707,\ 9519,\ 96312$\\[2pt]$36,\ 665,\ 8364,\ 80283$}\\
+\addlinespace[3pt]$\spa_{5}$\enspace$(3^2,1^4)$ & $(2^4,1^2)$ & \q{-0.80}{0.80}{\draw (0,0)--(1,0);\draw (1,0)--(2,0.42);\draw (2,0.42)--(3,0.42);\draw (3,0.42)--(4,0.42);\draw (4,0.42)--(5,0.42);\draw (4,0.42)--(4,-0.42);\draw (4,-0.42)--(3,-0.42);\draw (3,-0.42)--(2,-0.42);\draw (2,-0.42)--(1,0);\tm{4.18}{0}\lb{0}{0}{\Sp(1)'}\lb{0.89}{0}{\SO(6)'}\lt{2}{0.42}{\Sp(2)'}\lt{3}{0.42}{\SO(4)'}\lt{4}{0.42}{\Sp(1)'}\lt{5}{0.42}{\SO(2)'}\lb{4}{-0.42}{\Sp(1)'}\lb{3}{-0.42}{\SO(4)'}\lb{2}{-0.42}{\Sp(2)'}\nd{0}{0}\nd{1}{0}\nd{2}{0.42}\nd{3}{0.42}\nd{4}{0.42}\mk{3.84}{0.24}{c}\nd{5}{0.42}\nd{4}{-0.42}\mk{3.84}{-0.24}{c}\nd{3}{-0.42}\nd{2}{-0.42}} & \shortstack[l]{$55,\ 1704,\ 36014,\ 562430$\\[2pt]$55,\ 1539,\ 29150,\ 419595$}\\
+\bottomrule
+\end{tabular}\end{center}
+
+\section*{2. The two closures of $\spa_n$}
+Here the pair $\Sp(1)'=\Sp(1)'$ marked $c$ (edge $\times2$, fluxes $a$ and $b$) plays the role of the cut node: it is an $\SO(4)$ node with box 2 and fluxes $a\pm b$. The cut sets $a=b$, so the pair becomes one $\Sp(1)'$. The quivers $L$ are
+\cen{\q{-0.80}{0.80}{\draw (0,0)--(1.08,0);\draw (1.08,0)--(2.16,0);\draw (2.16,0)--(3.24,-0.42);\draw (3.24,-0.42)--(4.32,0);\draw (4.32,0)--(5.4,0);\draw (5.4,0)--(6.48,0);\draw (4.32,0)--(3.24,0.42);\draw (3.24,0.42)--(2.16,0);\lb{0}{0}{\SO(2)'}\lb{1.08}{0}{\Sp(1)'}\lb{2.03}{0}{\SO(4)'}\lb{3.24}{-0.42}{\Sp(1)'}\lb{4.46}{0}{\SO(4)'}\lb{5.4}{0}{\Sp(1)'}\lb{6.48}{0}{\SO(2)'}\lt{3.24}{0.42}{\Sp(1)'}\nd{0}{0}\nd{1.08}{0}\nd{2.16}{0}\nd{3.24}{-0.42}\mk{3.24}{-0.2}{\sigma}\nd{4.32}{0}\nd{5.4}{0}\nd{6.48}{0}\nd{3.24}{0.42}\mk{3.24}{0.2}{\sigma}}\qquad\q{-0.80}{0.80}{\draw (0,0)--(1.08,0);\draw (1.08,0)--(2.16,0.42);\draw (2.16,0.42)--(3.24,0.42);\draw (3.24,0.42)--(4.32,0);\draw (4.32,0)--(5.4,0);\draw (4.32,0)--(3.24,-0.42);\draw (3.24,-0.42)--(2.16,-0.42);\draw (2.16,-0.42)--(1.08,0);\lb{0}{0}{\Sp(1)'}\lb{0.97}{0}{\SO(6)'}\lt{2.16}{0.42}{\Sp(2)'}\lt{3.24}{0.42}{\SO(4)'}\lb{4.44}{0}{\Sp(1)'}\lb{5.4}{0}{\SO(2)'}\lb{3.24}{-0.42}{\SO(4)'}\lb{2.16}{-0.42}{\Sp(2)'}\nd{0}{0}\nd{1.08}{0}\nd{2.16}{0.42}\nd{3.24}{0.42}\nd{4.32}{0}\nd{5.4}{0}\nd{3.24}{-0.42}\nd{2.16}{-0.42}}}
+\begin{pts}
+\item \hd{$(3^2,1^2)$:} $\sigma$ exchanges the two nodes marked $\sigma$. This is the reflection of an $\SO(4)$ with fluxes $a\pm d$, where $d$ is the flux of the node $\sigma$ of $Q_\lambda$. So (2) holds with $z$ zeros among $a\pm b$ and $j$ zeros among $a\pm d$. $L/\sigma$ is quiver no.~2 of $(2^4)$ in the list.
+\item \hd{$(3^2,1^4)$:} no exchange or reflection of $L$ that I tried gives $\sigma$, so I use (1) with the quiver of the list for $\mu$, $Q_\mu=\U(4)\Rightarrow\U(4)[1]-\U(3)-\U(2)-\U(1)$. All its fluxes are integers. $H[L]$ also contains a second copy of $Q_\mu$, with half-odd fluxes on the first $\U(4)$, and $\sigma$ is $-1$ on it. So $H[\cl\lambda]$ is $H[Q_\lambda]$ minus this second copy.
+\end{pts}
+
+\section*{3. Cut node and reflected nodes for any orbit of $\so_N$}
+Let $\lambda$ have two consecutive different parts $x>y$ that are both even, where $y=0$ counts as the last part. If $\lambda$ is not very even, its closure is non-normal exactly in this case \ct{1}. Number the nodes of the chain by $n=2,\dots,N-1$, starting with $\SO(2)$, and let $h$ be the number of parts $\ge x$.
+\begin{pts}
+\item \hd{Cut node:} $n=N-h$. It is an $\SO(2r)$ node with box $f=x-y$.
+\item \hd{Reflected nodes:} call two $\SO(2r)$ nodes tied if only one $\Sp$ node without a box lies between them. A string of tied nodes is free unless it contains the first node $\SO(2)$ or the chain ends right after it with an $\Sp$ node without a box. The cut makes one string free, and $\sigma$ reflects all of it. (Strings free in $Q_\lambda$ are $\Ort(2r)$.) The extra sign $(-1)^{\text{flux}}$ of \ct{6} for each $\Sp$ node next to a reflected node drops out: after the cut such a node lies between two reflected nodes or has a box that $\sigma$ can reflect too.
+\item \hd{$Q_\mu$} is $L$ with this string made $\Ort(2r)$. It is the chain of $\mu$, where $(x,x,y,y)$ is replaced by $(x-1,x-1,y+1,y+1)$.
+\end{pts}
+So the chain itself shows whether a closure is normal: \hd{it is non-normal exactly if a cut makes a string free.} This agrees with \ct{1} for all 370 orbits of $\so_5$ to $\so_{17}$ that are not very even. The chains of non-special orbits are those of \file{new\_quivers\_summary.pdf}, section~2. The first one with a non-normal closure is $(4^2,2^2,1)$ of $\so_{13}$:
+\cen{\q{-0.43}{0.62}{\draw (0,0)--(9.7,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\lb{4.85}{0}{\Sp(3)}\lb{5.82}{0}{\SO(8)}\lb{6.79}{0}{\SO(8)}\lb{7.76}{0}{\Sp(3)}\lb{8.73}{0}{\SO(6)}\draw (8.73,0)--(8.73,0.45);\bo{8.73}{0.45}{2}\lb{9.7}{0}{\Sp(1)}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nd{3.88}{0}\nd{4.85}{0}\nd{5.82}{0}\ngr{6.79}{0}\nd{7.76}{0}\nb{8.73}{0}\nd{9.7}{0}}}
+
+\section*{4. When two cuts are needed}
+Write $\mathrm{odd}(L)=H[L]-H[L/\sigma]$, so that (1) is $H[Q_\lambda]-\mathrm{odd}(L)$. For $(3,2^2)$, $(5,2^2)$ and $(3^2,1^2)$ this is the term that Hanany and Kalveks subtract in \ct{5}, equation (3.22). I found no quiver for it in the literature.
+\begin{pts}
+\item \hd{Two such pairs $x>y$ in one orbit.} The first case is $(5,4^2,2^2)$ of $\so_{17}$. The two loci overlap, so $H=H[Q_\lambda]-\mathrm{odd}(L_1)-\mathrm{odd}(L_2)+\mathrm{odd}(L_{12})$, where $L_{12}$ has both cuts.
+\item \hd{Very even orbits.} One cut never makes a string free here. Two cuts do so exactly if $\lambda$ is not of the form $(a^{2k})$ or $(a^{2k},b^2)$ with $a>b$ (checked up to $\so_{32}$), and closures of these two forms are normal \ct{1}\,\ct{2}. The first other case is $(4^2,2^4)$ of $\so_{16}$. Its chain ends with $\SO(10)[2]-\Sp(4)-\SO(8)-\Sp(3)-\SO(6)[2]-\Sp(1)$, and the two cuts make the $\SO(8)$ free. The closure has the series $H[Q_\lambda]-\mathrm{odd}(L_{12})$. I checked this through $t^{12}$ on the union of the two closures with this partition, because \ct{1} gives only the union.
+\end{pts}
+
+\section*{5. Why it works}
+\hd{On the orbit side,} two branches of $\cl\lambda$ meet along $\mu$, and across $\mu$ each branch looks like $\mathbb C^2/\mathbb Z_f$ with $f=x-y$ \ct{1}. The normalisation $\CB(Q_\lambda)$ separates the branches, so it has two points $p$ and $\sigma(p)$ over each point of $\mu$. Together they form a double cover of $\cl\mu$. A function on $\CB(Q_\lambda)$ is a function on $\cl\lambda$ exactly if it has equal values at $p$ and $\sigma(p)$, because functions on $\cl\lambda$ are fixed in codimension 2 \ct{1}. In the chiral ring these functions are the subring generated by the currents of $\so_N$ or $\spa_n$, without the extra currents that $Q_\lambda$ has for $(3,2^2)$ and $(3,2^4)$.
+
+\hd{In the quiver,} the double cover is $\CB(L)$: the flux that is set to 0 is a $\U(1)$ with $f$ flavours, whose Coulomb branch is $\mathbb C^2/\mathbb Z_f$. In a chain, the basic monopole operator of an $\Sp(k)$ node without a box contains a term proportional to $\prod_im_i/\prod_a\varphi_a^2$, where $\prod_im_i$ is the product of the Pfaffians of the $\SO(2r)$ nodes next to it. A reflection of only one of them changes the sign of this term, and this is why they are tied. With a box the term is absent. The cut gives both $\Sp(k)$ nodes next to the cut node a box, so $\sigma$ is a symmetry only after the cut.
+
+\section*{6. Checks and limits}
+\vspace{3pt}\begin{pts}
+\item \hd{Checks.} The closures are computed independently, from the quotient of Kraft and Procesi \ct{1}. The rule gives all 38 non-normal closures up to $\so_{17}$ that are not very even, through $t^{16}$ up to $\so_{11}$ and at least through $t^{10}$ above, always beyond the first function that drops out. For $\spa_4$ and $\spa_5$ it holds through $t^{28}$ and $t^{34}$. These are comparisons of Hilbert series and not proofs for the rings.
+\item \hd{$\spa_n$ with $n\ge6$ is open.} I know no quiver for these normalisations. With the double cover of $\cl\mu$ in place of $L$, (1) holds for all 19 non-normal closures of $\spa_4$ to $\spa_8$.
+\item \hd{Not every quiver of the lists can be cut.} Of the 27 quivers of the seven closures, 16 have a suitable node: $\SO(2r)$ or $\U(r)$ with box 2, or a pair $\Sp(1)=\Sp(1)$. For all 16 the cut gives the double cover of $\cl\mu$, and (1) holds. A $\U(r)$ node becomes $\U(r-1)$, with one more flavour on each neighbour.
+\item \hd{It is a gluing and not a gauge theory.} A Coulomb branch is normal, so no gauge group or lattice alone can do it. On the Higgs side nothing changes: the chain of \ct{1} with full $\Ort(n)$ groups gives every closure.
+\item \hd{$G_2$ is different.} Its 8-dimensional orbit has a non-normal closure with only one branch \ct{4}: nothing to glue.
+\end{pts}
+
+\section*{References}
+{\footnotesize\sloppy\vspace{-4pt}\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\item[\hypertarget{r1}{[1]}] H. Kraft, C. Procesi, \emph{On the geometry of conjugacy classes in classical groups}, \href{https://doi.org/10.1007/bf02565876}{Comment. Math. Helv. 57 (1982) 539}.
+\rf{2}{E. Sommers, \emph{Normality of very even nilpotent varieties in $D_{2l}$}}{math/0309308}
+\item[\hypertarget{r3}{[3]}] A. Braverman, M. Finkelberg, H. Nakajima, \href{https://arxiv.org/abs/1601.03586}{arXiv:1601.03586}, Prop.~6.12; A. Braverman et al., \href{https://arxiv.org/abs/2201.09475}{arXiv:2201.09475}, Lemma 4.4.1.
+\rf{4}{B. Fu, D. Juteau, P. Levy, E. Sommers, \emph{Generic singularities of nilpotent orbit closures}}{1502.05770}
+\rf{5}{A. Hanany, R. Kalveks, \emph{Quiver theories and formulae for nilpotent orbits of exceptional algebras}}{1709.05818}
+\rf{6}{W. Harding, N. Mekareeya, Z. Zhong, \emph{Orthosymplectic quivers: indices, Hilbert series, \dots}, appendix B}{2505.03875}
+\end{itemize}}
+\end{document}
