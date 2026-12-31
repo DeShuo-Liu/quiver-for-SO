@@ -1,0 +1,127 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.35cm,footskip=0.65cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\SU}{\mathrm{SU}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spa}{\mathfrak{sp}}\newcommand{\slN}{\mathfrak{sl}}
+\newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.3pt] at (#1,#2) {};}
+\newcommand{\dn}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=7.8pt] at (#1,#2) {};\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=4.2pt] at (#1,#2) {};}
+\newcommand{\lb}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.27}) {$#3$};}
+\newcommand{\bo}[3]{\draw (#1,#2)--(#1,{#2+0.34});\node[rectangle,draw=black,fill=white,font=\tiny,inner sep=1.0pt,minimum size=6.1pt] at (#1,{#2+0.34}) {#3};}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\emergencystretch=2em\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-9pt}{2pt}{\normalfont\large\bfseries\boldmath}}\makeatother
+\newenvironment{pts}{\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{1pt}}{\end{itemize}}
+\begin{document}
+\begin{center}{\Large One rule for the Coulomb quivers of all nilpotent orbit closures of $\so_N$ and $\spa_n$}\\[4pt]30 December 2026\end{center}
+
+\section*{1. Answer}
+Yes, there is such a rule. My notes contain a chain of $\SO$ and $\Sp$ nodes for every orbit of $\so_5$ to $\so_{13}$ and of $\spa_2$ to $\spa_7$, and all these chains follow one rule (section~2). It reads the quiver directly from the partition, for special and non-special orbits, without a search.
+\begin{pts}
+\item \hd{$\so_N$:} the rule holds for every orbit and every $N$. Section~4 gives a proof. The proof is new here and has not been checked independently. Its formulas also passed tests with random matrices.
+\item \hd{$\spa_n$:} the rule agrees with the orbits in all tests up to $\spa_8$, but it is not proved. Its $\Sp$ nodes are not ordinary nodes (section~6).
+\item A Coulomb branch is normal. If the closure is not normal, the rule gives its normalisation.
+\end{pts}
+The other quivers of my notes exist only for some orbits, and I found no general rule for them (section~6).
+
+\section*{2. The rule}
+Write the partition with its zeros, $\lambda_1\ge\dots\ge\lambda_N\ge0$, with $N=2n$ for $\spa_n$, and put $s_i=(\lambda_1-1)+\dots+(\lambda_i-1)$. There is one node in every gap $i$ between $\lambda_i$ and $\lambda_{i+1}$. Neighbours are joined by ordinary edges, and gap 1 is the right end of the chain. Nodes of rank 0 are left out. $[f]$ is a box with $f$ half-hypermultiplets.
+\begin{center}\small\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}l@{\quad}p{8.5cm}@{\quad}p{7.6cm}@{}}\toprule
+ & gap $i$ & node\\\midrule
+$\so_N$ & in the middle of a pair of equal even entries ($s_i$ is odd) & $\Sp(r)$, with $r=\lfloor s_i/2\rfloor$ in all three cases\\
+ & between equal odd entries & $\Sp(r)[2]$, which is the same as $\SO(2r+1)$\\
+ & every other gap & $\SO(2r)[f]$, $f=\lambda_i-\lambda_{i+1}-{}$number of odd ones among $\lambda_i,\lambda_{i+1}$\\\midrule
+$\spa_n$ & $i$ odd & $\Sp(\lceil s_i/2\rceil)$, taken at a singular point (section~6)\\
+ & $i$ even, between equal even entries & $\SO(s_i+1)$\\
+ & $i$ even, in the middle of a pair of equal odd entries ($s_i$ is odd) & $\SO(s_i+1)^-$\\
+ & every other even $i$ & $\SO(s_i)$\\\bottomrule
+\end{tabular}\end{center}
+\begin{pts}
+\item \hd{Zeros} count as even entries. Equal entries are paired from the left.
+\item \hd{Lattice:} all fluxes are integers. If an $\so_N$ chain has no box, half-odd ones are allowed too, but left out.
+\item \hd{Boxes for $\spa_n$:} every $\SO(M)$ node sees $2M$ half-hypermultiplets and every $\Sp(k)$ node sees $4k$. The box supplies what the neighbours do not. (For $\so_N$ it is $2M-2$ and $4k+2$, see the table.)
+\item \hd{Reflections for $\so_N$:} the $\SO$ nodes between two consecutive odd entries $\lambda_a>\lambda_b$ are $\Ort$ nodes with one common gauged reflection. The $\SO$ nodes before the first odd entry and after the last one stay $\SO$.
+\item \hd{Reflections for $\spa_n$:} the same, with even entries $\lambda_a>\lambda_b$ in place of odd ones, and only if $a$ is even. The sign in $\SO(M)^-$ means that the reflection is fixed to $-1$.
+\end{pts}
+\hd{How to remember it.} For $\slN_N$ the known quiver of $\lambda$ has $\U(s_i)$ in gap $i$ with $\lambda_i-\lambda_{i+1}$ flavours. The rule replaces each $\U(s_i)$ by an $\SO$ or $\Sp$ group of about the same size. Two examples, $(5,2^2,1)$ of $\so_{10}$ and $(4,1^2)$ of $\spa_3$, both not special. $\lambda_1$ is at the right end:
+\begin{center}
+\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,-2.40) (0,0.15);\node[font=\small,anchor=west] at (-2.95,0.00) {entries of $\lambda$};\node[font=\small,anchor=west] at (-2.95,-0.38) {$s_i$};\node[font=\small,anchor=west] at (-2.95,-0.98) {$\mathfrak{sl}_{10}$};\node[font=\small,anchor=west] at (-2.95,-1.85) {$\mathfrak{so}_{10}$};\node[font=\small] at (12.92,0.00) {$5$};\node[font=\small] at (11.40,0.00) {$2$};\node[font=\small] at (9.88,0.00) {$2$};\node[font=\small] at (8.36,0.00) {$1$};\node[font=\small] at (6.84,0.00) {$0$};\node[font=\small] at (5.32,0.00) {$0$};\node[font=\small] at (3.80,0.00) {$0$};\node[font=\small] at (2.28,0.00) {$0$};\node[font=\small] at (0.76,0.00) {$0$};\node[font=\small] at (-0.76,0.00) {$0$};\node[font=\scriptsize] at (12.16,-0.38) {$4$};\node[font=\scriptsize] at (10.64,-0.38) {$5$};\node[font=\scriptsize] at (9.12,-0.38) {$6$};\node[font=\scriptsize] at (7.60,-0.38) {$6$};\node[font=\scriptsize] at (6.08,-0.38) {$5$};\node[font=\scriptsize] at (4.56,-0.38) {$4$};\node[font=\scriptsize] at (3.04,-0.38) {$3$};\node[font=\scriptsize] at (1.52,-0.38) {$2$};\node[font=\scriptsize] at (0.00,-0.38) {$1$};\draw (0.00,-0.98)--(12.16,-0.98);\bo{12.16}{-0.98}{3}\nd{12.16}{-0.98}\lb{12.16}{-0.98}{\U(4)}\nd{10.64}{-0.98}\lb{10.64}{-0.98}{\U(5)}\bo{9.12}{-0.98}{1}\nd{9.12}{-0.98}\lb{9.12}{-0.98}{\U(6)}\bo{7.60}{-0.98}{1}\nd{7.60}{-0.98}\lb{7.60}{-0.98}{\U(6)}\nd{6.08}{-0.98}\lb{6.08}{-0.98}{\U(5)}\nd{4.56}{-0.98}\lb{4.56}{-0.98}{\U(4)}\nd{3.04}{-0.98}\lb{3.04}{-0.98}{\U(3)}\nd{1.52}{-0.98}\lb{1.52}{-0.98}{\U(2)}\nd{0.00}{-0.98}\lb{0.00}{-0.98}{\U(1)}\draw (1.52,-1.85)--(12.16,-1.85);\nd{1.52}{-1.85}\lb{1.52}{-1.85}{\SO(2)}\nd{3.04}{-1.85}\lb{3.04}{-1.85}{\Sp(1)}\nd{4.56}{-1.85}\lb{4.56}{-1.85}{\SO(4)}\nd{6.08}{-1.85}\lb{6.08}{-1.85}{\Sp(2)}\nd{7.60}{-1.85}\lb{7.60}{-1.85}{\SO(6)}\nd{9.12}{-1.85}\lb{9.12}{-1.85}{\Ort(6)}\nd{10.64}{-1.85}\lb{10.64}{-1.85}{\Sp(2)}\bo{12.16}{-1.85}{2}\nd{12.16}{-1.85}\lb{12.16}{-1.85}{\Ort(4)}\draw[thin] (9.12,-2.26)--(9.12,-2.35)--(12.16,-2.35)--(12.16,-2.26);\end{tikzpicture}
+
+\vspace{4pt}
+\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,-2.40) (0,0.15);\node[font=\small,anchor=west] at (-2.95,0.00) {entries of $\lambda$};\node[font=\small,anchor=west] at (-2.95,-0.38) {$s_i$};\node[font=\small,anchor=west] at (-2.95,-0.98) {$\mathfrak{sl}_{6}$};\node[font=\small,anchor=west] at (-2.95,-1.85) {$\mathfrak{sp}_{3}$};\node[font=\small] at (8.55,0.00) {$4$};\node[font=\small] at (6.65,0.00) {$1$};\node[font=\small] at (4.75,0.00) {$1$};\node[font=\small] at (2.85,0.00) {$0$};\node[font=\small] at (0.95,0.00) {$0$};\node[font=\small] at (-0.95,0.00) {$0$};\node[font=\scriptsize] at (7.60,-0.38) {$3$};\node[font=\scriptsize] at (5.70,-0.38) {$3$};\node[font=\scriptsize] at (3.80,-0.38) {$3$};\node[font=\scriptsize] at (1.90,-0.38) {$2$};\node[font=\scriptsize] at (0.00,-0.38) {$1$};\draw (0.00,-0.98)--(7.60,-0.98);\bo{7.60}{-0.98}{3}\nd{7.60}{-0.98}\lb{7.60}{-0.98}{\U(3)}\nd{5.70}{-0.98}\lb{5.70}{-0.98}{\U(3)}\bo{3.80}{-0.98}{1}\nd{3.80}{-0.98}\lb{3.80}{-0.98}{\U(3)}\nd{1.90}{-0.98}\lb{1.90}{-0.98}{\U(2)}\nd{0.00}{-0.98}\lb{0.00}{-0.98}{\U(1)}\draw (0.00,-1.85)--(7.60,-1.85);\bo{0.00}{-1.85}{1}\dn{0.00}{-1.85}\lb{0.00}{-1.85}{\Sp(1)}\nd{1.90}{-1.85}\lb{1.90}{-1.85}{\SO(3)}\bo{3.80}{-1.85}{1}\dn{3.80}{-1.85}\lb{3.80}{-1.85}{\Sp(2)}\nd{5.70}{-1.85}\lb{5.70}{-1.85}{\SO(4)^-}\bo{7.60}{-1.85}{4}\dn{7.60}{-1.85}\lb{7.60}{-1.85}{\Sp(2)}\end{tikzpicture}
+\end{center}
+A bracket joins $\Ort$ nodes with one common reflection. A double circle is an $\Sp$ node taken at a singular point. Three more examples, $(4^2,1)$ of $\so_9$, $(5,3,2^2,1)$ of $\so_{13}$ and $(4,3^2,2)$ of $\spa_6$. The last two are not special:
+\begin{center}
+\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,-0.40) (0,0.50);\draw (0.00,0.00)--(7.80,0.00);\nd{0.00}{0.00}\lb{0.00}{0.00}{\SO(2)}\nd{1.30}{0.00}\lb{1.30}{0.00}{\Sp(1)}\nd{2.60}{0.00}\lb{2.60}{0.00}{\SO(4)}\nd{3.90}{0.00}\lb{3.90}{0.00}{\Sp(2)}\nd{5.20}{0.00}\lb{5.20}{0.00}{\SO(6)}\bo{6.50}{0.00}{2}\nd{6.50}{0.00}\lb{6.50}{0.00}{\SO(6)}\nd{7.80}{0.00}\lb{7.80}{0.00}{\Sp(1)}\end{tikzpicture}\\[4pt]
+\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,-0.55) (0,0.50);\draw (0.00,0.00)--(13.00,0.00);\nd{0.00}{0.00}\lb{0.00}{0.00}{\SO(2)}\nd{1.30}{0.00}\lb{1.30}{0.00}{\Sp(1)}\nd{2.60}{0.00}\lb{2.60}{0.00}{\SO(4)}\nd{3.90}{0.00}\lb{3.90}{0.00}{\Sp(2)}\nd{5.20}{0.00}\lb{5.20}{0.00}{\SO(6)}\nd{6.50}{0.00}\lb{6.50}{0.00}{\Sp(3)}\nd{7.80}{0.00}\lb{7.80}{0.00}{\SO(8)}\nd{9.10}{0.00}\lb{9.10}{0.00}{\Ort(8)}\nd{10.40}{0.00}\lb{10.40}{0.00}{\Sp(3)}\nd{11.70}{0.00}\lb{11.70}{0.00}{\Ort(6)}\nd{13.00}{0.00}\lb{13.00}{0.00}{\Ort(4)}\draw[thin] (9.10,-0.41)--(9.10,-0.50)--(11.70,-0.50)--(11.70,-0.41);\end{tikzpicture}\\[4pt]
+\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,-0.55) (0,0.50);\draw (0.00,0.00)--(13.00,0.00);\bo{0.00}{0.00}{1}\dn{0.00}{0.00}\lb{0.00}{0.00}{\Sp(1)}\nd{1.30}{0.00}\lb{1.30}{0.00}{\SO(3)}\dn{2.60}{0.00}\lb{2.60}{0.00}{\Sp(2)}\nd{3.90}{0.00}\lb{3.90}{0.00}{\SO(5)}\dn{5.20}{0.00}\lb{5.20}{0.00}{\Sp(3)}\nd{6.50}{0.00}\lb{6.50}{0.00}{\SO(7)}\bo{7.80}{0.00}{1}\dn{7.80}{0.00}\lb{7.80}{0.00}{\Sp(4)}\nd{9.10}{0.00}\lb{9.10}{0.00}{\Ort(8)}\bo{10.40}{0.00}{2}\dn{10.40}{0.00}\lb{10.40}{0.00}{\Sp(4)}\nd{11.70}{0.00}\lb{11.70}{0.00}{\SO(6)^-}\bo{13.00}{0.00}{2}\dn{13.00}{0.00}\lb{13.00}{0.00}{\Sp(2)}\end{tikzpicture}
+\end{center}
+The program \file{quiver.py} (in \file{coulomb/code/general\_rule}, with the tests of section~5) prints the quiver of any partition, for example \file{python3 quiver.py so 5,2,2,1}, or of a whole algebra, for example \file{python3 quiver.py sp all 6}.
+
+\hd{Special orbits.} An orbit of $\so_N$ is special exactly when its chain can be written with alternating $\SO$ and $\Sp$ nodes. For this, a single $\Ort(2r)[f]$ may be written as $\Sp(r)[f+4]$, and $\Sp(r)[2]$ as $\SO(2r+1)$ if the boxes of its neighbours are raised by one. For all other orbits one or two ordinary edges join nodes of the same type. An orbit of $\spa_n$ is special exactly when no node carries a minus sign. I checked this for the orbits up to $\so_{24}$ and $\spa_9$.
+
+\section*{3. The monopole formula for $\so_N$}
+Let $c_i(x)$ be the number of fluxes with $|m|\ge x$ on the node in gap $i$, and $c_0=c_{N-1}=0$. For the chain of any orbit
+\[H(t)=\sum_{\rm fluxes}t^{2\Delta}P(t;m),\qquad 2\Delta=\sum_{x\ge1}\ \sum_{i=1}^{N-1}\bigl(c_i(x)-c_{i-1}(x)\bigr)^2 .\]
+So $2\Delta$ is the same function for all orbits of $\so_N$, and it is positive for every nonzero flux. The orbit enters only through the number of fluxes of each node, which is $\lfloor s_i/2\rfloor$, through the Casimir factors $P$ and through the reflections.
+
+\section*{4. Proof for $\so_N$}
+The claim is that the chain gives the Hilbert series of $\C[O_\lambda]$, the functions on the orbit. These are the functions on the normalisation of its closure. Let $X$ be a generic antisymmetric matrix in $O_\lambda$. Let $X_n$ be its upper left $n\times n$ block, $\chi_n(z)=\det(z-X_n)$, and $v_n$ the first $n$ entries of column $n+1$ of $X$. The node in gap $i$ belongs to the block with $n=N-i$, and I write $r_n=\lfloor s_i/2\rfloor$.
+
+\hd{(a) Nodes.} $\chi_n(z)/z^N$ is an $i\times i$ minor of $(z-X)^{-1}$, so its pole at $z=0$ has order at most $\lambda_1+\dots+\lambda_i$. The nonzero eigenvalues of $X_n$ come in pairs $\pm w$. So there are at most $r_n$ pairs. This bound is reached: a generic $X$ has $r_n$ different pairs $\pm w_{n,1},\dots,\pm w_{n,r_n}$, and the nilpotent part of $X_n$ has the partition $(\lambda_{i+1},\lambda_{i+2},\dots)$, or $(\lambda_{i+1}+1,\lambda_{i+2},\dots)$ if $s_i$ is odd. The sum of all $r_n$ is $\frac12\dim O_\lambda$.
+
+\hd{(b) Boxes and edges.} Expand $v_n$ in eigenvectors of $X_n$. This gives $X_{n,n+1}=\sum_j(u^+_{n,j}+u^-_{n,j})+Z_n$, where $u^\pm_{n,j}$ belongs to the eigenvalue $\pm w_{n,j}$ and $Z_n$ to the eigenvalue 0. With $w=w_{n,j}$,
+\[u^+_{n,j}\,u^-_{n,j}=\frac{\chi_{n+1}(w)\,\chi_{n-1}(w)}{\chi_n'(w)^2}=\frac{w^{f_n}\prod_k(w^2-w_{n+1,k}^2)\prod_k(w^2-w_{n-1,k}^2)}{4\prod_{k\ne j}(w^2-w_{n,k}^2)^2},\qquad f_n=4r_n-2-2r_{n-1}-2r_{n+1}.\]
+This is the relation between abelian monopole operators of flux $\pm1$ in a chain with ordinary edges \ct{4}. A node with $f_n\ge0$ is $\SO(2r_n)[f_n]$, $f_n=-2$ is $\Sp(r_n)[2]$, and $f_n=-4$ is $\Sp(r_n)$. These are the three cases of the table. The commutators of $\so_N$ fix the Poisson brackets to the usual ones of such a chain.
+
+\hd{(c) Reflections.} $Z_n=0$ if $s_i$ is even. If $s_i$ is odd, then $Z_n=\pm\sqrt{-1}\,p_{n-1}p_{n+1}/p_n^2$ with $p_n=\prod_jw_{n,j}$ and $p_0=p_N=1$. This value follows from $\chi_{n\pm1}$ and from the order of the pole of $(z-X_{n+1})^{-1}$ at $z=0$. Conversely, (b) and (c) build a matrix in $O_\lambda$, block by block, from any generic values of $w$ and $u^+$. So the rational functions on $O_\lambda$ are $\C(w,u^+)^\Gamma$. Here $\Gamma$ consists of the permutations and sign changes of the $w_{n,j}$ that leave every $Z_n$ fixed. A sign change also exchanges $u^+$ and $u^-$. So the signs of $p_{n-1}$ and $p_{n+1}$ can change only together if $s_i$ is odd, and $p_0=p_N=1$ have a fixed sign. This is the rule for the reflections.
+
+\hd{(d) The Coulomb branch algebra is $\C[O_\lambda]$.} Let $A$ be the algebra of all functions in $\C(w,u^+)^\Gamma$ that belong to the known Coulomb branch algebra of rank one near a generic point of each wall $w_{n,j}=\pm w_{n,k}$, $w_{n,j}=\pm w_{n+1,k}$, $w_{n,j}=0$. $A$ is normal and closed under Poisson brackets. It contains every $X_{n,n+1}$, because $Z_n$ is exactly the extra term that a pure $\Sp(1)$ needs at $w=0$. So it contains all entries of $X$, and with them $\C[O_\lambda]$, which is the integral closure of the algebra of these entries. Conversely, $\so_N$ acts on $A$ by Poisson brackets and preserves the degree, and $A$ has finitely many independent functions in each degree by (e). A rational function on an orbit that lies in a finite-dimensional representation of the group is regular. So $A=\C[O_\lambda]$.
+
+\hd{(e) The series of $A$ is the monopole formula.} Take $\SO$ nodes first, and the invariants under the common reflections at the end. Filter $A$ by the Euclidean length of the flux. The leading coefficients at length $\ell$ lie in a free module $L_\ell$ over the polynomial ring $S$ of Casimir invariants of all nodes, and the monopole formula counts $L_\ell$. Let $K$ be the cokernel of $A_{\le\ell}\to L_\ell$. It has to vanish.
+
+Near a generic point of codimension one or two only a theory of rank at most two remains. It is always a gauge theory: two $\SO(2)$ nodes joined by an ordinary edge are $\U(1)^2$ with two hypermultiplets, two $\Sp(1)[2]$ nodes are $\Sp(1)[1]-\SO(3)$, and the other cases have an $\SO$ and an $\Sp$ node, or only one kind of node. For gauge theories the monopole formula is a theorem \ct{5}, \ct{6}, so $K=0$ there. If $K\ne0$, an associated prime $\mathfrak p$ of $K$ therefore has height at least three. By induction $A_{<\ell}$ is a free $S$-module, so $H^2_{\mathfrak p}(A_{<\ell})=0$. $A_{\le\ell}$ is defined by conditions in codimension one, so $H^1_{\mathfrak p}(A_{\le\ell})=0$. The sequence $0\to A_{<\ell}\to A_{\le\ell}\to L_\ell\to K\to0$ then gives $H^0_{\mathfrak p}(K)=0$, a contradiction. So $K=0$, $A_{\le\ell}$ is free, and the formula holds. $\square$
+
+\hd{(f) Covers.} If all $\Ort$ nodes are replaced by $\SO$ nodes, the same argument gives the functions on the universal $\SO(N)$-cover of $O_\lambda$. The number of common reflections is the number of different odd parts minus one, or zero if there is no odd part.
+
+\section*{5. Tests}
+\begin{center}\small\renewcommand{\arraystretch}{1.1}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}p{7.7cm}@{\quad}p{9.4cm}@{}}\toprule
+what was compared & range and result\\\midrule
+the rule with the two longer rules of my earlier notes & 4082 orbits of $\so_3$ to $\so_{28}$, 247 orbits of $\spa_2$ to $\spa_8$: same nodes, boxes and reflections\\
+Hilbert series with the exact series of the orbit, $\so_N$ & 130 orbits of $\so_5$ to $\so_{13}$ (the earlier lists): equal. New, 165 orbits of $\so_{14}$, $\so_{15}$, $\so_{16}$: equal through $t^{24}$\\
+the same for $\spa_n$, with all charges & 85 orbits of $\spa_2$ to $\spa_6$: equal through $t^{18}$ or more. New, 63 orbits of $\spa_7$ through $t^{10}$ and 99 orbits of $\spa_8$ through $t^6$: equal\\
+(a): eigenvalues and nilpotent part of all blocks of a random matrix in the orbit & 133 orbits of $\so_3$ to $\so_{13}$; 149 orbits of $\spa_1$ to $\spa_7$, blocks of even size: as stated\\
+(b), (c): partition of the matrix built from random $w$ and $u^+$ & 133 orbits of $\so_3$ to $\so_{13}$: always $\lambda$. Without the terms $Z_n$ it is never $\lambda$ (52 orbits of $\so_3$ to $\so_{10}$)\\
+(f): functions on $T^*(\SO(N)/P)$, for all parabolic subgroups $P$ & 85 cases of $\so_5$ to $\so_{12}$, of which 15 are double covers of an orbit: all equal to the chain with some reflections not gauged, through $t^{18}$\\\bottomrule
+\end{tabular}\end{center}
+The exact series come from the resolution of the orbit closure, or from $T^*(\SO(N)/P)$, and use no quiver.
+
+\section*{6. Where the rule stops}
+\begin{pts}
+\item \hd{Closures that are not normal.} The series of the closure itself needs the cut-and-glue correction of \file{nonnormal\_closures\_all.pdf}.
+\item \hd{The $\Sp$ nodes for $\spa_n$.} An $\Sp(k)$ node that sees $4k$ half-hypermultiplets is bad, and its monopole formula diverges. It is replaced by a finite function $T_k$, the series at a most singular point of its Coulomb branch \ct{7}. The formula for $T_k$ and the exact meaning of $\SO(M)^-$ are in \file{sp6\_all\_orbits\_chains.pdf}, section~2. $T_1$ and $T_2$ are gauge theories, but $T_3$ already contains a theory of rank one that no $\U$, $\SU$, $\SO$ or $\Sp$ node gives.
+\item \hd{Why $\spa_n$ is different, and what a proof would need.} The blocks of $\spa_n$ have even size, so the $\SO$ nodes in the even gaps $i$ again count eigenvalues, $\lfloor s_i/2\rfloor$ pairs. From one block to the next the matrix grows by two rows, and the functions in this step do not commute. $T_k$, $k=\lceil s_i/2\rceil$, is the series of the slice to the partition $(s_i,s_i)$ in the nilpotent cone of $\so_{2s_i}$ if $s_i$ is even, and of $\spa_{s_i}$ if $s_i$ is odd. I expect that these slices describe the step, and that section~4 can be repeated with them, but I have not done it.
+\item \hd{Orbits of $\so_N$ that are not special.} The formula with an ordinary edge between nodes of the same type has no known Lagrangian of its own. By section~4 its Coulomb branch algebra exists anyway.
+\item \hd{Other quivers.} The unitary quivers of my notes, and those with double edges or Chern--Simons levels, cover only some families of orbits, for example the orbits of height two.
+\item \hd{Very even orbits.} The two orbits with the same partition have the same chain.
+\item \hd{Literature.} For special orbits the chains are known \ct{1}, \ct{2}, and \ct{3} discusses $\SO$ against $\Ort$ nodes for $\so_N$. I did not find a general rule that includes the other orbits, or a proof. A paper of Finkelberg, Hanany and Nakajima on Coulomb branches of orthosymplectic quivers is announced as in preparation in \ct{8}, so there may be overlap.
+\end{pts}
+
+\section*{References}
+\footnotesize\begin{list}{}{\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\leftmargin}{0.8cm}\setlength{\labelwidth}{0.6cm}}
+\rf{1}{D. Gaiotto, E. Witten, \textit{S-duality of boundary conditions in $N=4$ super Yang--Mills theory}}{0807.3720}
+\rf{2}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \textit{$T^\sigma_\rho(G)$ theories and their Hilbert series}}{1410.1548}
+\rf{3}{S. Cabrera, A. Hanany, Z. Zhong, \textit{Nilpotent orbits and the Coulomb branch of $T^\sigma(G)$ theories: special orthogonal vs orthogonal gauge group factors}}{1707.06941}
+\rf{4}{M. Bullimore, T. Dimofte, D. Gaiotto, \textit{The Coulomb branch of 3d $N=4$ theories}}{1503.04817}
+\rf{5}{A. Braverman, M. Finkelberg, H. Nakajima, \textit{Towards a mathematical definition of Coulomb branches of 3-dimensional $N=4$ gauge theories, II}}{1601.03586}
+\rf{6}{A. Braverman, G. Dhillon, M. Finkelberg, S. Raskin, R. Travkin, \textit{Coulomb branches of noncotangent type}}{2201.09475}
+\rf{7}{B. Assel, S. Cremonesi, \textit{The infrared fixed points of 3d $N=4$ $USp(2N)$ SQCD theories}}{1802.04285}
+\rf{8}{Y. Shen, C. Su, R. Xiong, \textit{Quantized Coulomb branches of separated cotangent type and orthosymplectic quivers}}{2608.16091}
+\end{list}
+\end{document}

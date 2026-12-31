@@ -1,0 +1,117 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.4cm,footskip=0.7cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array,longtable,needspace}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\SU}{\mathrm{SU}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spa}{\mathfrak{sp}}
+\newcommand{\q}[3]{\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,#1) (0,#2);#3\end{tikzpicture}}
+\newcommand{\nd}[1]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.3pt] at (#1,0) {};}
+\newcommand{\dn}[1]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=7.8pt] at (#1,0) {};\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=4.2pt] at (#1,0) {};}
+\newcommand{\lb}[2]{\node[font=\scriptsize,inner sep=0pt] at (#1,-0.27) {$#2$};}
+\newcommand{\bo}[2]{\draw (#1,0)--(#1,0.34);\node[rectangle,draw=black,fill=white,font=\tiny,inner sep=1.0pt,minimum size=6.1pt] at (#1,0.34) {#2};}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\emergencystretch=2em\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}\setlength{\LTleft}{0pt}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-9pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\newenvironment{pts}{\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{1pt}}{\end{itemize}}
+\begin{document}
+\begin{center}{\Large A chain of $\SO$ and $\Sp$ nodes for every nilpotent orbit closure of $\spa_6$,\\[2pt]and why the usual quivers are missing for most of them}\\[4pt]30 December 2026\end{center}
+
+\section*{1. Result}
+My note of 28 December (\file{sp6\_all\_orbits\_quivers.pdf}) found quivers with ordinary or non-simply laced edges for 7 of the 39 nonzero nilpotent orbits of $\spa_6=\mathfrak{usp}(12)$. This note says why the other 32 are missing, and gives a replacement for all 39.
+\begin{pts}
+\item \hd{One rule gives a chain for all 39 orbits.} It is a row of $\SO(N)$ and $\Sp(k)$ nodes with ordinary edges, as for $\so_N$ (section~2). All 39 chains are in section~3. The Hilbert series agrees with that of the orbit closure, with all $\spa_6$ charges, through $t^{%%K6%%}$. The same rule gives every orbit of $\spa_2$ to $\spa_5$, and also the 63 orbits of $\spa_7$, which I had not used to find it (section~6).
+\item \hd{Why I had dropped such chains.} Each $\Sp(k)$ node has $4k$ half-hypermultiplets, two fewer than a balanced node. The flux $(m,0,\dots,0)$ then has $2\Delta=0$ for every $m$, so the usual monopole formula diverges. But the Coulomb branch of such a node has two most singular points \ct{3}, and I take the node at one of them. There it contributes a finite function $T_k$, which section~2 gives in closed form. So these nodes are not ordinary nodes, but the edges are ordinary.
+\item \hd{Why ordinary nodes are not enough.} $T_1$ and $T_2$ are gauge theories. $T_3$ contains a theory of rank one with the Hilbert series of the $E_7$ surface singularity, and no $\U$, $\SU$, $\SO$ or $\Sp$ node has that series. For 30 of the 32 orbits the chain has a node with $k\ge3$. A count of commuting functions singles out the same 30 orbits (section~4). The other two are $(4,1^8)$ and $(4,2,1^6)$.
+\item \hd{Searching harder for quivers with ordinary nodes only gave nothing new} (section~5).
+\end{pts}
+The rule is checked by computer and not proved. I also have no proof that the 32 orbits have no quiver with ordinary nodes.
+
+\section*{2. The rule}
+\hd{The chain} belongs to the blocks $\spa_1\subset\spa_2\subset\dots\subset\spa_n$, from left to right:
+\[\Sp(k_1)-\SO(N_1)-\Sp(k_2)-\SO(N_2)-\cdots-\SO(N_{n-1})-\Sp(k_n) .\]
+Let $\lambda$ be a special orbit and $\rho$ its dual partition of $2n+1$: add 1 to $\lambda_1$, take the $B$-collapse and transpose. Put $n_i=\sum_a\min(\rho_a,i)-i$. Read from right to left, the nodes are $\Sp(n_1/2)$, $\SO(n_2)$, $\Sp(n_3/2),\dots,\Sp(n_{2n-1}/2)$. The box of node $i$ holds as many half-hypermultiplets as $\rho$ has parts equal to $i$, and the box of the leftmost node holds one more. Every $\SO(N)$ node then sees $2N$ half-hypermultiplets and every $\Sp(k)$ node $4k$. For special orbits this is the known quiver $T^\rho[\SO(2n+1)]$, whose $\Sp$ nodes are bad \ct{1}, \ct{2}.
+
+For example, $(6)$ of $\spa_3$ has $\rho=(1^7)$ and the chain $\Sp(1)[1]-\SO(3)-\Sp(2)-\SO(5)-\Sp(3)[7]$, where $[f]$ is a box with $f$ half-hypermultiplets.
+
+The same numbers come from a generic matrix of the orbit, as for $\so_N$. Its $\spa_j$ block has $\lfloor N_j/2\rfloor$ pairs of nonzero eigenvalues. The number $k_j$ is half the dimension of the reduced space in the step from $\spa_{j-1}$ to $\spa_j$.
+
+\hd{The formula.} Let $m_j$ be the flux of $\SO(N_j)$, $f_j$ its box, and $x_1,\dots,x_n$ the $\spa_n$ fugacities. Then
+\[H(t;x)=\sum_{m_1,\dots,m_{n-1}}\ \prod_{j=1}^{n-1}t^{\,V(m_j)+f_j\sum_i|m_{j,i}|}\,P(t;m_j)\ \prod_{j=1}^{n}T_{k_j}\bigl(t;x_j;\,m_{j-1},m_j,0,\dots,0\bigr).\]
+$V=-2\sum_{\alpha>0}|\alpha(m)|$ and $P$ are the usual vector multiplet and Casimir factors of $\SO(N)$. The $\Sp$ nodes have no flux of their own here, because $T_k$ already contains the sum over it.
+
+\hd{Lattice.} All fluxes $m_j$ are integers, modulo the Weyl group of $\SO(N_j)$; for $\SO(2r)$ the last entry can be negative. No half-odd copy is added. The only changes to this lattice are the two rules for reflections below.
+
+\hd{The $\Sp(k)$ node.} $T_k(t;x;s)$ depends on a flux $s_1\ge\dots\ge s_{2k-1}\ge|s_{2k}|$ of $\SO(4k)$, made of the fluxes of the two neighbours and zeros. It is the Coulomb branch series of $T_\rho[\SO(4k)]$ with $\rho=(2k,2k)$, for which there is a finite Hall--Littlewood formula \ct{2}:
+\[T_k=t^{\,2\sum_i(2k-i)s_i}\,(1-t^2)^{2k}K_k(x)\sum_{w\in W(\so_{4k})}w\Bigl[\,\prod_i a_i^{s_i}\prod_{\alpha>0}\frac{1-t^2a^{-\alpha}}{1-a^{-\alpha}}\Bigr]_{a_i=x\,t^{2k+1-2i}}\,,\]
+\[K_k(x)=\prod_{i=1}^{k}\frac{1}{(1-t^{4i})(1-x^2t^{4i-2})(1-t^{4i-2})(1-x^{-2}t^{4i-2})}\,.\]
+For odd $k$ the right-hand side is taken with $-s_{2k}$ in place of $s_{2k}$. The first term of $T_k(t;x;s)$ is then $t^{e}\prod_{i=1}^k\chi_{s_{2i-1}-s_{2i}}(x)$ for all $k$, with $\chi_j$ the character of the spin $j/2$ representation of $\SU(2)$ and $e=(2k-1)s_1+(2k-3)(s_2+s_3)+\dots+(s_{2k-2}+s_{2k-1})-s_{2k}$.
+
+For example, $(4)$ of $\spa_2$ has the chain $\Sp(1)[1]-\SO(3)-\Sp(2)[5]$. At order $t^2$ the flux $m=0$ gives $\chi_2(x_1)+\chi_2(x_2)$ and $m=1$ gives $t^{-2}\cdot t\chi_1(x_1)\cdot t^3\chi_1(x_2)$. Together these are the $3+3+4=10$ generators of $\spa_2$.
+
+\hd{Reflections.} The two singular points of an $\Sp(k)$ node are exchanged by a reflection in $\Ort(4k)$. So the reflections of neighbouring $\SO(2r)$ nodes are symmetries only together, unless the $\Sp$ node between them has a box. Such a group of nodes has a common reflection if the $\Sp$ nodes at both of its ends have a box or an $\SO(\text{odd})$ neighbour. There are two cases.
+\begin{pts}
+\item \hd{Special orbits: the reflection is gauged,} for each group. The nodes are marked $+$. $H$ is half the sum of the formula above and of the same formula with the last entry of every marked flux equal to 0 and the Pfaffian counted with the opposite sign, that is, with $1/(1+t^{2r'})$ in place of $1/(1-t^{2r'})$ for an unbroken $\SO(2r')$. For $\so_N$ such a simultaneous projection is known \ct{9}.
+\item \hd{Other orbits: the locus fixed by the reflection,} in the chain of the special orbit of the same special piece. The nodes are marked $-$; their $\spa_j$ block has one pair of nonzero eigenvalues less than $\lfloor N_j/2\rfloor$. A node $\SO(2r)^-$ has the fluxes, $V$ and $P$ of $\Sp(r-1)$ and in addition a number $\varepsilon\in\{0,1\}$. An $\Sp(k)$ node next to $\varepsilon$ and $\varepsilon'$ (0 if there is none) gets one more flux $1$ in $T_k$ if $\varepsilon+\varepsilon'$ is odd. Other groups of the same chain stay gauged. This fits the theorem of Kraft and Procesi that a special piece is the quotient of a smooth variety by a group $(\Z_2)^d$ \ct{6}, \ct{7}.
+\end{pts}
+For example, $(4,2)$ and $(4,1^2)$ of $\spa_3$ have the chain $\Sp(1)[1]-\SO(3)-\Sp(2)[1]-\SO(4)^\pm-\Sp(2)[4]$, with $+$ for $(4,2)$ and $-$ for $(4,1^2)$.
+
+\section*{3. The 39 chains}
+Double circles are $\Sp(k)$ nodes with $4k$ half-hypermultiplets, taken at a singular point. Boxes hold half-hypermultiplets, and all edges are ordinary. Section~4 explains the column ``missing''. The last column is the number of quivers with ordinary nodes in my note of 28 December. A star marks the orbits that are not special. A dagger means that the closure is not normal, and the chain gives its normalisation. The chains for $\spa_2$ to $\spa_7$ are in \file{chains.txt}.
+%%TABLE%%
+
+\section*{4. Why the $\Sp$ nodes are not ordinary nodes}
+\hd{Where $\spa_n$ differs from $\so_N$.} An irreducible representation of $\so_N$ restricted to $\so_{N-1}$ contains no representation twice. For $\spa_n\supset\spa_{n-1}$ it does, and the multiplicity space is an irreducible representation of $n$ copies of $\SU(2)$ \ct{5}. Something must stand for this space between the blocks $\spa_{n-1}$ and $\spa_n$, and that is the $\Sp(k)$ node. The first term of $T_n$ is the character of the multiplicity space, and $T_n$ is the kernel that expresses the Hall--Littlewood functions of $\spa_n$ through those of $\spa_{n-1}$. For the regular orbit the rule is this identity, used $n-1$ times.
+
+\hd{What the nodes are.} I compared $T_k$ with gauge theories (\file{check\_nodes.py}):
+\begin{center}\small\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lll@{}}\toprule
+$k$ & $T_k$ & checked\\\midrule
+1 & $\U(1)$ with two flavours & all fluxes with $s_1\le4$, through $t^{12}$\\
+2 & $\SO(2)-\Sp(1)$ with a half-hypermultiplet in $(\mathbf 2,\mathbf 8_s)$ of $\Sp(1)\times\SO(8)$ & all fluxes with $s_1\le3$, through $t^{12}$\\
+3 & $\SO(2)-\Sp(1)-{}$a theory of rank one with the series $\dfrac{1+t^{18}}{(1-t^8)(1-t^{12})}$ & zero flux, through $t^{80}$\\\bottomrule
+\end{tabular}\end{center}
+This series is that of the $E_7$ singularity. The rank one theory should be the one of Minahan and Nemeschansky with $E_7$ flavour symmetry \ct{8}, since $E_7\supset\SU(2)\times\SO(12)$. It appears together with an $\SU(2)$ node also at infinite coupling of the $\Sp(2)$ theory with six flavours \ct{10}. For $k=4,5,6$, too, the rest of $T_k$ after $\SO(2)-\Sp(1)$ has no function below $t^8$. But every $\U$, $\SU$, $\SO$ or $\Sp$ node brings a Casimir invariant of degree $t^2$ or $t^4$.
+
+\hd{The same conclusion from commuting functions.} In a quiver of rank $D$ the Casimir invariants of the nodes are $D$ independent commuting functions on the orbit closure, and their eigenvalues generate circle actions. For $\so_N$ the Casimir invariants of the blocks $\so_2\subset\so_3\subset\dots$ are $D$ such functions on every orbit; I checked the 133 nonzero orbits of $\so_3$ to $\so_{13}$. For $\spa_n$ I counted the Casimir invariants for all chains of subalgebras built from $\spa_a\times\spa_b$, $\mathfrak u_a$, $\spa_1\times\so_a$ and $\spa_a\times\so_b$. The column ``missing'' in section~3 is $D$ minus the best count.
+\begin{pts}
+\item In $\spa_3$ and $\spa_4$ the orbits with a quiver are exactly those where no function is missing (6 of 7 and 8 of 13). In $\spa_5$ and $\spa_6$ there are only two more such orbits, $(4,1^{2n-4})$ and $(4,2,1^{2n-6})$.
+\item For the other 30 orbits of $\spa_6$, 2 to 10 functions are missing. For %%NEQ%% of the 39 orbits the number is $\sum(k_j-2)$ over the nodes with $k_j\ge3$. So $T_k$ has only two functions of this kind and lacks $k-2$.
+\item For the other %%NNE%% orbits a different chain of subalgebras does better. Among them are $(2^5,1^2)$ and $(2^6)$: their chains have nodes $\Sp(3)$, but the unitary subalgebras give all $D$ functions, and these two orbits do have unitary quivers.
+\end{pts}
+\hd{The two orbits in between.} For $(4,1^8)$ and $(4,2,1^6)$ all $k_j\le2$. With $T_1$ and $T_2$ written as above they are gauge theories with $\U$, $\SO$ and $\Sp$ nodes, but some half-hypermultiplets are charged under an $\Sp(1)$ node and both of its neighbours at once, which is not an edge. For the double cover of $(4,2,1^6)$ I found a quiver with ordinary edges (note of 28 December), but not for the two orbits themselves. Nothing here excludes one.
+
+\section*{5. The harder search for ordinary nodes}
+The edges are ordinary, double or triple. The nodes are $\U$, $\SO$ and $\Sp$, in the first search also $\SU$. ``Over-balance $\le b$'' means that no node has more than $b$ half-hypermultiplets above balance.
+\begin{pts}
+%%SEARCH%%
+\end{pts}
+
+\section*{6. Checks and limits}
+\begin{pts}
+\item \hd{Series and charges.} I compared the formula with the orbit closure at random fugacities $x_1,\dots,x_n$ modulo a prime. The orbit series comes from the resolution of the closure and uses no quiver (\file{check\_chains.py}). All orbits agree: %%ORDERS%%.
+\item \hd{Branching identity.} For $\spa_2$, $\spa_3$, $\spa_4$ the kernel $T_n$ reproduces the Hall--Littlewood functions for all weights with $l_1\le3,2,1$, through $t^{12},t^{10},t^8$ above the leading term.
+\item \hd{Ranks.} For all 148 nonzero orbits of $\spa_2$ to $\spa_7$ the numbers $N_j$ and $k_j$ of the rule are those of a random matrix of the orbit (\file{check\_ranks.py}).
+\item \hd{Not proved.} The agreement is through a finite order. I did not derive from the gauge theory that a singular point gives $T_k$. I take it from the Higgs branch there, which is one of the two cones of \ct{4}. The count of section~4 covers only the chains listed there, so it is evidence and not a proof that 30 orbits have no ordinary quiver.
+\item \hd{Literature.} The chains of the special orbits are known as quivers \ct{1}. I did not find the formula with $T_k$, or the chains of the other orbits, in a short search. A recent paper treats bad $\Sp$ theories with other methods \ct{11}. I could read only its abstract.
+\end{pts}
+
+\section*{References}
+\small\begin{list}{}{\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\leftmargin}{0.8cm}\setlength{\labelwidth}{0.6cm}}
+\rf{1}{D. Gaiotto, E. Witten, \textit{S-duality of boundary conditions in $N=4$ super Yang--Mills theory}}{0807.3720}
+\rf{2}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \textit{$T^\sigma_\rho(G)$ theories and their Hilbert series}}{1410.1548}
+\rf{3}{B. Assel, S. Cremonesi, \textit{The infrared fixed points of 3d $N=4$ $USp(2N)$ SQCD theories}}{1802.04285}
+\rf{4}{G. Ferlito, A. Hanany, \textit{A tale of two cones: the Higgs branch of $Sp(n)$ theories with $2n$ flavours}}{1609.06724}
+\rf{5}{O. Yacobi, \textit{An analysis of the multiplicity spaces in branching of symplectic groups}}{0907.3247}
+\item[\hypertarget{r6}{[6]}] H. Kraft, C. Procesi, \textit{A special decomposition of the nilpotent cone of a classical Lie algebra}, \href{https://www.numdam.org/item/AST_1989__173-174__271_0/}{Ast\'erisque 173--174 (1989) 271}.
+\rf{7}{D. Juteau, P. Levy, E. Sommers, S. Yu, \textit{Lusztig's special pieces conjecture}}{2607.15406}
+\rf{8}{J. Minahan, D. Nemeschansky, \textit{Superconformal fixed points with $E_n$ global symmetry}}{hep-th/9610076}
+\rf{9}{S. Cabrera, A. Hanany, Z. Zhong, \textit{Nilpotent orbits and the Coulomb branch of $T^\sigma(G)$ theories: special orthogonal vs orthogonal gauge group factors}}{1707.06941}
+\rf{10}{P. Argyres, N. Seiberg, \textit{S-duality in $N=2$ supersymmetric gauge theories}}{0711.0054}
+\rf{11}{R. Comi, S. Garavaglia, \textit{Algorithmic mirror dualization through bad theories: symplectic theories and antisymmetric matter}}{2612.29349}
+\end{list}
+\end{document}

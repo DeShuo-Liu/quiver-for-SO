@@ -132,3 +132,7 @@ Of the four matches with D = 5 one is no. 3 of (3,3) of so(6).  The other three 
 for D = 10 with nos. 3 and 2 of (2,2,2,2,1,1) of so(10).
 
 4. Fluxes finer than half-odd (../../fine_fluxes/scan_fine.cpp): D = 2 and 3 here, output in fine_logs/; D = 4 to 13 in ../../fine_fluxes/logs.
+
+5. 28 December 2026: correction of tree.cpp.  With five or more double edges it missed trees in which one short part is joined to at least five long parts.  The runs with five
+double edges (D = 5 to 9) were repeated with the corrected program, and D = 5 to 8 also with six double edges.  All matches are in the list, or are the quivers with the wrong
+symmetry in charges.txt.  The same holds for all trees with every node balanced, for D = 2 to 25 and U(r) nodes up to r = 8 (trees tested at t^4: 14 to 21 thousand for D = 23, 24, 25).

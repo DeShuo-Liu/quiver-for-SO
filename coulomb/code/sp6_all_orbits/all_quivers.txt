@@ -1,0 +1,100 @@
+Coulomb quivers for the nilpotent orbit closures of sp(6) = usp(12): plain list, same numbers as in sp6_all_orbits_quivers.pdf
+
+[f]       box: f half-hypermultiplets, or f flavours on a U(r) node
+-         ordinary edge
+=         ordinary edge counted twice
+=>, <=    double edge, the arrow points to the short node
+'         nodes with a prime can have half-odd fluxes, all together
+{ , }     further legs of the node before the bracket
+*         non-special orbit;   +  closure not normal, the quiver gives its normalisation (nonnormal.py: the closure of (3,3,1^6) itself)
+[k of n]  k of n allowed lattice copies are summed (no entry: all of them)
+lit.      number of the reference in the note
+
+(12)   D = 36
+       no quiver found
+(10,2)   D = 35
+       no quiver found
+(10,1,1) *   D = 34
+       no quiver found
+(8,4)   D = 34
+       no quiver found
+(8,2,2)   D = 33
+       no quiver found
+(6,6)   D = 33
+       no quiver found
+(8,2,1,1)   D = 32
+       no quiver found
+(6,4,2)   D = 32
+       no quiver found
+(6,4,1,1)   D = 31
+       no quiver found
+(6,3,3) *   D = 31
+       no quiver found
+(5,5,2)   D = 31
+       no quiver found
+(8,1,1,1,1) *   D = 30
+       no quiver found
+(6,2,2,2)   D = 30
+       no quiver found
+(5,5,1,1) +   D = 30
+       no quiver found
+(4,4,4)   D = 30
+       no quiver found
+(6,2,2,1,1) *   D = 29
+       no quiver found
+(4,4,2,2)   D = 29
+       no quiver found
+(4,4,2,1,1) *   D = 28
+       no quiver found
+(4,3,3,2) *   D = 28
+       no quiver found
+(6,2,1,1,1,1)   D = 27
+       no quiver found
+(4,3,3,1,1) * +   D = 27
+       no quiver found
+(4,4,1,1,1,1)   D = 26
+       no quiver found
+(4,2,2,2,2)   D = 26
+       no quiver found
+(3,3,3,3)   D = 26
+       no quiver found
+(4,2,2,2,1,1)   D = 25
+       no quiver found
+(3,3,2,2,2)   D = 25
+       no quiver found
+(6,1,1,1,1,1,1) *   D = 24
+       no quiver found
+(3,3,2,2,1,1)   D = 24
+       no quiver found
+(4,2,2,1,1,1,1) *   D = 23
+       no quiver found
+(3,3,2,1,1,1,1) *   D = 22
+       no quiver found
+(2,2,2,2,2,2)   D = 21
+    1  U(6)[2] => U(5) - U(4) - U(3) - U(2) - U(1)   lit. 1
+(4,2,1,1,1,1,1,1)   D = 20
+       no quiver found
+(2,2,2,2,2,1,1) *   D = 20
+    1  U(5) => U(5)[1] - U(4) - U(3) - U(2) - U(1)   [1 of 2]   lit. 1
+(3,3,1,1,1,1,1,1) +   D = 19
+    1  nodes 1 SO(4)', 2 SO(4)', 3 Sp(1)', 4 Sp(1)', 5 SO(4)', 6 Sp(1)', 7 SO(2)', 8 Sp(1)', 9 Sp(2)', 10 SO(6)', 11 Sp(1)', 12 Sp(2)'; edges 1-3, 3=4, 4-5, 5-6, 6-7, 5-8, 8-2, 1-9, 9-10, 10-11, 10-12, 12-2
+(2,2,2,2,1,1,1,1)   D = 18
+    1  U(4) => U(4) - U(4)[1] - U(3) - U(2) - U(1)   [1 of 2]   lit. 1
+(4,1,1,1,1,1,1,1,1) *   D = 16
+       no quiver found
+(2,2,2,1,1,1,1,1,1) *   D = 15
+    1  U(3) => U(3) - U(3) - U(3)[1] - U(2) - U(1)   [1 of 2]   lit. 1
+(2,2,1,1,1,1,1,1,1,1)   D = 11
+    1  U(2) => U(2) - U(2) - U(2) - U(2)[1] - U(1)   [1 of 2]   lit. 1
+    2  Sp(1)' => SO(4) - Sp(2) - U(3) - U(2) <= U(1)'   [2 of 4]
+(2,1,1,1,1,1,1,1,1,1,1) *   D = 6
+    1  U(1) => U(1) - U(1) - U(1) - U(1) - U(1)[1]   [1 of 2]   lit. 1
+    2  SO(2) - Sp(1) - U(2) {- U(1)} - U(1)   [1 of 2]
+    3  SO(2) - Sp(1) - SO(4) => Sp(1) - SO(2)   [1 of 2]
+    4  SO(2) - Sp(1) => Sp(1)[1] - SO(3) - Sp(1)[1] - SO(2)   [1 of 2]
+    5  SO(2)' - Sp(1)' {- SO(2)'} - U(1)' => U(1) <= U(1)   [2 of 4]
+    6  SO(2)' - Sp(1)' {- SO(2)'} => Sp(1)[2] <= Sp(1) - SO(2)   [2 of 4]
+    7  SO(2) - Sp(1)[2] <= Sp(1)' - U(1)' => U(1) <= U(1)   [2 of 4]
+    8  SO(2) <= Sp(1)' - U(1)' => U(1) - U(1) <= U(1)   [2 of 4]
+
+15 different quivers for 7 of the 39 orbits

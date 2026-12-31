@@ -15,6 +15,7 @@ struct Type{char T;int r,need;string name;};
 static vector<Type> TY;static int nt,nc;
 static int D,H,EMAX=2,ETOT=2,DMAX=0,UMAX=6,AMAX=0,BMAX=0,RU=6;static bool FULL=false,ADJ=false,NOD=false;static int cst(int e){return NOD?(e?2:0):e;}static double T0;
 static const int NK=7;   // 0 "-",1 "=",2 ">",3 "<",4 "2>",5 "2<",6 "4-" ; KA parent factor, KB child factor, KM multiplicity, KD 0 same colour 1 parent long 2 child long
+static bool ANYS=false;   // ANYS: slices not restricted
 static bool TRI=false;   // tri: the arrows are triple edges.  3a+-m is an integer for a and m half-odd together, so there is one half-odd copy for the whole tree
 static bool QUA=false;   // qua: the arrows are quadruple edges (rules for the half-odd copies as for double edges)
 static int KA[NK]={1,1,2,1,2,1,1},KB[NK]={1,1,1,2,1,2,1};static const int KM[NK]={1,2,1,1,2,2,4},KD[NK]={0,0,1,2,1,2,0},KR[NK]={0,1,3,2,5,4,6};static bool KU[NK]={1,0,1,1,0,0,0};static bool EXT=false;static vector<vector<char>> BOX,BOX1;static bool boxok(int t,int f,int col){auto&B=col?BOX1:BOX;return f>=0&&(B.empty()||(f<(int)B[t].size()&&B[t][f]));}   // BOX1: short side, integer fluxes only
@@ -59,7 +60,7 @@ static Key keyC(const Closed&o,i64 extra=0){Hs h;for(i64 v:{(i64)o.h.con,(i64)o.
 static Open root(int n,int t,int col){Open o;o.h.slack=TY[t].need;o.h.nU=isAb(t)?1:0;o.h.uc=isAb(t)?-1:0;o.h.a1=lp(TY[t].T)==1;o.h.bg=lp(TY[t].T)>1;o.g.resize(2);for(int s=0;s<2;s++){const Pts&P=pts(n,t,col,s);for(int i=0;i<P.n;i++)o.g[s].push_back({(i16)i,(i16)P.V[i],P.w[i],n==2?P.w[i]*P.P2[i]:0});}
   const Pts&P=pts(n,t,col,0);o.h.a=P.P2[0];o.h.b=n==2?P.P4:0;return o;}
 static bool addChild(const Open&S,const Closed&c,Open&N,int n){        // product at the root; false if some coefficient is already too large
-  N.h=S.h;N.h.slack-=c.h.con;N.h.ex+=c.h.ex;N.h.nd+=c.h.nd;N.h.nU+=c.h.nU;N.h.np=S.h.np*c.h.np;N.h.a=S.h.a+c.h.a;N.h.b=n==2?S.h.b+c.h.b+S.h.a*c.h.a:0;N.h.hasU=S.h.hasU||c.h.hasU;N.h.uc=S.h.uc+c.h.uc;N.h.a1=S.h.a1+c.h.a1;N.h.n4=S.h.n4+c.h.n4;N.h.am=S.h.am+c.h.am;N.h.bg=S.h.bg+c.h.bg;if(N.h.uc>0||N.h.a1+N.h.n4>LA1||N.h.bg>LBG||N.h.am>LAM)return false;if(N.h.a>AMAX||N.h.b>BMAX)return false;
+  N.h=S.h;N.h.slack-=c.h.con;N.h.ex+=c.h.ex;N.h.nd+=c.h.nd;N.h.nU+=c.h.nU;N.h.np=S.h.np*c.h.np;N.h.a=S.h.a+c.h.a;N.h.b=n==2?S.h.b+c.h.b+S.h.a*c.h.a:0;N.h.hasU=S.h.hasU||c.h.hasU;N.h.uc=S.h.uc+c.h.uc;N.h.a1=S.h.a1+c.h.a1;N.h.n4=S.h.n4+c.h.n4;N.h.am=S.h.am+c.h.am;N.h.bg=S.h.bg+c.h.bg;if(N.h.uc>0||(!ANYS&&(N.h.a1+N.h.n4>LA1||N.h.bg>LBG||N.h.am>LAM)))return false;if(N.h.a>AMAX||N.h.b>BMAX)return false;
   N.g.assign(2*N.h.np,{});
   for(int p1=0;p1<S.h.np;p1++)for(int p2=0;p2<c.h.np;p2++)for(int s=0;s<2;s++){auto&x=S.g[2*p1+s];auto&y=c.f[2*p2+s];if(x.empty()||y.empty())continue;auto&g=N.g[2*(p1+S.h.np*p2)+s];size_t i=0,j=0;
     while(i<x.size()&&j<y.size()){if(x[i].i<y[j].i)i++;else if(x[i].i>y[j].i)j++;else{g.push_back({x[i].i,(i16)(x[i].B+y[j].B),(i32)min<i64>(CM,(i64)x[i].c0*y[j].c0),(i32)min<i64>(CM,(i64)x[i].c0*y[j].c2+(i64)x[i].c2*y[j].c0)});i++;j++;}}}
@@ -85,14 +86,14 @@ static bool closeB(const Open&o,int t,int col,int tp,int colp,int kind,int f,Clo
   return true;}
 struct Att{int zp,kind,e,f,con;};
 // counts of the special nodes and the rule for unitary clusters when a branch is closed with box f and joined to tp
-static bool boxcount(Head&h,int t,int col,int f){int k=(col?BK1:BK)[t][f];if(k==1)h.a1++;if(k==2)h.n4++;if(k==3)h.am++;if(k==4)h.bg++;if(isAb(t)&&f>0)h.uc++;return h.uc<=0&&h.a1+h.n4<=LA1&&h.am<=LAM&&h.bg<=LBG;}
-static bool joint(Head&h,int t,int tp,int kind){if(KM[kind]==2)h.a1++;if(KM[kind]==4)h.bg++;if(h.a1+h.n4>LA1||h.bg>LBG)return false;bool a=isAb(t),b=isAb(tp);if(a&&b){h.uc+=(isU(t)&&isU(tp))?1:2;return h.uc<=1;}if(a){if(h.uc!=-1)return false;h.uc=0;return true;}h.uc=b?1:0;return true;}                                                       // ways to attach an open branch to a parent
+static bool boxcount(Head&h,int t,int col,int f){int k=(col?BK1:BK)[t][f];if(k==1)h.a1++;if(k==2)h.n4++;if(k==3)h.am++;if(k==4)h.bg++;if(isAb(t)&&f>0)h.uc++;return h.uc<=0&&(ANYS||(h.a1+h.n4<=LA1&&h.am<=LAM&&h.bg<=LBG));}
+static bool joint(Head&h,int t,int tp,int kind){if(KM[kind]==2)h.a1++;if(KM[kind]==4)h.bg++;if(!ANYS&&(h.a1+h.n4>LA1||h.bg>LBG))return false;bool a=isAb(t),b=isAb(tp);if(a&&b){h.uc+=(isU(t)&&isU(tp))?1:2;return h.uc<=1;}if(a){if(h.uc!=-1)return false;h.uc=0;return true;}h.uc=b?1:0;return true;}                                                       // ways to attach an open branch to a parent
 static void attach(const Head&h,int t,int col,vector<Att>&A){A.clear();
   for(int colp=0;colp<nc;colp++)for(int kind=0;kind<NK;kind++){if(!KU[kind])continue;if(KD[kind]==0&&colp!=col)continue;if(KD[kind]==1&&!(colp==0&&col==1))continue;if(KD[kind]==2&&!(colp==1&&col==0))continue;if(h.nd+(KD[kind]>0)>DMAX)continue;
     for(int tp=0;tp<nt;tp++){if(TY[t].T=='u'&&TY[t].r==1&&!h.hasU&&!isU(tp))continue;int con=KM[kind]*KA[kind]*dimv(tp,t);if(con>TY[tp].need+EMAX)continue;int cc=KM[kind]*KB[kind]*dimv(t,tp);
       for(int e=0;e<=EMAX&&h.ex+cst(e)<=ETOT;e+=ES){int f=h.slack+e-cc;if(boxok(t,f,col)){Head g=h;if(boxcount(g,t,col,f)&&joint(g,t,tp,kind))A.push_back({tp+nt*colp,kind,e,f,con});}}}}}
 static bool closeH(const Open&o,int t,int col,const Att&A,Closed&c,int n){if(!closeB(o,t,col,A.zp%nt,A.zp/nt,A.kind,A.f,c,n))return false;c.h.slack=0;c.h.con=A.con;c.h.ex=o.h.ex+cst(A.e);c.h.nd=o.h.nd+(KD[A.kind]>0);c.h.hasU=isU(t);boxcount(c.h,t,col,A.f);joint(c.h,t,A.zp%nt,A.kind);return true;}
-static bool finalok(const Head&a,const Head&b,int t,int col,int f){Head h=a;h.uc+=b.uc;h.a1+=b.a1;h.n4+=b.n4;h.am+=b.am;h.bg+=b.bg;if(!boxcount(h,t,col,f))return false;if(isAb(t)&&h.uc!=0)return false;return h.a1+h.n4<=LA1&&LA1<=h.a1+2*h.n4+h.am&&h.bg<=LBG&&LBG<=h.bg+h.am;}
+static bool finalok(const Head&a,const Head&b,int t,int col,int f){Head h=a;h.uc+=b.uc;h.a1+=b.a1;h.n4+=b.n4;h.am+=b.am;h.bg+=b.bg;if(!boxcount(h,t,col,f))return false;if(isAb(t)&&h.uc!=0)return false;return ANYS||(h.a1+h.n4<=LA1&&LA1<=h.a1+2*h.n4+h.am&&h.bg<=LBG&&LBG<=h.bg+h.am);}
 // pass 1 tables
 struct Tab{vector<Closed> C;unordered_map<Key,int,KH> ix;vector<char> use;};static vector<vector<Tab>> CL;       // [z][rank]
 struct OTab{vector<Open> O;unordered_map<Key,int,KH> ix;vector<char> use;};static vector<vector<OTab>> OP;        // [z][rank]
@@ -144,7 +145,7 @@ int main(int argc,char**argv){
   {stringstream ss(SL);string x;while(getline(ss,x,',')){if(x=="A1")LA1++;else if(x!="none")LBG++;}}
   KU[1]=FULL;
   {ifstream f(argv[5]);string line;while(getline(f,line)){if(line.empty()||line[0]=='#')continue;istringstream s(line);Target t;i64 one;s>>t.name>>one>>t.t2>>t.t4;int d=t.t2,N=3;while(N*(N-1)/2<d)N++;t.rk=N/2;TG.push_back(t);AMAX=max(AMAX,t.t2);BMAX=max(BMAX,t.t4);}}
-  UMAX=0;for(auto&t:TG)UMAX=max(UMAX,t.rk);for(int n=0;n<=6;n++)if(n<=6)initsub(n);
+  UMAX=0;for(auto&t:TG)UMAX=max(UMAX,t.rk);if(DMAX>6){fprintf(stderr,"at most 6 double edges\n");return 2;}for(int n=0;n<=6;n++)initsub(n);
   for(char T:string("dcu"))for(int r=1;r<=(T=='u'?min(RU,D):D);r++)TY.push_back({T,r,T=='d'?4*r-2:T=='c'?4*r+2:2*r,string(1,T)+to_string(r)});
   if(ADJ)for(int r=2;r<=min(RU,D);r++)TY.push_back({'a',r,2,"a"+to_string(r)});
   if(EXT)for(int r=2;r<=D;r++){TY.push_back({'e',r,6,"e"+to_string(r)});TY.push_back({'h',r,2,"h"+to_string(r)});}
@@ -164,7 +165,7 @@ int main(int argc,char**argv){
         for(int f=2;f<41;f++){if(K[f]==9)B9(BOX[t],f);if(K1[f]==9)B9(BOX1[t],f);}}}
     // nodes with loops give A1
     if(!has("A1")){vector<Type> U;vector<vector<char>> V,V1,W,W1;for(int t=0;t<nt;t++)if(TY[t].T!='a'&&TY[t].T!='e'&&TY[t].T!='h'){U.push_back(TY[t]);V.push_back(BOX[t]);V1.push_back(BOX1[t]);W.push_back(BK[t]);W1.push_back(BK1[t]);}TY=U;BOX=V;BOX1=V1;BK=W;BK1=W1;nt=TY.size();nz=nt*nc;}}
-  else if(EXT)KU[4]=KU[5]=KU[6]=true;
+  else{if(EXT)KU[4]=KU[5]=!TRI&&!QUA;ANYS=true;BK.assign(nt,vector<char>(4*D+EMAX+3,0));BK1=BK;}
   for(int n=1;n<=2;n++){PT[n].resize(nt*4);
     #pragma omp parallel for schedule(dynamic)
     for(int z=0;z<nt*4;z++){int t=z/4,c=z/2%2,s=z%2;if(c>=nc)continue;makepts(PT[n][z],n,t,c,s);}}
@@ -208,7 +209,7 @@ int main(int argc,char**argv){
               if(bad){if(ix==0){good=false;break;}p.t.resize(t0);}}
           if(good){C.sz+=1+p.t.size()/4;L.push_back(std::move(p));}}}
       it=C.m.emplace(h.k(),std::move(L)).first;}
-    for(auto&p:it->second){auto&Y=YX[z][q][p.y];i64 T[64];for(auto&G:Y.G){for(int i=0;i<p.nsec;i++)T[i]=0;for(auto&x:p.t)T[x.sec]+=(i64)cs[x.is]*G.c[x.iy];if(T[0]>AMAX)continue;bitset<128> sums;sums[T[0]]=1;for(int i=1;i<p.nsec;i++)if(T[i]>0&&T[i]<=AMAX)sums|=sums<<T[i];fn(G.g,(int)p.e,sums,S.h.nU+Y.h.nU);}}};
+    for(auto&p:it->second){auto&Y=YX[z][q][p.y];i64 T[128];for(auto&G:Y.G){for(int i=0;i<p.nsec;i++)T[i]=0;for(auto&x:p.t)T[x.sec]+=(i64)cs[x.is]*G.c[x.iy];if(T[0]>AMAX)continue;bitset<128> sums;sums[T[0]]=1;for(int i=1;i<p.nsec;i++)if(T[i]>0&&T[i]<=AMAX)sums|=sums<<T[i];fn(G.g,(int)p.e,sums,S.h.nU+Y.h.nU);}}};
   #pragma omp parallel for schedule(dynamic) reduction(+:np1)
   for(int z=0;z<nz;z++){int t=z%nt,col=z/nt,rho=TY[t].r;if(rho>=D)continue;auto&P=PA[z];{Open o=root(1,t,col);P[rho].ix[keyO(o)]=0;Part x;x.o=o;P[rho].P.push_back(x);}
     for(int r=0;r<=D;r++)P[r].upto.assign(H+1,0);
@@ -290,7 +291,7 @@ int main(int argc,char**argv){
     function<void(int,vector<vector<int>>&,size_t)> ways=[&](int s,vector<vector<int>>&w,size_t cap){if(LL[s].from.empty()){w.push_back({});return;}for(auto&f:LL[s].from){vector<vector<int>> v;ways(f[0],v,cap);for(auto&x:v){if(w.size()>=cap)return;x.push_back(f[1]);w.push_back(x);}}};
     partners(z,q,U.o,[&](int g,int e,const bitset<128>&sums,int nU){for(int i:LY[z][q][g]){int v=CL[z][q].C[i].h.a+U.o.h.a;vector<char> tg(TG.size());bool any=false;for(size_t h=0;h<TG.size();h++){tg[h]=nU<=TG[h].rk&&v<=TG[h].t2&&sums[TG[h].t2-v];any|=tg[h];}if(!any)continue;
         for(int c:C4of[z][q][i])for(auto&S4:Q){const Open&S=S4.o;const Closed&y=C4[c].c;nt4++;int f=S.h.slack-y.h.con+e;if(!sectors(S,y,f,t,col,2,T))continue;string who;
-          for(size_t h=0;h<TG.size();h++)if(tg[h]){bool ok=false;for(auto&G:SUBG[lg(T.size())]){i64 a=0,b=0;bool good=true;for(int x:G){if(T[x][0]<0){good=false;break;}a+=T[x][0];b+=T[x][1];}if(good&&a==TG[h].t2&&b==TG[h].t4){ok=true;break;}}if(ok)who+=(who.size()?",":"")+TG[h].name;}
+          for(size_t h=0;h<TG.size();h++)if(tg[h]){bool ok=false;const int k2=col==1&&!TRI?2:1;   /* a short root has integer fluxes */ for(auto&G:SUBG[lg(T.size()/k2)]){i64 a=0,b=0;bool good=true;for(int x0:G){const int x=k2*x0;if(T[x][0]<0){good=false;break;}a+=T[x][0];b+=T[x][1];}if(good&&a==TG[h].t2&&b==TG[h].t4){ok=true;break;}}if(ok)who+=(who.size()?",":"")+TG[h].name;}
           if(who.empty())continue;const size_t cap=200000;vector<vector<int>> w;for(auto&fr:S4.from){vector<vector<int>> v;ways(fr[0],v,cap);for(auto&x:v){if(fr[1]>=0)x.push_back(fr[1]);w.push_back(x);}}vector<TreeS> trees;for(auto&x:w){x.push_back(c);combine(t,x,trees,cap);if(trees.size()>=cap)break;}if(trees.size()>=cap||w.size()>=cap)capped++;
           for(auto&x:trees){string N,E;int cnt=0;show(x,-1,0,e,0,N,E,cnt);string key=canonTree(x,e);
             #pragma omp critical

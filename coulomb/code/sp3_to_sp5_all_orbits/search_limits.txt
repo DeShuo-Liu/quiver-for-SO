@@ -235,6 +235,8 @@ SO and Sp nodes, with bounds a/b/c/d: over-balance per node / in total / number 
 -----------------------------------------------
   one node SU(N), N = 3,...,8 (no double edges)             all data of table 1 with a factor u(1), trees and one closed loop.  Without such a factor a node SU(N) is possible only in a tree of
                                                             U nodes without boxes, which was not tested
+  balanced trees                                            trees in which every node is balanced, with up to six double edges, and the same with triple edges: all 43 orbits.  Only quivers of the list, and for
+                                                            (6), (8) and (10) the chain of the cone of so(2n+1), which has the same series
   fluxes finer than half-odd                                all quivers of ranks D = 3,...,8 within the bounds of table 2 for small over-balance
   three different lengths                                   D <= 9
   Z2 quotients (quotients.py)                               all quivers found for a double cover (cover_matches.txt), divided by an exchange of equal parts, by reflections of SO(2r) nodes (O(2r), also

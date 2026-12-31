@@ -1,0 +1,118 @@
+$ python3 compare.py 8
+so(7) (3, 2, 2) -> (3, 1, 1, 1, 1):  [O(7)] - Sp(2) (c) - O(1) (sigma)
+  O(n) at sigma  = Q - L + Q_mu = closure     True [1, 21, 230, 1722, 9702, 43764, 165528, 543510, 1590303]
+  SO(n) at sigma = 2 Q - L                    True [1, 28, 370, 3059, 18130, 84000, 322488, 1068210, 3142491]
+  det = -1 part  = 2 Q_mu - L                 True [1, 14, 90, 385, 1274, 3528, 8568, 18810, 38115]
+  chain of mu with SO(n) at sigma = L         True [1, 28, 300, 1925, 8918, 32928, 102816, 282150, 698775]
+  chain of mu with O(n) at sigma = Q_mu       True [1, 21, 195, 1155, 5096, 18228, 55692, 150480, 368445]
+  Q                                           True [1, 28, 335, 2492, 13524, 58464, 212652, 675180, 1920633]
+so(9) (5, 2, 2) -> (5, 1, 1, 1, 1):  [O(9)] - Sp(3) (c) - O(3) (sigma) - Sp(1) - O(1)
+  O(n) at sigma  = Q - L + Q_mu = closure     True [1, 36, 665, 8400, 81575, 649185, 4406056, 26203995, 139240199]
+  SO(n) at sigma = 2 Q - L                    True [1, 36, 674, 8799, 89810, 758955, 5489482, 34738785, 195496303]
+  det = -1 part  = 2 Q_mu - L                 True [1, 36, 656, 8001, 73340, 539415, 3322630, 17669205, 82984095]
+  chain of mu with SO(n) at sigma = L         True [1, 36, 674, 8631, 84410, 669825, 4483882, 26024643, 133684785]
+  chain of mu with O(n) at sigma = Q_mu       True [1, 36, 665, 8316, 78875, 604620, 3903256, 21846924, 108334440]
+  Q                                           True [1, 36, 674, 8715, 87110, 714390, 4986682, 30381714, 164590544]
+so(10) (3, 3, 2, 2) -> (3, 3, 1, 1, 1, 1):  [O(10)] - Sp(3) (c) - O(2) (sigma)
+  O(n) at sigma  = Q - L + Q_mu = closure     True [1, 45, 1034, 16125, 191520, 1844447, 14978885, 105360848, 654545465]
+  SO(n) at sigma = 2 Q - L                    True [1, 45, 1079, 18050, 232450, 2424147, 21153195, 158249068, 1034850545]
+  det = -1 part  = 2 Q_mu - L                 True [1, 45, 989, 14200, 150590, 1264747, 8804575, 52472628, 274240385]
+  chain of mu with SO(n) at sigma = L         True [1, 45, 1079, 17630, 216370, 2110977, 17028305, 116962308, 699968215]
+  chain of mu with O(n) at sigma = Q_mu       True [1, 45, 1034, 15915, 183480, 1687862, 12916440, 84717468, 487104300]
+  Q                                           True [1, 45, 1079, 17840, 224410, 2267562, 19090750, 137605688, 867409380]
+so(11) (7, 2, 2) -> (7, 1, 1, 1, 1):  [O(11)] - Sp(4) (c) - O(5) (sigma) - Sp(2) - O(3) - Sp(1) - O(1)
+  O(n) at sigma  = Q - L + Q_mu = closure     True [1, 55, 1539, 29205, 422729, 4977060, 49637456, 431218755, 3330301976]
+  SO(n) at sigma = 2 Q - L                    True [1, 55, 1539, 29216, 423488, 5001854, 50162838, 439457018, 3433091652]
+  det = -1 part  = 2 Q_mu - L                 True [1, 55, 1539, 29194, 421970, 4952266, 49112074, 422980492, 3227512300]
+  chain of mu with SO(n) at sigma = L         True [1, 55, 1539, 29216, 423158, 4984914, 49720066, 431602380, 3326734192]
+  chain of mu with O(n) at sigma = Q_mu       True [1, 55, 1539, 29205, 422564, 4968590, 49416070, 427291436, 3277123246]
+  Q                                           True [1, 55, 1539, 29216, 423323, 4993384, 49941452, 435529699, 3379912922]
+so(11) (3, 2, 2, 2, 2) -> (3, 2, 2, 1, 1, 1, 1):  [O(11)] - Sp(3) (c) - O(1) (sigma)
+  O(n) at sigma  = Q - L + Q_mu = closure     True [1, 55, 1539, 29150, 418451, 4829220, 46460765, 382193240, 2741050137]
+  SO(n) at sigma = 2 Q - L                    True [1, 66, 2133, 45045, 699567, 8531028, 85244367, 719591015, 5252655354]
+  det = -1 part  = 2 Q_mu - L                 True [1, 44, 945, 13255, 137335, 1127412, 7677163, 44795465, 229444920]
+  chain of mu with SO(n) at sigma = L         True [1, 66, 2133, 44121, 656667, 7544394, 70199051, 547856023, 3682768464]
+  chain of mu with O(n) at sigma = Q_mu       True [1, 55, 1539, 28688, 397001, 4335903, 38938107, 296325744, 1956106692]
+  Q                                           True [1, 66, 2133, 44583, 678117, 8037711, 77721709, 633723519, 4467711909]
+sp(4) (3, 3, 1, 1) -> (2, 2, 2, 2):  [Sp(4)] - O(4) (sigma) - Sp(1) (c)
+  O(n) at sigma  = Q - L + Q_mu = closure     True [1, 36, 665, 8364, 80283, 624947, 4097163, 23226892, 116155371]
+  SO(n) at sigma = 2 Q - L                    True [1, 36, 734, 10428, 111678, 948802, 6647509, 39593480, 205378316]
+  det = -1 part  = 2 Q_mu - L                 True [1, 36, 596, 6300, 48888, 301092, 1546817, 6860304, 26932426]
+  chain of mu with SO(n) at sigma = L         True [1, 36, 680, 8610, 80946, 601656, 3695315, 19380240, 88996960]
+  chain of mu with O(n) at sigma = Q_mu       True [1, 36, 638, 7455, 64917, 451374, 2621066, 13120272, 57964693]
+  Q                                           True [1, 36, 707, 9519, 96312, 775229, 5171412, 29486860, 147187638]
+sp(5) (3, 3, 1, 1, 1, 1) -> (2, 2, 2, 2, 1, 1):  [Sp(5)] - O(4) (sigma) - Sp(1) (c)
+  O(n) at sigma  = Q - L + Q_mu = closure     True [1, 55, 1539, 29150, 419595, 4870183, 47208414, 391470597, 2829119865]
+  SO(n) at sigma = 2 Q - L                    True [1, 55, 1748, 38335, 623700, 7925410, 81850704, 708803559, 5275632295]
+  det = -1 part  = 2 Q_mu - L                 True [1, 55, 1330, 19965, 215490, 1814956, 12566124, 74137635, 382607435]
+  chain of mu with SO(n) at sigma = L         True [1, 55, 1660, 33693, 501160, 5789498, 54251196, 426355215, 2884277419]
+  chain of mu with O(n) at sigma = Q_mu       True [1, 55, 1495, 26829, 358325, 3802227, 33408660, 250246425, 1633442427]
+  Q                                           True [1, 55, 1704, 36014, 562430, 6857454, 68050950, 567579387, 4079954857]
+
+$ python3 integral.py 8
+so(7) (3, 2, 2) through t^16: det = +1 is 2Q-L: True, det = -1 is 2Q_mu-L: True, average = closure: True  [1, 28, 370, 3059, 18130, 84000, 322488, 1068210, 3142491]
+so(9) (5, 2, 2) through t^16: det = +1 is 2Q-L: True, det = -1 is 2Q_mu-L: True, average = closure: True  [1, 36, 674, 8799, 89810, 758955, 5489482, 34738785, 195496303]
+so(10) (3, 3, 2, 2) through t^16: det = +1 is 2Q-L: True, det = -1 is 2Q_mu-L: True, average = closure: True  [1, 45, 1079, 18050, 232450, 2424147, 21153195, 158249068, 1034850545]
+so(11) (7, 2, 2) through t^16: det = +1 is 2Q-L: True, det = -1 is 2Q_mu-L: True, average = closure: True  [1, 55, 1539, 29216, 423488, 5001854, 50162838, 439457018, 3433091652]
+so(11) (3, 2, 2, 2, 2) through t^16: det = +1 is 2Q-L: True, det = -1 is 2Q_mu-L: True, average = closure: True  [1, 66, 2133, 45045, 699567, 8531028, 85244367, 719591015, 5252655354]
+sp(4) (3, 3, 1, 1) through t^16: det = +1 is 2Q-L: True, det = -1 is 2Q_mu-L: True, average = closure: True  [1, 36, 734, 10428, 111678, 948802, 6647509, 39593480, 205378316]
+sp(5) (3, 3, 1, 1, 1, 1) through t^16: det = +1 is 2Q-L: True, det = -1 is 2Q_mu-L: True, average = closure: True  [1, 55, 1748, 38335, 623700, 7925410, 81850704, 708803559, 5275632295]
+
+$ python3 one_cone.py 7
+so(7) (3, 2, 2): one cone (2^4) of so(8) = normalisation through t^14: True  [1, 28, 335, 2492, 13524, 58464, 212652, 675180]
+so(9) (5, 2, 2): one cone (2^6) of so(12), SO(3) gauged with its tail = normalisation through t^14: True  [1, 36, 674, 8715, 87110, 714390, 4986682, 30381714]
+so(10) (3, 3, 2, 2): one cone (2^6) of so(12), SO(2) gauged = normalisation through t^14: True  [1, 45, 1079, 17840, 224410, 2267562, 19090750, 137605688]
+so(11) (7, 2, 2): one cone (2^8) of so(16), SO(5) gauged with its tail = normalisation through t^14: True  [1, 55, 1539, 29216, 423323, 4993384, 49941452, 435529699]
+so(11) (3, 2, 2, 2, 2): one cone (2^6) of so(12) = normalisation through t^14: True  [1, 66, 2133, 44583, 678117, 8037711, 77721709, 633723519]
+sp(3) (3, 3): [Sp(3)] - SU(2) x SU(2) - U(1) = normalisation through t^14: True  [1, 21, 230, 1729, 9975, 47039, 188993, 666354]
+sp(4) (3, 3, 1, 1): [Sp(4)] - SU(2) x SU(2) - U(1) = normalisation through t^14: True  [1, 36, 707, 9519, 96312, 775229, 5171412, 29486860]
+sp(5) (3, 3, 1, 1, 1, 1): [Sp(5)] - SU(2) x SU(2) - U(1) = normalisation through t^14: True  [1, 55, 1704, 36014, 562430, 6857454, 68050950, 567579387]
+sp(6) (3, 3, 1, 1, 1, 1, 1, 1): [Sp(6)] - SU(2) x SU(2) - U(1) = normalisation through t^14: True  [1, 78, 3509, 107029, 2380872, 40799693, 561957682, 6429807450]
+
+$ python3 baryons.py 8
+so(7) (3, 2, 2): first baryons of SO(1) at t^2: 7 (1, 0, 0); the closure lacks: 7 (1, 0, 0) | baryons [0, 7, 140, 1337, 8428, 40236, 156960, 524700, 1552188] | lacking [0, 7, 105, 770, 3822, 14700, 47124, 131670, 330330]
+so(9) (5, 2, 2): first baryons of SO(3) at t^4: 9 (1, 0, 0, 0); the closure lacks: 9 (1, 0, 0, 0) | baryons [0, 0, 9, 399, 8235, 109770, 1083426, 8534790, 56256104] | lacking [0, 0, 9, 315, 5535, 65205, 580626, 4177719, 25350345]
+so(10) (3, 3, 2, 2): first baryons of SO(2) at t^4: 45 (1, 1, 0, 0, 0); the closure lacks: 45 (1, 1, 0, 0, 0) | baryons [0, 0, 45, 1925, 40930, 579700, 6174310, 52888220, 380305080] | lacking [0, 0, 45, 1715, 32890, 423115, 4111865, 32244840, 212863915]
+so(11) (7, 2, 2): first baryons of SO(5) at t^6: 11 (1, 0, 0, 0, 0); the closure lacks: 11 (1, 0, 0, 0, 0) | baryons [0, 0, 0, 11, 759, 24794, 525382, 8238263, 102789676] | lacking [0, 0, 0, 11, 594, 16324, 303996, 4310944, 49610946]
+so(11) (3, 2, 2, 2, 2): first baryons of SO(1) at t^2: 11 (1, 0, 0, 0, 0); the closure lacks: 11 (1, 0, 0, 0, 0) | baryons [0, 11, 594, 15895, 281116, 3701808, 38783602, 337397775, 2511605217] | lacking [0, 11, 594, 15433, 259666, 3208491, 31260944, 251530279, 1726661772]
+sp(4) (3, 3, 1, 1): first baryons of SO(4) at t^4: 42 (1, 1, 1, 1) + 27 (1, 1, 0, 0); the closure lacks: 42 (1, 1, 1, 1) | baryons [0, 0, 69, 2064, 31395, 323855, 2550346, 16366588, 89222945] | lacking [0, 0, 42, 1155, 16029, 150282, 1074249, 6259968, 31032267]
+sp(5) (3, 3, 1, 1, 1, 1): first baryons of SO(4) at t^4: 165 (1, 1, 1, 1, 0) + 44 (1, 1, 0, 0, 0); the closure lacks: 165 (1, 1, 1, 1, 0) | baryons [0, 0, 209, 9185, 204105, 3055227, 34642290, 317332962, 2446512430] | lacking [0, 0, 165, 6864, 142835, 1987271, 20842536, 176108790, 1250834992]
+
+$ python3 normal_cases.py 5 B2 C2 B3 C3 B4 C4
+so(5) (5,): node Sp(2) at position 1, all signs +, intersection [1, 10, 49, 165, 440, 1001] = closure of (3, 1, 1)
+so(5) (5,): node Sp(1) at position 3, all signs +, intersection [1, 10, 54, 200, 575, 1386]
+sp(2) (4,): node Sp(1) at position 2, all signs +, intersection [1, 10, 49, 165, 440, 1001] = closure of (2, 2)
+so(7) (7,): node Sp(3) at position 1, all signs +, intersection [1, 21, 230, 1743, 10254, 49875] = closure of (5, 1, 1)
+so(7) (7,): node Sp(2) at position 3, all signs +, intersection [1, 21, 230, 1750, 10394, 51317]
+so(7) (7,): node Sp(1) at position 5, all signs +, intersection [1, 21, 230, 1750, 10394, 51317]
+so(7) (5, 1, 1): node Sp(1) at position 3, all signs +, intersection [1, 21, 230, 1722, 9870, 46206] = closure of (3, 3, 1)
+so(7) (3, 2, 2): node Sp(2) at position 1, non-normal, both signs occur, intersection 
+sp(3) (6,): node Sp(2) at position 2, all signs +, intersection [1, 21, 230, 1750, 10380, 51058] = closure of (4, 2)
+sp(3) (6,): node Sp(1) at position 4, all signs +, intersection [1, 21, 230, 1750, 10380, 51058] = closure of (4, 2)
+sp(3) (4, 1, 1): node Sp(1) at position 2, all signs +, intersection [1, 21, 216, 1470, 7539, 31374] = closure of (2, 2, 2)
+sp(3) (3, 3): node Sp(1) at position 2, all signs +, intersection [1, 21, 216, 1470, 7539, 31374] = closure of (2, 2, 2)
+so(9) (9,): node Sp(4) at position 1, all signs +, intersection [1, 36, 665, 8400, 81575, 649221] = closure of (7, 1, 1)
+so(9) (9,): node Sp(3) at position 3, all signs +, intersection [1, 36, 665, 8400, 81584, 649536] (differs from the closure of (9,) only at higher order)
+so(9) (9,): node Sp(2) at position 5, all signs +, intersection [1, 36, 665, 8400, 81584, 649536] (differs from the closure of (9,) only at higher order)
+so(9) (9,): node Sp(1) at position 7, all signs +, intersection [1, 36, 665, 8400, 81584, 649536] (differs from the closure of (9,) only at higher order)
+so(9) (7, 1, 1): node Sp(2) at position 3, all signs +, intersection [1, 36, 665, 8400, 81575, 649185] = closure of (5, 3, 1)
+so(9) (7, 1, 1): node Sp(1) at position 5, all signs +, intersection [1, 36, 665, 8400, 81575, 649185] = closure of (5, 3, 1)
+so(9) (5, 2, 2): node Sp(3) at position 1, non-normal, both signs occur, intersection 
+so(9) (5, 2, 2): node Sp(1) at position 3, all signs +, intersection [1, 36, 665, 8364, 80316, 626696] = closure of (3, 3, 3)
+so(9) (5, 1, 1, 1, 1): node Sp(1) at position 3, all signs +, intersection [1, 36, 665, 8280, 77742, 586421] = closure of (3, 3, 1, 1, 1)
+so(9) (4, 4, 1): node Sp(1) at position 3, all signs +, intersection [1, 36, 665, 8364, 80316, 626696] = closure of (3, 3, 3)
+so(9) (3, 3, 3): node Sp(3) at position 1, all signs +, intersection [1, 36, 665, 8280, 77742, 586421] = closure of (3, 3, 1, 1, 1)
+sp(4) (8,): node Sp(3) at position 2, all signs +, intersection [1, 36, 665, 8400, 81584, 649536] = closure of (6, 2)
+sp(4) (8,): node Sp(2) at position 4, all signs +, intersection [1, 36, 665, 8400, 81584, 649536] = closure of (6, 2)
+sp(4) (8,): node Sp(1) at position 6, all signs +, intersection [1, 36, 665, 8400, 81584, 649536] = closure of (6, 2)
+sp(4) (6, 2): node Sp(1) at position 4, all signs +, intersection [1, 36, 665, 8400, 81557, 648591] = closure of (4, 4)
+sp(4) (6, 1, 1): node Sp(2) at position 2, all signs +, intersection [1, 36, 665, 8400, 81515, 647121] = closure of (4, 2, 2)
+sp(4) (6, 1, 1): node Sp(1) at position 4, all signs +, intersection [1, 36, 665, 8400, 81557, 648591] = closure of (4, 4)
+sp(4) (4, 4): node Sp(2) at position 2, all signs +, intersection [1, 36, 665, 8400, 81515, 647121] = closure of (4, 2, 2)
+sp(4) (4, 1, 1, 1, 1): node Sp(1) at position 2, all signs +, intersection [1, 36, 638, 7455, 64323, 437646] = closure of (2, 2, 2, 1, 1)
+sp(4) (3, 3, 1, 1): node Sp(1) at position 2, non-normal, both signs occur, intersection 
+
+$ python3 degenerations.py
+486 degenerations of codimension 2, two branches along 50 of them, always exactly if the run starts and ends with Sp
+37 non-normal closures (not very even), all with an Sp(k) node with exactly 2k flavours; 214 normal closures also have such a node
+

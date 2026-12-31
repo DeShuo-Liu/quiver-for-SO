@@ -1,0 +1,23 @@
+  Levi GL(2,) x SO(1), orbit (3, 1, 1), cover of degree 2
+so(5): 3 cotangent bundles, 3 reproduced through t^18, degrees of the covers: {2: 1, 1: 2}
+so(6): 4 cotangent bundles, 4 reproduced through t^18, degrees of the covers: {1: 4}
+  Levi GL(2, 1) x SO(1), orbit (5, 1, 1), cover of degree 2
+so(7): 6 cotangent bundles, 6 reproduced through t^18, degrees of the covers: {1: 5, 2: 1}
+  Levi GL(3, 1) x SO(0), orbit (3, 3, 1, 1), cover of degree 2
+so(8): 8 cotangent bundles, 8 reproduced through t^18, degrees of the covers: {1: 7, 2: 1}
+  Levi GL(4,) x SO(1), orbit (3, 2, 2, 1, 1), cover of degree 2
+  Levi GL(2, 2) x SO(1), orbit (5, 3, 1), cover of degree 2
+  Levi GL(2, 1, 1) x SO(1), orbit (7, 1, 1), cover of degree 2
+so(9): 11 cotangent bundles, 11 reproduced through t^18, degrees of the covers: {2: 3, 1: 8}
+  Levi GL(3, 1, 1) x SO(0), orbit (5, 3, 1, 1), cover of degree 2
+so(10): 13 cotangent bundles, 13 reproduced through t^18, degrees of the covers: {1: 12, 2: 1}
+  Levi GL(4, 1) x SO(1), orbit (5, 2, 2, 1, 1), cover of degree 2
+  Levi GL(3, 2) x SO(1), orbit (5, 3, 3), cover of degree 2
+  Levi GL(2, 2, 1) x SO(1), orbit (7, 3, 1), cover of degree 2
+  Levi GL(2, 1, 1, 1) x SO(1), orbit (9, 1, 1), cover of degree 2
+  Levi GL(4,) x SO(3), orbit (3, 3, 3, 1, 1), cover of degree 2
+so(11): 18 cotangent bundles, 18 reproduced through t^18, degrees of the covers: {1: 13, 2: 5}
+  Levi GL(5, 1) x SO(0), orbit (3, 3, 2, 2, 1, 1), cover of degree 2
+  Levi GL(3, 2, 1) x SO(0), orbit (5, 5, 1, 1), cover of degree 2
+  Levi GL(3, 1, 1, 1) x SO(0), orbit (7, 3, 1, 1), cover of degree 2
+so(12): 22 cotangent bundles, 22 reproduced through t^18, degrees of the covers: {1: 19, 2: 3}

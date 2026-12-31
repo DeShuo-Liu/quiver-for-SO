@@ -54,3 +54,30 @@ __pycache__/
 /coulomb/code/sp3_to_sp5_all_orbits/search/double/treet
 /coulomb/code/sp3_to_sp5_all_orbits/search/double/loopt
 /coulomb/code/sp3_to_sp5_all_orbits/search/double/serx
+
+# Written by the programs for sp(6)
+/coulomb/code/sp6_all_orbits/orbit_series
+/coulomb/code/sp6_all_orbits/search/exact12p
+/coulomb/code/sp6_all_orbits/search/foldings
+/coulomb/code/sp6_all_orbits/search/loops
+/coulomb/code/sp6_all_orbits/search/unitary_trees
+/coulomb/code/sp6_all_orbits/search/unitary/unitary
+/coulomb/code/sp6_all_orbits/search/unitary/t4
+/coulomb/code/sp6_all_orbits/search/unitary/copies
+/coulomb/code/sp6_all_orbits/search/unitary/x/
+/coulomb/code/sp6_all_orbits/search/t/
+/coulomb/code/sp6_all_orbits/search/d/
+/coulomb/code/sp6_all_orbits/search/x/
+/coulomb/code/sp6_all_orbits/search/y/
+
+# Written by the programs for so(12) and so(13), for the chains of sp(2) to sp(7), and for the general rule
+/coulomb/code/so12_so13_all_orbits/orbloc
+/coulomb/code/so12_so13_all_orbits/allords
+/coulomb/code/so12_so13_all_orbits/serz12
+/coulomb/code/so12_so13_all_orbits/search/out/
+/coulomb/code/sp2_to_sp7_chains/node
+/coulomb/code/sp2_to_sp7_chains/orbit
+/coulomb/code/sp2_to_sp7_chains/searches/quiver_search
+/coulomb/code/general_rule/so_series
+/coulomb/code/general_rule/orbit_series
+/coulomb/code/general_rule/cotangent_series

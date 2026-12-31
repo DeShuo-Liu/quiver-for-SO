@@ -1,0 +1,8 @@
+1 targets, 23 node sets, 91 shapes
+T2 agree 12  u1[0] , c1[8] | 0-1:11x1 | copies 00
+T2 agree 12  u1[0] , c1[8] | 0-1:21x1 | copies 00 10
+T2 agree 12  u1[0] , c1[12] | 0-1:12x1 | copies 00 01
+T2 agree 12  d1[0] , c1[8] | 0-1:21x1 | copies 00 10
+T2 agree 12  d1[0] , c1[8] | 0-1:11x1 | copies 00
+T2 agree 12  d1[0] , c1[12] | 0-1:12x1 | copies 00 01
+tested 38849, agree through t^4 368, shapes skipped by t^2 42

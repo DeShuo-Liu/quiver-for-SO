@@ -1,0 +1,181 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.4cm,footskip=0.7cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array,longtable,needspace}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\SU}{\mathrm{SU}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spa}{\mathfrak{sp}}\newcommand{\su}{\mathfrak{su}}\newcommand{\sla}{\mathfrak{sl}}
+\newcommand{\q}[3]{\begin{tikzpicture}[baseline=-2.5pt,x=1cm,y=1cm]\path (0,#1) (0,#2);#3\end{tikzpicture}}
+\newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.3pt] at (#1,#2) {};}
+\newcommand{\lb}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.265}) {$#3$};}
+\newcommand{\la}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2+0.265}) {$#3$};}
+\newcommand{\lr}[3]{\node[font=\scriptsize,inner sep=0pt,anchor=west] at ({#1+0.14},#2) {$#3$};}
+\newcommand{\bo}[3]{\node[rectangle,draw=black,fill=white,font=\tiny,inner sep=1.1pt,minimum size=6.3pt] at (#1,#2) {#3};}
+\newcommand{\tm}[2]{\node[font=\tiny,inner sep=0pt] at (#1,#2) {$\times2$};}
+
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}\setlength{\LTleft}{0pt}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-9pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\newenvironment{pts}{\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{1pt}}{\end{itemize}}
+\begin{document}
+\begin{center}{\Large Coulomb quivers for the nilpotent orbit closures of $\spa_6$}\\[3pt]28 December 2026\end{center}
+
+\section*{1. Result}
+This note continues \href{https://github.com/DeShuo-Liu/quiver-for-SO/blob/main/coulomb/sp3_to_sp5_all_orbits_quivers.pdf}{the one on $\spa_3$, $\spa_4$ and $\spa_5$} with $\spa_6=\mathfrak{usp}(12)$. It lists all quivers that my searches found whose Coulomb branch is the closure of a nilpotent orbit. The Hilbert series equals that of the closure to all orders in $t$, and the $\spa_6$ charges agree (section~6). The edges are ordinary or non-simply laced. A quiver need not have a Lagrangian.
+\begin{pts}
+\item \hd{Seven of the 39 orbits have a quiver, 15 different quivers in total:} the orbits $(2^k,1^{12-2k})$ with $k=1,\dots,6$, and $(3^2,1^6)$.
+\item \hd{The quiver for $(3^2,1^6)$} is a closed ring of $\SO$ and $\Sp$ nodes, as for $(3^2)$, $(3^2,1^2)$ and $(3^2,1^4)$. The closure is not normal, so the quiver gives its normalisation. The closure itself follows from three monopole formulas (section~3).
+\item \hd{For the other 32 orbits I found none}, among them the regular orbit. This is the result of a search and not a proof. A later note, \file{sp6\_all\_orbits\_chains.pdf}, has a chain of $\SO$ and $\Sp$ nodes for all 39 orbits. Its $\Sp$ nodes are not ordinary ones: a finite function takes the place of the sum over their fluxes. So these chains are not quivers in the sense of this note.
+\item \hd{How far the search went.} For 31 of the 32 orbits, all except $(3^2,2,1^4)$, S-duality predicts the dimension and the flavour symmetry of the Higgs branch that a gauge theory with such a Coulomb branch must have. For 20 of them I tested all gauge theories with these data and with the nodes of section~5 that are trees or have one closed loop, without a bound on the over-balance. None fits. For the other 11, all with $D\ge30$, this search is not finished. For trees of $\U(r)$ nodes alone, with ordinary, double or triple edges, the search is complete, and only the six quivers no.~1 of $(2^k,1^{12-2k})$ fit. Other quivers with double edges I tested only in part: for every orbit with $D\le35$ all trees in which every node is balanced, with at most six double edges, and more for the smaller orbits (section~5).
+\item \hd{Same series, wrong symmetry.} The nilpotent cones of $\spa_6$ and $\so_{13}$ have equal Hilbert series. So the chain $\SO(2)-\Sp(1)-\SO(4)-\dots-\SO(12)$ with a box $12$ on the last node agrees with the regular orbit $(12)$ to all orders, but its symmetry is $\so_{13}$, and I do not count it.
+\item \hd{Why this differs from $\so_N$.} There a chain of $\SO$ and $\Sp$ nodes gives every orbit. For $\spa_n$ the $\Sp$ nodes of that chain are bad and its monopole formula diverges (section~5). The later note takes each of them at a singular point of its Coulomb branch, where its contribution is finite.
+\end{pts}
+
+\section*{2. Monopole formula and notation}
+\[H(t)=\sum_{\rm fluxes}t^{2\Delta}P(t;m),\qquad 2\Delta=\sum_{\rm nodes}V+\sum_{\rm boxes}f\sum_i|m_i|+\sum_{\rm edges}E ,\qquad |x\pm y|:=|x+y|+|x-y| .\]
+\begin{center}\small\renewcommand{\arraystretch}{1.22}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}ll@{}}\toprule
+$\SO(2r)$ and $\SO(2r+1)$ & $V=-2\sum_{i<j}|m_i\pm m_j|$, \ and $-2\sum_i|m_i|$ more for $\SO(2r+1)$\\
+$\Sp(r)$ and $\U(r)$ & $V=-2\sum_{i<j}|m_i\pm m_j|-4\sum_i|m_i|$, \ and $V=-2\sum_{i<j}|m_i-m_j|$\\
+box with the number $f$ & $f$ half-hypermultiplets, or $f$ flavours on a $\U(r)$ node\\
+ordinary edge, fluxes $m$ and $q$ & $E=\hf\sum_{w,w'}|w+w'|$ with $w\in\{\pm m_i\}$, $w'\in\{\pm q_j\}$, and also $0$ for $\SO(2r+1)$\\
+ordinary edge between two $\U$ nodes & $E=\sum_{i,j}|m_i-q_j|$\\
+edge marked $\times2$ & twice the value of the ordinary edge\\
+double edge & the same as an ordinary edge, with $2m$ instead of $m$ on the long node\\\bottomrule
+\end{tabular}\end{center}
+$P$ is the usual product over the Casimir invariants of the unbroken group, and the sum runs over the fluxes modulo the Weyl group. The arrow on a double edge points from the long to the short node. $D$ is half the complex dimension of the orbit and equals the rank of the quiver.
+
+\hd{Lattice.} All fluxes are integers unless a node has a prime. The nodes with a prime can also have half-odd fluxes, all of them at the same time, so such a quiver sums two copies of the lattice. This is the full lattice on which every root and every matter field has an integer charge, except where the column ``copies'' has an entry like ``1 of 2'': the number of copies that are summed and the number that are allowed (section~4).
+
+\hd{What counts as one quiver.} Some quivers have the same monopole formula after a change of variables, and I list only one form of each. $\SO(2r+1)$ with box $f$ equals $\Sp(r)$ with box $f+2$, if the box of each neighbour is raised by one. A long $\Sp(1)$, $\U(1)$ or $\SO(2)$ with half-odd fluxes and only double edges equals a node with ordinary edges. The overall $\U(1)$ of a unitary quiver can be removed at different nodes, and the fluxes of $\U(1)$ nodes can be changed linearly. \file{equiv.py} tests this for any two quivers: it looks for a linear map of the fluxes that takes weights to weights, roots to roots and the lattice to the lattice.
+
+\section*{3. The quivers}
+Orbits that are not special are marked $\ast$, and $\dagger$ means that the closure is not normal. A number in the last column means that I found the quiver in that paper. The same list as plain text is in \file{all\_quivers.txt}.
+\begin{longtable}{@{}p{1.75cm}@{\ }r@{\quad}r@{\quad}p{9.75cm}@{\ }p{1.1cm}@{\ }p{1.45cm}@{}}
+\toprule
+$\lambda$ & $D$ & no. & quiver & copies & literature\\\midrule\endfirsthead
+\toprule $\lambda$ & $D$ & no. & quiver & copies & literature\\\midrule\endhead
+\bottomrule\endfoot\bottomrule\endlastfoot
+\addlinespace[2pt]
+$(2^6)$ & 21 &  & \q{-0.43}{0.62}{\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\draw (4,0)--(3,0);\draw (3,0)--(2,0);\draw (2,0)--(1,0);\draw (1,0)--(0,0);\lb{5}{0}{\U(6)}\draw (5,0)--(5,0.45);\bo{5}{0.45}{2}\lb{4}{0}{\U(5)}\lb{3}{0}{\U(4)}\lb{2}{0}{\U(3)}\lb{1}{0}{\U(2)}\lb{0}{0}{\U(1)}\nd{5}{0}\nd{4}{0}\nd{3}{0}\nd{2}{0}\nd{1}{0}\nd{0}{0}} &  & \ct{1}\\
+\addlinespace[2pt]
+$(2^5,1^2)\,\ast$ & 20 &  & \q{-0.43}{0.62}{\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\draw (4,0)--(3,0);\draw (3,0)--(2,0);\draw (2,0)--(1,0);\draw (1,0)--(0,0);\lb{5}{0}{\U(5)}\lb{4}{0}{\U(5)}\draw (4,0)--(4,0.45);\bo{4}{0.45}{1}\lb{3}{0}{\U(4)}\lb{2}{0}{\U(3)}\lb{1}{0}{\U(2)}\lb{0}{0}{\U(1)}\nd{5}{0}\nd{4}{0}\nd{3}{0}\nd{2}{0}\nd{1}{0}\nd{0}{0}} & 1 of 2 & \ct{1}\\
+\addlinespace[2pt]
+$(3^2,1^6)\,\dagger$ & 19 &  & \q{-0.85}{0.85}{\draw (3,-0.42)--(4,-0.42);\draw (4,-0.42)--(5,-0.42);\tm{4.5}{-0.29}\draw (5,-0.42)--(6,0);\draw (6,0)--(7,0);\draw (7,0)--(8,0);\draw (6,0)--(4.75,0.42);\draw (4.75,0.42)--(3.5,0.42);\draw (3,-0.42)--(2,-0.42);\draw (2,-0.42)--(1,0);\draw (1,0)--(0,0);\draw (1,0)--(2.25,0.42);\draw (2.25,0.42)--(3.5,0.42);\lb{3}{-0.42}{\SO(4)'}\la{3.5}{0.42}{\SO(4)'}\lb{4}{-0.42}{\Sp(1)'}\lb{5}{-0.42}{\Sp(1)'}\lb{6.11}{0}{\SO(4)'}\lb{7}{0}{\Sp(1)'}\lb{8}{0}{\SO(2)'}\la{4.75}{0.42}{\Sp(1)'}\lb{2}{-0.42}{\Sp(2)'}\lb{0.89}{0}{\SO(6)'}\lb{0}{0}{\Sp(1)'}\la{2.25}{0.42}{\Sp(2)'}\nd{3}{-0.42}\nd{3.5}{0.42}\nd{4}{-0.42}\nd{5}{-0.42}\nd{6}{0}\nd{7}{0}\nd{8}{0}\nd{4.75}{0.42}\nd{2}{-0.42}\nd{1}{0}\nd{0}{0}\nd{2.25}{0.42}} &  & \\
+\addlinespace[2pt]
+$(2^4,1^4)$ & 18 &  & \q{-0.43}{0.62}{\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\draw (4,0)--(3,0);\draw (3,0)--(2,0);\draw (2,0)--(1,0);\draw (1,0)--(0,0);\lb{5}{0}{\U(4)}\lb{4}{0}{\U(4)}\lb{3}{0}{\U(4)}\draw (3,0)--(3,0.45);\bo{3}{0.45}{1}\lb{2}{0}{\U(3)}\lb{1}{0}{\U(2)}\lb{0}{0}{\U(1)}\nd{5}{0}\nd{4}{0}\nd{3}{0}\nd{2}{0}\nd{1}{0}\nd{0}{0}} & 1 of 2 & \ct{1}\\
+\addlinespace[2pt]
+$(2^3,1^6)\,\ast$ & 15 &  & \q{-0.43}{0.62}{\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\draw (4,0)--(3,0);\draw (3,0)--(2,0);\draw (2,0)--(1,0);\draw (1,0)--(0,0);\lb{5}{0}{\U(3)}\lb{4}{0}{\U(3)}\lb{3}{0}{\U(3)}\lb{2}{0}{\U(3)}\draw (2,0)--(2,0.45);\bo{2}{0.45}{1}\lb{1}{0}{\U(2)}\lb{0}{0}{\U(1)}\nd{5}{0}\nd{4}{0}\nd{3}{0}\nd{2}{0}\nd{1}{0}\nd{0}{0}} & 1 of 2 & \ct{1}\\
+\addlinespace[2pt]
+$(2^2,1^8)$ & 11 & 1 & \q{-0.43}{0.62}{\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\draw (4,0)--(3,0);\draw (3,0)--(2,0);\draw (2,0)--(1,0);\draw (1,0)--(0,0);\lb{5}{0}{\U(2)}\lb{4}{0}{\U(2)}\lb{3}{0}{\U(2)}\lb{2}{0}{\U(2)}\lb{1}{0}{\U(2)}\draw (1,0)--(1,0.45);\bo{1}{0.45}{1}\lb{0}{0}{\U(1)}\nd{5}{0}\nd{4}{0}\nd{3}{0}\nd{2}{0}\nd{1}{0}\nd{0}{0}} & 1 of 2 & \ct{1}\\*
+ &  & 2 & \q{-0.43}{0.17}{\draw (0,0.047)--(1,0.047) (0,-0.047)--(1,-0.047);\draw (0.44,0.13)--(0.56,0)--(0.44,-0.13);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\lb{0}{0}{\Sp(1)'}\lb{1}{0}{\SO(4)}\lb{2}{0}{\Sp(2)}\lb{3}{0}{\U(3)}\lb{4}{0}{\U(2)}\lb{5}{0}{\U(1)'}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{3}{0}\nd{4}{0}\nd{5}{0}} & 2 of 4 & \\
+\addlinespace[2pt]
+$(2,1^{10})\,\ast$ & 6 & 1 & \q{-0.43}{0.62}{\draw (0,0.047)--(1,0.047) (0,-0.047)--(1,-0.047);\draw (0.44,0.13)--(0.56,0)--(0.44,-0.13);\draw (1,0)--(2,0);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\lb{0}{0}{\U(1)}\lb{1}{0}{\U(1)}\lb{2}{0}{\U(1)}\lb{3}{0}{\U(1)}\lb{4}{0}{\U(1)}\lb{5}{0}{\U(1)}\draw (5,0)--(5,0.45);\bo{5}{0.45}{1}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{3}{0}\nd{4}{0}\nd{5}{0}} & 1 of 2 & \ct{1}\\*
+ &  & 2 & \q{-0.85}{0.85}{\draw (0.78,0)--(1.78,0);\draw (1.78,0)--(2.78,0);\draw (0.78,0)--(0,0.42);\draw (0.78,0)--(0,-0.42);\lb{0.89}{0}{\U(2)}\lb{1.78}{0}{\Sp(1)}\lb{2.78}{0}{\SO(2)}\la{0}{0.42}{\U(1)}\lb{0}{-0.42}{\U(1)}\nd{0.78}{0}\nd{1.78}{0}\nd{2.78}{0}\nd{0}{0.42}\nd{0}{-0.42}} & 1 of 2 & \\*
+ &  & 3 & \q{-0.43}{0.17}{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0.047)--(3,0.047) (2,-0.047)--(3,-0.047);\draw (2.44,0.13)--(2.56,0)--(2.44,-0.13);\draw (3,0)--(4,0);\lb{0}{0}{\SO(2)}\lb{1}{0}{\Sp(1)}\lb{2}{0}{\SO(4)}\lb{3}{0}{\Sp(1)}\lb{4}{0}{\SO(2)}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{3}{0}\nd{4}{0}} & 1 of 2 & \\*
+ &  & 4 & \q{-0.43}{0.62}{\draw (0,0)--(1,0);\draw (1,0.047)--(2,0.047) (1,-0.047)--(2,-0.047);\draw (1.44,0.13)--(1.56,0)--(1.44,-0.13);\draw (2,0)--(3,0);\draw (3,0)--(4,0);\draw (4,0)--(5,0);\lb{0}{0}{\SO(2)}\lb{1}{0}{\Sp(1)}\lb{2}{0}{\Sp(1)}\draw (2,0)--(2,0.45);\bo{2}{0.45}{1}\lb{3}{0}{\SO(3)}\lb{4}{0}{\Sp(1)}\draw (4,0)--(4,0.45);\bo{4}{0.45}{1}\lb{5}{0}{\SO(2)}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{3}{0}\nd{4}{0}\nd{5}{0}} & 1 of 2 & \\*
+ &  & 5 & \q{-0.85}{0.85}{\draw (0,0.42)--(0.78,0);\draw (0.78,0)--(1.78,0);\draw (1.78,0.047)--(2.78,0.047) (1.78,-0.047)--(2.78,-0.047);\draw (2.22,0.13)--(2.34,0)--(2.22,-0.13);\draw (3.78,-0.047)--(2.78,-0.047) (3.78,0.047)--(2.78,0.047);\draw (3.34,-0.13)--(3.22,0)--(3.34,0.13);\draw (0.78,0)--(0,-0.42);\la{0}{0.42}{\SO(2)'}\lb{0.89}{0}{\Sp(1)'}\lb{1.78}{0}{\U(1)'}\lb{2.78}{0}{\U(1)}\lb{3.78}{0}{\U(1)}\lb{0}{-0.42}{\SO(2)'}\nd{0}{0.42}\nd{0.78}{0}\nd{1.78}{0}\nd{2.78}{0}\nd{3.78}{0}\nd{0}{-0.42}} & 2 of 4 & \\*
+ &  & 6 & \q{-0.85}{0.85}{\draw (0,0.42)--(0.78,0);\draw (0.78,0.047)--(1.78,0.047) (0.78,-0.047)--(1.78,-0.047);\draw (1.22,0.13)--(1.34,0)--(1.22,-0.13);\draw (2.78,-0.047)--(1.78,-0.047) (2.78,0.047)--(1.78,0.047);\draw (2.34,-0.13)--(2.22,0)--(2.34,0.13);\draw (2.78,0)--(3.78,0);\draw (0.78,0)--(0,-0.42);\la{0}{0.42}{\SO(2)'}\lb{0.89}{0}{\Sp(1)'}\lb{1.78}{0}{\Sp(1)}\draw (1.78,0)--(1.78,0.45);\bo{1.78}{0.45}{2}\lb{2.78}{0}{\Sp(1)}\lb{3.78}{0}{\SO(2)}\lb{0}{-0.42}{\SO(2)'}\nd{0}{0.42}\nd{0.78}{0}\nd{1.78}{0}\nd{2.78}{0}\nd{3.78}{0}\nd{0}{-0.42}} & 2 of 4 & \\*
+ &  & 7 & \q{-0.43}{0.62}{\draw (0,0)--(1,0);\draw (2,-0.047)--(1,-0.047) (2,0.047)--(1,0.047);\draw (1.56,-0.13)--(1.44,0)--(1.56,0.13);\draw (2,0)--(3,0);\draw (3,0.047)--(4,0.047) (3,-0.047)--(4,-0.047);\draw (3.44,0.13)--(3.56,0)--(3.44,-0.13);\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\lb{0}{0}{\SO(2)}\lb{1}{0}{\Sp(1)}\draw (1,0)--(1,0.45);\bo{1}{0.45}{2}\lb{2}{0}{\Sp(1)'}\lb{3}{0}{\U(1)'}\lb{4}{0}{\U(1)}\lb{5}{0}{\U(1)}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{3}{0}\nd{4}{0}\nd{5}{0}} & 2 of 4 & \\*
+ &  & 8 & \q{-0.43}{0.17}{\draw (1,-0.047)--(0,-0.047) (1,0.047)--(0,0.047);\draw (0.56,-0.13)--(0.44,0)--(0.56,0.13);\draw (1,0)--(2,0);\draw (2,0.047)--(3,0.047) (2,-0.047)--(3,-0.047);\draw (2.44,0.13)--(2.56,0)--(2.44,-0.13);\draw (3,0)--(4,0);\draw (5,-0.047)--(4,-0.047) (5,0.047)--(4,0.047);\draw (4.56,-0.13)--(4.44,0)--(4.56,0.13);\lb{0}{0}{\SO(2)}\lb{1}{0}{\Sp(1)'}\lb{2}{0}{\U(1)'}\lb{3}{0}{\U(1)}\lb{4}{0}{\U(1)}\lb{5}{0}{\U(1)}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{3}{0}\nd{4}{0}\nd{5}{0}} & 2 of 4 & \\
+\end{longtable}
+
+\hd{The closure of $(3^2,1^6)$ itself} is glued from its normalisation, as in the \href{https://github.com/DeShuo-Liu/quiver-for-SO/blob/main/coulomb/nonnormal_closures_all.pdf}{note on non-normal closures} for $\spa_4$ and $\spa_5$. Let $Q$ be the ring, $L$ the same ring with only one $\Sp(1)$ node in place of the two that are joined by the edge $\times2$, and $M$ the quiver no.~1 of the orbit $(2^4,1^4)$ just below. The Coulomb branch of $L$ is the double cover of $(2^4,1^4)$, and
+\[H[\text{closure of }(3^2,1^6)]\;=\;H[Q]-H[L]+H[M] .\]
+At $t^4$ the closure has 3080 functions, and the normalisation has 3509. I compared the formula to all orders with the quotient $[\Sp(6)]-\mathrm O(4)-\Sp(1)$, which gives the closure \ct{10} (\file{nonnormal.py}). This is not a new gauge theory.
+
+\section*{4. Quivers that sum only part of the allowed lattice}
+13 of the 15 quivers do. The copies that are left out would enlarge the space:
+\begin{center}\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lll@{}}\toprule
+quivers & what is left out & with all copies\\\midrule
+$(2^k,1^{12-2k})$ with $k<6$, no.~1 & half-odd fluxes on the long $\U(k)$ & double cover\\
+$(2,1^{10})$ no.~2 & half-odd fluxes on all nodes & $\C^{12}$\\
+$(2,1^{10})$ no.~3 and no.~4 & half-odd on all nodes before the $\Rightarrow$ & $\C^{12}$\\
+$(2,1^{10})$ no.~5 to no.~8 & half-odd on the long part at the right end & $\C^{12}$\\
+$(2^2,1^8)$ no.~2 & half-odd on only one of the two long end nodes & minimal orbit of $\sla_{12}$\\\bottomrule
+\end{tabular}\end{center}
+The double cover of $(2,1^{10})$ is $\C^{12}$, and that of $(2^2,1^8)$ is the minimal orbit of $\sla_{12}$. For the unitary quivers with a double edge the literature sums integer fluxes only \ct{1}, \ct{2}, so there this choice is the standard one.
+
+\section*{5. The orbits without a quiver}
+\hd{Why the chain with ordinary nodes fails.} If $\rho$ is a partition of $\so_{13}$ that is dual to $\lambda$, the theory $T_\rho[\SO(13)]$ \ct{3}, \ct{4} should have the closure of $\lambda$ as its Coulomb branch. It is a chain in which every $\Sp(k)$ node sees $4k$ half-hypermultiplets instead of the $4k+2$ that it needs, so the sum over its fluxes diverges. By my own derivation from \ct{5}, which is not a proof, such a node can be replaced by a gauge theory for $k=1$ and $k=2$. For $k=3$ one would need the $E_7$ theory of Minahan and Nemeschansky, which is not a gauge theory. (The later note \file{sp6\_all\_orbits\_chains.pdf} uses a finite function for every $k$ instead.) Of the 32 orbits, 21 are special, and all of these except $(4,2,1^6)$ have a node with $k\ge3$ for every such $\rho$. The other 11 have no dual $\rho$ of $\so_{13}$.
+
+\hd{A formula with cubic vertices} exists for $(4,2,1^6)$ and $(4,1^8)$, as for $(4,2,1^4)$ and $(4,1^6)$ of $\spa_5$. It has half-hypermultiplets in the $(2,2,2)$ of three $\Sp(1)$ nodes and agrees with both orbits through $t^{12}$ (\file{cubic\_vertex.py}). Such a vertex is not an edge, so I do not count it as a quiver.
+
+\hd{Search without double edges.} The orbit $\lambda$ is dual to a partition $\rho$ of $\so_{13}$, or of $\spa_6$ if the theta angle is $\pi$ \ct{6}, \ct{7}. The Higgs branch has quaternionic dimension $h=36-\hf\dim_\C O_\rho$, and its flavour algebra is the centraliser of $\rho$. This gives 67 different pairs for the closures and their covers. For each pair I test every quiver with these data that is a tree or has one closed loop. The nodes are $\SO$ and $\Sp$ of rank at most 8 and $\U(r)$ with $r\le6$, also with one or two hypermultiplets in the adjoint or antisymmetric representation. The edges can have any multiplicity, but between two $\SO$ or two $\Sp$ nodes only an even one is a hypermultiplet. At most six nodes are $\U(r)$ or $\SO(2)$, because each of them gives the Coulomb branch a $\U(1)$ symmetry, and $\spa_6$ has rank six. The finished pairs of the 32 orbits contain about 3.6 billion quivers. For $h\le6$ I also tested quivers with two closed loops.
+
+\hd{Trees of $\U(r)$ nodes.} Here the search needs no bound. Every $\U(r)$ node gives the Coulomb branch a $\U(1)$ symmetry, so there are six nodes with a box or seven without one, and $D\le36$ limits the ranks. I tested all these trees with ordinary and double edges, or with ordinary and triple edges, none of them counted twice. For double edges I also allowed half-odd fluxes on the long parts, with a box at most 4 above its least value (\file{search/unitary}). Only the six quivers no.~1 agree with a closure, in several forms. The same holds for $\spa_3$, $\spa_4$ and $\spa_5$. With ordinary edges, a closed loop of $\U(r)$ nodes would give the Higgs branch a $\U(1)$ symmetry. By S-duality this means $H^2(O_\lambda)\ne0$, but this group vanishes for every nilpotent orbit of $\spa_n$.
+
+\hd{Other quivers with double and triple edges.} The first search has bounds: $a/b$ in the table means trees with a total over-balance of at most $a$ and at most $b$ double edges, and a minus sign means that no node has a hypermultiplet of its own. It also allows single ordinary edges between two $\SO$ or two $\Sp$ nodes. For every orbit with $D\le35$ it covers all trees in which every node is balanced, with at most six double edges, and for every orbit with $D\le26$ the same with triple edges. A smaller one covers a closed loop of $\SO$ and $\Sp$ nodes together with double edges (\file{search\_limits.txt}). The second search has no such bounds. If the double edges separate a long part of the quiver from a short part, the quiver is the folding of a larger one that has the short part twice \ct{8}, \ct{9}. As for $\spa_5$, I take the data of the larger quiver from the orbits of $\sla_{12}$, $\spa_6$ and $\spa_{6+m}$ whose fixed locus is the closure of $\lambda$, and test all foldings that are trees. The table gives the finished cases and the number of foldings tested.
+
+\hd{Double covers.} The double cover of $(4,2,1^6)$ is the Coulomb branch of a closed ring that sums both copies of the lattice. This continues the ring for $(4,2,1^4)$ of $\spa_5$:
+\begin{center}\q{-0.85}{0.85}{\draw (3,0.42)--(2,0.42);\draw (2,0.42)--(1,0);\draw (1,0)--(0,0);\draw (1,0)--(2,-0.42);\draw (2,-0.42)--(3,-0.42);\draw (3,0.42)--(4,0.42);\draw (4,0.42)--(5,0.42);\tm{4.5}{0.29}\draw (5,0.42)--(6,0);\draw (6,0)--(7,0);\draw (7,0)--(8,0);\draw (6,0)--(5,-0.42);\draw (5,-0.42)--(4,-0.42);\tm{4.5}{-0.29}\draw (4,-0.42)--(3,-0.42);\la{3}{0.42}{\SO(4)'}\lb{3}{-0.42}{\SO(4)'}\la{2}{0.42}{\Sp(2)'}\lb{0.89}{0}{\SO(6)'}\lb{0}{0}{\Sp(1)'}\lb{2}{-0.42}{\Sp(2)'}\la{4}{0.42}{\Sp(1)'}\la{5}{0.42}{\Sp(1)'}\lb{6.11}{0}{\SO(4)'}\lb{7}{0}{\Sp(1)'}\lb{8}{0}{\SO(2)'}\lb{5}{-0.42}{\Sp(1)'}\lb{4}{-0.42}{\Sp(1)'}\nd{3}{0.42}\nd{3}{-0.42}\nd{2}{0.42}\nd{1}{0}\nd{0}{0}\nd{2}{-0.42}\nd{4}{0.42}\nd{5}{0.42}\nd{6}{0}\nd{7}{0}\nd{8}{0}\nd{5}{-0.42}\nd{4}{-0.42}}\end{center}
+I see no $\Z_2$ of this ring that would give the orbit itself: exchanges of equal parts, reflections of the $\SO$ nodes and topological signs do not. For $(2^2,1^8)$ such quotients exist: the row of 11 nodes $\U(1)$ with a box $1$ at each end, divided by its reflection \ct{8}, and quotients of three of the five quivers that I found for its double cover (\file{cover\_quotients.py}).
+
+\begin{table}[!t]\setlength{\parskip}{4pt}\noindent\hd{The searches for each orbit.} A value of $h$ in \emph{italics} means that the search with this $\rho$ is not finished, and the numbers are for the finished ones. A dash means that there is no such $\rho$ or that the search was not finished.
+\begin{center}\footnotesize\renewcommand{\arraystretch}{1.06}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lr|cc|r|c|rr@{}}\toprule
+ & & \multicolumn{3}{c|}{no double edges} & double & \multicolumn{2}{c}{foldings}\\
+$\lambda$ & $D$ & $h$, $\rho$ of $\so_{13}$ & $h$, $\rho$ of $\spa_6$ & tested & edges, $a/b$ & cases & tested\\\midrule
+$(4,1^8)\,\ast$ & 16 & -- & 2 & 76 & $6/1$, $10/0$ & all 34 & 900\,000\\
+$(4,2,1^6)$ & 20 & 4 & -- & 3807 & $2/1$, $5/0$ & 50 of 59 & 6.4 billion\\
+$(3^2,2,1^4)\,\ast$ & 22 & -- & -- & -- & $2/1$, $3/0$ & 33 of 57 & 1.3 billion\\
+$(4,2^2,1^4)\,\ast$ & 23 & -- & 3, 4 & 14\,000 & $2/1$, $3/0$ & 32 of 62 & 413 million\\
+$(3^2,2^2,1^2)$ & 24 & 4 & -- & 89\,000 & $2/1$, $3/0$ & 24 of 57 & 469 million\\
+$(6,1^6)\,\ast$ & 24 & -- & 6 & 1544 & $2/1$, $3/0$ & 9 of 41 & 181 million\\
+$(3^2,2^3)$ & 25 & 5 & -- & 620\,000 & -- & 9 of 51 & 79 million\\
+$(4,2^3,1^2)$ & 25 & 5 & -- & 110\,000 & $2/1^-$ & 12 of 56 & 78 million\\
+$(3^4)$ & 26 & 6 & -- & 1.1 million & -- & 5 of 44 & 113 million\\
+$(4,2^4)$ & 26 & 6 & 4, 5, 6 & 9.5 million & -- & 10 of 53 & 157 million\\
+$(4^2,1^4)$ & 26 & 6 & -- & 8.7 million & -- & 7 of 50 & 165 million\\
+$(4,3^2,1^2)\,\ast$ & 27 & -- & 5 & 140\,000 & -- & -- & --\\
+$(6,2,1^4)$ & 27 & 9 & -- & 2.8 million & -- & -- & --\\
+$(4,3^2,2)\,\ast$ & 28 & -- & 6 & 1.6 million & -- & -- & --\\
+$(4^2,2,1^2)\,\ast$ & 28 & -- & 6 & 1.6 million & -- & -- & --\\
+$(4^2,2^2)$ & 29 & 7, 8, 8, 9 & -- & 1.3 billion & -- & -- & --\\
+$(6,2^2,1^2)\,\ast$ & 29 & -- & 7, 9 & 101 million & -- & -- & --\\
+$(4^3)$ & 30 & \emph{10} & 8, 10 & 137 million & -- & -- & --\\
+$(5^2,1^2)$ & 30 & 10 & -- & 23 million & -- & -- & --\\
+$(6,2^3)$ & 30 & 10, \emph{11} & \emph{8}, 10 & 189 million & -- & -- & --\\
+$(8,1^4)\,\ast$ & 30 & -- & 12 & 130\,000 & -- & -- & --\\
+$(5^2,2)$ & 31 & \emph{11} & -- & -- & -- & -- & --\\
+$(6,3^2)\,\ast$ & 31 & -- & 9 & 712 million & -- & -- & --\\
+$(6,4,1^2)$ & 31 & \emph{11} & -- & -- & -- & -- & --\\
+$(6,4,2)$ & 32 & \emph{12}, \emph{13} & \emph{10}, \emph{11}, \emph{12} & -- & -- & -- & --\\
+$(8,2,1^2)$ & 32 & 16 & -- & 1.1 billion & -- & -- & --\\
+$(6^2)$ & 33 & \emph{15}, \emph{18} & \emph{15} & -- & -- & -- & --\\
+$(8,2^2)$ & 33 & \emph{17} & \emph{13}, \emph{14}, \emph{16}, \emph{17} & -- & -- & -- & --\\
+$(8,4)$ & 34 & \emph{18}, \emph{20} & \emph{16}, \emph{18} & -- & -- & -- & --\\
+$(10,1^2)\,\ast$ & 34 & -- & \emph{20} & -- & -- & -- & --\\
+$(10,2)$ & 35 & \emph{25}, \emph{26} & \emph{21}, \emph{25} & -- & -- & -- & --\\
+$(12)$ & 36 & \emph{36} & \emph{30}, \emph{36} & -- & -- & -- & --\\\bottomrule
+\end{tabular}\end{center}\end{table}
+
+\section*{6. Checks and limits}
+\begin{pts}
+\item \hd{Series.} For every quiver I computed $H$ without a cutoff on the fluxes and compared it, as a rational function, with the series of the orbit at two points of the field with $2^{61}-1$ elements. The orbit series come from the resolution of the closure, not from a quiver, and are in \file{orbit\_series.txt}. The same program reproduces the 43 series of $\spa_3$, $\spa_4$ and $\spa_5$.
+\item \hd{Charges.} For every quiver the charges under the topological symmetry of the $\U(r)$ and $\SO(2)$ nodes are those of the orbit closure, through $t^6$.
+\item \hd{Not proved.} Equal series and charges do not prove that two spaces are equal.
+\item \hd{The seven orbits with a quiver.} The same searches find exactly the quivers of section~3 for them. The bounds $a/b$ for double edges are $20/5$ for $(2,1^{10})$, $14/5$ for $(2^2,1^8)$, $8/3$ for $(2^3,1^6)$, $4/1$ for $(2^5,1^2)$ and $(2^4,1^4)$ and $2/1$ for $(2^6)$ and $(3^2,1^6)$.
+\item \hd{Not covered.} Three or more closed loops, and two for $h>6$; nodes $\SU(r)$ with $r\ge3$, except one such node in quivers without double edges: with $r\le8$ for the data with $h\le 6$ that have a $\mathfrak u_1$ factor, and with any $r$ in trees of $\U$ nodes without boxes; closed loops together with double edges, beyond the small bounds in \file{search\_limits.txt}; larger quivers with double edges that are not foldings; the italic entries of the table; quotients by finite groups, except the $\Z_2$ quotients in section~5. The file \file{search\_limits.txt} lists what is finished for each orbit.
+\item \hd{Literature.} I found only the unitary quivers no.~1 of $(2^k,1^{12-2k})$ in the literature \ct{1}. That a quiver has no entry does not show that it is new.
+\end{pts}
+
+\section*{References}
+{\footnotesize\sloppy\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\rf{1}{A. Hanany, R. Kalveks, \emph{Quiver theories for moduli spaces of classical group nilpotent orbits}}{1601.04020}
+\rf{2}{S. Cremonesi, G. Ferlito, A. Hanany, N. Mekareeya, \emph{Coulomb branch and the moduli space of instantons}}{1408.6835}
+\rf{3}{D. Gaiotto, E. Witten, \emph{S-duality of boundary conditions in $\mathcal N=4$ super Yang--Mills theory}}{0807.3720}
+\rf{4}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \emph{$T^\sigma_\rho(G)$ theories and their Hilbert series}}{1410.1548}
+\rf{5}{B. Assel, S. Cremonesi, \emph{The infrared fixed points of 3d $\mathcal N=4$ $USp(2N)$ SQCD theories}}{1802.04285}
+\rf{6}{O. Chacaltana, J. Distler, Y. Tachikawa, \emph{Nilpotent orbits and codimension-two defects of 6d $\mathcal N=(2,0)$ theories}}{1203.2930}
+\rf{7}{D. Barbasch, J.-J. Ma, B. Sun, C.-B. Zhu, \emph{On the notion of metaplectic Barbasch--Vogan duality}}{2010.16089}
+\rf{8}{A. Bourget, A. Hanany, D. Miketa, \emph{Quiver origami: discrete gauging and folding}}{2005.05273}
+\rf{9}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Folding orthosymplectic quivers}}{2107.00754}
+\item[\hypertarget{r10}{[10]}] H. Kraft, C. Procesi, \emph{On the geometry of conjugacy classes in classical groups}, \href{https://doi.org/10.1007/bf02565876}{Comment. Math. Helv. 57 (1982) 539}.
+\end{itemize}}
+\end{document}

@@ -1,0 +1,20 @@
+sp(3) double edges, with a box: finished 182 quivers, 9 in the output, with t^2 = 21: 9 lines, 3 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) double edges, without a box: finished 35 quivers, 5 in the output, with t^2 = 21: 1 lines, 1 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) triple edges, with a box: finished 200 quivers, 0 in the output, with t^2 = 21: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) triple edges, without a box: finished 79 quivers, 0 in the output, with t^2 = 21: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) double edges, half-odd fluxes: finished 662 quivers, 98 in the output; 98 lines, 16 groups of copies with 21; 16 lines, 10 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) double edges, with a box: finished 5219 quivers, 16 in the output, with t^2 = 36: 16 lines, 4 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) double edges, without a box: finished 1718 quivers, 21 in the output, with t^2 = 36: 5 lines, 2 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) triple edges, with a box: finished 7055 quivers, 0 in the output, with t^2 = 36: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) triple edges, without a box: finished 3408 quivers, 0 in the output, with t^2 = 36: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) double edges, half-odd fluxes: finished 22133 quivers, 3222 in the output; 3222 lines, 36 groups of copies with 36; 36 lines, 19 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) double edges, with a box: finished 217588 quivers, 25 in the output, with t^2 = 55: 25 lines, 5 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) double edges, without a box: finished 126122 quivers, 53 in the output, with t^2 = 55: 27 lines, 3 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) triple edges, with a box: finished 284780 quivers, 0 in the output, with t^2 = 55: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) triple edges, without a box: finished 292056 quivers, 5 in the output, with t^2 = 55: 5 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) double edges, half-odd fluxes: finished 990796 quivers, 122206 in the output; 122206 lines, 59 groups of copies with 55; 59 lines, 31 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) double edges, with a box: finished 13122772 quivers, 40 in the output, with t^2 = 78: 40 lines, 6 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) double edges, without a box: finished 11282369 quivers, 68 in the output, with t^2 = 78: 39 lines, 4 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) triple edges, with a box: finished 20085612 quivers, 10 in the output, with t^2 = 78: 10 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) triple edges, without a box: finished 27534425 quivers, 19 in the output, with t^2 = 78: 19 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) double edges, half-odd fluxes: finished 62129330 quivers, 4383870 in the output; 4383870 lines, 90 groups of copies with 78; 90 lines, 48 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension

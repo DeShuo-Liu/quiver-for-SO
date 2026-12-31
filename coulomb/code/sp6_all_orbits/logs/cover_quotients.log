@@ -1,0 +1,18 @@
+sp6_4.2.1.1.1.1.1.1~0      d2 d2 c2 d3 c1 c2 c1 c1 d2 c1 d1 c1 c1        0-2 2-3 3-4 3-5 5-1 0-6 6=7 7-8 8-9 9-10 8-11 11=12 12-1   cover through t^4: True, 2578 symmetries
+     no quotient gives the closure
+sp6_2.2.2.2.1.1.1.1~0      d2 d2 c1 d2 c1 d1 c1 c2 d3 c1 c2              0-2 2-3 3-4 4-5 3-6 6-1 0-7 7-8 8-9 8-10 10-1   cover through t^4: True, 2578 symmetries
+     no quotient gives the closure
+sp6_2.2.1.1.1.1.1.1.1.1~0  d2 c1 d1 c1 d1 d1 c1 d1 c1 d1                 0-1 1-2 2-3 3-4 3-5 0-6 6-7 0-8 8-9   cover through t^4: True, 167184 symmetries
+     closure through t^6: reflection of 2 and 5 and 9
+     closure through t^6: exchange of 6,8 and 7,9, reflection of 0 and 2 and 5
+sp6_2.2.1.1.1.1.1.1.1.1~0  c2 u3 u2[1] d2 c1 d1                          0-1 1-2 0-3 3-4 4-5   cover through t^4: True, 128 symmetries
+     no quotient gives the closure
+sp6_2.2.1.1.1.1.1.1.1.1~0  u3 c2 d2 c1[2] u2 u1                          0-1 1-2 2-3 0-4 4-5   cover through t^4: True, 64 symmetries
+     closure through t^6: signs of 3 and 5
+     closure through t^6: reflection of 2, signs of 3
+sp6_2.2.1.1.1.1.1.1.1.1~0  u2 u2 u2 c1[2] u2 u1 u1                       0-1 1-2 2-3 0-4 4-5 4-6   cover through t^4: True, 192 symmetries
+     closure through t^6: signs of 3 and 6
+sp6_2.2.1.1.1.1.1.1.1.1~0  u2 u2 u2[1] u1 u2 c1 d1                       0-1 1-2 2-3 0-4 4-5 5-6   cover through t^4: True, 256 symmetries
+     no quotient gives the closure
+4 quivers without such a quotient: sp6_2.2.1.1.1.1.1.1.1.1~0 sp6_2.2.2.2.1.1.1.1~0 sp6_4.2.1.1.1.1.1.1~0
+row of 11 U(1), divided by the exchange of its ends: closure of (2,2,1^8) through t^12: True

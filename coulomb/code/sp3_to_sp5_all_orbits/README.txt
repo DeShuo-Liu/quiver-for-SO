@@ -36,6 +36,8 @@ search/                 build.sh compiles the programs
                         The table that removes repeated quivers has a fixed size, so "different quivers" and "candidates" can count a quiver twice (about a tenth of the
                         candidates in the larger runs), and another compiler can give slightly different numbers.  No quiver is left out for this reason
   double/               quivers with double, triple and quadruple edges within bounds: treeu.cpp, loopu.cpp, treet.cpp, loopt.cpp (run.sh)
+                        28 December 2026: treeu.cpp and treet.cpp now also work with six double or triple edges and with s=* (no assumption on the singularities).  With them all trees whose nodes are all
+                        balanced were searched (section 5 of search_limits.txt).  The runs of table 2 have at most five double edges and are not affected
   exact/                evaluation and local structure used by both; covers/: series of the double covers
   matches.txt           all exact matches of these searches;  cover_matches.txt: the quivers that give a double cover
 

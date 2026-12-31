@@ -126,7 +126,7 @@ int main(int argc,char**argv){
   D=atoi(argv[1]);EMAX=atoi(argv[2]);ETOT=atoi(argv[3]);DMAX=atoi(argv[4]);H=D/2;T0=omp_get_wtime();bool verbose=false,onlycount=false;
   for(int i=7;i<argc;i++){string o=argv[i];if(o=="full")FULL=true;else if(o=="adj")ADJ=true;else if(o=="nod")NOD=true;else if(o=="v")verbose=true;else if(o=="pass1")onlycount=true;else if(o.substr(0,3)=="ru=")RU=atoi(o.c_str()+3);}
   {ifstream f(argv[5]);string line;while(getline(f,line)){if(line.empty()||line[0]=='#')continue;istringstream s(line);Target t;i64 one;s>>t.name>>one>>t.t2>>t.t4;int d=t.t2,N=3;while(N*(N-1)/2<d)N++;t.rk=N/2;TG.push_back(t);AMAX=max(AMAX,t.t2);BMAX=max(BMAX,t.t4);}}
-  UMAX=0;for(auto&t:TG)UMAX=max(UMAX,t.rk);for(int n=0;n<=6;n++)if(n<=5)initsub(n);
+  UMAX=0;for(auto&t:TG)UMAX=max(UMAX,t.rk);if(DMAX>6){fprintf(stderr,"at most 6 double edges\n");return 2;}for(int n=0;n<=max(5,DMAX);n++)initsub(n);
   for(char T:string("dcu"))for(int r=1;r<=(T=='u'?min(RU,D):D);r++)TY.push_back({T,r,T=='d'?4*r-2:T=='c'?4*r+2:2*r,string(1,T)+to_string(r)});
   if(ADJ)for(int r=2;r<=min(RU,D);r++)TY.push_back({'a',r,2,"a"+to_string(r)});
   nt=TY.size();nc=DMAX>0?2:1;int nz=nt*nc;
@@ -173,7 +173,7 @@ int main(int argc,char**argv){
               if(bad){if(ix==0){good=false;break;}p.t.resize(t0);}}
           if(good){C.sz+=1+p.t.size()/4;L.push_back(std::move(p));}}}
       it=C.m.emplace(h.k(),std::move(L)).first;}
-    for(auto&p:it->second){auto&Y=YX[z][q][p.y];i64 T[64];for(auto&G:Y.G){for(int i=0;i<p.nsec;i++)T[i]=0;for(auto&x:p.t)T[x.sec]+=(i64)cs[x.is]*G.c[x.iy];if(T[0]>AMAX)continue;bitset<128> sums;sums[T[0]]=1;for(int i=1;i<p.nsec;i++)if(T[i]>0&&T[i]<=AMAX)sums|=sums<<T[i];fn(G.g,(int)p.e,sums,S.h.nU+Y.h.nU);}}};
+    for(auto&p:it->second){auto&Y=YX[z][q][p.y];i64 T[128];for(auto&G:Y.G){for(int i=0;i<p.nsec;i++)T[i]=0;for(auto&x:p.t)T[x.sec]+=(i64)cs[x.is]*G.c[x.iy];if(T[0]>AMAX)continue;bitset<128> sums;sums[T[0]]=1;for(int i=1;i<p.nsec;i++)if(T[i]>0&&T[i]<=AMAX)sums|=sums<<T[i];fn(G.g,(int)p.e,sums,S.h.nU+Y.h.nU);}}};
   #pragma omp parallel for schedule(dynamic) reduction(+:np1)
   for(int z=0;z<nz;z++){int t=z%nt,col=z/nt,rho=TY[t].r;if(rho>=D)continue;auto&P=PA[z];{Open o=root(1,t,col);P[rho].ix[keyO(o)]=0;Part x;x.o=o;P[rho].P.push_back(x);}
     for(int r=0;r<=D;r++)P[r].upto.assign(H+1,0);
@@ -255,7 +255,7 @@ int main(int argc,char**argv){
     function<void(int,vector<vector<int>>&,size_t)> ways=[&](int s,vector<vector<int>>&w,size_t cap){if(LL[s].from.empty()){w.push_back({});return;}for(auto&f:LL[s].from){vector<vector<int>> v;ways(f[0],v,cap);for(auto&x:v){if(w.size()>=cap)return;x.push_back(f[1]);w.push_back(x);}}};
     partners(z,q,U.o,[&](int g,int e,const bitset<128>&sums,int nU){for(int i:LY[z][q][g]){int v=CL[z][q].C[i].h.a+U.o.h.a;vector<char> tg(TG.size());bool any=false;for(size_t h=0;h<TG.size();h++){tg[h]=nU<=TG[h].rk&&v<=TG[h].t2&&sums[TG[h].t2-v];any|=tg[h];}if(!any)continue;
         for(int c:C4of[z][q][i])for(auto&S4:Q){const Open&S=S4.o;const Closed&y=C4[c].c;nt4++;int f=S.h.slack-y.h.con+e;if(!sectors(S,y,f,t,col,2,T))continue;string who;
-          for(size_t h=0;h<TG.size();h++)if(tg[h]){bool ok=false;for(auto&G:SUBG[lg(T.size())]){i64 a=0,b=0;bool good=true;for(int x:G){if(T[x][0]<0){good=false;break;}a+=T[x][0];b+=T[x][1];}if(good&&a==TG[h].t2&&b==TG[h].t4){ok=true;break;}}if(ok)who+=(who.size()?",":"")+TG[h].name;}
+          for(size_t h=0;h<TG.size();h++)if(tg[h]){bool ok=false;const int k2=col==1?2:1;for(auto&G:SUBG[lg(T.size()/k2)]){i64 a=0,b=0;bool good=true;for(int x0:G){const int x=k2*x0;if(T[x][0]<0){good=false;break;}a+=T[x][0];b+=T[x][1];}if(good&&a==TG[h].t2&&b==TG[h].t4){ok=true;break;}}if(ok)who+=(who.size()?",":"")+TG[h].name;}
           if(who.empty())continue;const size_t cap=200000;vector<vector<int>> w;for(auto&fr:S4.from){vector<vector<int>> v;ways(fr[0],v,cap);for(auto&x:v){if(fr[1]>=0)x.push_back(fr[1]);w.push_back(x);}}vector<TreeS> trees;for(auto&x:w){x.push_back(c);combine(t,x,trees,cap);if(trees.size()>=cap)break;}if(trees.size()>=cap||w.size()>=cap)capped++;
           for(auto&x:trees){string N,E;int cnt=0;show(x,-1,0,e,0,N,E,cnt);string key=canonTree(x,e);
             #pragma omp critical

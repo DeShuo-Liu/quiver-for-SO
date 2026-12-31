@@ -1,0 +1,81 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.4cm,footskip=0.7cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array,longtable,needspace}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\SU}{\mathrm{SU}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spa}{\mathfrak{sp}}\newcommand{\su}{\mathfrak{su}}\newcommand{\sla}{\mathfrak{sl}}
+%%MACROS%%
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}\setlength{\LTleft}{0pt}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-9pt}{2pt}{\normalfont\large\bfseries}}\makeatother
+\newenvironment{pts}{\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{1pt}}{\end{itemize}}
+\begin{document}
+\begin{center}{\Large Coulomb quivers for the nilpotent orbit closures of $\spa_6$}\\[3pt]28 December 2026\end{center}
+
+\section*{1. Result}
+This note continues \href{https://github.com/DeShuo-Liu/quiver-for-SO/blob/main/coulomb/sp3_to_sp5_all_orbits_quivers.pdf}{the one on $\spa_3$, $\spa_4$ and $\spa_5$} with $\spa_6=\mathfrak{usp}(12)$. It lists all quivers that my searches found whose Coulomb branch is the closure of a nilpotent orbit. The Hilbert series equals that of the closure to all orders in $t$, and the $\spa_6$ charges agree (section~6). The edges are ordinary or non-simply laced. A quiver need not have a Lagrangian.
+\begin{pts}
+\item \hd{Seven of the 39 orbits have a quiver, %%NQ%% different quivers in total:} the orbits $(2^k,1^{12-2k})$ with $k=1,\dots,6$, and $(3^2,1^6)$.
+\item \hd{The quiver for $(3^2,1^6)$} is a closed ring of $\SO$ and $\Sp$ nodes, as for $(3^2)$, $(3^2,1^2)$ and $(3^2,1^4)$. The closure is not normal, so the quiver gives its normalisation. The closure itself follows from three monopole formulas (section~3).
+\item \hd{For the other 32 orbits I found none}, among them the regular orbit. %%STRONG%% A later note, \file{sp6\_all\_orbits\_chains.pdf}, has a chain of $\SO$ and $\Sp$ nodes for all 39 orbits. Its $\Sp$ nodes are not ordinary ones: a finite function takes the place of the sum over their fluxes. So these chains are not quivers in the sense of this note.
+\item \hd{How far the search went.} %%HOW%%
+\item \hd{Same series, wrong symmetry.} The nilpotent cones of $\spa_6$ and $\so_{13}$ have equal Hilbert series. So the chain $\SO(2)-\Sp(1)-\SO(4)-\dots-\SO(12)$ with a box $12$ on the last node agrees with the regular orbit $(12)$ to all orders, but its symmetry is $\so_{13}$, and I do not count it.
+\item \hd{Why this differs from $\so_N$.} There a chain of $\SO$ and $\Sp$ nodes gives every orbit. For $\spa_n$ the $\Sp$ nodes of that chain are bad and its monopole formula diverges (section~5). The later note takes each of them at a singular point of its Coulomb branch, where its contribution is finite.
+\end{pts}
+
+\section*{2. Monopole formula and notation}
+\[H(t)=\sum_{\rm fluxes}t^{2\Delta}P(t;m),\qquad 2\Delta=\sum_{\rm nodes}V+\sum_{\rm boxes}f\sum_i|m_i|+\sum_{\rm edges}E ,\qquad |x\pm y|:=|x+y|+|x-y| .\]
+\begin{center}\small\renewcommand{\arraystretch}{1.22}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}ll@{}}\toprule
+$\SO(2r)$ and $\SO(2r+1)$ & $V=-2\sum_{i<j}|m_i\pm m_j|$, \ and $-2\sum_i|m_i|$ more for $\SO(2r+1)$\\
+$\Sp(r)$ and $\U(r)$ & $V=-2\sum_{i<j}|m_i\pm m_j|-4\sum_i|m_i|$, \ and $V=-2\sum_{i<j}|m_i-m_j|$\\
+box with the number $f$ & $f$ half-hypermultiplets, or $f$ flavours on a $\U(r)$ node\\
+ordinary edge, fluxes $m$ and $q$ & $E=\hf\sum_{w,w'}|w+w'|$ with $w\in\{\pm m_i\}$, $w'\in\{\pm q_j\}$, and also $0$ for $\SO(2r+1)$\\
+ordinary edge between two $\U$ nodes & $E=\sum_{i,j}|m_i-q_j|$\\
+edge marked $\times2$ & twice the value of the ordinary edge\\
+double edge & the same as an ordinary edge, with $2m$ instead of $m$ on the long node\\\bottomrule
+\end{tabular}\end{center}
+$P$ is the usual product over the Casimir invariants of the unbroken group, and the sum runs over the fluxes modulo the Weyl group. The arrow on a double edge points from the long to the short node. $D$ is half the complex dimension of the orbit and equals the rank of the quiver.
+
+\hd{Lattice.} All fluxes are integers unless a node has a prime. The nodes with a prime can also have half-odd fluxes, all of them at the same time, so such a quiver sums two copies of the lattice. This is the full lattice on which every root and every matter field has an integer charge, except where the column ``copies'' has an entry like ``1 of 2'': the number of copies that are summed and the number that are allowed (section~4).
+
+\hd{What counts as one quiver.} Some quivers have the same monopole formula after a change of variables, and I list only one form of each. $\SO(2r+1)$ with box $f$ equals $\Sp(r)$ with box $f+2$, if the box of each neighbour is raised by one. A long $\Sp(1)$, $\U(1)$ or $\SO(2)$ with half-odd fluxes and only double edges equals a node with ordinary edges. The overall $\U(1)$ of a unitary quiver can be removed at different nodes, and the fluxes of $\U(1)$ nodes can be changed linearly. \file{equiv.py} tests this for any two quivers: it looks for a linear map of the fluxes that takes weights to weights, roots to roots and the lattice to the lattice.
+
+\section*{3. The quivers}
+Orbits that are not special are marked $\ast$, and $\dagger$ means that the closure is not normal. A number in the last column means that I found the quiver in that paper. The same list as plain text is in \file{all\_quivers.txt}.
+%%TABLES%%
+
+\hd{The closure of $(3^2,1^6)$ itself} is glued from its normalisation, as in the \href{https://github.com/DeShuo-Liu/quiver-for-SO/blob/main/coulomb/nonnormal_closures_all.pdf}{note on non-normal closures} for $\spa_4$ and $\spa_5$. Let $Q$ be the ring, $L$ the same ring with only one $\Sp(1)$ node in place of the two that are joined by the edge $\times2$, and $M$ the quiver no.~1 of the orbit $(2^4,1^4)$ just below. The Coulomb branch of $L$ is the double cover of $(2^4,1^4)$, and
+\[H[\text{closure of }(3^2,1^6)]\;=\;H[Q]-H[L]+H[M] .\]
+At $t^4$ the closure has 3080 functions, and the normalisation has 3509. I compared the formula to all orders with the quotient $[\Sp(6)]-\mathrm O(4)-\Sp(1)$, which gives the closure \ct{10} (\file{nonnormal.py}). This is not a new gauge theory.
+
+\section*{4. Quivers that sum only part of the allowed lattice}
+%%NPART%% of the %%NQ%% quivers do. The copies that are left out would enlarge the space:
+\begin{center}\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lll@{}}\toprule
+quivers & what is left out & with all copies\\\midrule
+%%PARTIAL%%
+\end{tabular}\end{center}
+The double cover of $(2,1^{10})$ is $\C^{12}$, and that of $(2^2,1^8)$ is the minimal orbit of $\sla_{12}$. For the unitary quivers with a double edge the literature sums integer fluxes only \ct{1}, \ct{2}, so there this choice is the standard one.
+
+\section*{5. The orbits without a quiver}
+%%SEARCH%%
+
+\section*{6. Checks and limits}
+\begin{pts}
+\item \hd{Series.} For every quiver I computed $H$ without a cutoff on the fluxes and compared it, as a rational function, with the series of the orbit at two points of the field with $2^{61}-1$ elements. The orbit series come from the resolution of the closure, not from a quiver, and are in \file{orbit\_series.txt}. The same program reproduces the 43 series of $\spa_3$, $\spa_4$ and $\spa_5$.
+\item \hd{Charges.} For every quiver the charges under the topological symmetry of the $\U(r)$ and $\SO(2)$ nodes are those of the orbit closure, through $t^6$.
+\item \hd{Not proved.} Equal series and charges do not prove that two spaces are equal.
+%%LIMITS%%
+\end{pts}
+
+\section*{References}
+{\footnotesize\sloppy\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+%%REFS%%
+\end{itemize}}
+\end{document}

@@ -1,0 +1,16 @@
+D=11 4/8/4/3 nd=3: finished rings 7320 evaluated 2265 good 1847 t2 0 t4 0 candidates 0, tasks 37996/37996, 5.2s
+D=15 4/8/4/3 nd=3: finished rings 9330 evaluated 2625 good 2329 t2 0 t4 0 candidates 0, tasks 38405/38405, 19.7s
+D=16 4/8/4/3 nd=3: finished rings 9577 evaluated 2727 good 2414 t2 0 t4 0 candidates 0, tasks 38405/38405, 25.0s
+D=18 4/8/4/3 nd=3: finished rings 10284 evaluated 3129 good 2811 t2 1 t4 1 candidates 1, tasks 38405/38405, 40.7s
+D=19 4/8/4/3 nd=3: finished rings 10124 evaluated 3135 good 2716 t2 1 t4 1 candidates 1, tasks 38405/38405, 50.9s
+D=20 4/8/4/3 nd=3: finished rings 10252 evaluated 3277 good 2733 t2 4 t4 1 candidates 1, tasks 38405/38405, 54.2s
+D=21 4/8/4/3 nd=3: finished rings 10168 evaluated 3176 good 2744 t2 11 t4 0 candidates 0, tasks 38405/38405, 65.0s
+D=22 4/8/4/3 nd=3: finished rings 11125 evaluated 3325 good 2816 t2 1 t4 0 candidates 0, tasks 38405/38405, 58.6s
+D=23 4/8/4/3 nd=3: finished rings 11310 evaluated 3208 good 2748 t2 21 t4 0 candidates 0, tasks 38405/38405, 58.7s
+D=24 4/8/4/3 nd=3: finished rings 11213 evaluated 3143 good 2779 t2 19 t4 0 candidates 0, tasks 38405/38405, 67.0s
+D=25 4/8/4/3 nd=3: finished rings 11070 evaluated 2923 good 2580 t2 5 t4 0 candidates 0, tasks 38405/38405, 73.9s
+D=26 4/8/4/3 nd=3: finished rings 11227 evaluated 2839 good 2573 t2 8 t4 0 candidates 0, tasks 38405/38405, 80.9s
+D=27 4/8/4/3 nd=3: finished rings 10889 evaluated 2597 good 2389 t2 8 t4 0 candidates 0, tasks 38405/38405, 87.4s
+D=28 4/8/4/3 nd=3: finished rings 10471 evaluated 2452 good 2236 t2 3 t4 0 candidates 0, tasks 38405/38405, 100.8s
+D=16 4/12/6/4 nd=4: finished rings 748421 evaluated 170772 good 130932 t2 2 t4 0 candidates 0, tasks 64092/64092, 377.4s
+D=18 4/12/6/4 nd=4: finished rings 939876 evaluated 211550 good 167777 t2 1 t4 1 candidates 1, tasks 64092/64092, 756.1s

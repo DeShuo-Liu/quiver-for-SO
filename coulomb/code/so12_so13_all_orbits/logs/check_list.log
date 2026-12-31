@@ -1,0 +1,8 @@
+278 classes found by the search, 0 with the wrong charges []
+wrong charges in the list: []
+two classes that are one quiver: []
+listed twice: []
+found, but not in the list: []
+in the list, but not found by the search: 0 chains and 0 others: []
+not trees of the search: [(12, (7, 2, 2, 1), 1, 'refl'), (12, (5, 2, 2, 1, 1, 1), 1, 'refl'), (12, (3, 3, 2, 2, 1, 1), 1, 'refl'), (12, (3, 2, 2, 2, 2, 1), 1, 'refl'), (12, (3, 2, 2, 2, 2, 1), 2, 'even'), (12, (3, 2, 2, 1, 1, 1, 1, 1), 1, 'refl'), (13, (7, 2, 2, 1, 1), 1, 'refl'), (13, (5, 3, 2, 2, 1), 1, 'refl'), (13, (5, 2, 2, 1, 1, 1, 1), 1, 'refl'), (13, (3, 3, 2, 2, 1, 1, 1), 1, 'refl'), (13, (3, 2, 2, 2, 2, 1, 1), 1, 'refl'), (13, (3, 2, 2, 1, 1, 1, 1, 1, 1), 1, 'refl')]
+different quivers: 290

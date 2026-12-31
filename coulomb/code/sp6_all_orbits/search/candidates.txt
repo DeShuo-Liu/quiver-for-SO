@@ -1,0 +1,246 @@
+F18 4 candidates, 3 agree through t^8
+G6_0_99L 4 candidates, 4 agree through t^8
+G11_0_12L 8 candidates, 8 agree through t^8
+G11_13_99L 0 candidates
+G15_13_24L 0 candidates
+G16_13_24L 0 candidates
+G19_0_6 0 candidates
+G19_7_9 0 candidates
+G19_10_12 0 candidates
+G19_13_18 0 candidates
+G19_19_40 0 candidates
+G20_0_6 20 candidates, 3 agree through t^8
+G20_7_9 55 candidates, 0 agree through t^8
+G20_10_12 113 candidates, 0 agree through t^8
+G20_13_18 289 candidates, 0 agree through t^8
+G20_19_40 34 candidates, 0 agree through t^8
+G21_0_6 11 candidates, 2 agree through t^8
+G21_7_9 137 candidates, 0 agree through t^8
+G21_10_11 279 candidates, 0 agree through t^8
+G21_12_12 584 candidates, 0 agree through t^8
+G21_14_14 46 candidates, 0 agree through t^8
+G22_0_7 49 candidates, 0 agree through t^8
+G22_8_10 308 candidates, 0 agree through t^8
+G22_11_11 402 candidates, 0 agree through t^8
+G22_14_14 96 candidates, 0 agree through t^8
+G23_0_7 138 candidates, 0 agree through t^8
+G23_8_9 616 candidates, 0 agree through t^8
+G23_10_10 814 candidates, 0 agree through t^8
+G24_0_7 329 candidates, 0 agree through t^8
+G24_8_9 1665 candidates, 0 agree through t^8
+G25_0_7 332 candidates, 0 agree through t^8
+G26_0_7 352 candidates, 0 agree through t^8
+N26_6_01_02 13 candidates, 1 agree through t^8
+N26_6_02_02 7 candidates, 0 agree through t^8
+N26_6_11_02 135 candidates, 0 agree through t^8
+N28_6_01_0 16 candidates, 0 agree through t^8
+N28_6_01_02 16 candidates, 0 agree through t^8
+N29_7_11_0 742 candidates, 0 agree through t^8
+N29_7_20_0 1408 candidates, 0 agree through t^8
+N29_8_01_0 604 candidates, 0 agree through t^8
+N29_8_11_0 4709 candidates, 0 agree through t^8
+N29_9_00_5 34 candidates, 0 agree through t^8
+N29_9_02_0 10712 candidates, 1 agree through t^8
+N30_8_01_0 2012 candidates, 0 agree through t^8
+N30_10_00_5 517 candidates, 0 agree through t^8
+N30_10_10_5 1614 candidates, 0 agree through t^8
+N30_12_00_103 0 candidates
+N31_9_02_0 7158 candidates, 0 agree through t^8
+N32_16_00_8 36847 candidates, 0 agree through t^8
+R6_0_00_0 1 candidates, 1 agree through t^8
+R6_0_00_02 1 candidates, 1 agree through t^8
+R11_1_10_0s3 2 candidates, 2 agree through t^8
+R11_1_10_0s4 0 candidates
+R11_1_10_0s5 0 candidates
+R11_1_10_0s6 0 candidates
+R11_1_10_0s7 0 candidates
+R11_1_10_0s8 0 candidates
+R11_1_10_0 3 candidates, 3 agree through t^8
+R11_1_10_02 3 candidates, 3 agree through t^8
+R15_1_00_0 0 candidates
+R15_1_00_02 0 candidates
+R16_2_01_0 0 candidates
+R16_2_01_02 0 candidates
+R18_2_00_0 1 candidates, 1 agree through t^8
+R18_2_00_02 1 candidates, 1 agree through t^8
+R19_3_01_0 1 candidates, 1 agree through t^8
+R19_3_01_02 1 candidates, 1 agree through t^8
+R20_2_00_0 0 candidates
+R20_2_00_02 0 candidates
+R20_4_02_0 1 candidates, 1 agree through t^8
+R20_4_02_02 1 candidates, 1 agree through t^8
+R21_3_00_0 0 candidates
+R21_3_00_02 0 candidates
+R21_3_10_0s3 0 candidates
+R21_3_10_0s4 0 candidates
+R21_3_10_0s5 0 candidates
+R21_3_10_0s6 0 candidates
+R21_3_10_0s7 0 candidates
+R21_3_10_0s8 0 candidates
+R21_3_10_0 0 candidates
+R21_3_10_02 0 candidates
+R21_4_01_0 0 candidates
+R21_4_01_02 0 candidates
+R23_3_10_0s3 0 candidates
+R23_3_10_0s4 0 candidates
+R23_3_10_0s5 0 candidates
+R23_3_10_0s6 0 candidates
+R23_3_10_0s7 0 candidates
+R23_3_10_0s8 0 candidates
+R23_3_10_0 0 candidates
+R23_3_10_02 0 candidates
+R23_4_01_0 0 candidates
+R23_4_01_02 0 candidates
+R24_4_10_0s3 0 candidates
+R24_4_10_0s4 0 candidates
+R24_4_10_0s5 0 candidates
+R24_4_10_0s6 0 candidates
+R24_4_10_0s7 0 candidates
+R24_4_10_0s8 0 candidates
+R24_4_10_0 0 candidates
+R24_4_10_02 0 candidates
+R24_6_00_5 0 candidates
+R24_6_00_52 0 candidates
+R25_5_01_0 3 candidates, 0 agree through t^8
+R25_5_01_02 3 candidates, 0 agree through t^8
+R25_5_10_0s3 1 candidates, 0 agree through t^8
+R25_5_10_0s4 0 candidates
+R25_5_10_0s5 0 candidates
+R25_5_10_0s6 0 candidates
+R25_5_10_0s7 0 candidates
+R25_5_10_0s8 0 candidates
+R25_5_10_0 11 candidates, 0 agree through t^8
+R25_5_10_02 14 candidates, 0 agree through t^8
+R26_4_00_0 0 candidates
+R26_4_00_02 0 candidates
+R26_5_01_0 0 candidates
+R26_5_01_02 0 candidates
+R26_6_01_0 8 candidates, 1 agree through t^8
+R26_6_02_0 6 candidates, 0 agree through t^8
+R26_6_11_0s3 2 candidates, 0 agree through t^8
+R26_6_11_0s4 0 candidates
+R26_6_11_0s5 0 candidates
+R26_6_11_0s6 0 candidates
+R26_6_11_0s7 0 candidates
+R26_6_11_0s8 0 candidates
+R26_6_11_0 62 candidates, 0 agree through t^8
+R27_5_01_0 1 candidates, 0 agree through t^8
+R27_5_01_02 1 candidates, 0 agree through t^8
+R27_9_00_6 39 candidates, 0 agree through t^8
+R28_6_01_0 11 candidates, 0 agree through t^8
+R29_7_11_0 411 candidates, 0 agree through t^8
+R29_7_20_0 690 candidates, 0 agree through t^8
+R29_8_01_0 420 candidates, 0 agree through t^8
+R29_8_11_0 2486 candidates, 0 agree through t^8
+R29_9_00_5 29 candidates, 0 agree through t^8
+R29_9_02_0 5084 candidates, 1 agree through t^8
+R30_8_01_0 1105 candidates, 0 agree through t^8
+R30_8_11_0 5799 candidates, 0 agree through t^8
+R30_10_00_5 275 candidates, 0 agree through t^8
+R30_10_10_5 703 candidates, 0 agree through t^8
+R31_9_02_0 3830 candidates, 0 agree through t^8
+X6_0_00_0 0 candidates
+X6_0_00_02 0 candidates
+X11_1_10_0s3 0 candidates
+X11_1_10_0s4 0 candidates
+X11_1_10_0s5 0 candidates
+X11_1_10_0s6 0 candidates
+X11_1_10_0s7 0 candidates
+X11_1_10_0s8 0 candidates
+X11_1_10_0 2 candidates, 2 agree through t^8
+X11_1_10_02 2 candidates, 2 agree through t^8
+X15_1_00_0 0 candidates
+X15_1_00_02 0 candidates
+X16_2_01_0 0 candidates
+X16_2_01_02 0 candidates
+X18_2_00_0 0 candidates
+X18_2_00_02 0 candidates
+X19_3_01_0 0 candidates
+X19_3_01_02 0 candidates
+X20_2_00_0 0 candidates
+X20_2_00_02 0 candidates
+X20_4_02_0 0 candidates
+X20_4_02_02 0 candidates
+X21_3_00_0 0 candidates
+X21_3_00_02 0 candidates
+X21_3_10_0s3 0 candidates
+X21_3_10_0s4 0 candidates
+X21_3_10_0s5 0 candidates
+X21_3_10_0s6 0 candidates
+X21_3_10_0s7 0 candidates
+X21_3_10_0s8 0 candidates
+X21_3_10_0 0 candidates
+X21_3_10_02 0 candidates
+X21_4_01_0 0 candidates
+X21_4_01_02 0 candidates
+X23_3_10_0s3 0 candidates
+X23_3_10_0s4 0 candidates
+X23_3_10_0s5 0 candidates
+X23_3_10_0s6 0 candidates
+X23_3_10_0s7 0 candidates
+X23_3_10_0s8 0 candidates
+X23_3_10_0 0 candidates
+X23_3_10_02 0 candidates
+X23_4_01_0 0 candidates
+X23_4_01_02 0 candidates
+X24_4_10_0s3 0 candidates
+X24_4_10_0s4 0 candidates
+X24_4_10_0s5 0 candidates
+X24_4_10_0s6 0 candidates
+X24_4_10_0s7 0 candidates
+X24_4_10_0s8 0 candidates
+X24_4_10_0 0 candidates
+X24_4_10_02 0 candidates
+X24_6_00_5 0 candidates
+X24_6_00_52 0 candidates
+X25_5_01_0 0 candidates
+X25_5_01_02 0 candidates
+X25_5_10_0s3 0 candidates
+X25_5_10_0s4 0 candidates
+X25_5_10_0s5 0 candidates
+X25_5_10_0s6 0 candidates
+X25_5_10_0s7 0 candidates
+X25_5_10_0s8 0 candidates
+X25_5_10_0 6 candidates, 0 agree through t^8
+X25_5_10_02 6 candidates, 0 agree through t^8
+X26_4_00_0 0 candidates
+X26_4_00_02 0 candidates
+X26_5_01_0 0 candidates
+X26_5_01_02 0 candidates
+X26_6_01_0 1 candidates, 0 agree through t^8
+X26_6_02_0 0 candidates
+X26_6_11_0s3 0 candidates
+X26_6_11_0s4 1 candidates, 0 agree through t^8
+X26_6_11_0s5 0 candidates
+X26_6_11_0s6 0 candidates
+X26_6_11_0s7 0 candidates
+X26_6_11_0s8 0 candidates
+X26_6_11_0 38 candidates, 0 agree through t^8
+X27_5_01_0 0 candidates
+X27_5_01_02 0 candidates
+X27_9_00_6 2 candidates, 0 agree through t^8
+X28_6_01_0 1 candidates, 0 agree through t^8
+X29_9_00_5 2 candidates, 0 agree through t^8
+fX6_0_99L 0 candidates
+fX6_0_99 0 candidates
+fX11_0_99L 0 candidates
+fX11_0_99 0 candidates
+fX15_0_99 0 candidates
+fX16_0_99 0 candidates
+fX18_0_99 1 candidates, 0 agree through t^8
+fX19_0_9 0 candidates
+fX19_10_18 0 candidates
+fX19_19_40 0 candidates
+fX20_0_9 13 candidates, 0 agree through t^8
+fX20_10_12 14 candidates, 0 agree through t^8
+fX20_13_18 16 candidates, 0 agree through t^8
+fX21_0_9 78 candidates, 0 agree through t^8
+fX21_10_11 60 candidates, 0 agree through t^8
+fX22_0_7 20 candidates, 0 agree through t^8
+fX22_8_10 98 candidates, 0 agree through t^8
+fX23_0_7 71 candidates, 0 agree through t^8
+fX23_8_9 272 candidates, 0 agree through t^8
+fX24_0_7 183 candidates, 0 agree through t^8
+fX24_8_9 649 candidates, 0 agree through t^8
+fX25_0_7 281 candidates, 0 agree through t^8
+fX26_0_7 283 candidates, 0 agree through t^8

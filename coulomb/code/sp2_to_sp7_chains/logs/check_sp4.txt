@@ -1,0 +1,15 @@
+sp(4), series through t^18 at random fugacities (seed 1)
+(2, 1, 1, 1, 1, 1, 1)        D = 4   equal   0s
+(2, 2, 1, 1, 1, 1)           D = 7   equal   0s
+(2, 2, 2, 1, 1)              D = 9   equal   0s
+(2, 2, 2, 2)                 D = 10  equal   0s
+(4, 1, 1, 1, 1)              D = 10  equal   0s
+(3, 3, 1, 1)                 D = 11  equal   0s
+(3, 3, 2)                    D = 12  equal   0s
+(4, 2, 1, 1)                 D = 12  equal   0s
+(4, 2, 2)                    D = 13  equal   0s
+(4, 4)                       D = 14  equal   0s
+(6, 1, 1)                    D = 14  equal   0s
+(6, 2)                       D = 15  equal   0s
+(8,)                         D = 16  equal   0s
+13 of 13 orbits agree through t^18

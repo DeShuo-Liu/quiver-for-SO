@@ -1,0 +1,4 @@
+so(12) (2, 2, 1): 18 different quivers from the rule, all equal to the orbit: True; 0 of them not in the list; the list has 20; not from the rule: [(4, 'SO(3) - Sp(2)[1] - U(3) - U(2) - U(1)'), (5, "SO(2)'a - Sp(2)'a => Sp(2)[2] - SO(4) - Sp(1) - SO(2)")]
+so(13) (2, 2, 1): 20 different quivers from the rule, all equal to the orbit: True; 0 of them not in the list; the list has 21; not from the rule: [(21, "U(1)'a - U(2)'a - U(3)'a - Sp(2)'a - SO(4)'a[2]")]
+so(12) (3, 1, 1): 79 different quivers from the rule, all equal to the orbit: True; 0 of them not in the list; the list has 80; not from the rule: [(3, 'U(1) - U(2) - U(3) - Sp(2) - SO(4)[2]')]
+so(13) (3, 1, 1): 103 different quivers from the rule, all equal to the orbit: True; 0 of them not in the list; the list has 104; not from the rule: [(104, "U(1)'a - U(2)'a - U(3)'a - Sp(2)'a - SO(4)'a - Sp(1)'a[4]")]

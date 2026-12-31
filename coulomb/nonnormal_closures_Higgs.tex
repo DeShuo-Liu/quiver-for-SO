@@ -1,0 +1,108 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1cm,bottom=1.2cm,footskip=0.65cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Non-normal orbit closures: Higgs branch against Coulomb branch}}
+\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\SU}{\mathrm{SU}}\newcommand{\so}{\mathfrak{so}}\newcommand{\spa}{\mathfrak{sp}}
+\newcommand{\cl}[1]{\overline{\mathcal O}_{#1}}\newcommand{\CB}{\mathcal C}
+\newcommand{\qq}[4]{\begin{tikzpicture}[baseline=-2.5pt,x=#1cm,y=1cm]\path (0,#2) (0,#3);#4\end{tikzpicture}}
+\newcommand{\nd}[2]{\node[circle,draw=black,fill=white,inner sep=0pt,minimum size=5.3pt] at (#1,#2) {};}
+\newcommand{\fl}[2]{\node[rectangle,draw=black,fill=white,inner sep=0pt,minimum size=5.6pt] at (#1,#2) {};}
+\newcommand{\mk}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,#2) {$#3$};}
+\newcommand{\nb}[2]{\nd{#1}{#2}\mk{{#1-0.17}}{{#2+0.17}}{c}}
+\newcommand{\ngr}[2]{\nd{#1}{#2}\mk{{#1-0.17}}{{#2+0.17}}{\sigma}}
+\newcommand{\lb}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2-0.265}) {$#3$};}
+\newcommand{\lt}[3]{\node[font=\scriptsize,inner sep=0pt] at (#1,{#2+0.265}) {$#3$};}
+\newcommand{\bo}[3]{\node[rectangle,draw=black,fill=white,font=\tiny,inner sep=1.1pt,minimum size=6.3pt] at (#1,#2) {#3};}
+\newcommand{\tm}[2]{\node[font=\tiny,inner sep=0pt] at (#1,#2) {$\times2$};}
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\clubpenalty=10000\widowpenalty=10000
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-4pt}{0.5pt}{\normalfont\large\bfseries}}\makeatother
+\newenvironment{pts}{\vspace{-5pt}\begin{itemize}\setlength{\itemsep}{0.3pt}\setlength{\parskip}{0.7pt}}{\end{itemize}\vspace{-5pt}}
+\newcommand{\cen}[1]{\par\vspace{3pt}{\centering #1\par}\vspace{3pt}}
+\AtBeginDocument{\abovedisplayskip=5pt plus 1pt\belowdisplayskip=5pt plus 1pt\abovedisplayshortskip=3pt\belowdisplayshortskip=4pt}
+\tikzset{hs/.style={x=1cm,y=1cm,line width=0.35pt,every node/.style={inner sep=1.6pt,font=\small}},sl/.style={font=\scriptsize,inner sep=1pt},cp/.style={font=\small,align=center,inner sep=0pt}}
+\begin{document}
+\begin{center}{\Large Non-normal orbit closures: Higgs branch against Coulomb branch}\\[3pt]27 December 2026\end{center}
+
+\section*{1. Result}
+\hd{All seven non-normal closures are Higgs branches.} The theory is the chain of Kraft and Procesi \ct{1}: the flavour group is $\Ort(N)$ or $\Sp(n)$, and the gauge groups alternate between $\Sp(k)$ and the full $\Ort(n)$. For every orbit that is not very even, the classical Higgs branch of this chain is the closure itself, normal or not. So no rule has to be added on the Higgs side. The orbit $\mu$, the quivers $Q_\lambda$ and $L$ and the reflection $\sigma$ are those of \file{nonnormal\_closures\_all.pdf}. The comparison gives three conclusions.
+\begin{pts}
+\item \hd{Cut and glue is the $\Ort(n)$ quotient.} Take $\SO(n)$ instead of $\Ort(n)$ at the one node marked $\sigma$ in the table. The Higgs branch then has two cones. Each is a copy of $\CB(Q_\lambda)$, and they meet in $\CB(L)$. The reflection in $\Ort(n)$ exchanges the cones and acts on $\CB(L)$ as $\sigma$. So the quotient is one cone in which each point $p$ of $\CB(L)$ is glued to $\sigma(p)$.
+\item \hd{The gluing is classical.} The node marked $c$ is $\Sp(k)$ with exactly $2k$ flavours, which is a bad node. In the quantum theory of this node the two cones touch the Coulomb branch at two different points and do not meet \ct{2}, and I expect the same in the chain (section~4). Then there is only one cone at each point, the normalisation.
+\item \hd{Mirror symmetry sees only the normalisation.} $\CB(Q_\lambda)$ is the Higgs branch at one of these two points. So the quivers $Q_\lambda$ are correct as they are. A Coulomb branch is always normal, so no other gauge group or flux lattice can give the closure, and on the Coulomb side the gluing has to be put in by hand.
+\end{pts}
+\cen{\begin{tikzpicture}[hs]\draw (-0.75,1.05)--(0,0)--(0.75,1.05);\fill (-0.75,1.05) circle (1.5pt);\fill (0.75,1.05) circle (1.5pt);\fill (0,0) circle (1.5pt);\node[left] at (-0.75,1.05) {$\CB(Q_\lambda)$};\node[right] at (0.75,1.05) {$\CB(Q_\lambda)$};\node[right] at (0.05,-0.02) {$\CB(L)$};\node[sl,left] at (-0.42,0.45) {$A_1$};\node[sl,right] at (0.42,0.45) {$A_1$};\draw[<->,shorten <=4pt,shorten >=4pt] (-0.72,1.05)--(0.72,1.05);\node[sl] at (0,1.2) {reflection};\node[cp] at (0,-0.55) {$\SO(n)$ at $\sigma$, classical};\begin{scope}[xshift=4.15cm]\draw (0,1.05)--(0,0);\fill (0,1.05) circle (1.5pt);\fill (0,0) circle (1.5pt);\node[right] at (0.05,1.05) {$\cl\lambda$};\node[right] at (0.05,-0.02) {$\cl\mu$};\node[sl,right] at (0.04,0.52) {$2A_1$};\node[cp] at (0.1,-0.55) {$\Ort(n)$ at $\sigma$, classical};\end{scope}\begin{scope}[xshift=8.75cm]\draw (-1.15,1.05)--(-1.15,0);\fill (-1.15,1.05) circle (1.5pt);\fill (-1.15,0) circle (1.5pt);\node[right] at (-1.1,1.05) {$\CB(Q_\lambda)$};\node[right] at (-1.1,-0.02) {$\CB(L)$};\node[sl,right] at (-1.11,0.52) {$A_1$};\node[sl,left] at (-1.19,0.52) {$U_0=+1$};\draw (1,1.05)--(1,0);\fill (1,1.05) circle (1.5pt);\fill (1,0) circle (1.5pt);\node[right] at (1.05,1.05) {$\CB(Q_\lambda)$};\node[right] at (1.05,-0.02) {$\CB(L)$};\node[sl,right] at (1.04,0.52) {$A_1$};\node[sl,left] at (0.96,0.52) {$U_0=-1$};\node[cp] at (0.25,-0.55) {$\SO(n)$ at $\sigma$, quantum};\end{scope}\begin{scope}[xshift=13.6cm]\draw (0,1.05)--(0,0);\fill (0,1.05) circle (1.5pt);\fill (0,0) circle (1.5pt);\node[right] at (0.05,1.05) {$\CB(Q_\lambda)$};\node[right] at (0.05,-0.02) {$\CB(L)$};\node[sl,right] at (0.04,0.52) {$A_1$};\node[cp] at (0.25,-0.55) {$\Ort(n)$ at $\sigma$, quantum};\end{scope}\end{tikzpicture}}
+These are the top parts of the Hasse diagrams in the four cases, with the transverse slices. $U_0$ is a monopole operator of the node $c$ (section~4). In the table, $c$ marks the node that is cut and $\sigma$ the nodes that are reflected. The last column has the first functions that are on the normalisation but not on the closure. The fluxes of $Q_\lambda$ are integers, for nodes with primes also all half-odd (the full lattice).
+\begin{center}\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1}
+\begin{tabular}{@{}llll@{}}\toprule
+$\lambda\to\mu$ & Higgs side: chain of $\lambda$ & Coulomb side: $Q_\lambda$ & $\cl\lambda$ lacks\\\midrule
+\raisebox{-5pt}{\shortstack[l]{$\so_{7}$\enspace$(3,2^2)$\\[1pt]\phantom{$\so_{7}$}$\to(3,1^4)$}} & \qq{1}{-0.43}{0.35}{\draw (0,0)--(1.6,0);\lb{0}{0}{\Ort(7)}\lb{0.8}{0}{\Sp(2)}\lb{1.6}{0}{\Ort(1)}\fl{0}{0}\nb{0.8}{0}\ngr{1.6}{0}} & \qq{0.92}{-0.43}{0.62}{\draw (0,0)--(3.88,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\draw (1.94,0)--(1.94,0.45);\bo{1.94}{0.45}{2}\lb{2.91}{0}{\Sp(1)}\lb{3.88}{0}{\SO(2)}\nd{0}{0}\nd{0.97}{0}\nb{1.94}{0}\nd{2.91}{0}\ngr{3.88}{0}} & $7$ at $t^2$\\
+\raisebox{-5pt}{\shortstack[l]{$\so_{9}$\enspace$(5,2^2)$\\[1pt]\phantom{$\so_{9}$}$\to(5,1^4)$}} & \qq{1}{-0.43}{0.35}{\draw (0,0)--(3.2,0);\lb{0}{0}{\Ort(9)}\lb{0.8}{0}{\Sp(3)}\lb{1.6}{0}{\Ort(3)}\lb{2.4}{0}{\Sp(1)}\lb{3.2}{0}{\Ort(1)}\fl{0}{0}\nb{0.8}{0}\ngr{1.6}{0}\nd{2.4}{0}\nd{3.2}{0}} & \qq{0.92}{-0.43}{0.62}{\draw (0,0)--(5.82,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\draw (3.88,0)--(3.88,0.45);\bo{3.88}{0.45}{2}\lb{4.85}{0}{\Sp(2)}\lb{5.82}{0}{\SO(4)}\draw (5.82,0)--(5.82,0.45);\bo{5.82}{0.45}{2}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nb{3.88}{0}\nd{4.85}{0}\ngr{5.82}{0}} & $9$ at $t^4$\\
+\raisebox{-5pt}{\shortstack[l]{$\so_{10}$\enspace$(3^2,2^2)$\\[1pt]\phantom{$\so_{10}$}$\to(3^2,1^4)$}} & \qq{1}{-0.43}{0.35}{\draw (0,0)--(1.6,0);\lb{0}{0}{\Ort(10)}\lb{0.8}{0}{\Sp(3)}\lb{1.6}{0}{\Ort(2)}\fl{0}{0}\nb{0.8}{0}\ngr{1.6}{0}} & \qq{0.92}{-0.43}{0.62}{\draw (0,0)--(6.79,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\draw (3.88,0)--(3.88,0.45);\bo{3.88}{0.45}{2}\lb{4.85}{0}{\Sp(2)}\lb{5.82}{0}{\SO(4)}\lb{6.79}{0}{\Sp(1)}\draw (6.79,0)--(6.79,0.45);\bo{6.79}{0.45}{2}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nb{3.88}{0}\nd{4.85}{0}\ngr{5.82}{0}\nd{6.79}{0}} & $45$ at $t^4$\\
+\raisebox{-5pt}{\shortstack[l]{$\so_{11}$\enspace$(7,2^2)$\\[1pt]\phantom{$\so_{11}$}$\to(7,1^4)$}} & \qq{1}{-0.43}{0.35}{\draw (0,0)--(4.8,0);\lb{0}{0}{\Ort(11)}\lb{0.8}{0}{\Sp(4)}\lb{1.6}{0}{\Ort(5)}\lb{2.4}{0}{\Sp(2)}\lb{3.2}{0}{\Ort(3)}\lb{4}{0}{\Sp(1)}\lb{4.8}{0}{\Ort(1)}\fl{0}{0}\nb{0.8}{0}\ngr{1.6}{0}\nd{2.4}{0}\nd{3.2}{0}\nd{4}{0}\nd{4.8}{0}} & \qq{0.92}{-0.43}{0.62}{\draw (0,0)--(7.76,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\lb{4.85}{0}{\Sp(3)}\lb{5.82}{0}{\SO(8)}\draw (5.82,0)--(5.82,0.45);\bo{5.82}{0.45}{2}\lb{6.79}{0}{\Sp(3)}\lb{7.76}{0}{\SO(6)}\draw (7.76,0)--(7.76,0.45);\bo{7.76}{0.45}{4}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nd{3.88}{0}\nd{4.85}{0}\nb{5.82}{0}\nd{6.79}{0}\ngr{7.76}{0}} & $11$ at $t^6$\\
+\raisebox{-5pt}{\shortstack[l]{$\so_{11}$\enspace$(3,2^4)$\\[1pt]\phantom{$\so_{11}$}$\to(3,2^2,1^4)$}} & \qq{1}{-0.43}{0.35}{\draw (0,0)--(1.6,0);\lb{0}{0}{\Ort(11)}\lb{0.8}{0}{\Sp(3)}\lb{1.6}{0}{\Ort(1)}\fl{0}{0}\nb{0.8}{0}\ngr{1.6}{0}} & \qq{0.92}{-0.43}{0.62}{\draw (0,0)--(7.76,0);\lb{0}{0}{\SO(2)}\lb{0.97}{0}{\Sp(1)}\lb{1.94}{0}{\SO(4)}\lb{2.91}{0}{\Sp(2)}\lb{3.88}{0}{\SO(6)}\draw (3.88,0)--(3.88,0.45);\bo{3.88}{0.45}{2}\lb{4.85}{0}{\Sp(2)}\lb{5.82}{0}{\SO(4)}\lb{6.79}{0}{\Sp(1)}\lb{7.76}{0}{\SO(2)}\nd{0}{0}\nd{0.97}{0}\nd{1.94}{0}\nd{2.91}{0}\nb{3.88}{0}\nd{4.85}{0}\ngr{5.82}{0}\nd{6.79}{0}\ngr{7.76}{0}} & $11$ at $t^2$\\
+\raisebox{-5pt}{\shortstack[l]{$\spa_{4}$\enspace$(3^2,1^2)$\\[1pt]\phantom{$\spa_{4}$}$\to(2^4)$}} & \qq{1}{-0.43}{0.35}{\draw (0,0)--(1.6,0);\lb{0}{0}{\Sp(4)}\lb{0.8}{0}{\Ort(4)}\lb{1.6}{0}{\Sp(1)}\fl{0}{0}\ngr{0.8}{0}\nb{1.6}{0}} & \qq{0.98}{-0.80}{0.80}{\draw (0,0)--(1,0);\draw (1,0)--(2,0);\draw (2,0)--(2.95,-0.42);\draw (2.95,-0.42)--(4.3,-0.42);\draw (4.3,-0.42)--(5.25,0);\draw (5.25,0)--(6.25,0);\draw (6.25,0)--(7.25,0);\draw (5.25,0)--(3.625,0.42);\draw (3.625,0.42)--(2,0);\tm{3.625}{-0.29}\lb{0}{0}{\SO(2)'}\lb{1}{0}{\Sp(1)'}\lb{1.87}{0}{\SO(4)'}\lb{2.95}{-0.42}{\Sp(1)'}\lb{4.3}{-0.42}{\Sp(1)'}\lb{5.41}{0}{\SO(4)'}\lb{6.25}{0}{\Sp(1)'}\lb{7.25}{0}{\SO(2)'}\lt{3.625}{0.42}{\Sp(1)'}\nd{0}{0}\nd{1}{0}\nd{2}{0}\nd{2.95}{-0.42}\nd{4.3}{-0.42}\mk{3.0}{-0.2}{c}\mk{4.25}{-0.2}{c}\nd{5.25}{0}\nd{6.25}{0}\nd{7.25}{0}\nd{3.625}{0.42}\mk{3.625}{0.2}{\sigma}} & $42$ at $t^4$\\
+\addlinespace[4pt]\raisebox{-5pt}{\shortstack[l]{$\spa_{5}$\enspace$(3^2,1^4)$\\[1pt]\phantom{$\spa_{5}$}$\to(2^4,1^2)$}} & \qq{1}{-0.43}{0.35}{\draw (0,0)--(1.6,0);\lb{0}{0}{\Sp(5)}\lb{0.8}{0}{\Ort(4)}\lb{1.6}{0}{\Sp(1)}\fl{0}{0}\ngr{0.8}{0}\nb{1.6}{0}} & \qq{0.98}{-0.80}{0.80}{\draw (0,0)--(1,0);\draw (1,0)--(2,0.42);\draw (2,0.42)--(3,0.42);\draw (3,0.42)--(4,0.42);\draw (4,0.42)--(5,0.42);\draw (4,0.42)--(4,-0.42);\draw (4,-0.42)--(3,-0.42);\draw (3,-0.42)--(2,-0.42);\draw (2,-0.42)--(1,0);\tm{4.18}{0}\lb{0}{0}{\Sp(1)'}\lb{0.89}{0}{\SO(6)'}\lt{2}{0.42}{\Sp(2)'}\lt{3}{0.42}{\SO(4)'}\lt{4}{0.42}{\Sp(1)'}\lt{5}{0.42}{\SO(2)'}\lb{4}{-0.42}{\Sp(1)'}\lb{3}{-0.42}{\SO(4)'}\lb{2}{-0.42}{\Sp(2)'}\nd{0}{0}\nd{1}{0}\nd{2}{0.42}\nd{3}{0.42}\nd{4}{0.42}\mk{3.84}{0.24}{c}\nd{5}{0.42}\nd{4}{-0.42}\mk{3.84}{-0.24}{c}\nd{3}{-0.42}\nd{2}{-0.42}} & $165$ at $t^4$\\
+\bottomrule
+\end{tabular}\end{center}
+
+\section*{2. The comparison in formulas}
+\begin{center}\small\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lll@{}}\toprule
+Higgs side & Coulomb side & Hilbert series\\\midrule
+chain of $\lambda$ with $\SO(n)$ at $\sigma$ & two copies of $\CB(Q_\lambda)$ that meet in $\CB(L)$ & $2H[Q_\lambda]-H[L]$\\
+chain of $\lambda$ with $\Ort(n)$ at $\sigma$, that is $\cl\lambda$ & $\CB(Q_\lambda)$ after cut and glue & $H[Q_\lambda]-H[L]+H[Q_\mu]$\\
+chain of $\mu$ with $\SO(n)$ at $\sigma$ & $\CB(L)$ & $H[L]$\\
+chain of $\mu$ with $\Ort(n)$ at $\sigma$, that is $\cl\mu$ & $\CB(Q_\mu)=\CB(L)/\sigma$ & $H[Q_\mu]$\\\bottomrule
+\end{tabular}\end{center}
+The integral over the elements of $\Ort(n)$ with determinant $-1$ gives $2H[Q_\mu]-H[L]$. The average with the first row is the second row, which is the rule of the earlier note. For $(3^2,1^4)$ I had found no symmetry of $L$ that gives $\sigma$. Here it is the reflection in the $\Ort(4)$ node.
+
+\hd{Example.} For $(3,2^2)$ the gauge group is $\Sp(2)$ with 4 flavours. Its two cones are the closures of the two orbits $(2^4)$ of $\so_8$, which meet in the closure of the minimal orbit $(2^2,1^4)$ \ct{3}. The $\Ort(1)$ node is the reflection in $\Ort(8)$ that keeps $\so_7$ fixed.
+\begin{center}\small\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}lll@{}}
+two cones & $1+28t^2+370t^4+3059t^6+\dots$ & chain with $\SO(1)$\\
+one cone & $1+28t^2+335t^4+2492t^6+\dots$ & $(2^4)$ of $\so_8$, $\;H[Q_\lambda]$\\
+intersection & $1+28t^2+300t^4+1925t^6+\dots$ & $(2^2,1^4)$ of $\so_8$, $\;H[L]$\\
+quotient & $1+21t^2+230t^4+1722t^6+\dots$ & $(3,2^2)$ of $\so_7$
+\end{tabular}\end{center}
+
+\section*{3. Where the two cones meet}
+For all seven closures, $c$ is the only node that loses rank from $\lambda$ to $\mu$. So along $\CB(L)$ an $\Sp(1)$ with two flavours stays unbroken, and its Higgs branch is $2A_1$, two copies of $\mathbb C^2/\mathbb Z_2$ that meet in one point. No reflection in $\Ort(n)$ stays unbroken there. The reflection therefore moves the points of $\CB(L)$, and $\cl\lambda$ has two branches along $\mu$.
+
+\hd{Two cones alone do not make a closure non-normal.} The chain $[\Ort(5)]-\Sp(2)-\SO(3)-\Sp(1)-\Ort(1)$ of the orbit $(5)$ of $\so_5$ also gives two cones, which meet in the closure of $(3,1^2)$. But there a reflection stays unbroken and fixes the intersection, so the $\Ort(3)$ quotient is one full cone, and the closure is normal. In general, the nodes that lose rank from $\lambda$ to an orbit $\mu$ of codimension 2 form a run. By the list in \ct{1}, $\cl\lambda$ has two branches along $\mu$ exactly if this run starts and ends with an $\Sp$ node.
+
+\section*{4. The quantum theory}
+\hd{One operator separates the cones.} The basic monopole operator $U_0$ of $\Sp(k)$ with $2k$ flavours has $\Delta=0$. It is $+1$ at one of the two points and $-1$ at the other, and a reflection in the flavour group $\Ort(4k)$ changes its sign \ct{2}. In the chain, $U_0$ of the node $c$ still has $\Delta=0$ and is still odd under the reflection in $\Ort(n)$. So I expect $U_0=\pm1$ on the two cones also there, and then they cannot meet. For $(3,2^2)$ and $(3,2^4)$ the rest of the chain is only $\Ort(1)$, and this is the result of \ct{2}.
+
+\hd{The lacking functions are baryons.} Functions that are invariant under $\SO(n)$ and odd under the reflection contain one $\epsilon$ tensor of $\SO(n)$. An example is $\epsilon^{abc}W_a\mu_{bc}$ for $(5,2^2)$, with $W$ in the $9$ of $\so_9$ and $\mu$ the moment map of $\SO(3)$. The gauge group $\Ort(n)$ forbids such a baryon $B$, but it allows $U_0B$, which has the same dimension. On one cone $U_0$ is a number. So the operators $U_0B$ supply exactly the functions that $\cl\lambda$ lacks. For $(3,2^2)$ and $(3,2^4)$ they start with 7 and 11 currents, which enhance $\so_7$ to $\so_8$ and $\so_{11}$ to $\so_{12}$. On the Coulomb side they belong to the usual chiral ring of $Q_\lambda$.
+
+\hd{Along $\mu$} all of this is $\SU(2)$ with two flavours. Seiberg and Witten found in four dimensions that its two Higgs branches meet classically, but touch the Coulomb branch at different points in the quantum theory \ct{4}. In three dimensions the theory at each point is $\U(1)$ with two flavours \ct{2}, which is its own mirror. On the Coulomb side this is the flux of the node $c$ that is cut: a $\U(1)$ with $f=2$ flavours.
+
+\section*{5. What this says about other orbits}
+\vspace{3pt}\begin{pts}
+\item \hd{Every non-normal closure has a bad chain.} An $\Sp(k)$ node at position $i$ of the chain has $2k+\hf m_i$ flavours, where $m_i$ is the number of parts of $\lambda$ equal to $i$. Between the parts $x>y$ that make a closure non-normal there is always such an $i$ with $m_i=0$. The converse is false, as $(5)$ shows. For $\mathfrak{sl}_n$ the chain has $\U(k)$ nodes with $2k+m_i$ flavours. These are never bad, and all closures are normal.
+\item \hd{$\spa_n$ with $n\ge6$.} The Higgs side exists for every $n$. For $(3^2,1^{2n-6})$ the node $c$ is $\Sp(1)$ with two flavours, and one of its cones is the Higgs branch of $\U(1)$ with two flavours. Put this $\U(1)$ in its place, coupled to one of the two $\SU(2)$ in $\SO(4)$. The resulting theory $[\Sp(n)]-\SU(2)\times\SU(2)-\U(1)$ has no bad node for $n\ge3$, and its Higgs branch is the normalisation (checked for $n=3,\dots,6$ through $t^{14}$). For $\spa_6$ the ring in \file{sp6\_all\_orbits\_quivers.pdf}, found later, has this Coulomb branch, and cut and glue works for it. For $(4,3^2,1^2)$ and $(5^2,1^2)$ I know only the chains of \file{sp6\_all\_orbits\_chains.pdf}, whose $\Sp$ nodes are not ordinary, and have not tested it.
+\end{pts}
+
+\section*{6. Checks and limits}
+\vspace{3pt}\begin{pts}
+\item \hd{Known.} That the $\Ort(n)$ chain gives the closure is the theorem of \ct{1}. My earlier notes compute the closures from this quotient, so it is not a new test. The chains of $(3,2^2)$, $(5,2^2)$ and $(3^2,1^2)$ are also in \ct{5}.
+\item \hd{Checked.} Section 2 holds through $t^{16}$ for all seven closures, computed once with characters and once as integrals over the gauge groups. As representations, the lacking functions are among the baryons through $t^{16}$, and one cone alone gives $H[Q_\lambda]$ through $t^{14}$. These are comparisons of Hilbert series and not proofs for the rings. The scripts are in \file{coulomb/code/nonnormal\_higgs}.
+\item \hd{Expected.} Reference \ct{2} treats $\Sp(k)$ alone. For the five closures where $\sigma$ is an $\Ort(n)$ with $n\ge2$, I assume that $U_0$ behaves in the same way when the rest of the chain is gauged.
+\end{pts}
+
+\section*{References}
+{\footnotesize\sloppy\vspace{-4pt}\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\item[\hypertarget{r1}{[1]}] H. Kraft, C. Procesi, \emph{On the geometry of conjugacy classes in classical groups}, \href{https://doi.org/10.1007/bf02565876}{Comment. Math. Helv. 57 (1982) 539}.
+\rf{2}{B. Assel, S. Cremonesi, \emph{The infrared fixed points of 3d $\mathcal N=4$ $USp(2N)$ SQCD theories}}{1802.04285}
+\rf{3}{G. Ferlito, A. Hanany, \emph{A tale of two cones: the Higgs branch of $Sp(n)$ theories with $2n$ flavours}}{1609.06724}
+\rf{4}{N. Seiberg, E. Witten, \emph{Monopoles, duality and chiral symmetry breaking in $N=2$ supersymmetric QCD}}{hep-th/9408099}
+\rf{5}{A. Hanany, R. Kalveks, \emph{Quiver theories for moduli spaces of classical group nilpotent orbits}}{1601.04020}
+\end{itemize}}
+\end{document}

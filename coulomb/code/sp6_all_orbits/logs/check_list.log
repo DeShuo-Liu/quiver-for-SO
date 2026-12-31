@@ -1,0 +1,16 @@
+(2,2,2,2,2,2)              no. 1: 2 matches
+(2,2,2,2,2,1,1)            no. 1: 2 matches
+(3,3,1,1,1,1,1,1)          no. 1: 1 matches
+(2,2,2,2,1,1,1,1)          no. 1: 2 matches
+(2,2,2,1,1,1,1,1,1)        no. 1: 4 matches
+(2,2,1,1,1,1,1,1,1,1)      no. 1: 8 matches
+(2,2,1,1,1,1,1,1,1,1)      no. 2: 2 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 1: 25 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 2: 9 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 3: 3 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 4: 5 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 5: 1 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 6: 1 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 7: 4 matches
+(2,1,1,1,1,1,1,1,1,1,1)    no. 8: 2 matches
+71 matches, 0 different quivers that are not in the list

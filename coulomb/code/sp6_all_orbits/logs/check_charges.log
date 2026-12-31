@@ -1,0 +1,16 @@
+(2,2,2,2,2,2)              no. 1  78 operators at t^2, 6 nodes with charges, ok through t^6
+(2,2,2,2,2,1,1)            no. 1  78 operators at t^2, 6 nodes with charges, ok through t^6
+(3,3,1,1,1,1,1,1)          no. 1  78 operators at t^2, 1 nodes with charges, ok through t^6
+(2,2,2,2,1,1,1,1)          no. 1  78 operators at t^2, 6 nodes with charges, ok through t^6
+(2,2,2,1,1,1,1,1,1)        no. 1  78 operators at t^2, 6 nodes with charges, ok through t^6
+(2,2,1,1,1,1,1,1,1,1)      no. 1  78 operators at t^2, 6 nodes with charges, ok through t^6
+(2,2,1,1,1,1,1,1,1,1)      no. 2  78 operators at t^2, 3 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 1  78 operators at t^2, 6 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 2  78 operators at t^2, 4 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 3  78 operators at t^2, 2 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 4  78 operators at t^2, 2 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 5  78 operators at t^2, 5 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 6  78 operators at t^2, 3 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 7  78 operators at t^2, 4 nodes with charges, ok through t^6
+(2,1,1,1,1,1,1,1,1,1,1)    no. 8  78 operators at t^2, 5 nodes with charges, ok through t^6
+15 quivers, 0 with a difference

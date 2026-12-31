@@ -1,10 +1,55 @@
 # Coulomb quivers for nilpotent orbit closures of so(N) and sp(n)
 
-Two notes on the quivers, dated 20 December 2026 and revised on 23 and 24 December, with the scripts and logs behind every
-series they quote, one with the Hasse diagrams of the orbits, one that explains a quiver for every orbit of so(9), two
-with quivers for every orbit of so(8) and of so(7), one with all quivers that were found for every orbit of so(5) to so(11),
-one with those that were found for the orbits of sp(3), sp(4) and sp(5), two on the orbit closures that are not normal, and
-two with the Higgs branch Hasse diagrams of the quivers for the nilpotent cones of so(9), so(8) and so(7).
+Seventeen notes, dated 20 to 30 December 2026, with the scripts and logs behind every series they quote. The table below
+says what is in each of them. Where to look first:
+
+- **The quiver of a given orbit:** [`coulomb/general_quiver_rule.pdf`](coulomb/general_quiver_rule.pdf) has one rule for all
+  orbits of so(N) and sp(n), and `python3 coulomb/code/general_rule/quiver.py so 5,2,2,1` prints the quiver of a partition.
+- **All quivers that were found:** the lists for [so(5) to so(11)](coulomb/so5_to_so11_all_orbits_quivers.pdf),
+  [so(12) and so(13)](coulomb/so12_so13_all_orbits_quivers.pdf),
+  [sp(3) to sp(5)](coulomb/sp3_to_sp5_all_orbits_quivers.pdf) and [sp(6)](coulomb/sp6_all_orbits_quivers.pdf).
+- **The formula and the flux lattice:** [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf).
+- **Orbit closures that are not normal:** [`coulomb/nonnormal_closures_all.pdf`](coulomb/nonnormal_closures_all.pdf).
+
+## New on 30 December
+
+- **One rule for every orbit:** [`coulomb/general_quiver_rule.pdf`](coulomb/general_quiver_rule.pdf) reads a chain of SO and
+  Sp nodes with ordinary edges directly from the partition, for special and non-special orbits.
+  - For so(N) the note has a proof for every N. The proof is new and has not been checked independently.
+  - For sp(n) the rule is not proved, but it agrees with the orbits in all tests, up to sp(8). The Sp nodes of these chains
+    are not ordinary nodes: the sum over their fluxes diverges, and a finite function takes its place. It is the contribution
+    of the node at a singular point of its Coulomb branch.
+  - If the closure is not normal, the chain gives its normalisation.
+- **A chain for every orbit of sp(6):** [`coulomb/sp6_all_orbits_chains.pdf`](coulomb/sp6_all_orbits_chains.pdf) has these
+  chains for all 39 non-zero orbits. It explains why ordinary Sp nodes are not enough for most of them. The chains of sp(2)
+  to sp(7) as text: [`chains.txt`](coulomb/code/sp2_to_sp7_chains/chains.txt).
+
+## New on 28 December
+
+- **Every orbit of so(12) and so(13):**
+  [`coulomb/so12_so13_all_orbits_quivers.pdf`](coulomb/so12_so13_all_orbits_quivers.pdf) lists the quivers that were found for
+  each nilpotent orbit closure, 290 different ones. The same list as text:
+  [`all_quivers.txt`](coulomb/code/so12_so13_all_orbits/all_quivers.txt).
+  - Every orbit has a chain of SO and Sp nodes. Five of the 13 non-special orbits also have a quiver with a double edge:
+    (3,2^4,1) and (3,2^2,1^5) of so(12), and (2^6,1), (2^4,1^5) and (2^2,1^9) of so(13).
+  - For the six closures that are not normal the quiver gives the normalisation.
+  - The search has bounds, stated in section 7 of the note, so the list is not a classification.
+- **Orbits of sp(6):** [`coulomb/sp6_all_orbits_quivers.pdf`](coulomb/sp6_all_orbits_quivers.pdf) lists all quivers that a
+  computer search found for the nilpotent orbit closures of sp(6) = usp(12): 15 quivers for 7 of the 39 non-zero orbits,
+  (2^k,1^(12-2k)) with k = 1 to 6 and (3^2,1^6). The same list as text:
+  [`all_quivers.txt`](coulomb/code/sp6_all_orbits/all_quivers.txt).
+  - The quiver for (3^2,1^6) is a closed ring. The closure is not normal, and the quiver gives its normalisation. The closure
+    itself follows from three monopole formulas, by the rule of 27 December.
+  - For the other 32 orbits, among them the regular one, no quiver with ordinary nodes was found, and it is not proved that
+    there is none. For 20 of them all quivers without double edges that the note describes are tested. For 11 this search is
+    not finished, and for (3^2,2,1^4) there are no data to start from. Section 5 of the note has the bounds. The chains of
+    30 December cover these orbits too, but their Sp nodes are not ordinary ones.
+  - All trees of U(r) nodes with ordinary and double or triple edges, none of them counted twice, are tested for sp(3) to
+    sp(6), without a bound on the over-balance. Only the known quivers for (2^k,1^(2n-2k)) fit.
+- **Orbits of sp(3), sp(4) and sp(5), checked again:** a search over all trees in which every node is balanced, with up to six
+  double or triple edges, finds nothing new for any of the 43 orbits.
+- **Orbits of so(5) to so(11), checked again:** the search program missed some trees with five or more double edges. It is
+  corrected, and the runs with five double edges were repeated. They give no new quiver.
 
 ## New on 27 December
 
@@ -19,7 +64,12 @@ two with the Higgs branch Hasse diagrams of the quivers for the nilpotent cones 
     rule is a combination of the monopole formulas of three quivers.
   - The first note, [`coulomb/nonnormal_closures_OSp.pdf`](coulomb/nonnormal_closures_OSp.pdf), explains the case (3,2^2) of
     so(7) in detail.
-  - Open: sp(n) with n at least 6. The list stops at sp(5), so there is no quiver to start from.
+  - The rule also works for (3^2,1^6) of sp(6), with the quiver found on 28 December (section 3 of that note). For the other
+    two closures of sp(6) that are not normal, (4,3^2,1^2) and (5^2,1^2), and for sp(n) with n at least 7, only the chains
+    of 30 December are known. The rule is not tested on them.
+- **The same closures as Higgs branches:** [`coulomb/nonnormal_closures_Higgs.pdf`](coulomb/nonnormal_closures_Higgs.pdf). All
+  seven are Higgs branches of the chains of Kraft and Procesi with O(n) gauge groups, and no rule has to be added there. The
+  rule above corresponds to the quotient by the reflection in one O(n).
 - **Every orbit of so(5) to so(11):**
   [`coulomb/so5_to_so11_all_orbits_quivers.pdf`](coulomb/so5_to_so11_all_orbits_quivers.pdf) lists all quivers that a
   computer search found for each nilpotent orbit closure, 269 different ones. Their edges are ordinary, double or triple. An
@@ -39,8 +89,9 @@ two with the Higgs branch Hasse diagrams of the quivers for the nilpotent cones 
   search found for the nilpotent orbit closures of sp(n) = usp(2n) with n = 3, 4, 5: 32 quivers for 19 of the 43 non-zero
   orbits. For (4,2,1^2) of sp(4) there is a quiver divided by a Z2. The same list as text:
   [`all_quivers.txt`](coulomb/code/sp3_to_sp5_all_orbits/all_quivers.txt).
-  - For the other 23 orbits, among them the regular ones, no quiver was found. Section 5 says why the standard chain fails
-    there and what was searched. It is not proved that there is none.
+  - For the other 23 orbits, among them the regular ones, no quiver with ordinary nodes was found. Section 5 says why the
+    standard chain fails there and what was searched. It is not proved that there is none. The chains of 30 December cover
+    these orbits too, with Sp nodes that are not ordinary ones.
   - 21 of the 32 quivers sum only a part of the allowed fluxes. Section 4 says which part.
   - The closures of (3^2,1^2) of sp(4) and (3^2,1^4) of sp(5) are not normal, and there the quivers give the normalisation.
 - **Corrections after a consistency check.** No flux lattice and no series of a quiver has changed:
@@ -121,14 +172,19 @@ The quivers are in [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summa
 |---|---|---|
 | [`coulomb/new_quivers_summary.pdf`](coulomb/new_quivers_summary.pdf) | 6 | *New Coulomb quivers with ordinary and non-simply laced edges: what works.* Section 2: a chain with ordinary edges for every non-special orbit of so(N), checked for all 90 of them from so(5) to so(17). Section 2b: Lagrangians with Chern-Simons levels for 16 of them. Section 3: thirteen rows of quivers, all but one with a non-simply laced edge. Section 4: the magnetic lattice of every quiver, and where it differs from the standard one. Section 6: a family whose Coulomb branch is a product of two orbit closures. Section 7: what was not found. |
 | [`coulomb/monopole_formula_lattice.pdf`](coulomb/monopole_formula_lattice.pdf) | 11 | *The monopole formula and the flux lattice of the new quivers.* The formula, the nodes and dressing factors, the edges, six rules for the flux sectors that may be summed, parities shared by several O(2k) nodes, seven worked examples, and what was checked. Section 9 derives the rule for two nodes with a Chern-Simons level, with (2,2,1) and (4,4,1) worked out. Section 10: the Lagrangian of (4,4,1) and its N=4 supersymmetry. Section 11: the Coulomb branch with levels, and what changes in the formula. |
+| [`coulomb/general_quiver_rule.pdf`](coulomb/general_quiver_rule.pdf) | 3 | *One rule for the Coulomb quivers of all nilpotent orbit closures of so(N) and sp(n).* Section 2: the rule, with five examples, and how the quiver shows whether an orbit is special. Section 3: the monopole formula for so(N). Section 4: the proof for so(N). Section 5: the tests. Section 6: where the rule stops, and what is known in the literature. |
 | [`coulomb/so_hasse_diagrams.pdf`](coulomb/so_hasse_diagrams.pdf) | 6 | *Hasse diagrams of the nilpotent orbits of so(N), with transverse slices.* One page with the conventions, the table of slices of Kraft and Procesi, and the rule that gives the slice from the two partitions. Then one diagram for each N from 5 to 17, with the dimensions, and with a star on the non-special orbits. |
 | [`coulomb/so9_quivers_explained.pdf`](coulomb/so9_quivers_explained.pdf) | 8 | *Coulomb quivers for the nilpotent orbit closures of so(9), one by one.* Table 1: the quivers, and whether each was found in the literature. Section 2: how to read them, and their lattices. Section 3: where the ranks, groups and flavours come from. Section 4: the orbits in turn. Section 5: the checks, and what is not proved. |
 | [`coulomb/so8_all_orbits_quivers.pdf`](coulomb/so8_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(8).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the two quivers for (3,2^2,1). Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 22 further quivers for the small orbits. |
 | [`coulomb/so7_all_orbits_quivers.pdf`](coulomb/so7_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for all nilpotent orbit closures of so(7).* Table 1: the quivers, their fluxes, and whether each was found in the literature. Section 2: the orbit (3,2^2), whose closure is not normal. Section 3: the formula and the lattice. Section 4: the checks, and what is not proved. Section 5: a search over tree quivers, and 17 further quivers for the small orbits. |
 | [`coulomb/so5_to_so11_all_orbits_quivers.pdf`](coulomb/so5_to_so11_all_orbits_quivers.pdf) | 15 | *Coulomb quivers for all nilpotent orbit closures of so(5) to so(11).* Section 1: the numbers of quivers. Section 2: the formula, the lattice, and which quivers count as the same. Section 3: the quivers, one table for each N, with a star on the non-special orbits. Section 4: the nine quivers that sum only a part of the allowed lattice, and those with a common reflection or an edge between nodes of the same type. Section 5: the rule for the two smallest orbits. Section 6: the checks, the bounds of the search, and what is not proved. Appendix: the remaining quivers of the two smallest orbits. |
+| [`coulomb/so12_so13_all_orbits_quivers.pdf`](coulomb/so12_so13_all_orbits_quivers.pdf) | 14 | *Coulomb quivers for all nilpotent orbit closures of so(12) and so(13).* Section 1: the numbers of quivers. Section 2: the formula, the lattice, and which quivers count as the same. Section 3: one rule for the chain of every orbit. Section 4: the quivers, with a star on the non-special orbits. Section 5: the five quivers that sum only a part of the allowed lattice, and those with a common reflection or an edge between nodes of the same type. Section 6: the rule for the two smallest orbits. Section 7: the checks, the bounds of the search, and what is not proved. Appendix: the remaining quivers of the two smallest orbits. |
 | [`coulomb/sp3_to_sp5_all_orbits_quivers.pdf`](coulomb/sp3_to_sp5_all_orbits_quivers.pdf) | 5 | *Coulomb quivers for the nilpotent orbit closures of sp(3), sp(4) and sp(5).* Section 1: the result. Section 2: the formula, the notation and the lattice. Section 3: the quivers of every orbit, and which were found in the literature. Section 4: the 21 quivers that sum only a part of the allowed lattice. Section 5: the orbits without a quiver, why the chain fails, and the searches with their bounds. Section 6: the checks, and what is not proved. |
+| [`coulomb/sp6_all_orbits_quivers.pdf`](coulomb/sp6_all_orbits_quivers.pdf) | 4 | *Coulomb quivers for the nilpotent orbit closures of sp(6).* Section 1: the result. Section 2: the formula, the notation and the lattice. Section 3: the quivers. Section 4: the 13 quivers that sum only a part of the allowed lattice. Section 5: the orbits without a quiver, why the chain with ordinary nodes fails, and the searches with their bounds. Section 6: the checks, and what is not proved. |
+| [`coulomb/sp6_all_orbits_chains.pdf`](coulomb/sp6_all_orbits_chains.pdf) | 5 | *A chain of SO and Sp nodes for every nilpotent orbit closure of sp(6), and why the usual quivers are missing for most of them.* Section 2: the rule, the formula, the lattice and the function that replaces an Sp node. Section 3: the 39 chains. Section 4: why the Sp nodes are not ordinary nodes. Section 5: further searches for quivers with ordinary nodes. Section 6: the checks, and what is not proved. |
 | [`coulomb/nonnormal_closures_all.pdf`](coulomb/nonnormal_closures_all.pdf) | 2 | *One rule for the non-normal orbit closures of so(5) to so(11) and sp(3) to sp(5).* Section 1: the rule and the seven closures. Section 2: sp(4) and sp(5). Section 3: which node to cut and which nodes to reflect, for any orbit of so(N). Section 4: orbits that need two cuts. Section 5: why it works. Section 6: the checks, and what is open. |
 | [`coulomb/nonnormal_closures_OSp.pdf`](coulomb/nonnormal_closures_OSp.pdf) | 2 | *Non-normal orbit closures from orthosymplectic Coulomb branches.* Section 1: the closure of (3,2^2) of so(7). Section 2: why it works. Section 3: the same reflection in so(5). Section 4: the rule for special orbits. Section 5: the checks, the limits, and the literature. |
+| [`coulomb/nonnormal_closures_Higgs.pdf`](coulomb/nonnormal_closures_Higgs.pdf) | 2 | *Non-normal orbit closures: Higgs branch against Coulomb branch.* Section 1: the seven closures, with the theory and the quiver of each. Section 2: the comparison in formulas. Section 3: where the two cones meet. Section 4: the quantum theory. Section 5: other orbits. Section 6: the checks, and what is only expected. |
 | [`higgs/so9_so8_higgs_hasse.pdf`](higgs/so9_so8_higgs_hasse.pdf) | 3 | *Higgs branch Hasse diagrams of the quivers for the nilpotent cones of so(9) and so(8).* Figures 1 and 2: the two diagrams, with the quiver left over on every leaf, the slice on every line, and a star on the non-special leaves. Section 2: the Higgsing rule. Section 3: the slice of every step. Section 4: SO or O nodes. Section 5: the quivers of the other special orbits, whose diagrams are the upper parts of the same two figures. Section 6: the checks. |
 | [`higgs/so7_higgs_hasse.pdf`](higgs/so7_higgs_hasse.pdf) | 1 | *Higgs branch Hasse diagram of the quiver for the nilpotent cone of so(7).* Figure 1: the diagram, drawn in the same way. Section 2: the steps and their slices. Section 3: the Coulomb branch of the quiver on every leaf. Section 4: the checks. |
 
@@ -137,8 +193,12 @@ The LaTeX source of each note is next to its PDF. The list of all 90 chains is
 
 ## Status
 
-These are agreements of Hilbert series to a finite order, not proofs. The chains of section 2 agree through
-t^12 with the exact series of the orbit. A family in section 3 is checked only for the values of n shown there.
+The rule for so(N) in `general_quiver_rule.pdf` comes with a proof, which has not been checked independently. It covers the
+chain of SO and Sp nodes that the notes give for every orbit of so(N). All other quivers are tested by the agreement of
+Hilbert series, which is not a proof.
+
+In the summary, `new_quivers_summary.pdf`, the chains of section 2 agree through t^12 with the exact series of the orbit. A
+family in section 3 is checked only for the values of n shown there.
 An ordinary edge between two nodes of the same type (SO with SO, or Sp with Sp) is a rule for the dimension
 Delta, as the non-simply laced edge is. It has no Lagrangian. In the chains of section 2b it stands for an ordinary
 SO - Sp edge to a pair of nodes with Chern-Simons levels, and the quiver is a Lagrangian theory.
@@ -149,16 +209,23 @@ two spaces are equal: section 4 of the so(7) note has a quiver with the series o
 symmetry. So the series with topological charges were compared as well, through t^10 for so(8) and so(7) and through t^6 for
 so(9), and they agree. This is still not a proof.
 
-The same holds for the quivers of `so5_to_so11_all_orbits_quivers.pdf`: the series agree to all orders, and those with charges
-through t^6 at least. The charges ruled out 46 further quivers that have the right series.
+The same holds for the quivers of `so5_to_so11_all_orbits_quivers.pdf` and `so12_so13_all_orbits_quivers.pdf`: the series
+agree to all orders, and those with charges through t^6 at least. For so(5) to so(11) the charges ruled out 46 further
+quivers that have the right series.
 
 It also holds for the quivers of `sp3_to_sp5_all_orbits_quivers.pdf`, with charges through t^8 for sp(3) and sp(4) and
-through t^6 for sp(5). The charges matter there too: the chain SO(2) - Sp(1) - ... - SO(2n) with a box 2n has the series of
-the regular orbit of sp(n) to all orders, but its symmetry is so(2n+1).
+through t^6 for sp(5), and for those of `sp6_all_orbits_quivers.pdf`, with charges through t^6. The charges matter there too:
+the chain SO(2) - Sp(1) - ... - SO(2n) with a box 2n has the series of the regular orbit of sp(n) to all orders, but its
+symmetry is so(2n+1).
+
+The chains for sp(n), with Sp nodes at a singular point, agree with the orbits with all charges: through t^18 at least for
+sp(2) to sp(6), through t^10 for sp(7) and through t^6 for sp(8).
 
 The rule for the closures that are not normal is tested on Hilbert series: through t^16 for the seven closures, further for
 sp(4) and sp(5), and through t^10 at least for all 38 non-normal closures of so(7) to so(17) that are not very even. For
-(3,2^2) of so(7) the currents and the number of functions were checked as well. It is not proved for the rings.
+(3,2^2) of so(7) the currents and the number of functions were checked as well. It is not proved for the rings. That the
+closures are Higgs branches is a theorem of Kraft and Procesi. How the two cones separate in the quantum theory is derived
+only for a single node, and expected for the chains.
 
 The Hasse diagrams are different: the closure order and the slices are known theorems, which the script applies.
 
@@ -194,8 +261,17 @@ checks there confirm them.
   so(8) has the U(3) fluxes in Z, Z+1/3 and Z-1/3.
 - In `sp3_to_sp5_all_orbits_quivers.pdf` primes have the same meaning. 21 of the 32 quivers sum a part of the full standard
   lattice, because all allowed fluxes give a different space. The column "copies" marks them, and section 4 of the note says
-  what is left out.
-- The two notes on closures that are not normal keep the lattice of each quiver and change its dressing factor. The fluxes of
+  what is left out. In `sp6_all_orbits_quivers.pdf` the same holds for 13 of the 15 quivers.
+- `so12_so13_all_orbits_quivers.pdf` marks the half-odd copies with primes too. All quivers use the full standard lattice
+  except five, of (3,2^4,1) and (3,2^2,1^5) of so(12) and (2^6,1) of so(13). Section 5 of the note says what is left out.
+- The chains of `general_quiver_rule.pdf` are summed over integer fluxes only. If an so(N) chain has no box at all, half-odd
+  fluxes on all nodes at once would be allowed as well. They are left out, because with them the space is a different one.
+- In the chains for sp(n) the fluxes of the SO nodes are integers, and the box on the first node allows no others. The Sp
+  nodes have no flux in the formula, because the finite function of the node already contains the sum over it.
+- In both kinds of chains several O(2k) nodes can share one reflection, which is gauged. For the non-special orbits of sp(n)
+  it is fixed to -1 instead, written SO(2k)^-. This changes the group and the sum, as section 2 of
+  `sp6_all_orbits_chains.pdf` explains.
+- The notes on closures that are not normal keep the lattice of each quiver and change its dressing factor. The fluxes of
   the so(N) chains are integers, the only ones that their boxes allow. For sp(4) and sp(5) the fluxes are all integers or all
   half-odd, and both are summed. The quiver for (2^4,1^2) of sp(5) sums the integer half of its full lattice, and the
   half-odd half is what the rule subtracts for (3^2,1^4).
@@ -207,6 +283,7 @@ checks there confirm them.
 - A number f in a box is f half-hypermultiplets. A box `b_0` on `c_k` is f = 1; a box `c_1` on `d_k` is f = 2.
 - The arrow of a non-simply laced edge points from the long node to the short node, and the weights of the
   long node are doubled in the edge term, or tripled for a triple edge.
+- In the chains for sp(n) a double circle is an Sp node taken at a singular point of its Coulomb branch.
 - The series are in powers of t with t^2 standing for Delta = 1.
 
 ## Layout
@@ -215,18 +292,25 @@ checks there confirm them.
 coulomb/
   new_quivers_summary.tex, .pdf        the list of quivers
   monopole_formula_lattice.tex, .pdf   the formula and the lattice
+  general_quiver_rule.tex, .pdf        one rule for every orbit of so(N) and sp(n)
   so_hasse_diagrams.tex, .pdf          the Hasse diagrams with transverse slices
   so9_quivers_explained.tex, .pdf      a quiver for every orbit of so(9)
   so8_all_orbits_quivers.tex, .pdf     quivers for every orbit of so(8)
   so7_all_orbits_quivers.tex, .pdf     quivers for every orbit of so(7)
   so5_to_so11_all_orbits_quivers.tex, .pdf
                                        all quivers found for every orbit of so(5) to so(11)
+  so12_so13_all_orbits_quivers.tex, .pdf
+                                       the same for so(12) and so(13)
   sp3_to_sp5_all_orbits_quivers.tex, .pdf
                                        the quivers found for the orbits of sp(3), sp(4) and sp(5)
+  sp6_all_orbits_quivers.tex, .pdf     the quivers found for the orbits of sp(6)
+  sp6_all_orbits_chains.tex, .pdf      a chain for every orbit of sp(6), with Sp nodes at a singular point
   nonnormal_closures_all.tex, .pdf     one rule for the orbit closures that are not normal
   nonnormal_closures_OSp.tex, .pdf     the case (3,2^2) of so(7), and the rule for special orbits
+  nonnormal_closures_Higgs.tex, .pdf   the same closures as Higgs branches
   code/
     ospdp.py                 evaluator: monopole formula for orthosymplectic quivers, function hs(...)
+    general_rule/            quiver.py: the rule for every orbit; the tests of the rule and of the proof; see its README.txt
     nonspecial_orbits/       the chains of section 2 and their checks; see its README.txt
     chern_simons/            the quivers of section 2b and their checks; see its README.txt
     unitary_bn.py            row 13, with two programs                         -> unitary_bn.log
@@ -243,7 +327,11 @@ coulomb/
     so7_all_orbits/          the same for so(7); see its README.txt
     so5_to_so11_all_orbits/  the list for so(5) to so(11), its checks, the search and the note; see its README.txt
     sp3_to_sp5_all_orbits/   the same for sp(3), sp(4) and sp(5); see its README.txt
-    nonnormal_closures/      the scripts of the two notes on closures that are not normal; see its README.md
+    so12_so13_all_orbits/    the same for so(12) and so(13); it uses the programs of so5_to_so11_all_orbits; see its README.txt
+    sp6_all_orbits/          the same for sp(6); it uses the programs of sp3_to_sp5_all_orbits; see its README.txt
+    sp2_to_sp7_chains/       the chains of sp(2) to sp(7), their checks and the source of the note; see its README.txt
+    nonnormal_closures/      the scripts of the two notes with the rule for closures that are not normal; see its README.md
+    nonnormal_higgs/         the scripts of the note on their Higgs branches; see its README.md
     fine_fluxes/             the search with all fractions, for so(7), so(8) and (4^2,1) of so(9); see its README.txt
 higgs/
   so9_so8_higgs_hasse.tex, .pdf        Higgs branch Hasse diagrams of the quivers for the nilpotent cones of so(9) and so(8)
@@ -255,12 +343,15 @@ higgs/
 ## Running the checks
 
 Python 3 with numpy is needed. `so8_all_orbits/`, `so7_all_orbits/` and a few scripts in `so9_all_orbits/` also need
-python-flint or mpmath, and the scripts in `higgs/` need scipy. `so5_to_so11_all_orbits/` and
-`sp3_to_sp5_all_orbits/` need python-flint and GNU g++ with OpenMP, and the second one also needs networkx. In
-`nonnormal_closures/` one script needs python-flint and one needs GNU g++ with OpenMP.
+python-flint or mpmath, and the scripts in `higgs/` need scipy. `so5_to_so11_all_orbits/`, `so12_so13_all_orbits/`,
+`sp3_to_sp5_all_orbits/` and `sp6_all_orbits/` need python-flint and GNU g++ with OpenMP, and the last two also networkx. In
+`nonnormal_closures/` one script needs python-flint and one needs GNU g++ with OpenMP. `sp2_to_sp7_chains/` and the tests in
+`general_rule/` need GNU g++ with OpenMP, and some of these tests python-flint. `general_rule/quiver.py` needs only Python 3.
 
 ```
 cd coulomb/code
+python3 general_rule/quiver.py so 5,2,2,1  # the chain of an orbit; "sp all 6" prints all orbits of sp(6)
+python3 general_rule/test_series.py 10 general_rule/exact/so5_to_so13.json  # the rule against the exact series (under a minute)
 bash nonspecial_orbits/run_all.sh       # every check of the chains (about seven minutes on eight cores)
 bash chern_simons/run_all.sh            # the quivers of section 2b and the Lagrangian of (4,4,1) (about five minutes)
 python3 unitary_bn.py                   # row 13 (about two minutes)
@@ -275,14 +366,19 @@ python3 so8_all_orbits/so8_fine.py 5    # the quiver of so(8) with a triple edge
 python3 so7_all_orbits/so7_all.py       # the quivers of so(7), to all orders (seconds)
 bash so5_to_so11_all_orbits/run_checks.sh  # so(5) to so(11): series, charges, and the list against the search (three minutes)
 bash sp3_to_sp5_all_orbits/run_checks.sh   # the same for sp(3), sp(4) and sp(5) (about three minutes)
+bash so12_so13_all_orbits/run_checks.sh    # the same for so(12) and so(13) (about half an hour on four cores)
+bash sp6_all_orbits/run_checks.sh          # the same for sp(6) (about ten minutes)
+python3 sp2_to_sp7_chains/check_chains.py 6 12  # the chains of sp(6), with all charges (about two minutes on four cores)
 bash nonnormal_closures/all/run_all.sh  # the closures that are not normal (three minutes on four cores)
+bash nonnormal_higgs/run_all.sh         # the same closures as Higgs branches (20 seconds)
 python3 nonnormal_closures/general_rule.py 3,2,2 8  # the first of them alone (seconds); more in its README.md
 bash ../../higgs/code/hasse/run_all.sh  # every check of the Higgs branch diagrams of so(9) and so(8) (under a minute)
 bash ../../higgs/code/hasse_so7/run_all.sh  # the same for so(7) (seconds)
 ```
 
 `newquivers_checks.py`, `lattice_rows.py`, `unitary_bn.py` and `hasse/orbits.py` print to the terminal; the `.log` files
-next to them hold the output. The six `run_all.sh` and the two `run_checks.sh` rewrite the logs of their folders.
+next to them hold the output. The seven `run_all.sh` and the four `run_checks.sh` rewrite the logs of their folders. The
+other tests of the general rule are listed in `general_rule/README.txt`.
 
 To rebuild a PDF, run `pdflatex` three times on its `.tex` file in `coulomb/` or `higgs/`.
 
@@ -292,4 +388,5 @@ The scripts and logs of the searches that found no quiver (section 7 of the summ
 `so9_quivers_explained.pdf`) are not part of this repository, except the search with all fractions in
 `coulomb/code/fine_fluxes`. The search behind `so5_to_so11_all_orbits_quivers.pdf` is included, with its bounds and all
 matches but without the raw output, in `coulomb/code/so5_to_so11_all_orbits/search`. The same goes for the searches of
-`sp3_to_sp5_all_orbits_quivers.pdf`, in `coulomb/code/sp3_to_sp5_all_orbits/search`.
+`so12_so13_all_orbits_quivers.pdf`, `sp3_to_sp5_all_orbits_quivers.pdf` and `sp6_all_orbits_quivers.pdf`, in the folders
+`search` next to their scripts, and of `sp6_all_orbits_chains.pdf`, in `coulomb/code/sp2_to_sp7_chains/searches`.

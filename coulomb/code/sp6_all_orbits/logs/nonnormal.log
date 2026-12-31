@@ -1,0 +1,7 @@
+Q = normalisation of (3^2,1^6): True
+L = double cover of (2^4,1^4): True
+M = closure of (2^4,1^4): True
+L - M = half-odd copy of M: True
+closure, coefficients of t^2, t^4, ...: [78, 3080, 82004, 1654224, 26776190, 359319818]
+numerator over (1-t^2)^38: [1, 40, 819, 11362, 119119, 837238, 3917731, 12488008, 27514786, 41951585, 43792814, 30542655, 13492336, 3232228, 87619, -188006, -57200, -7475, -389, 1]
+Q - L + M = closure: True

@@ -1,0 +1,57 @@
+F18: finished trees 48209944 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 129398 good 129398 t2 129398 t4 4 candidates 4, 69.1s
+F19:   task 2360 root c1 w 8 h 76: 12506 trees, 9 with the right t^2, 8306 evaluated, 0s
+G6_0_99L: finished trees 43 with a loop in a branch 6 two loops 0 on the cycle 22 different quivers 4 good 4 t2 4 t4 4 candidates 4, 0.3s in 1 parts
+G11_0_12L: finished trees 391 with a loop in a branch 4 two loops 0 on the cycle 38 different quivers 9 good 9 t2 9 t4 8 candidates 8, 1.5s in 1 parts
+G11_13_99L: finished no cases
+G15_13_24L: finished no cases
+G16_13_24L: finished no cases
+G19_0_6: finished trees 419536 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 4102 good 4102 t2 4102 t4 0 candidates 0, 4.1s
+G19_7_9: finished trees 8056332 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 48013 good 48013 t2 48013 t4 0 candidates 0, 20.0s
+G19_10_12: finished trees 74864497 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 385737 good 385737 t2 385737 t4 0 candidates 0, 59.3s
+G19_13_18: finished trees 172371638 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 606970 good 606970 t2 606970 t4 0 candidates 0, 138.1s
+G19_19_40: finished trees 33898251 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 35220 good 35220 t2 35220 t4 0 candidates 0, 23.8s
+G20_0_6: finished trees 1063440 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 6149 good 6149 t2 6149 t4 20 candidates 20, 7.3s
+G20_7_9: finished trees 31709326 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 121036 good 121036 t2 121036 t4 68 candidates 55, 35.2s
+G20_10_12: finished trees 527825948 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 1717251 good 1717251 t2 1717251 t4 133 candidates 113, 381.6s
+G20_13_18: finished trees 2205423076 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 6278576 good 6278576 t2 6278576 t4 463 candidates 289, 2266.8s
+G20_19_40: finished trees 2796956662 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 2692532 good 2692532 t2 2692532 t4 74 candidates 34, 1382.5s
+G21_0_6: finished trees 925151 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 6497 good 6497 t2 6497 t4 11 candidates 11, 35.2s
+G21_7_9: finished trees 37688292 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 265846 good 265846 t2 265846 t4 190 candidates 137, 104.1s
+G21_10_11: finished trees 190618479 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 1115076 good 1115076 t2 1115076 t4 399 candidates 279, 137.3s
+G21_12_12: finished trees 1409808590 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 6756087 good 6756087 t2 6756087 t4 767 candidates 584, 1188.1s
+G21_14_14: finished trees 31292744 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 155330 good 155330 t2 155330 t4 66 candidates 46, 60.0s
+G22_0_7: finished trees 19305354 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 102659 good 102659 t2 102659 t4 54 candidates 49, 32.3s
+G22_8_10: finished trees 212939301 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 1059199 good 1059199 t2 1059199 t4 378 candidates 308, 111.4s
+G22_11_11: finished trees 768204902 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 2886547 good 2886547 t2 2886547 t4 517 candidates 402, 459.5s
+G22_14_14: finished trees 167175108 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 410167 good 410167 t2 410167 t4 145 candidates 96, 153.4s
+G23_0_7: finished trees 18141887 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 155164 good 155164 t2 155164 t4 178 candidates 138, 31.4s
+G23_8_9: finished trees 100141038 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 863154 good 863154 t2 863154 t4 867 candidates 616, 141.8s
+G23_10_10: finished trees 223366306 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 1746156 good 1746156 t2 1746156 t4 1223 candidates 814, 260.3s
+G24_0_7: finished trees 42831186 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 186663 good 186663 t2 186663 t4 407 candidates 329, 68.5s
+G24_8_9: finished trees 246142352 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 1311287 good 1311287 t2 1311287 t4 2258 candidates 1665, 194.7s
+G25_0_7: finished trees 40985193 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 234270 good 234270 t2 234270 t4 394 candidates 332, 40.8s
+G26_0_7: finished trees 88228056 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 282243 good 282243 t2 282243 t4 452 candidates 352, 94.3s
+X6_0_99L: finished trees 0 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 0 good 0 t2 0 t4 0 candidates 0, 0.1s
+X6_0_99: finished trees 0 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 0 good 0 t2 0 t4 0 candidates 0, 0.1s
+X11_0_99L: finished trees 22 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 0 good 0 t2 0 t4 0 candidates 0, 1.3s
+X11_0_99: finished trees 22 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 0 good 0 t2 0 t4 0 candidates 0, 0.2s
+X15_0_99: finished trees 13862 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 22 good 22 t2 22 t4 0 candidates 0, 2.1s
+X16_0_99: finished trees 259882 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 427 good 427 t2 427 t4 0 candidates 0, 7.1s
+X18_0_99: finished trees 12263807 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 20523 good 20523 t2 20523 t4 1 candidates 1, 86.5s
+X19_0_9: finished trees 2970352 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 16314 good 16314 t2 16314 t4 0 candidates 0, 25.7s
+X19_10_18: finished trees 82817763 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 227393 good 227393 t2 227393 t4 0 candidates 0, 180.8s
+X19_19_40: finished trees 37804476 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 18523 good 18523 t2 18523 t4 0 candidates 0, 41.5s
+X20_0_9: finished trees 13955126 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 48206 good 48206 t2 48206 t4 13 candidates 13, 44.2s
+X20_10_12: finished trees 191296642 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 436622 good 436622 t2 436622 t4 17 candidates 14, 226.8s
+X20_13_18: finished trees 659462514 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 1139139 good 1139139 t2 1139139 t4 16 candidates 16, 1261.5s
+X20_19_40: killed:   task 111 root c1 w 14 h 72: 6964286 trees, 14411 with the right t^2, 4002597 evaluated, 7s
+X21_0_9: finished trees 19889486 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 123757 good 123757 t2 123757 t4 121 candidates 78, 63.3s
+X21_10_11: finished trees 66675722 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 276225 good 276225 t2 276225 t4 78 candidates 60, 107.0s
+X22_0_7: finished trees 13920104 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 71747 good 71747 t2 71747 t4 23 candidates 20, 49.8s
+X22_8_10: finished trees 95113569 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 392694 good 392694 t2 392694 t4 110 candidates 98, 163.5s
+X23_0_7: finished trees 15108619 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 123694 good 123694 t2 123694 t4 98 candidates 71, 50.6s
+X23_8_9: finished trees 56739256 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 412635 good 412635 t2 412635 t4 345 candidates 272, 131.6s
+X24_0_7: finished trees 36710962 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 161921 good 161921 t2 161921 t4 227 candidates 183, 63.9s
+X24_8_9: finished trees 143598530 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 684138 good 684138 t2 684138 t4 817 candidates 649, 165.5s
+X25_0_7: finished trees 37967764 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 216355 good 216355 t2 216355 t4 335 candidates 281, 47.1s
+X26_0_7: finished trees 77695194 with a loop in a branch 0 two loops 0 on the cycle 0 different quivers 277557 good 277557 t2 277557 t4 334 candidates 283, 67.9s

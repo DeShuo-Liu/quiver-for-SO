@@ -1,0 +1,40 @@
+so(5) to so(13): all 130 nonzero orbits, through t^20, different: 0  (2s)
+so(14): all 42 nonzero orbits, through t^24, different: 0  (0s)
+so(15): all 54 nonzero orbits, through t^24, different: 0  (0s)
+so(16): all 69 nonzero orbits, through t^24, different: 0  (0s)
+(3, 1, 1, 1) SO(2) - Sp(1)[2] - Sp(1)[2] - O(2) numerator [1, 7, 12, 7, 1] equal through t^240: True
+(3, 1, 1, 1, 1) SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - O(2) numerator [1, 11, 30, 30, 11, 1] equal through t^240: True
+(3, 1, 1, 1, 1, 1) SO(2) - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - Sp(1)[2] - O(2) numerator [1, 16, 65, 100, 65, 16, 1] equal through t^240: True
+energy: 5940 of 5940 random flux choices agree (all nonzero orbits of so(4) to so(16))
+so(3)..so(24): (special, smallest number of SO-SO or Sp-Sp edges): count {(False, 1): 504, (False, 2): 22, (True, 0): 1315}  exceptions to "special = alternating": 0
+sp(1)..sp(9): 401 orbits, exceptions to "special = no SO- node": 0
+so, N = 3: 1 orbits, corners as stated: 1
+so, N = 4: 2 orbits, corners as stated: 2
+so, N = 5: 3 orbits, corners as stated: 3
+so, N = 6: 4 orbits, corners as stated: 4
+so, N = 7: 6 orbits, corners as stated: 6
+so, N = 8: 9 orbits, corners as stated: 9
+so, N = 9: 12 orbits, corners as stated: 12
+so, N = 10: 15 orbits, corners as stated: 15
+so, N = 11: 20 orbits, corners as stated: 20
+so, N = 12: 27 orbits, corners as stated: 27
+so, N = 13: 34 orbits, corners as stated: 34
+sp, N = 2: 1 orbits, corners as stated: 1
+sp, N = 4: 3 orbits, corners as stated: 3
+sp, N = 6: 7 orbits, corners as stated: 7
+sp, N = 8: 13 orbits, corners as stated: 13
+sp, N = 10: 23 orbits, corners as stated: 23
+sp, N = 12: 39 orbits, corners as stated: 39
+sp, N = 14: 63 orbits, corners as stated: 63
+so(3): 1 orbits, matrix built from the quiver data has Jordan type lambda: 1
+so(4): 2 orbits, matrix built from the quiver data has Jordan type lambda: 2
+so(5): 3 orbits, matrix built from the quiver data has Jordan type lambda: 3
+so(6): 4 orbits, matrix built from the quiver data has Jordan type lambda: 4
+so(7): 6 orbits, matrix built from the quiver data has Jordan type lambda: 6
+so(8): 9 orbits, matrix built from the quiver data has Jordan type lambda: 9
+so(9): 12 orbits, matrix built from the quiver data has Jordan type lambda: 12
+so(10): 15 orbits, matrix built from the quiver data has Jordan type lambda: 15
+so(11): 20 orbits, matrix built from the quiver data has Jordan type lambda: 20
+so(12): 27 orbits, matrix built from the quiver data has Jordan type lambda: 27
+so(13): 34 orbits, matrix built from the quiver data has Jordan type lambda: 34
+X_{n,n+2} equals the formula in 424 of 424 cases

@@ -1,0 +1,224 @@
+Limits of the searches behind sp6_all_orbits_quivers.pdf
+========================================================
+
+nodes          SO(2r), SO(2r+1), Sp(r), U(r), each with a box; also with one or two hypermultiplets in the adjoint, or for Sp(r) in the second antisymmetric representation ("loops on a node")
+edges          ordinary, double, triple, quadruple
+over-balance   number of half-hypermultiplets (flavours for U(r)) above 4r+2 for Sp(r), 4r for SO(2r+1), 4r-2 for SO(2r), 2r for U(r).  Nodes below balance were not used
+filter         agreement with a closure or cover through t^4, then t^6, t^8 and t^10, then to all orders, for every group of allowed lattice copies
+
+
+1. Quivers without double edges
+-------------------------------
+Trees and quivers with one closed loop, against the closure and all its covers.  Data: dimension h and flavour algebra of the Higgs branch, from the dual partitions rho of so(13) and of sp(6)
+(dual_data.py).  At most six nodes U(r) or SO(2): each of them gives the Coulomb branch a U(1) symmetry, and sp(6) has rank six.  Rank of U(r) at most 6, of the other nodes at most 8.  Every edge multiplicity, but only even ones between two SO or two Sp nodes.  No bound on the
+over-balance apart from h.  "tested" is half of the number of quivers built, because every quiver is built about twice.  "two loops": the search also covered quivers with two closed loops.
+
+orbit                        D   rho of    h  flavour                  tested         
+(2,1,1,1,1,1,1,1,1,1,1)      6   sp(6)     0  none                     2              two loops
+(2,2,1,1,1,1,1,1,1,1)       11   so(13)    1  u1                       27             two loops
+(2,2,2,1,1,1,1,1,1)         15   sp(6)     1  none                     17             two loops
+(4,1,1,1,1,1,1,1,1)         16   sp(6)     2  su2                      76             two loops
+(2,2,2,2,1,1,1,1)           18   so(13)    2  none                     158            two loops
+(3,3,1,1,1,1,1,1)           19   so(13)    3  su2                      731            two loops
+(2,2,2,2,2,1,1)             20   sp(6)     2  none                     186            two loops
+(4,2,1,1,1,1,1,1)           20   so(13)    4  2 su2                    3807           two loops
+(2,2,2,2,2,2)               21   so(13)    3  none                     1210           two loops
+                                 sp(6)     3  u1                       5588           two loops
+                                 so(13)    4  su2                      5329           two loops
+(3,3,2,1,1,1,1)             22   no dual partition, not searched
+(4,2,2,1,1,1,1)             23   sp(6)     3  u1                       6850           two loops
+                                 sp(6)     4  su2                      6752           two loops
+(3,3,2,2,1,1)               24   so(13)    4  u1                       89252          two loops
+(6,1,1,1,1,1,1)             24   sp(6)     6  so5                      1544           two loops
+(3,3,2,2,2)                 25   so(13)    5  u1                       619342         two loops
+(4,2,2,2,1,1)               25   so(13)    5  su2                      107891         two loops
+(3,3,3,3)                   26   so(13)    6  su2                      1136302        two loops
+(4,2,2,2,2)                 26   sp(6)     4  none                     18898          two loops
+                                 sp(6)     5  su2                      112220         two loops
+                                 sp(6)     6  2 su2                    625868         two loops
+                                 so(13)    6  su2 + u1                 8720267        two loops
+(4,4,1,1,1,1)               26   so(13)    6  su2 + u1                 8720267        two loops
+(4,3,3,1,1)                 27   sp(6)     5  su2                      143263         two loops
+(6,2,1,1,1,1)               27   so(13)    9  so6                      2763602        
+(4,3,3,2)                   28   sp(6)     6  su2                      1622453        two loops
+(4,4,2,1,1)                 28   sp(6)     6  su2                      1622453        two loops
+(4,4,2,2)                   29   so(13)    7  2 u1                     194689750      
+                                 so(13)    8  su2                      71434655       
+                                 so(13)    8  su2 + u1                 635021703      
+                                 so(13)    9  2 su2                    438846474      
+(6,2,2,1,1)                 29   sp(6)     7  su2 + u1                 98978782       
+                                 sp(6)     9  so5                      2384504        
+(4,4,4)                     30   sp(6)     8  su2                      113465409      
+                                 sp(6)    10  so5                      23417507       
+                                 so(13)   10  2 su2                    NOT FINISHED   
+(5,5,1,1)                   30   so(13)   10  so5                      23417507       
+(6,2,2,2)                   30   sp(6)     8  su2 + u1                 NOT FINISHED   
+                                 so(13)   10  so5                      23417507       
+                                 sp(6)    10  so5 + u1                 165583490      
+                                 so(13)   11  so5 + su2                NOT FINISHED   
+(8,1,1,1,1)                 30   sp(6)    12  sp3                      132927         
+(5,5,2)                     31   so(13)   11  2 su2                    NOT FINISHED   
+(6,3,3)                     31   sp(6)     9  2 su2                    711640390      
+(6,4,1,1)                   31   so(13)   11  3 su2                    NOT FINISHED   
+(6,4,2)                     32   sp(6)    10  2 su2                    NOT FINISHED   
+                                 sp(6)    11  2 su2                    NOT FINISHED   
+                                 so(13)   12  3 su2                    NOT FINISHED   
+                                 sp(6)    12  2 su2 + u1               NOT FINISHED   
+                                 so(13)   13  2 su2 + u1               NOT FINISHED   
+(8,2,1,1)                   32   so(13)   16  so8                      1080137932     
+(6,6)                       33   sp(6)    15  so6                      NOT FINISHED   
+                                 so(13)   15  so5 + u1                 NOT FINISHED   
+                                 so(13)   18  sp3                      NOT FINISHED   
+(8,2,2)                     33   sp(6)    13  so5 + u1                 NOT FINISHED   
+                                 sp(6)    14  so5 + su2                NOT FINISHED   
+                                 sp(6)    16  sp3                      NOT FINISHED   
+                                 sp(6)    17  sp3 + su2                NOT FINISHED   
+                                 so(13)   17  so7 + u1                 NOT FINISHED   
+(8,4)                       34   sp(6)    16  so5 + su2                NOT FINISHED   
+                                 so(13)   18  so6 + su2                NOT FINISHED   
+                                 sp(6)    18  so5 + 2 su2              NOT FINISHED   
+                                 so(13)   20  so5 + so5                NOT FINISHED   
+(10,1,1)                    34   sp(6)    20  sp4                      NOT FINISHED   
+(10,2)                      35   sp(6)    21  sp3 + su2                NOT FINISHED   
+                                 so(13)   25  so10                     NOT FINISHED   
+                                 sp(6)    25  sp4 + u1                 NOT FINISHED   
+                                 so(13)   26  so9 + su2                NOT FINISHED   
+(12)                        36   sp(6)    30  sp5                      NOT FINISHED   
+                                 so(13)   36  so13                     NOT FINISHED   
+                                 sp(6)    36  sp6                      NOT FINISHED   
+
+With one more node SU(N), 3 <= N <= 8, for the data R11_1_10_0, R21_3_10_0, R23_3_10_0, R24_4_10_0, R25_5_10_0, R26_6_11_0 (rank_h_numbers of u(1) and su(2)_larger factor): no closure, and two quivers with SU(3) for the double cover of (2,2,1^8).  These are the finished data with a factor u(1).  Without such a factor a node SU(N) is possible only in a tree of U nodes without boxes.  All those trees, with any ranks and D <= 36, were tested too (search/unitary_trees.cpp): none.
+
+
+2. Quivers with double, triple and quadruple edges within bounds
+----------------------------------------------------------------
+Total over-balance at most a and at most b double (triple, quadruple) edges, written a/b; a/0 is the search without double edges, but with single edges between two SO or two Sp nodes, which section 1
+does not contain.  An ordinary edge or a double edge counts once or twice (an ordinary one four times if the closure has an A3 singularity).  "less": without loops on nodes and without double edges
+that count twice.  "balanced": trees in which every node is balanced, 0/b, with U(r) of rank up to 8 and without any assumption on the singularities of the closure.  The other searches have U(r) of
+rank up to 6, and they leave out boxes and edges counted twice that give a two-dimensional singularity which the closure does not have.  SO and Sp nodes can have every rank up to D.
+
+(2,1,1,1,1,1,1,1,1,1,1)      6   balanced 0/6;  balanced, triple 0/6;  trees 20/5;  trees, triple 20/5;  trees, quadruple 20/5;  one loop 14/4;  one loop, triple 14/4
+(2,2,1,1,1,1,1,1,1,1)       11   balanced 0/6;  balanced, triple 0/6;  trees 14/5;  trees, triple 10/4;  trees, quadruple 6/2;  one loop 6/1;  one loop, triple 4/1
+(2,2,2,1,1,1,1,1,1)         15   balanced 0/6;  balanced, triple 0/6;  trees 8/3;  trees, triple 4/2
+(4,1,1,1,1,1,1,1,1)         16   balanced 0/6;  balanced, triple 0/6;  trees 6/1, 10/0;  trees, triple 4/2
+(2,2,2,2,1,1,1,1)           18   balanced 0/6;  balanced, triple 0/6;  trees 4/1;  trees, triple 4/1
+(3,3,1,1,1,1,1,1)           19   balanced 0/6;  balanced, triple 0/6;  trees 2/1
+(2,2,2,2,2,1,1)             20   balanced 0/6;  balanced, triple 0/6;  trees 4/1
+(4,2,1,1,1,1,1,1)           20   balanced 0/6;  balanced, triple 0/6;  trees 2/1, 5/0
+(2,2,2,2,2,2)               21   balanced 0/6;  balanced, triple 0/6;  trees 2/1
+(3,3,2,1,1,1,1)             22   balanced 0/6;  balanced, triple 0/6;  trees 2/1, 3/0
+(4,2,2,1,1,1,1)             23   balanced 0/6;  balanced, triple 0/6;  trees 2/1, 3/0;  trees, less 2/1
+(3,3,2,2,1,1)               24   balanced 0/6;  balanced, triple 0/6;  trees 2/1, 3/0
+(6,1,1,1,1,1,1)             24   balanced 0/6;  balanced, triple 0/6;  trees 2/1, 3/0
+(3,3,2,2,2)                 25   balanced 0/6;  balanced, triple 0/6
+(4,2,2,2,1,1)               25   balanced 0/6;  balanced, triple 0/6;  trees, less 2/1
+(3,3,3,3)                   26   balanced 0/6;  balanced, triple 0/6
+(4,2,2,2,2)                 26   balanced 0/6;  balanced, triple 0/6
+(4,4,1,1,1,1)               26   balanced 0/6;  balanced, triple 0/6
+(4,3,3,1,1)                 27   balanced 0/6
+(6,2,1,1,1,1)               27   balanced 0/6
+(4,3,3,2)                   28   balanced 0/6
+(4,4,2,1,1)                 28   balanced 0/6
+(4,4,2,2)                   29   balanced 0/6
+(6,2,2,1,1)                 29   balanced 0/6
+(4,4,4)                     30   balanced 0/6
+(5,5,1,1)                   30   balanced 0/6
+(6,2,2,2)                   30   balanced 0/6
+(8,1,1,1,1)                 30   balanced 0/6
+(5,5,2)                     31   balanced 0/6
+(6,3,3)                     31   balanced 0/6
+(6,4,1,1)                   31   balanced 0/6
+(6,4,2)                     32   balanced 0/6
+(8,2,1,1)                   32   balanced 0/6
+(6,6)                       33   balanced 0/6
+(8,2,2)                     33   balanced 0/6
+(8,4)                       34   balanced 0/6
+(10,1,1)                    34   balanced 0/6
+(10,2)                      35   balanced 0/6
+(12)                        36   --
+
+
+3. Foldings
+-----------
+Trees with double edges that are foldings of a larger quiver without double edges.  A case is one set of data of the larger quiver (search/parents.py, search/cases.txt): rank and h, and the flavour
+algebra.  No bound on the over-balance.  "open": the cases that are not finished, with their number of cases for each h of the larger quiver.
+
+(2,1,1,1,1,1,1,1,1,1,1)      6     7 of   7 cases, 43 foldings
+(2,2,1,1,1,1,1,1,1,1)       11    16 of  16 cases, 413 foldings
+(2,2,2,1,1,1,1,1,1)         15    34 of  34 cases, 45402 foldings
+(4,1,1,1,1,1,1,1,1)         16    34 of  34 cases, 898926 foldings
+(2,2,2,2,1,1,1,1)           18    65 of  65 cases, 60473751 foldings
+(3,3,1,1,1,1,1,1)           19    62 of  62 cases, 413202845 foldings
+(2,2,2,2,2,1,1)             20    55 of  64 cases, 6427565746 foldings   open: h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,2,1,1,1,1,1,1)           20    50 of  59 cases, 6427294738 foldings   open: h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(2,2,2,2,2,2)               21    37 of  58 cases, 1756898464 foldings   open: h=13:2 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(3,3,2,1,1,1,1)             22    33 of  57 cases, 1276658338 foldings   open: h=12:3 h=13:2 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,2,2,1,1,1,1)             23    32 of  62 cases, 413497106 foldings   open: h=11:5 h=12:3 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(3,3,2,2,1,1)               24    24 of  57 cases, 469282544 foldings   open: h=10:4 h=11:4 h=12:3 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(6,1,1,1,1,1,1)             24     9 of  41 cases, 181174740 foldings   open: h=10:3 h=11:3 h=12:3 h=13:2 h=14:1 h=15:3 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(3,3,2,2,2)                 25     9 of  51 cases, 78904545 foldings   open: h=8:4 h=9:4 h=10:5 h=11:4 h=12:3 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,2,2,2,1,1)               25    12 of  56 cases, 78063173 foldings   open: h=8:4 h=9:5 h=10:5 h=11:4 h=12:4 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(3,3,3,3)                   26     5 of  44 cases, 113240002 foldings   open: h=8:4 h=9:2 h=10:4 h=11:4 h=12:3 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,2,2,2,2)                 26    10 of  53 cases, 157036666 foldings   open: h=8:4 h=9:3 h=10:5 h=11:5 h=12:3 h=13:3 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,4,1,1,1,1)               26     7 of  50 cases, 165148462 foldings   open: h=8:4 h=9:4 h=10:4 h=11:4 h=12:4 h=13:3 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,3,3,1,1)                 27     0 of  47 cases, 0 foldings   open: h=5:3 h=6:1 h=7:2 h=8:4 h=9:3 h=10:4 h=11:4 h=12:4 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(6,2,1,1,1,1)               27     0 of  41 cases, 0 foldings   open: h=7:1 h=8:1 h=9:6 h=10:3 h=11:3 h=12:3 h=13:2 h=14:1 h=15:2 h=16:4 h=17:2 h=18:3 h=20:2 h=21:2 h=25:2 h=26:1 h=30:1 h=36:2
+(4,3,3,2)                   28     0 of  40 cases, 0 foldings   open: h=7:1 h=8:4 h=9:2 h=10:4 h=11:4 h=12:2 h=13:3 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,4,2,1,1)                 28     0 of  48 cases, 0 foldings   open: h=6:3 h=7:2 h=8:4 h=9:3 h=10:4 h=11:4 h=12:3 h=13:3 h=14:2 h=15:2 h=16:4 h=17:2 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,4,2,2)                   29     0 of  46 cases, 0 foldings   open: h=7:3 h=8:5 h=9:1 h=10:4 h=11:4 h=12:2 h=13:2 h=14:2 h=15:4 h=16:4 h=17:3 h=18:3 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(6,2,2,1,1)                 29     0 of  44 cases, 0 foldings   open: h=7:4 h=8:1 h=9:5 h=10:3 h=11:3 h=12:3 h=13:2 h=14:1 h=15:2 h=16:3 h=17:3 h=18:4 h=20:2 h=21:1 h=22:1 h=25:2 h=26:1 h=30:1 h=36:2
+(4,4,4)                     30     0 of  32 cases, 0 foldings   open: h=8:3 h=9:1 h=10:1 h=11:2 h=12:2 h=13:2 h=14:1 h=15:2 h=16:2 h=17:2 h=18:4 h=19:1 h=20:2 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(5,5,1,1)                   30     0 of  32 cases, 0 foldings   open: h=10:4 h=11:3 h=12:2 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:3 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2
+(6,2,2,2)                   30     0 of  34 cases, 0 foldings   open: h=9:1 h=10:4 h=11:2 h=12:2 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:4 h=19:1 h=20:2 h=21:1 h=23:1 h=25:2 h=26:1 h=30:1 h=36:2
+(8,1,1,1,1)                 30     0 of  23 cases, 0 foldings   open: h=12:4 h=13:1 h=14:1 h=16:3 h=17:2 h=18:2 h=20:2 h=21:1 h=25:2 h=26:1 h=28:1 h=30:1 h=36:2
+(5,5,2)                     31     0 of  26 cases, 0 foldings   open: h=10:1 h=11:1 h=12:2 h=13:2 h=14:1 h=15:2 h=16:2 h=17:2 h=18:3 h=20:2 h=21:2 h=25:2 h=26:1 h=30:1 h=36:2
+(6,3,3)                     31     0 of  29 cases, 0 foldings   open: h=9:3 h=10:1 h=11:1 h=12:2 h=13:2 h=14:1 h=15:2 h=16:2 h=17:2 h=18:3 h=20:2 h=21:2 h=25:2 h=26:1 h=30:1 h=36:2
+(6,4,1,1)                   31     0 of  31 cases, 0 foldings   open: h=10:1 h=11:4 h=12:2 h=13:2 h=14:1 h=15:2 h=16:3 h=17:2 h=18:3 h=20:2 h=21:2 h=24:1 h=25:2 h=26:1 h=30:1 h=36:2
+(6,4,2)                     32     0 of  30 cases, 0 foldings   open: h=10:3 h=11:3 h=13:1 h=14:1 h=15:2 h=16:2 h=17:2 h=18:3 h=20:2 h=21:1 h=22:1 h=25:4 h=26:1 h=27:1 h=30:1 h=36:2
+(8,2,1,1)                   32     0 of  22 cases, 0 foldings   open: h=13:1 h=14:1 h=16:5 h=17:2 h=18:2 h=20:2 h=21:1 h=25:2 h=26:1 h=29:1 h=30:1 h=36:3
+(6,6)                       33     0 of  16 cases, 0 foldings   open: h=15:3 h=16:1 h=18:2 h=20:1 h=21:1 h=25:2 h=26:1 h=30:2 h=31:1 h=36:2
+(8,2,2)                     33     0 of  21 cases, 0 foldings   open: h=13:3 h=16:4 h=18:2 h=20:2 h=21:1 h=25:2 h=26:1 h=30:2 h=31:1 h=36:2 h=37:1
+(8,4)                       34     0 of  12 cases, 0 foldings   open: h=18:3 h=21:1 h=25:2 h=26:1 h=30:1 h=34:1 h=36:2 h=39:1
+(10,1,1)                    34     0 of  11 cases, 0 foldings   open: h=20:3 h=21:1 h=25:2 h=26:1 h=30:1 h=36:2 h=45:1
+(10,2)                      35     0 of   8 cases, 0 foldings   open: h=25:3 h=30:1 h=36:2 h=46:1 h=55:1
+(12)                        36     0 of   4 cases, 0 foldings   open: h=30:3 h=66:1
+
+
+4. One closed loop together with double edges
+---------------------------------------------
+Quivers of SO and Sp nodes of rank at most 4, against all closures and covers of the rank D (search/loops.sh).  a/b/c/d: over-balance at most a on each node and at most b in total, at most c nodes that are
+not balanced, at most d edges that count twice.  At most one box, of 2 or 4, at most three branches on the loop, at most 22 nodes.  For D = 6 and 11 there is also the search "one loop" of section 2.
+
+4/12/6/4, up to 4 double edges                D = 16, 18
+4/8/4/3, up to 3 double edges                 D = 11, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28
+They find the rings for (3,3,1^6) and for the double covers of (4,2,1^6) and (2^4,1^4) again, which have no double edge, and nothing else.
+
+
+5. Trees of U(r) nodes
+----------------------
+All trees of U(r) nodes with one box (six nodes) or without a box (seven nodes, the overall U(1) removed at a long node), with ordinary edges and double edges, or ordinary edges and triple edges,
+without edges that count twice and without adjoint hypermultiplets (search/unitary).  Total rank at most 36, no bound on the single ranks or the over-balance.  Lattice: integer fluxes, and for double edges with a box every group of at most 8 copies with
+half-odd fluxes on long parts that allow them; there the box is at most 4 above its least value.  The same for sp(3), sp(4) and sp(5), whose closures have D up to 9, 16 and 25.  Every match is the quiver no. 1
+of a closure (2^k,1^(2n-2k)) or of its double cover, in another form.  The numbers of quivers below are numbers of cases: branches with the same contribution are evaluated together, and a quiver
+without a box is evaluated once for each of its long nodes.
+
+sp(3) double edges, with a box: finished 182 quivers, 9 in the output, with t^2 = 21: 9 lines, 3 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) double edges, without a box: finished 35 quivers, 5 in the output, with t^2 = 21: 1 lines, 1 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) triple edges, with a box: finished 200 quivers, 0 in the output, with t^2 = 21: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) triple edges, without a box: finished 79 quivers, 0 in the output, with t^2 = 21: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(3) double edges, half-odd fluxes: finished 662 quivers, 98 in the output; 98 lines, 16 groups of copies with 21; 16 lines, 10 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) double edges, with a box: finished 5219 quivers, 16 in the output, with t^2 = 36: 16 lines, 4 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) double edges, without a box: finished 1718 quivers, 21 in the output, with t^2 = 36: 5 lines, 2 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) triple edges, with a box: finished 7055 quivers, 0 in the output, with t^2 = 36: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) triple edges, without a box: finished 3408 quivers, 0 in the output, with t^2 = 36: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(4) double edges, half-odd fluxes: finished 22133 quivers, 3222 in the output; 3222 lines, 36 groups of copies with 36; 36 lines, 19 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) double edges, with a box: finished 217588 quivers, 25 in the output, with t^2 = 55: 25 lines, 5 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) double edges, without a box: finished 126122 quivers, 53 in the output, with t^2 = 55: 27 lines, 3 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) triple edges, with a box: finished 284780 quivers, 0 in the output, with t^2 = 55: 0 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) triple edges, without a box: finished 292056 quivers, 5 in the output, with t^2 = 55: 5 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(5) double edges, half-odd fluxes: finished 990796 quivers, 122206 in the output; 122206 lines, 59 groups of copies with 55; 59 lines, 31 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) double edges, with a box: finished 13122772 quivers, 40 in the output, with t^2 = 78: 40 lines, 6 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) double edges, without a box: finished 11282369 quivers, 68 in the output, with t^2 = 78: 39 lines, 4 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) triple edges, with a box: finished 20085612 quivers, 10 in the output, with t^2 = 78: 10 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) triple edges, without a box: finished 27534425 quivers, 19 in the output, with t^2 = 78: 19 lines, 0 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension
+sp(6) double edges, half-odd fluxes: finished 62129330 quivers, 4383870 in the output; 4383870 lines, 90 groups of copies with 78; 90 lines, 48 with t^2 and t^4 of a closure (before /) or a cover (after /) of the same dimension

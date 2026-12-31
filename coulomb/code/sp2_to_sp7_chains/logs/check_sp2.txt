@@ -1,0 +1,5 @@
+sp(2), series through t^24 at random fugacities (seed 1)
+(2, 1, 1)                    D = 2   equal   0s
+(2, 2)                       D = 3   equal   0s
+(4,)                         D = 4   equal   0s
+3 of 3 orbits agree through t^24

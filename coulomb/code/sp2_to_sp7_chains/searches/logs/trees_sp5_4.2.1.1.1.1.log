@@ -1,0 +1,23 @@
+treeu 16 8 8 1 targets/sp5_4.2.1.1.1.1.t (over-balance per node 8, in total 8, at most 1 double edge)
+pass 1 rank  1: open         6 (from           6)  closed       622  0.6s
+pass 1 rank  2: open        80 (from          80)  closed      3028  0.6s
+pass 1 rank  3: open       482 (from         482)  closed     12233  0.6s
+pass 1 rank  4: open      2521 (from        2618)  closed     49529  0.6s
+pass 1 rank  5: open     11690 (from       12821)  closed    184272  0.9s
+pass 1 rank  6: open     47056 (from       56182)  closed    643378  1.9s
+pass 1 rank  7: open    168053 (from      224787)  closed   2083626  5.5s
+pass 1 rank  8: open    548396 (from      837514)  closed   6427666  18.1s
+centre: small products 839981  28.3s
+centre: products with one child missing 26092726, of them completed to the right t^2 2102033, closed classes in them 1037559 of 9404354  192.5s
+needed: open 315713 of 778284, closed 1045462 of 9404354  197.7s
+pass 2 rank  1: open         6  closed       211  197.8s
+pass 2 rank  2: open        34  closed       764  197.8s
+pass 2 rank  3: open       203  closed      2798  197.8s
+pass 2 rank  4: open      1106  closed     10715  197.9s
+pass 2 rank  5: open      5653  closed     40928  198.2s
+pass 2 rank  6: open     25863  closed    143659  199.3s
+pass 2 rank  7: open    107387  closed    454213  203.2s
+pass 2 rank  8: open    409309  closed   1309000  214.2s
+centre: products 79548, trees of classes tested at t^4 33178977, quivers that agree through t^4 32953  311.2s
+exit 0
+serx 4: 0 of 32953 agree through t^8

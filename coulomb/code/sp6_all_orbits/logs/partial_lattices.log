@@ -1,0 +1,16 @@
+(2,2,2,2,2,2)              no. 1: all 1 allowed copies
+(2,2,2,2,2,1,1)            no. 1: 1 of 2 allowed copies; the sum of all of them is cover sp6_2.2.2.2.2.1.1~c0
+(3,3,1,1,1,1,1,1)          no. 1: all 2 allowed copies
+(2,2,2,2,1,1,1,1)          no. 1: 1 of 2 allowed copies; the sum of all of them is cover sp6_2.2.2.2.1.1.1.1~0
+(2,2,2,1,1,1,1,1,1)        no. 1: 1 of 2 allowed copies; the sum of all of them is cover sp6_2.2.2.1.1.1.1.1.1~c0
+(2,2,1,1,1,1,1,1,1,1)      no. 1: 1 of 2 allowed copies; the sum of all of them is cover sp6_2.2.1.1.1.1.1.1.1.1~0
+(2,2,1,1,1,1,1,1,1,1)      no. 2: 2 of 4 allowed copies; the sum of all of them is cover sp6_2.2.1.1.1.1.1.1.1.1~0
+(2,1,1,1,1,1,1,1,1,1,1)    no. 1: 1 of 2 allowed copies; the sum of all of them is C^12
+(2,1,1,1,1,1,1,1,1,1,1)    no. 2: 1 of 2 allowed copies; the sum of all of them is C^12
+(2,1,1,1,1,1,1,1,1,1,1)    no. 3: 1 of 2 allowed copies; the sum of all of them is C^12
+(2,1,1,1,1,1,1,1,1,1,1)    no. 4: 1 of 2 allowed copies; the sum of all of them is C^12
+(2,1,1,1,1,1,1,1,1,1,1)    no. 5: 2 of 4 allowed copies; the sum of all of them is C^12
+(2,1,1,1,1,1,1,1,1,1,1)    no. 6: 2 of 4 allowed copies; the sum of all of them is C^12
+(2,1,1,1,1,1,1,1,1,1,1)    no. 7: 2 of 4 allowed copies; the sum of all of them is C^12
+(2,1,1,1,1,1,1,1,1,1,1)    no. 8: 2 of 4 allowed copies; the sum of all of them is C^12
+13 quivers sum only a part of the allowed copies

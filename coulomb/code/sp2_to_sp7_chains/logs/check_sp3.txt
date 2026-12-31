@@ -1,0 +1,9 @@
+sp(3), series through t^24 at random fugacities (seed 1)
+(2, 1, 1, 1, 1)              D = 3   equal   0s
+(2, 2, 1, 1)                 D = 5   equal   0s
+(2, 2, 2)                    D = 6   equal   0s
+(3, 3)                       D = 7   equal   0s
+(4, 1, 1)                    D = 7   equal   0s
+(4, 2)                       D = 8   equal   0s
+(6,)                         D = 9   equal   0s
+7 of 7 orbits agree through t^24

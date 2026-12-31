@@ -1,0 +1,11 @@
+so(3): 1 orbits so far, 1 complete
+so(4): 3 orbits so far, 3 complete
+so(5): 6 orbits so far, 6 complete
+so(6): 10 orbits so far, 10 complete
+so(7): 16 orbits so far, 16 complete
+so(8): 25 orbits so far, 25 complete
+so(9): 37 orbits so far, 37 complete
+so(10): 52 orbits so far, 52 complete
+so(11): 72 orbits so far, 72 complete
+so(12): 99 orbits so far, 99 complete
+so(13): 133 orbits so far, 133 complete

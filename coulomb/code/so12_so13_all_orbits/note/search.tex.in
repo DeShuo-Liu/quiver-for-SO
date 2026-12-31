@@ -1,0 +1,14 @@
+\item \hd{Search over trees.} I enumerated tree quivers with $\SO$, $\Sp$ and $\U(r)$ nodes ($r\le6$ for $\U(r)$), loops on $\U(r)$, ordinary, $\times2$ and double edges, and every node at least balanced. For each tree I tried every set of integer and half-odd copies that is closed under addition. ``Over-balance'' means half-hypermultiplets, or flavours of $\U$ nodes, beyond balance, summed over all nodes. It was at most
+\begin{center}\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+$D$ & 9 & 10, 11 & 14, 15 & 16 & 17 to 19 & 20 & 21 & 22 to 26 & 27 to 36\\\midrule
+up to six double edges & 8 & 6 & 4 & 2 & 2 & 0 & 0 & 0 & 0\\
+up to two & 8 & 6 & 4 & 2 & 2 & 2 & 0 & 0 & 0\\
+at most one & 8 & 6 & 4 & 4 & 2 & 2 & 2 & 0 & 0\\
+none & 8 & 6 & 4 & 4 & 4 & 4 & 2 & 2 & 0\\\bottomrule
+\end{tabular}\end{center}
+So for every orbit all trees in which every node is balanced, with up to six double edges, are covered, here with $r\le8$ for $\U(r)$. Those with three to six double edges never have the right number of operators at $t^2$. Further runs allowed an over-balance of up to 2 on every node, on any number of nodes, with up to six double edges ($D=9,10,11$), and of up to 8 on each of two nodes ($D=10,11$, at most two double edges) or on one node ($D=14,15,17$ with one double edge, $D=18,19,20$ without). All these runs leave out trees in which a part joined by ordinary edges is on the short side of one double edge and on the long side of another. A separate search for $D=9,10,11$ includes them, and also triple edges, with over-balance 6, 4, 4 and at most 3, 2, 2 double or triple edges.
+\item \hd{What it found.} For the orbits with $D\ge19$ nothing besides the chains. For the others it finds every quiver of the list, also all those from the rule of section~6, except the chains with a common reflection and the quiver with an even sum. These are not in the class of the search.
+\item \hd{Search over closed loops.} Quivers with exactly one closed loop of three or more nodes, and $\U(r)$ nodes up to $r=5$. The over-balance was at most 6 for $D=9$, 4 for $D=10,11$ and 2 for $D=14,15$, without double edges, and at most 4 with one double edge for $D=9,10$. None has the series of an orbit.
+\item \hd{Not covered.} Everything outside these bounds, in particular two or more closed loops, two different edges between the same nodes, disconnected groups other than in the eleven chains, other restrictions of the lattice such as further even sums, and quivers divided by a permutation of their legs.
+\item \hd{The earlier list.} The note on $\so_5$ to $\so_{11}$ used the same program, which missed trees with one short part joined to five or more long parts. This is corrected, and the repeated runs ($D=5$ to $9$) give nothing new. All balanced trees up to $D=25$, which include the three largest orbits of $\so_{11}$, give nothing new either.

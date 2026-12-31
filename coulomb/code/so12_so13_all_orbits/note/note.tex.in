@@ -1,0 +1,139 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=1.7cm,top=1.2cm,bottom=1.4cm,footskip=0.7cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,tikz,array,longtable,multicol,needspace}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\hf}{\tfrac12}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\Ort}{\mathrm{O}}\newcommand{\Sp}{\mathrm{Sp}}\newcommand{\U}{\mathrm{U}}\newcommand{\so}{\mathfrak{so}}
+%%MACROS%%
+\newcommand{\ct}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\rf}[3]{\item[\hypertarget{r#1}{[#1]}] #2, \href{https://arxiv.org/abs/#3}{arXiv:#3}.}
+\newcommand{\hd}[1]{\textbf{\boldmath #1}}
+\newcommand{\qi}[2]{\noindent\hbox to 0.62cm{\hss\small #1\ \ }#2\par}
+\newcommand{\file}[1]{\texttt{#1}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\clubpenalty=10000\widowpenalty=10000
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}\setlength{\LTleft}{0pt}
+\makeatletter\renewcommand\section{\@startsection{section}{1}{0pt}{-9pt}{2pt}{\normalfont\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-7pt}{1pt}{\normalfont\normalsize\bfseries\boldmath}}\makeatother
+\newenvironment{pts}{\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{1pt}}{\end{itemize}}
+\begin{document}
+\begin{center}{\Large Coulomb quivers for all nilpotent orbit closures of $\so_{12}$ and $\so_{13}$}\\[3pt]28 December 2026\end{center}
+
+\section*{1. Result}
+This note continues \file{so5\_to\_so11\_all\_orbits\_quivers.pdf}. It lists, for every nilpotent orbit closure of $\so_{12}$ and $\so_{13}$, the quivers that I found with the right Coulomb branch. The Hilbert series equals that of the closure to all orders in $t$, and the $\so_N$ charges agree (section~7). The edges are ordinary or non-simply laced. A quiver need not have a Lagrangian. There are %%TOTAL%% different quivers:
+\begin{center}\small\setlength{\tabcolsep}{9pt}
+\begin{tabular}{@{}lrr@{}}\toprule
+ & $\so_{12}$ & $\so_{13}$\\\midrule
+partitions, without $(1^N)$ & 27 & 34\\
+different quivers & %%C1%%\\
+\quad for $(3,1^{N-3})$ & %%C2%%\\
+\quad for $(2^2,1^{N-4})$ & %%C3%%\\
+\quad for all other orbits & %%C4%%\\\bottomrule
+\end{tabular}\end{center}
+\begin{pts}
+\item \hd{Every orbit has a quiver.} The first one in the tables of section~4 is always a chain of $\SO$ and $\Sp$ nodes. One rule gives all of these chains (section~3). For the 48 special orbits the chain is a Lagrangian theory, of type $T_\rho[\SO(12)]$ or $T_\rho[\Sp(6)]$.
+\item \hd{Non-special orbits} (marked $\ast$). Five of the 13 have a quiver with a double edge: $(3,2^4,1)$ and $(3,2^2,1^5)$ of $\so_{12}$, and $(2^6,1)$, $(2^4,1^5)$ and $(2^2,1^9)$ of $\so_{13}$. For the other eight I found only the chain. It has one ordinary edge between two $\SO$ or two $\Sp$ nodes, which is not a hypermultiplet (section~5).
+\item \hd{Closures that are not normal} (marked $\dagger$). A Coulomb branch is normal, so for these six orbits the quiver gives the normalisation of the closure.
+\end{pts}
+
+\section*{2. Monopole formula and notation}
+\[H(t)=\sum_{\rm fluxes}t^{2\Delta}P(t;m),\qquad 2\Delta=\sum_{\rm nodes}V+\sum_{\rm boxes}f\sum_i|m_i|+\sum_{\rm edges}E ,\qquad |x\pm y|:=|x+y|+|x-y| .\]
+\begin{center}\small\renewcommand{\arraystretch}{1.22}\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}ll@{}}\toprule
+$\SO(2r)$ and $\SO(2r+1)$ & $V=-2\sum_{i<j}|m_i\pm m_j|$, \ and $-2\sum_i|m_i|$ more for $\SO(2r+1)$\\
+$\Sp(r)$ and $\U(r)$ & $V=-2\sum_{i<j}|m_i\pm m_j|-4\sum_i|m_i|$, \ and $V=-2\sum_{i<j}|m_i-m_j|$\\
+$\U(r)$ with a loop (an adjoint) & $V=0$\\
+box with the number $f$ & $f$ half-hypermultiplets, or $f$ flavours on a $\U(r)$ node\\
+ordinary edge, fluxes $m$ and $q$ & $E=\hf\sum_{w,w'}|w+w'|$ with $w\in\{\pm m_i\}$, $w'\in\{\pm q_j\}$, and also $0$ for $\SO(2r+1)$\\
+ordinary edge between two $\U$ nodes & $E=\sum_{i,j}|m_i-q_j|$\\
+edge marked $\times2$ & twice the value of the ordinary edge\\
+double or triple edge & the same as an ordinary edge, with $2m$ or $3m$ instead of $m$ on the long node\\\bottomrule
+\end{tabular}\end{center}
+$P$ is the usual product over the Casimir invariants of the unbroken group, and the sum runs over the fluxes modulo the Weyl group. The arrow on a double edge points from the long to the short node. $D$ is half the complex dimension of the orbit and equals the rank of the quiver.
+
+\hd{Lattice.} All fluxes are integers unless a node has a prime. The nodes with one prime can also have half-odd fluxes, all of them at the same time. The nodes with two primes likewise, independently of the first set, and so do the nodes with three primes. So one kind of prime means that two copies of the lattice are summed, two kinds mean four copies, and three kinds eight. This is the full lattice on which every root and every matter field has an integer charge, except for the five quivers with an entry in the column ``copies'' (section~5). There, ``1 of 2'' means that one copy is summed and two are allowed.
+
+A box on a node with a prime is drawn at the end of a double edge. Its contribution is $2f\sum_i|m_i|$, and its fields have charge $2m$, so that half-odd fluxes are allowed.
+
+\hd{What counts as one quiver.} Some quivers have the same monopole formula after a change of variables. I list only one form of each:
+\begin{pts}
+\item $\SO(2r+1)$ with box $f$ equals $\Sp(r)$ with box $f+2$, if the box of each neighbour is raised by one (by two at a $\times2$ edge or on the long side of a double edge). $\Ort(2r)$ with box $f$ equals $\Sp(r)$ with box $f+4$.
+\item A long $\Sp(1)$ with half-odd fluxes and only double edges equals an $\Sp(1)$ with box 2 and ordinary edges. A long $\U(1)$ or $\SO(2)$ with half-odd fluxes at the end of a leg equals an ordinary one.
+\item The overall $\U(1)$ of a unitary quiver can be removed at different nodes.
+\end{pts}
+
+\section*{3. One rule for the chain of every orbit}
+Let $\lambda$ be a partition of $N$ and $\lambda^T_1\ge\lambda^T_2\ge\dots$ its column lengths. For $n=2,\dots,N-1$ put
+\[r_n=\Big\lfloor\hf\Big((\lambda_1-1)(N-n)-\sum_i\max(0,\,N-n-\lambda^T_i)\Big)\Big\rfloor,\qquad r_1=r_N=0,\qquad f_n=4r_n-2-2r_{n-1}-2r_{n+1}.\]
+\begin{pts}
+\item There is one node of rank $r_n$ for every $n$ with $r_n>0$, and neighbouring nodes are joined by ordinary edges. Node $n$ is $\SO(2r_n)$ with box $f_n$ if $f_n\ge0$. Otherwise $f_n$ is $-2$ or $-4$, and node $n$ is $\Sp(r_n)$ with box $f_n+4$. So every node is balanced. All fluxes are integers.
+\item \hd{Reflections.} Two $\SO$ nodes $n$ and $n+2$ belong to one string if node $n+1$ is an $\Sp$ node without a box. The string that starts at $n=2$, and the string that ends at $n=N-2$ if $f_{N-1}=-4$, have connected groups. In every other string the nodes are $\Ort(2r)$ with one common reflection. If such a string is a single node, it is an $\Sp$ node by the first rewriting of section~2.
+\end{pts}
+For a generic matrix of the orbit, $2r_n$ is the number of non-zero eigenvalues of its upper left $n\times n$ block (tested with random matrices). The tables show these chains after the first rewriting of section~2, which makes $\SO$ and $\Sp$ nodes alternate wherever that is possible. For $(2^2,1^9)$ the table shows the form with double edges. I found the rule by comparison: for all 130 non-zero orbits from $\so_5$ to $\so_{13}$ the chain has the series of the orbit to all orders in $t$. A later note, \file{general\_quiver\_rule.pdf}, reads the same chain directly from the partition and gives a proof for every $N$.
+
+\section*{4. The quivers}
+\hd{Column ``lit.''} A number means that I found the quiver in that paper, possibly in one of the equivalent forms above. ``Rule'' means that it is the $T_\rho$ theory that the general construction of \ct{1}, \ct{3} and \ct{5} gives, but I did not find it printed. No entry means that I did not find it (section~7). The same list as plain text is in \file{all\_quivers.txt}.
+%%TABLES%%
+Remark. The very even partitions $(6^2)$, $(4^2,2^2)$ and $(2^6)$ of $\so_{12}$ belong to two orbits each, marked I and II. A quiver gives the closure of one of them, and the same quivers serve for both.
+
+\section*{5. Quivers with a choice of lattice or group}
+\hd{Five quivers sum a part of the allowed lattice.} They are related: the closure of $(3,2^{2k},1^{2j+1})$ of $\so_{2n}$ is the quotient of the closure of $(2^{2k+2},1^{2j+1})$ of $\so_{2n+1}$ by the reflection of the last coordinate.
+\begin{center}\small\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lll@{}}\toprule
+quiver & what is left out & what it would give\\\midrule
+$(2^6,1)$ of $\so_{13}$, no.~1 & half-odd fluxes on all nodes & a double cover of the closure, with 64 more\\
+$(2^6,1)$ of $\so_{13}$, no.~2 & half-odd fluxes on $\U(1),\dots,\U(5)$ & \quad operators at $t^3$ (the spinor of $\so_{13}$)\\\addlinespace[2pt]
+$(3,2^4,1)$ of $\so_{12}$, no.~1 & half-odd fluxes on all nodes & without the reflection, the integer fluxes\\
+$(3,2^4,1)$ of $\so_{12}$, no.~2 & fluxes with odd sum on $\U(3)$, and & \quad give $(2^6,1)$ of $\so_{13}$, and all fluxes its\\
+ & half-odd fluxes on $\U(1),\dots,\U(5)$ & \quad double cover; the same with odd sums in no.~2\\\addlinespace[2pt]
+$(3,2^2,1^5)$ of $\so_{12}$, no.~2 & half-odd on $\Sp(1)$ with $\Z\pm\frac14$ on the $\U$ nodes & $(2^4,1^5)$ of $\so_{13}$\\\bottomrule
+\end{tabular}\end{center}
+\hd{Even sum.} In no.~2 of $(3,2^4,1)$ the three fluxes of the short node $\U(3)_{\rm ev}$ must have an even sum. This is the lattice of the double cover of $\U(3)$. The sign $(-1)^{\sum_i m_i}$ of the short node is the reflection of the last coordinate of $\so_{13}$, and the even fluxes are the operators that it leaves unchanged. The same works for all orbits $(3,2^{2k},1^{2j+1})$: the quiver is $\U(1)-\U(2)-\cdots-\U(2k+2)-\cdots-\U(2k+2)\Rightarrow\U(k+1)_{\rm ev}$ with one flavour on the first $\U(2k+2)$, or on $\U(k+1)$ if $j=0$. I checked it to all orders in $t$ for $\so_8$, $\so_{10}$, $\so_{12}$ and $\so_{14}$. For $k=1$ it equals the quiver with a short $\Sp(1)$, no.~2 of $(3,2^2,1^5)$.
+
+\hd{Eleven chains have a common reflection.} One reflection acts at the same time on all $\SO$ nodes joined by the bracket, so their group is $\mathrm S(\Ort(2a)\times\Ort(2b))$ or $\mathrm S(\Ort(6)\times\Ort(4)\times\Ort(2))$, the elements with equal determinants on these nodes. Then $H=\hf(H_++H_-)$. $H_+$ is the formula with $\SO$ nodes. In $H_-$ all nodes of the bracket have $m_r=0$, and the factor $1/(1-t^{2j})$ for the Pfaffian of their zero block of size $j$ becomes $1/(1+t^{2j})$. \ct{5} uses this formula for similar chains. The formula of \ct{11} has an extra sign $(-1)^{\sum_a|m_a|}$ for each $\Sp$ node next to a reflected node. In these chains such a node lies between two reflected nodes, or it has a box and the reflection also changes the sign of one of its half-hypermultiplets. So the signs cancel. All other quivers of the list have connected groups.
+
+\hd{Ordinary edges between nodes of the same type.} An ordinary edge between two $\SO(n)$ nodes with $n\ge3$, or between two $\Sp$ nodes, contributes half as much as a bifundamental hypermultiplet. No half-hypermultiplet exists in this representation, so such a quiver is a monopole formula without a known Lagrangian of its own. This occurs once in the chain of every non-special orbit except $(2^2,1^9)$, and between $\Sp(1)$ nodes in the appendix. For $(6^2,1)$, $(4^2,3,1^2)$ and $(2^6,1)$ of $\so_{13}$ this edge can be replaced by two nodes with Chern--Simons levels, which gives a Lagrangian with the same monopole formula (\file{new\_quivers\_summary.pdf}, section~2b). A quiver is an ordinary $\mathcal N=4$ gauge theory if it has no such edge and no double edge.
+
+\section*{6. The two smallest orbits}
+Section~5 of the note on $\so_5$ to $\so_{11}$ has a rule for the quivers of $(2^2,1^{N-4})$ and $(3,1^{N-3})$: rows of $\Sp(1)$ nodes and rows of $\U(2)$ nodes, joined by double edges and closed by a few kinds of ends. The same rule holds here, and all its quivers have the series of the orbit to all orders in $t$:
+\begin{center}\small\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{$(2^2,1^{N-4})$} & \multicolumn{2}{c}{$(3,1^{N-3})$}\\
+ & $\so_{12}$ & $\so_{13}$ & $\so_{12}$ & $\so_{13}$\\\midrule
+from the rule & 18 & 20 & 79 & 103\\
+in the list & %%LIST%%\\\bottomrule
+\end{tabular}\end{center}
+%%EXTRA%%
+
+\section*{7. Checks and limits}
+\begin{pts}
+\item \hd{Series.} For every quiver I computed $H$ without a cutoff on the fluxes and compared it, as a rational function, with the series of the orbit at two points of the field with $2^{61}-1$ elements. The orbit series is computed directly from the resolution $G\times_P\mathfrak n_2$, by localisation at the fixed points of the torus, not from a quiver. The same program reproduces the 69 series of $\so_5$ to $\so_{11}$, which were computed in another way. The exact series of all orbits are in \file{orbit\_series.txt}.
+\item \hd{Charges.} For every quiver the charges of the operators at $t^2$ under the topological symmetry of the $\U(r)$ and $\SO(2)$ nodes are those of the adjoint of $\so_N$. The series with charges is the character of the orbit closure (for $\dagger$, of its normalisation) through $t^6$.
+\item \hd{Not proved.} Equal series and charges do not prove that two spaces are equal.
+%%SEARCH%%
+\item \hd{Literature.} I looked for the quivers in the full text of more than 40 papers and in web searches. That a quiver has no entry does not show that it is new. For the unitary quivers with the shape of a Dynkin diagram, \ct{6} states the general rule for all orbits of height two: the labels of the weighted Dynkin diagram are the flavours, and every node is balanced. \ct{2} has a mathematical argument for some of them through the affine Grassmannian.
+\end{pts}
+
+\section*{References}
+{\small\sloppy\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\rf{1}{D. Gaiotto, E. Witten, \emph{S-duality of boundary conditions in $\mathcal N=4$ super Yang--Mills theory}}{0807.3720}
+\item[\hypertarget{r2}{[2]}] P. N. Achar, A. Henderson, \emph{Geometric Satake, Springer correspondence, and small representations}, section 4, \href{https://arxiv.org/abs/1108.4999}{arXiv:1108.4999}, with A. Braverman, M. Finkelberg, H. Nakajima, \emph{Coulomb branches of 3d $\mathcal N=4$ quiver gauge theories and slices in the affine Grassmannian}, \href{https://arxiv.org/abs/1604.03625}{arXiv:1604.03625}, and H. Nakajima, A. Weekes, \emph{Coulomb branches of quiver gauge theories with symmetrizers}, \href{https://arxiv.org/abs/1907.06552}{arXiv:1907.06552}.
+\rf{3}{S. Cremonesi, A. Hanany, N. Mekareeya, A. Zaffaroni, \emph{$T^\sigma_\rho(G)$ theories and their Hilbert series}}{1410.1548}
+\rf{4}{A. Hanany, R. Kalveks, \emph{Quiver theories for moduli spaces of classical group nilpotent orbits}}{1601.04020}
+\rf{5}{S. Cabrera, A. Hanany, Z. Zhong, \emph{Nilpotent orbits and the Coulomb branch of $T^\sigma(G)$ theories: special orthogonal vs orthogonal gauge group factors}, section 4.3 and Figure 2}{1707.06941}
+\rf{6}{S. Cabrera, A. Hanany, \emph{Quiver subtractions}, equation (4.6) and the rule in section 4.2}{1803.11205}
+\rf{7}{A. Bourget, J. Grimminger, A. Hanany, R. Kalveks, M. Sperling, Z. Zhong, \emph{Folding orthosymplectic quivers}, equations (3.1) and (3.7)}{2107.00754}
+\rf{8}{K. Gledhill, A. Hanany, \emph{Coulomb branch global symmetry and quiver addition}, equation (3.2)}{2109.07237}
+\rf{9}{M. Sperling, Z. Zhong, \emph{Balanced B and D-type orthosymplectic quivers --- magnetic quivers for product theories}, equation (2.17)}{2111.00026}
+\rf{10}{S. Bennett, A. Hanany, \emph{O/SO gauge groups, BC quivers and O3 planes}, equation (2.10)}{2503.05443}
+\rf{11}{W. Harding, N. Mekareeya, Z. Zhong, \emph{Orthosymplectic quivers: indices, Hilbert series, and generalised symmetries}, appendix B}{2505.03875}
+\rf{12}{S. Bennett, A. Hanany, R. Kalveks, \emph{Quiver maps, nilpotent orbits and special pieces of nilcones}, Tables 8, 11, 12 and 36}{2603.22433}
+\rf{13}{M. Akhond, S. Bennett, A. Hanany, \emph{$\mathrm{Spin}(N)$ magnetic quivers}, equation (3.24) and Table 4}{2608.11482}
+\end{itemize}}
+
+\section*{Appendix. The remaining quivers of the two smallest orbits}
+The numbers continue those of section~4. I found none of these quivers in the literature.
+\begin{multicols}{2}\setlength{\parskip}{3pt}
+%%APPENDIX%%
+\end{multicols}
+\end{document}

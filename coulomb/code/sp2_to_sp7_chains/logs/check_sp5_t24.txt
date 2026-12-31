@@ -1,0 +1,25 @@
+sp(5), series through t^24 at random fugacities (seed 2)
+(2, 1, 1, 1, 1, 1, 1, 1, 1)  D = 5   equal   0s
+(2, 2, 1, 1, 1, 1, 1, 1)     D = 9   equal   0s
+(2, 2, 2, 1, 1, 1, 1)        D = 12  equal   0s
+(4, 1, 1, 1, 1, 1, 1)        D = 13  equal   0s
+(2, 2, 2, 2, 1, 1)           D = 14  equal   0s
+(2, 2, 2, 2, 2)              D = 15  equal   0s
+(3, 3, 1, 1, 1, 1)           D = 15  equal   0s
+(4, 2, 1, 1, 1, 1)           D = 16  equal   0s
+(3, 3, 2, 1, 1)              D = 17  equal   0s
+(3, 3, 2, 2)                 D = 18  equal   1s
+(4, 2, 2, 1, 1)              D = 18  equal   0s
+(4, 2, 2, 2)                 D = 19  equal   1s
+(6, 1, 1, 1, 1)              D = 19  equal   0s
+(4, 3, 3)                    D = 20  equal   1s
+(4, 4, 1, 1)                 D = 20  equal   4s
+(4, 4, 2)                    D = 21  equal   3s
+(6, 2, 1, 1)                 D = 21  equal   4s
+(5, 5)                       D = 22  equal   10s
+(6, 2, 2)                    D = 22  equal   1s
+(6, 4)                       D = 23  equal   11s
+(8, 1, 1)                    D = 23  equal   3s
+(8, 2)                       D = 24  equal   11s
+(10,)                        D = 25  equal   5s
+23 of 23 orbits agree through t^24
