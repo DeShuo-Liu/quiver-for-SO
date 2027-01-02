@@ -1,0 +1,11 @@
+so(12)  (2^4,1^4)  rank 14: after T1, A1 the chain of rule 1 differs from the quiver of rule 2 by the basic moves ['1', '2', '1-', '2']   (0.8 s)
+so(13)  (2^4,1^5)  rank 16: after T1, E2, A1 the chain of rule 1 differs from the quiver of rule 2 by the basic moves ['1']   (0.3 s)
+so(14)  (2^4,1^6)  rank 18: after T1, E2, A1 the chain of rule 1 differs from the quiver of rule 2 by the basic moves ['1']   (0.3 s)
+so(15)  (2^4,1^7)  rank 20: after T1, E2, A1 the chain of rule 1 differs from the quiver of rule 2 by the basic moves ['1']   (0.3 s)
+so(16)  (2^4,1^8)  rank 22: after T1, E2, A1 the chain of rule 1 differs from the quiver of rule 2 by the basic moves ['1']   (0.7 s)
+so(17)  (2^4,1^9)  rank 24: after T1, E2, A1 the chain of rule 1 differs from the quiver of rule 2 by the basic moves ['1']   (0.6 s)
+so(18)  (2^4,1^10)  rank 26: after T1, E2, A1 the chain of rule 1 differs from the quiver of rule 2 by the basic moves ['1']   (1.1 s)
+
+real	0m1.835s
+user	0m4.171s
+sys	0m0.029s

@@ -1,0 +1,9 @@
+sp(2)  chain without reflection = integer + half-odd: True    trace of the reflection = integer - half-odd: True
+sp(3)  chain without reflection = integer + half-odd: True    trace of the reflection = integer - half-odd: True
+sp(4)  chain without reflection = integer + half-odd: True    trace of the reflection = integer - half-odd: True
+sp(5)  chain without reflection = integer + half-odd: True    trace of the reflection = integer - half-odd: True
+sp(6)  chain without reflection = integer + half-odd: True    trace of the reflection = integer - half-odd: True
+
+real	1m8.022s
+user	1m5.722s
+sys	0m0.124s

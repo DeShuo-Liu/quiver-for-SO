@@ -1,0 +1,39 @@
+so(5) (2, 2, 1)                    U(1) => U(1)[1]                                                                            equal  0s
+so(5) (3, 1, 1)                    U(2)[2] => U(1)                                                                            equal  0s
+so(6) (2, 2, 1, 1)                 U(1) - {U(1)[1], U(1)[1]}                                                                  equal  0s
+so(6) (3, 1, 1, 1)                 U(2)[2] - {U(1), U(1)}                                                                     equal  0s
+so(6) (3, 3)                       U(2)[1] - {U(1), U(2)[2]}                                                                  equal  0s
+so(7) (2, 2, 1, 1, 1)              U(1) - U(2)[1] => U(1)                                                                     equal  0s
+so(7) (3, 1, 1, 1, 1)              U(2)[2] - U(2) => U(1)                                                                     equal  0s
+so(7) (3, 2, 2)                    U(1) - U(2) - {U(1), U(2)[2]}                                                              equal  0s
+so(8) (2, 2, 1, 1, 1, 1)           U(1) - U(2)[1] - {U(1), U(1)}                                                              equal  0s
+so(8) (2, 2, 2, 2)                 U(1) - U(2) - {U(1), U(2)[2]}                                                              equal  0s
+so(8) (3, 1, 1, 1, 1, 1)           U(2)[2] - U(2) - {U(1), U(1)}                                                              equal  0s
+so(8) (3, 2, 2, 1)                 U(1) - U(2) - U(3) => U(2)[1]   (only fluxes with an even sum on the last node)            equal  0s
+so(9) (2, 2, 1, 1, 1, 1, 1)        U(1) - U(2)[1] - U(2) => U(1)                                                              equal  0s
+so(9) (3, 1, 1, 1, 1, 1, 1)        U(2)[2] - U(2) - U(2) => U(1)                                                              equal  0s
+so(9) (2, 2, 2, 2, 1)              U(1) - U(2) - U(3) => U(2)[1]                                                              equal  0s
+so(9) (3, 2, 2, 1, 1)              U(1) - U(2) - U(3) - {U(2)[1], U(2)[1]}   (exchange of the two legs gauged)                equal  0s
+so(10) (2, 2, 1, 1, 1, 1, 1, 1)     U(1) - U(2)[1] - U(2) - {U(1), U(1)}                                                       equal  0s
+so(10) (3, 1, 1, 1, 1, 1, 1, 1)     U(2)[2] - U(2) - U(2) - {U(1), U(1)}                                                       equal  0s
+so(10) (2, 2, 2, 2, 1, 1)           U(1) - U(2) - U(3) - {U(2)[1], U(2)[1]}                                                    equal  0s
+so(10) (3, 2, 2, 1, 1, 1)           U(1) - U(2) - U(3) - U(4)[1] => U(2)   (only fluxes with an even sum on the last node)     equal  0s
+so(10) (3, 3, 2, 2)                 U(2)[1] - U(3) - U(4) - {U(2), U(3)[2]}                                                    equal  0s
+so(11) (2, 2, 1, 1, 1, 1, 1, 1, 1)  U(1) - U(2)[1] - U(2) - U(2) => U(1)                                                       equal  0s
+so(11) (3, 1, 1, 1, 1, 1, 1, 1, 1)  U(2)[2] - U(2) - U(2) - U(2) => U(1)                                                       equal  0s
+so(11) (2, 2, 2, 2, 1, 1, 1)        U(1) - U(2) - U(3) - U(4)[1] => U(2)                                                       equal  0s
+so(11) (3, 2, 2, 1, 1, 1, 1)        U(1) - U(2) - U(3) - U(4)[1] - {U(2), U(2)}   (exchange of the two legs gauged)            equal  0s
+so(11) (3, 2, 2, 2, 2)              U(1) - U(2) - U(3) - U(4) - {U(2), U(3)[2]}                                                equal  0s
+so(12) (2, 2, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2)[1] - U(2) - U(2) - {U(1), U(1)}                                                equal  0s
+so(12) (3, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(2)[2] - U(2) - U(2) - U(2) - {U(1), U(1)}                                                equal  0s
+so(12) (2, 2, 2, 2, 1, 1, 1, 1)     U(1) - U(2) - U(3) - U(4)[1] - {U(2), U(2)}                                                equal  0s
+so(12) (2, 2, 2, 2, 2, 2)           U(1) - U(2) - U(3) - U(4) - {U(2), U(3)[2]}                                                equal  0s
+so(12) (3, 2, 2, 1, 1, 1, 1, 1)     U(1) - U(2) - U(3) - U(4)[1] - U(4) => U(2)   (only fluxes with an even sum on the last node) equal  0s
+so(12) (3, 2, 2, 2, 2, 1)           U(1) - U(2) - U(3) - U(4) - U(5) => U(3)[1]   (only fluxes with an even sum on the last node) equal  1s
+so(13) (2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2)[1] - U(2) - U(2) - U(2) => U(1)                                                equal  0s
+so(13) (3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(2)[2] - U(2) - U(2) - U(2) - U(2) => U(1)                                                equal  0s
+so(13) (2, 2, 2, 2, 1, 1, 1, 1, 1)  U(1) - U(2) - U(3) - U(4)[1] - U(4) => U(2)                                                equal  0s
+so(13) (2, 2, 2, 2, 2, 2, 1)        U(1) - U(2) - U(3) - U(4) - U(5) => U(3)[1]                                                equal  0s
+so(13) (3, 2, 2, 1, 1, 1, 1, 1, 1)  U(1) - U(2) - U(3) - U(4)[1] - U(4) - {U(2), U(2)}   (exchange of the two legs gauged)     equal  1s
+so(13) (3, 2, 2, 2, 2, 1, 1)        U(1) - U(2) - U(3) - U(4) - U(5) - {U(3)[1], U(3)[1]}   (exchange of the two legs gauged)  equal  4s
+compared: 38, different: 0

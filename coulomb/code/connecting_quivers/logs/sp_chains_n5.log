@@ -1,0 +1,23 @@
+sp(5) [4,2,1,1,1,1]              Sp(1)[1] - SO(3) - Sp(2)[1] - O(4) - Sp(2) - O(4) - Sp(2) - O(4) - Sp(2)[4]   rank 16
+     no quiver in the lists
+sp(5) [4,1,1,1,1,1,1]            Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)^- - Sp(2) - SO(4)^- - Sp(2) - SO(4)^- - Sp(2)[4]   rank 13
+     no quiver in the lists
+sp(5) [3,3,1,1,1,1]              Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4) - Sp(2) - SO(4) - Sp(2) - SO(4)[2] - Sp(1)   rank 15
+     no. 1: no path found
+sp(5) [2,2,2,2,1,1]              Sp(1)[1] - SO(3) - Sp(2)[1] - O(4) - Sp(2) - O(4) - Sp(2)[1] - SO(3) - Sp(1)[1]   rank 14
+     rule 2 (double cover): no path found
+sp(5) [2,2,2,1,1,1,1]            Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)^- - Sp(2) - SO(4)^- - Sp(2)[1] - SO(3) - Sp(1)[1]   rank 12
+     no. 1: no path found
+     rule 2: no path found
+sp(5) [2,2,1,1,1,1,1,1]          Sp(1)[2] - O(2) - Sp(1) - O(2) - Sp(1) - O(2) - Sp(1) - O(2) - Sp(1)[2]   rank 9
+     rule 2 (double cover): moves 1,1,1,1
+sp(5) [2,1,1,1,1,1,1,1,1]        Sp(1)[2] - SO(2)^- - Sp(1) - SO(2)^- - Sp(1) - SO(2)^- - Sp(1) - SO(2)^- - Sp(1)[2]   rank 5
+     no. 1: same formula
+     no. 2: moves 1',1
+     no. 3: moves 1',1',1'
+     no. 4: moves 1'
+     rule 2: same formula
+
+real	0m12.701s
+user	0m33.250s
+sys	0m0.037s

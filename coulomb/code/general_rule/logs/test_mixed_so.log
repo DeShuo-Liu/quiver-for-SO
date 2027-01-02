@@ -1,0 +1,21 @@
+so(6) (2,2,1..): 1 different quivers, 0 with a double edge, series different from the orbit: 0   0s
+so(6) (3,1,1..): 7 different quivers, 5 with a double edge, series different from the orbit: 0   0s
+so(7) (2,2,1..): 3 different quivers, 2 with a double edge, series different from the orbit: 0   0s
+so(7) (3,1,1..): 10 different quivers, 8 with a double edge, series different from the orbit: 0   0s
+so(8) (2,2,1..): 5 different quivers, 3 with a double edge, series different from the orbit: 0   0s
+so(8) (3,1,1..): 18 different quivers, 14 with a double edge, series different from the orbit: 0   0s
+so(9) (2,2,1..): 6 different quivers, 4 with a double edge, series different from the orbit: 0   0s
+so(9) (3,1,1..): 25 different quivers, 22 with a double edge, series different from the orbit: 0   0s
+so(10) (2,2,1..): 10 different quivers, 7 with a double edge, series different from the orbit: 0   0s
+so(10) (3,1,1..): 39 different quivers, 35 with a double edge, series different from the orbit: 0   0s
+so(11) (2,2,1..): 11 different quivers, 10 with a double edge, series different from the orbit: 0   0s
+so(11) (3,1,1..): 54 different quivers, 51 with a double edge, series different from the orbit: 0   0s
+so(12) (2,2,1..): 18 different quivers, 15 with a double edge, series different from the orbit: 0   0s
+so(12) (3,1,1..): 79 different quivers, 73 with a double edge, series different from the orbit: 0   0s
+so(13) (2,2,1..): 20 different quivers, 19 with a double edge, series different from the orbit: 0   0s
+so(13) (3,1,1..): 103 different quivers, 100 with a double edge, series different from the orbit: 0   1s
+so(14) (2,2,1..): 29 different quivers, 26 with a double edge, series different from the orbit: 0   0s
+so(14) (3,1,1..): 141 different quivers, 135 with a double edge, series different from the orbit: 0   3s
+so(15) (2,2,1..): 33 different quivers, 32 with a double edge, series different from the orbit: 0   1s
+so(15) (3,1,1..): 178 different quivers, 175 with a double edge, series different from the orbit: 0   7s
+quivers: 790, with a double edge: 736, different from the orbit: 0

@@ -1,0 +1,51 @@
+so(5) [3,1,1]                    dim  6    3 quivers  nodes 2-3  visible charges 1-2   Higgs branch: dim_H 2 for no. 1; dim_H 3 for no. 2
+so(5) [2,2,1]                    dim  4    2 quivers  nodes 2-2  visible charges 1-2   Higgs branch: no ordinary gauge theory
+so(6) [5,1]                      dim 12    2 quivers  nodes 3-4  visible charges 1-3   Higgs branch: dim_H 6 for no. 1,2
+so(6) [3,3]                      dim 10    3 quivers  nodes 3-5  visible charges 1-3   Higgs branch: dim_H 3 for no. 1,2,3
+so(6) [3,1,1,1]                  dim  8    7 quivers  nodes 3-4  visible charges 1-3   Higgs branch: dim_H 2 for no. 1,2
+so(6) [2,2,1,1]                  dim  6    4 quivers  nodes 3-3  visible charges 1-3   Higgs branch: dim_H 1 for no. 1,2
+so(7) [3,3,1]                    dim 14    2 quivers  nodes 3-5  visible charges 1-3   Higgs branch: dim_H 3 for no. 1,2
+so(7) [3,2,2]                    dim 12   18 quivers  nodes 4-6  visible charges 1-4   Higgs branch: dim_H 2 for no. 1,2,3,4
+so(7) [3,1,1,1,1]                dim 10   10 quivers  nodes 3-5  visible charges 1-3   Higgs branch: dim_H 2 for no. 1; dim_H 3 for no. 2
+so(7) [2,2,1,1,1]                dim  8    3 quivers  nodes 3-4  visible charges 1-3   Higgs branch: no ordinary gauge theory
+so(8) [5,1,1,1]                  dim 20    2 quivers  nodes 6-6  visible charges 1-1   Higgs branch: dim_H 6 for no. 1,2
+so(8) [3,2,2,1]                  dim 16    2 quivers  nodes 5-6  visible charges 0-4   Higgs branch: no ordinary gauge theory
+so(8) [3,1,1,1,1,1]              dim 12   18 quivers  nodes 4-6  visible charges 1-4   Higgs branch: dim_H 2 for no. 1,2,3,4
+so(8) [2,2,1,1,1,1]              dim 10    6 quivers  nodes 2-5  visible charges 2-4   Higgs branch: dim_H 1 for no. 1,2
+so(9) [3,3,1,1,1]                dim 22    2 quivers  nodes 7-7  visible charges 1-1   Higgs branch: dim_H 3 for no. 1,2
+so(9) [2,2,2,2,1]                dim 16    3 quivers  nodes 4-6  visible charges 2-4   Higgs branch: no ordinary gauge theory
+so(9) [3,1,1,1,1,1,1]            dim 14   25 quivers  nodes 4-7  visible charges 1-4   Higgs branch: dim_H 2 for no. 1; dim_H 3 for no. 2,25
+so(9) [2,2,1,1,1,1,1]            dim 12    6 quivers  nodes 4-6  visible charges 2-4   Higgs branch: dim_H 2 for no. 6
+so(10) [3,3,2,2]                  dim 28    2 quivers  nodes 5-8  visible charges 1-5   Higgs branch: dim_H 4 for no. 1,2
+so(10) [3,2,2,1,1,1]              dim 24    3 quivers  nodes 6-8  visible charges 0-5   Higgs branch: no ordinary gauge theory
+so(10) [2,2,2,2,1,1]              dim 20    4 quivers  nodes 5-7  visible charges 2-5   Higgs branch: dim_H 2 for no. 1,2,3,4
+so(10) [3,1,1,1,1,1,1,1]          dim 16   39 quivers  nodes 5-8  visible charges 1-5   Higgs branch: dim_H 2 for no. 1,2,3,4
+so(10) [2,2,1,1,1,1,1,1]          dim 14   11 quivers  nodes 5-7  visible charges 2-5   Higgs branch: dim_H 1 for no. 1,2
+so(11) [3,2,2,2,2]                dim 30    2 quivers  nodes 6-9  visible charges 2-6   Higgs branch: dim_H 3 for no. 1,2
+so(11) [2,2,2,2,1,1,1]            dim 24    3 quivers  nodes 5-8  visible charges 2-5   Higgs branch: no ordinary gauge theory
+so(11) [3,1,1,1,1,1,1,1,1]        dim 18   54 quivers  nodes 5-9  visible charges 1-5   Higgs branch: dim_H 2 for no. 1; dim_H 3 for no. 2,4
+so(11) [2,2,1,1,1,1,1,1,1]        dim 16   11 quivers  nodes 5-8  visible charges 2-5   Higgs branch: no ordinary gauge theory
+so(12) [3,2,2,2,2,1]              dim 36    2 quivers  nodes 6-10  visible charges 0-6   Higgs branch: no ordinary gauge theory
+so(12) [3,2,2,1,1,1,1,1]          dim 32    2 quivers  nodes 7-10  visible charges 0-6   Higgs branch: no ordinary gauge theory
+so(12) [2,2,2,2,2,2]              dim 30    2 quivers  nodes 6-9  visible charges 2-6   Higgs branch: dim_H 3 for no. 1,2
+so(12) [2,2,2,2,1,1,1,1]          dim 28    4 quivers  nodes 6-10  visible charges 2-6   Higgs branch: dim_H 2 for no. 1,2,3,4
+so(12) [3,1,1,1,1,1,1,1,1,1]      dim 20   80 quivers  nodes 5-10  visible charges 1-6   Higgs branch: dim_H 2 for no. 1,2,3,4,5,6,7
+so(12) [2,2,1,1,1,1,1,1,1,1]      dim 18   20 quivers  nodes 5-9  visible charges 2-6   Higgs branch: dim_H 1 for no. 1,2,3,4
+so(13) [2,2,2,2,2,2,1]            dim 36    2 quivers  nodes 6-10  visible charges 2-6   Higgs branch: no ordinary gauge theory
+so(13) [2,2,2,2,1,1,1,1,1]        dim 32    2 quivers  nodes 6-10  visible charges 2-6   Higgs branch: no ordinary gauge theory
+so(13) [3,1,1,1,1,1,1,1,1,1,1]    dim 22  104 quivers  nodes 6-11  visible charges 1-6   Higgs branch: dim_H 2 for no. 1; dim_H 3 for no. 2,4,104
+so(13) [2,2,1,1,1,1,1,1,1,1,1]    dim 20   21 quivers  nodes 5-10  visible charges 2-6   Higgs branch: dim_H 2 for no. 21
+sp(3) [2,2,2]                    dim 12    2 quivers  nodes 3-5  visible charges 2-3   Higgs branch: dim_H 2 for no. 2
+sp(3) [2,1,1,1,1]                dim  6    2 quivers  nodes 3-3  visible charges 2-3   Higgs branch: no ordinary gauge theory
+sp(4) [3,3,1,1]                  dim 22    2 quivers  nodes 6-9  visible charges 0-2   Higgs branch: dim_H 3 for no. 1,2
+sp(4) [2,2,2,2]                  dim 20    2 quivers  nodes 4-7  visible charges 2-4   Higgs branch: no ordinary gauge theory
+sp(4) [2,2,2,1,1]                dim 18    3 quivers  nodes 4-7  visible charges 2-4   Higgs branch: no ordinary gauge theory
+sp(4) [2,2,1,1,1,1]              dim 14    2 quivers  nodes 4-6  visible charges 2-4   Higgs branch: no ordinary gauge theory
+sp(4) [2,1,1,1,1,1,1]            dim  8    4 quivers  nodes 3-4  visible charges 1-4   Higgs branch: dim_H 0 for no. 2
+sp(5) [2,1,1,1,1,1,1,1,1]        dim 10    4 quivers  nodes 4-5  visible charges 2-5   Higgs branch: no ordinary gauge theory
+sp(6) [2,2,1,1,1,1,1,1,1,1]      dim 22    2 quivers  nodes 6-6  visible charges 3-6   Higgs branch: no ordinary gauge theory
+sp(6) [2,1,1,1,1,1,1,1,1,1,1]    dim 12    8 quivers  nodes 5-6  visible charges 2-6   Higgs branch: dim_H 0 for no. 2
+
+real	0m0.371s
+user	0m0.042s
+sys	0m0.008s

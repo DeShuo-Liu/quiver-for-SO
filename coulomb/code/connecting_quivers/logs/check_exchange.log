@@ -1,0 +1,12 @@
+so(9) (3,2^2,1^2): traces equal: True
+so(9) (3,2^2,1^2): traces equal: True
+so(11) (3,2^2,1^4): traces equal: True
+so(11) (3,2^2,1^4): traces equal: True
+so(13) (3,2^2,1^6): traces equal: True
+so(13) (3,2^2,1^6): traces equal: True
+so(10) (2^4,1^2): chain and unitary quiver equal: True
+so(12) (2^4,1^4): chain and unitary quiver equal: True
+
+real	0m16.272s
+user	0m29.697s
+sys	0m0.116s

@@ -1,0 +1,12 @@
+2m=0 2n=0 through t^28: equal
+2m=1 2n=1 through t^28: equal
+2m=2 2n=0 through t^28: equal
+2m=2 2n=2 through t^28: equal
+2m=3 2n=1 through t^28: equal
+2m=3 2n=3 through t^28: equal
+2m=4 2n=0 through t^28: equal
+2m=4 2n=2 through t^28: equal
+
+real	0m3.290s
+user	0m5.615s
+sys	0m0.233s

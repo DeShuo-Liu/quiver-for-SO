@@ -1,0 +1,19 @@
+so(11) [3,2,2,2,2]                    2 quivers   basic moves: 1 | 2                              with A1 at no. 1; T2,1,E1,A1 from no. 1: ALL CONNECTED   1.9 s
+so(11) [2,2,2,2,1,1,1]                3 quivers   basic moves: 1 | 2 | 3                          with A1 at no. 1; A1 at no. 3; T3 from no. 1: ALL CONNECTED   2.1 s
+so(11) [3,1,1,1,1,1,1,1,1]           54 quivers   basic moves: all connected                         2.5 s
+so(11) [2,2,1,1,1,1,1,1,1]           11 quivers   basic moves: all connected                         0.5 s
+so(12) [3,2,2,2,2,1]                  2 quivers   basic moves: 1 | 2                              with A1 at no. 1; T4,E3,A1 with Z2 from no. 1: ALL CONNECTED   1.0 s
+so(12) [3,2,2,1,1,1,1,1]              2 quivers   basic moves: 1 | 2                              with A1 at no. 1; T1,E2,A1 with Z2 from no. 1: ALL CONNECTED   1.2 s
+so(12) [2,2,2,2,2,2]                  2 quivers   basic moves: 1 | 2                              with A1 at no. 1; T2,1,E1,A1 from no. 1: ALL CONNECTED   2.0 s
+so(12) [2,2,2,2,1,1,1,1]              4 quivers   basic moves: 1 | 2 | 3 | 4                      with A1 at no. 1; A1 at no. 3; T1 from no. 1: ALL CONNECTED   9.3 s
+so(12) [3,1,1,1,1,1,1,1,1,1]         80 quivers   basic moves: 1-2,4-80 | 3                       with F6 from no. 3: ALL CONNECTED   20.3 s
+so(12) [2,2,1,1,1,1,1,1,1,1]         20 quivers   basic moves: 1-3,6-20 | 4 | 5                   with A1 at no. 5; F6 from no. 4; S2,F5 from no. 5: ALL CONNECTED   15.4 s
+so(13) [2,2,2,2,2,2,1]                2 quivers   basic moves: 1 | 2                              with A1 at no. 1; T4,E3,A1 from no. 1: ALL CONNECTED   2.9 s
+so(13) [2,2,2,2,1,1,1,1,1]            2 quivers   basic moves: 1 | 2                              with A1 at no. 1; T1,E2,A1 from no. 1: ALL CONNECTED   2.7 s
+so(13) [3,1,1,1,1,1,1,1,1,1,1]      104 quivers   basic moves: 1-103 | 104                        with F6 from no. 104: ALL CONNECTED   20.4 s
+so(13) [2,2,1,1,1,1,1,1,1,1,1]       21 quivers   basic moves: 1-20 | 21                          with F6 from no. 21: ALL CONNECTED   20.1 s
+14 closures, 309 quivers; 2 connected by the basic moves alone; 14 connected with all moves
+
+real	0m28.126s
+user	1m42.185s
+sys	0m0.063s

@@ -1,4 +1,4 @@
-# Details for section 4 of general_quiver_rule.pdf (so(N))
+# Details for section 6 of general_quiver_rule.pdf (rule 1 for so(N))
 
 X antisymmetric, nilpotent of type l, generic; X_n = upper left n x n block, chi_n = det(z - X_n), v_n = first n entries of column n+1, R_n = chi_{n+1}/chi_n, eps_n = last basis vector of C^n.
 Gap i belongs to n = N-i.  s_i = sum_{j<=i}(l_j - 1), r_n = floor(s_i/2), p_n = prod_j w_{n,j}.
@@ -34,3 +34,17 @@ exp(2 pi X_12) acts trivially on integer fluxes, so SO(N) acts.  The degree is t
 # sp(n)
 Blocks of size 2n-i, i even: floor(s_i/2) pairs of nonzero eigenvalues and nilpotent part as in (a) (tested, same argument).
 T_k = series of the slice to (s,s): for s = 2k-1 in sp(s) and for 2k in so(4k) the generators and Casimirs agree up to one pair of degree 2k that cancels.
+
+# Rule 2 (section 3)
+Form J antidiagonal, g = exp(X/z) = 1 + X/z + X^2/2z^2 (X^3 = 0 in all cases).  Jacobi for complementary minors and g^{-1} = J^{-1} g^T J: the upper left i x i and (N-i) x (N-i) minors of g are equal, which is p_{N-i} = z^{N-2i} p_i.
+The coweight h with alpha_i(h) = flavours of node i has h_1+...+h_i = s_i for i <= n: (1^k,0,..) for (2^k,1^{2n-2k}) of sp(n), (1^{2k},0,..) for (2^{2k},1^m), (2,0,..) for (3,1^{N-3}).
+Balanced quiver of Dynkin shape = slice W^h_0 in the affine Grassmannian (Braverman-Finkelberg-Nakajima, Nakajima-Weekes); the coefficient of 1/z is the moment map.  Achar-Henderson: it is nilpotent exactly for small h.  Small h in type C: (1^j,0,..).
+Type B: (1^{2j},0,..), (2,0,..) and (2,1^{2j},0,..), the last one is a double cover of (3^2,2^{2j-2},1^m).  Type D: the same, and for odd n (2,1^{n-1}) gives (3^2,2^{n-3}) itself.
+v -> -v for N even: conjugation with diag(1,..,1,-1) = conjugation with diag(-1,..,-1,1), which is in the torus and is +1 on the simple roots e_i - e_{i+1}, -1 on e_n.  A monopole operator has weight sum_i J_i alpha_i, J_i = sum of the fluxes of node i.
+
+# Mixed quivers (section 4)
+x = t^2, c >= c'' >= 0.  Both sides of the identity are  x^c/(1-x) [c - c'' + 1 + 2(x + ... + x^{c''-1}) + 2 x^{c''}/(1-x^2)]  for c'' > 0  and  x^c/(1-x) [c + (1+x^2)/(1-x^2)]  for c'' = 0.
+The left side is the node S with flux c' between S nodes with fluxes c, c''.  The right side is an edge between two U(2) nodes whose fluxes are e_1 +- c/2, e_2 +- c''/2, with e = e_1 - e_2.
+Two U(1) legs on U = SO(2) - S - U: put c'' = n, the flux of SO(2), and u = e + n/2, v = e - n/2.  x2 edge from U to U(1) = one S step on the end S with box 4: put c'' = 0.
+U(1) <= U is SO(2) - S, and U => S is S - S, both with c = 2m for the flux +-m of the Sp(1) node.  A loop on U and box 4 on S both add t^{2c}.
+So every mixed quiver of so(N) without SO(4) and without a x2 edge between two U nodes is equal to the chain of rule 1.

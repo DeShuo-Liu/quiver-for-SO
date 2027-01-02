@@ -1,0 +1,27 @@
+sp(6) [4,2,1,1,1,1,1,1]          Sp(1)[1] - SO(3) - Sp(2)[1] - O(4) - Sp(2) - O(4) - Sp(2) - O(4) - Sp(2) - O(4) - Sp(2)[4]   rank 20
+     no quiver in the lists
+sp(6) [4,1,1,1,1,1,1,1,1]        Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)^- - Sp(2) - SO(4)^- - Sp(2) - SO(4)^- - Sp(2) - SO(4)^- - Sp(2)[4]   rank 16
+     no quiver in the lists
+sp(6) [3,3,1,1,1,1,1,1]          Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4) - Sp(2) - SO(4) - Sp(2) - SO(4) - Sp(2) - SO(4)[2] - Sp(1)   rank 19
+     no. 1: no path found
+sp(6) [2,2,2,2,1,1,1,1]          Sp(1)[1] - SO(3) - Sp(2)[1] - O(4) - Sp(2) - O(4) - Sp(2) - O(4) - Sp(2)[1] - SO(3) - Sp(1)[1]   rank 18
+     rule 2 (double cover): no path found
+sp(6) [2,2,2,1,1,1,1,1,1]        Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)^- - Sp(2) - SO(4)^- - Sp(2) - SO(4)^- - Sp(2)[1] - SO(3) - Sp(1)[1]   rank 15
+     no. 1: no path found
+     rule 2: no path found
+sp(6) [2,2,1,1,1,1,1,1,1,1]      Sp(1)[2] - O(2) - Sp(1) - O(2) - Sp(1) - O(2) - Sp(1) - O(2) - Sp(1) - O(2) - Sp(1)[2]   rank 11
+     rule 2 (double cover): moves 1,1,1,1,1
+sp(6) [2,1,1,1,1,1,1,1,1,1,1]    Sp(1)[2] - SO(2)^- - Sp(1) - SO(2)^- - Sp(1) - SO(2)^- - Sp(1) - SO(2)^- - Sp(1) - SO(2)^- - Sp(1)[2]   rank 6
+     no. 1: same formula
+     no. 2: moves 1,1
+     no. 3: moves 1',1',1,1
+     no. 4: moves 1',1',1',1'
+     no. 5: moves 1
+     no. 6: moves 1,1',1'
+     no. 7: moves 1,1
+     no. 8: moves 1'
+     rule 2: same formula
+
+real	0m27.169s
+user	1m9.436s
+sys	0m0.088s

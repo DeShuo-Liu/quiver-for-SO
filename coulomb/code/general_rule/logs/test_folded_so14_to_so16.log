@@ -1,0 +1,24 @@
+so(14) (2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2)[1] - U(2) - U(2) - U(2) - {U(1), U(1)}                                         equal  0s
+so(14) (3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(2)[2] - U(2) - U(2) - U(2) - U(2) - {U(1), U(1)}                                         equal  0s
+so(14) (2, 2, 2, 2, 1, 1, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4)[1] - U(4) - {U(2), U(2)}                                         equal  1s
+so(14) (3, 2, 2, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4)[1] - U(4) - U(4) => U(2)   (only fluxes with an even sum on the last node) equal  8s
+so(14) (2, 2, 2, 2, 2, 2, 1, 1)     U(1) - U(2) - U(3) - U(4) - U(5) - {U(3)[1], U(3)[1]}                                      equal  5s
+so(14) (3, 2, 2, 2, 2, 1, 1, 1)     U(1) - U(2) - U(3) - U(4) - U(5) - U(6)[1] => U(3)   (only fluxes with an even sum on the last node) equal  29s
+so(15) (2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2)[1] - U(2) - U(2) - U(2) - U(2) => U(1)                                         equal  0s
+so(15) (3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(2)[2] - U(2) - U(2) - U(2) - U(2) - U(2) => U(1)                                         equal  0s
+so(15) (2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4)[1] - U(4) - U(4) => U(2)                                         equal  3s
+so(15) (3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4)[1] - U(4) - U(4) - {U(2), U(2)}   (exchange of the two legs gauged) equal  16s
+so(15) (2, 2, 2, 2, 2, 2, 1, 1, 1)  U(1) - U(2) - U(3) - U(4) - U(5) - U(6)[1] => U(3)                                         equal  18s
+so(15) (3, 2, 2, 2, 2, 1, 1, 1, 1)  U(1) - U(2) - U(3) - U(4) - U(5) - U(6)[1] - {U(3), U(3)}   (exchange of the two legs gauged) not run (too large)  9s
+so(15) (3, 2, 2, 2, 2, 2, 2)        U(1) - U(2) - U(3) - U(4) - U(5) - U(6) - {U(3), U(4)[2]}                                  not run (too large)  0s
+so(16) (2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2)[1] - U(2) - U(2) - U(2) - U(2) - {U(1), U(1)}                                  equal  0s
+so(16) (3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(2)[2] - U(2) - U(2) - U(2) - U(2) - U(2) - {U(1), U(1)}                                  equal  0s
+so(16) (2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4)[1] - U(4) - U(4) - {U(2), U(2)}                                  equal  14s
+so(16) (3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4)[1] - U(4) - U(4) - U(4) => U(2)   (only fluxes with an even sum on the last node) equal  108s
+so(16) (2, 2, 2, 2, 2, 2, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4) - U(5) - U(6)[1] - {U(3), U(3)}                                  not run (too large)  0s
+so(16) (2, 2, 2, 2, 2, 2, 2, 2)     U(1) - U(2) - U(3) - U(4) - U(5) - U(6) - {U(3), U(4)[2]}                                  not run (too large)  0s
+so(16) (3, 2, 2, 2, 2, 1, 1, 1, 1, 1) U(1) - U(2) - U(3) - U(4) - U(5) - U(6)[1] - U(6) => U(3)   (only fluxes with an even sum on the last node) not run (too large)  0s
+so(16) (3, 2, 2, 2, 2, 2, 2, 1)     U(1) - U(2) - U(3) - U(4) - U(5) - U(6) - U(7) => U(4)[1]   (only fluxes with an even sum on the last node) not run (too large)  0s
+compared: 15, different: 0
+so(14) (3, 3, 2, 2, 2, 2)           U(2)[1] - U(3) - U(4) - U(5) - U(6) - {U(3), U(4)[2]}                                      equal  50s
+compared: 1, different: 0   (run separately)

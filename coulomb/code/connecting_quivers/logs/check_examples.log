@@ -1,0 +1,7 @@
+(3^2) of so(6)         no. 1, no. 2:  all equal [0.0, 0.0]
+(2^4,1^4) of so(12)    no. 1, no. 2, no. 3, no. 4:  all equal [0.2, 4.1, 0.5, 10.1]
+(2^6) of so(12)        no. 1, no. 2, SO(6) with three legs (new):  all equal [0.4, 7.0, 0.8]
+
+real	0m10.184s
+user	0m23.134s
+sys	0m0.072s

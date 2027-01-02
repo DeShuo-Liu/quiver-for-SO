@@ -1,0 +1,10 @@
+move 1      686 backgrounds, through t^40: True
+move 1'      80 backgrounds, through t^40: True
+move 1''    140 backgrounds, through t^40: True
+move 2     1500 backgrounds, through t^40: True
+move 2'     560 backgrounds, through t^40: True
+move 2''    440 backgrounds, through t^40: True
+
+real	0m12.277s
+user	0m10.407s
+sys	0m0.000s

@@ -1,0 +1,44 @@
+sp(3) [4,2]                      Sp(1)[1] - SO(3) - Sp(2)[1] - O(4) - Sp(2)[4]   rank 8
+     no. 1: moves 1
+sp(3) [4,1,1]                    Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)^- - Sp(2)[4]   rank 7
+     no. 1: moves 1
+sp(3) [3,3]                      Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)[2] - Sp(1)   rank 7
+     no. 1: moves 1
+sp(3) [2,2,2]                    Sp(1)[1] - SO(3) - Sp(2)[2] - SO(3) - Sp(1)[1]   rank 6
+     no. 1: no path found
+     no. 2: moves 1
+     rule 2: no path found
+sp(3) [2,2,1,1]                  Sp(1)[2] - O(2) - Sp(1) - O(2) - Sp(1)[2]   rank 5
+     rule 2 (double cover): moves 1,1
+sp(3) [2,1,1,1,1]                Sp(1)[2] - SO(2)^- - Sp(1) - SO(2)^- - Sp(1)[2]   rank 3
+     no. 1: same formula
+     no. 2: moves 1'
+     rule 2: same formula
+sp(4) [4,2,1,1]                  Sp(1)[1] - SO(3) - Sp(2)[1] - O(4) - Sp(2) - O(4) - Sp(2)[4]   rank 12
+     no. 1 (double cover): moves 2,2,1,1
+sp(4) [4,1,1,1,1]                Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)^- - Sp(2) - SO(4)^- - Sp(2)[4]   rank 10
+     no. 1: moves 1,2,1
+sp(4) [3,3,1,1]                  Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4) - Sp(2) - SO(4)[2] - Sp(1)   rank 11
+     no. 1: no path found
+     no. 2: moves 1,2,1
+sp(4) [2,2,2,2]                  Sp(1)[1] - SO(3) - Sp(2)[1] - O(4) - Sp(2)[1] - SO(3) - Sp(1)[1]   rank 10
+     no. 1: no path found
+     no. 2: moves 1,1
+     rule 2: no path found
+sp(4) [2,2,2,1,1]                Sp(1)[1] - SO(3) - Sp(2)[1] - SO(4)^- - Sp(2)[1] - SO(3) - Sp(1)[1]   rank 9
+     no. 1: no path found
+     no. 2: no path found
+     no. 3: moves 1,1
+     rule 2: no path found
+sp(4) [2,2,1,1,1,1]              Sp(1)[2] - O(2) - Sp(1) - O(2) - Sp(1) - O(2) - Sp(1)[2]   rank 7
+     rule 2 (double cover): moves 1,1,1
+sp(4) [2,1,1,1,1,1,1]            Sp(1)[2] - SO(2)^- - Sp(1) - SO(2)^- - Sp(1) - SO(2)^- - Sp(1)[2]   rank 4
+     no. 1: same formula
+     no. 2: moves 1
+     no. 3: moves 1',1'
+     no. 4: moves 1'',1'',1
+     rule 2: same formula
+
+real	0m10.345s
+user	0m11.914s
+sys	0m0.023s

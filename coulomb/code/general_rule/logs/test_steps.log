@@ -1,0 +1,7 @@
+order x^16 = t^32, c = 0..8
+two U(1) = S step on SO(2)        : True
+U step = two S steps, p = 3 -> 5   : True
+U step = two S steps, p = 4 -> 6   : True
+so(6) -> so(3)+so(3)              : True
+end SO(4)=>Sp(1)-SO(2)  = T_6      : True
+end SO(4) with two legs = T_8      : True
